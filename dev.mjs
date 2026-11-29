@@ -38,7 +38,8 @@ const judge = async pairs => standIn(pairs);
 
 createServer(async (req, res) => {
   try {
-    if (req.method === "GET" && (req.url === "/" || req.url === "/index.html")) {
+    const path = req.url.split("?")[0];
+    if (req.method === "GET" && (path === "/" || path === "/index.html")) {
       const page = readFileSync(join(root, "index.html"), "utf8")
         .replace(/const JUDGE_ENDPOINT = "[^"]*";/, 'const JUDGE_ENDPOINT = "' + origin + '";');
       res.writeHead(200, { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" });

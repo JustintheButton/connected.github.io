@@ -256,11 +256,12 @@ const MODEL_TIER = "default";     // "quick" is faster and less well calibrated
 const QUESTIONS_PER_GAME = 6;     // phase 1: asked one at a time, each from a different category
 const SECONDS_PER_QUESTION = 20;
 const ARRANGE_SECONDS = 30;       // phase 2: time to drag the tiles into a loop
-const QUESTION_SEED = 1;          // fixed for now: every game asks the same questions. Change it for a new set.
-// The demo set: six easy, everyday questions whose answers connect readily (a country, a city in
-// it, a landmark there, its food, its sport, its cars). Asked in this order every game.
-// Set to null to draw QUESTIONS_PER_GAME questions from the whole bank using QUESTION_SEED.
-const DEMO_QUESTIONS = ["Name a country", "Name a famous city", "Name a famous landmark", "Name a famous food or drink", "Name a sport", "Name a car maker"];
+const QUESTION_SEED = 2;          // hard mode: every game asks the same questions. Change it to reshuffle them.
+// Easy mode: six everyday questions whose answers connect readily (a country, a city in it, a
+// landmark there, its food, its sport, its cars), asked in this order every game.
+// Hard mode is the regular game: QUESTIONS_PER_GAME questions drawn from the rest of the bank
+// using QUESTION_SEED, each from a different category.
+const EASY_QUESTIONS = ["Name a country", "Name a famous city", "Name a famous landmark", "Name a famous food or drink", "Name a sport", "Name a car maker"];
 /* SETTINGS-END */
 
 // Where scores come from. Empty: this page is a Claude artifact and asks Claude directly.
@@ -320,7 +321,7 @@ const ANSWER_BANK = {
     "Seattle", "Houston", "Dallas", "Atlanta", "Philadelphia", "New Orleans", "Detroit", "Nashville", "Denver", "Honolulu", "Orlando", "San Diego", "Austin", "Memphis", "Indianapolis",
     "Toronto", "Montreal", "Vancouver", "Ottawa", "Quebec City|Quebec", "Mexico City", "Cancún", "Havana", "São Paulo", "Brasília", "Buenos Aires", "Lima", "Bogotá", "Santiago",
     "Caracas", "Quito", "Montevideo", "Cusco|Cuzco", "Medellín", "Manchester", "Liverpool", "Edinburgh", "Glasgow", "Oxford", "Cambridge", "Dublin", "Marseille", "Lyon", "Nice",
-    "Cannes", "Bordeaux", "Le Mans", "Munich", "Hamburg", "Frankfurt", "Cologne", "Stuttgart", "Milan", "Florence", "Naples", "Turin", "Bologna", "Pisa", "Verona", "Seville",
+    "Cannes", "Le Mans", "Munich", "Hamburg", "Frankfurt", "Cologne", "Stuttgart", "Milan", "Florence", "Naples", "Turin", "Bologna", "Pisa", "Verona", "Seville",
     "Valencia", "Pamplona", "Lisbon", "Porto", "Rotterdam", "Brussels", "Antwerp", "Bruges", "Zurich", "Geneva", "Vienna", "Salzburg", "Prague", "Budapest", "Warsaw", "Kraków",
     "Athens", "Ankara", "Saint Petersburg|St Petersburg", "Kyiv|Kiev", "Stockholm", "Oslo", "Copenhagen", "Helsinki", "Reykjavik", "Bucharest", "Belgrade", "Zagreb", "Dubrovnik",
     "Sofia", "Monte Carlo", "Alexandria", "Marrakech|Marrakesh", "Casablanca", "Tunis", "Lagos", "Nairobi", "Addis Ababa", "Accra", "Dakar", "Johannesburg", "Cape Town", "Kinshasa",
@@ -471,7 +472,7 @@ const ANSWER_BANK = {
     "Hippogriff", "Manticore", "Leviathan", "Behemoth", "Roc", "Selkie", "Kelpie", "Naga", "Garuda", "Qilin|Kirin", "Jackalope", "Mothman", "Jersey Devil", "Zombie", "Ghoul", "Gnome",
     "Pixie", "Sprite", "Imp", "Gargoyle", "Wyvern", "Sea serpent|Sea monster", "Jörmungandr|Midgard Serpent|World Serpent", "Fenrir", "Sleipnir", "Valkyrie", "Cockatrice", "Bunyip",
     "Yowie", "Baba Yaga", "Firebird", "Simurgh", "Lamassu", "Ammit", "Bennu", "Nian", "Fenghuang", "Baku", "Yokai", "Tanuki", "Nine-tailed fox|Kumiho|Gumiho", "Aswang", "Manananggal",
-    "Tikbalang", "Taniwha", "Mokele-mbembe", "Skinwalker", "Dryad", "Merman", "Scylla", "Charybdis", "Typhon", "Ladon", "Nemean Lion", "Hippocampus", "Ouroboros", "Changeling", "Brownie",
+    "Tikbalang", "Taniwha", "Mokele-mbembe", "Skinwalker", "Dryad", "Merman", "Scylla", "Charybdis", "Typhon", "Ladon", "Nemean Lion", "Hippocampus", "Ouroboros", "Changeling", 
     "Kobold", "Nixie", "Will-o'-the-wisp", "Boggart", "Bogeyman|Boogeyman", "Krampus", "Draugr", "Lindworm", "Tarasque", "Ogopogo", "Incubus", "Succubus", "Demon", "Wraith", "Hellhound",
     "Black Shuck", "Púca|Pooka", "Dullahan|Headless Horseman", "Quetzalcoatl|Feathered Serpent", "Nuckelavee", "Alicorn", "Titan",
   ] },
@@ -493,6 +494,100 @@ const ANSWER_BANK = {
     "Lancia Stratos|Stratos", "Rimac Nevera|Nevera", "Rimac Concept One|Concept One", "Pininfarina Battista|Battista", "Tesla Roadster", "Noble M600", "Gumpert Apollo|Apollo", "Spyker C8",
     "Zenvo ST1", "Lykan HyperSport|W Motors Lykan HyperSport|Lykan", "Czinger 21C", "Gordon Murray T.50|GMA T.50|T.50", "Cizeta V16T",
     "Ferrari", "Lamborghini|Lambo", "McLaren", "Bugatti", "Koenigsegg", "Pagani", "Rimac", "Maserati", "Aston Martin",
+  ] },
+  "Name a chemical element": { answers: [
+    "Hydrogen", "Helium", "Lithium", "Beryllium", "Boron", "Carbon", "Nitrogen", "Oxygen", "Fluorine", "Neon", "Sodium", "Magnesium", "Aluminium|Aluminum", "Silicon", "Phosphorus",
+    "Sulfur|Sulphur", "Chlorine", "Argon", "Potassium", "Calcium", "Scandium", "Titanium", "Vanadium", "Chromium", "Manganese", "Iron", "Cobalt", "Nickel", "Copper", "Zinc", "Gallium",
+    "Germanium", "Arsenic", "Selenium", "Bromine", "Krypton", "Rubidium", "Strontium", "Yttrium", "Zirconium", "Niobium", "Molybdenum", "Technetium", "Ruthenium", "Rhodium", "Palladium",
+    "Silver", "Cadmium", "Indium", "Tin", "Antimony", "Tellurium", "Iodine", "Xenon", "Caesium|Cesium", "Barium", "Lanthanum", "Cerium", "Praseodymium", "Neodymium", "Promethium",
+    "Samarium", "Europium", "Gadolinium", "Terbium", "Dysprosium", "Holmium", "Erbium", "Thulium", "Ytterbium", "Lutetium", "Hafnium", "Tantalum", "Tungsten|Wolfram", "Rhenium", "Osmium",
+    "Iridium", "Platinum", "Gold", "Mercury|Quicksilver", "Thallium", "Lead", "Bismuth", "Polonium", "Astatine", "Radon", "Francium", "Radium", "Actinium", "Thorium", "Protactinium",
+    "Uranium", "Neptunium", "Plutonium", "Americium", "Curium", "Berkelium", "Californium", "Einsteinium", "Fermium", "Mendelevium", "Nobelium", "Lawrencium", "Rutherfordium", "Dubnium",
+    "Seaborgium", "Bohrium", "Hassium", "Meitnerium", "Darmstadtium", "Roentgenium", "Copernicium", "Nihonium", "Flerovium", "Moscovium", "Livermorium", "Tennessine", "Oganesson",
+  ] },
+  "Name a classical composer": { surnames: true, answers: [
+    "Wolfgang Amadeus Mozart|Mozart", "Ludwig van Beethoven|Beethoven", "Johann Sebastian Bach|J.S. Bach|Bach", "Frédéric Chopin", "Pyotr Ilyich Tchaikovsky|Tchaikovsky|Peter Tchaikovsky",
+    "Antonio Vivaldi", "Franz Schubert", "Johannes Brahms", "George Frideric Handel|Handel|Händel", "Joseph Haydn|Haydn|Franz Joseph Haydn", "Claude Debussy", "Richard Wagner",
+    "Giuseppe Verdi", "Giacomo Puccini", "Franz Liszt", "Igor Stravinsky", "Gustav Mahler", "Robert Schumann|Schumann", "Clara Schumann", "Felix Mendelssohn|Mendelssohn",
+    "Fanny Mendelssohn", "Sergei Rachmaninoff|Rachmaninov", "Antonín Dvořák", "Johann Strauss II|Johann Strauss|Strauss", "Richard Strauss", "Maurice Ravel", "Erik Satie",
+    "Camille Saint-Saëns", "Hector Berlioz", "Georges Bizet", "Gioachino Rossini", "Niccolò Paganini", "Edvard Grieg", "Jean Sibelius", "Edward Elgar", "Gustav Holst",
+    "Ralph Vaughan Williams", "Benjamin Britten", "Henry Purcell", "Claudio Monteverdi", "Giovanni Pierluigi da Palestrina|Palestrina", "Hildegard of Bingen|Hildegard",
+    "Johann Pachelbel", "Georg Philipp Telemann", "Domenico Scarlatti", "Arcangelo Corelli", "Jean-Baptiste Lully", "Jean-Philippe Rameau", "François Couperin",
+    "Christoph Willibald Gluck", "Carl Maria von Weber|Weber", "Gaetano Donizetti", "Vincenzo Bellini", "Modest Mussorgsky", "Nikolai Rimsky-Korsakov", "Alexander Borodin",
+    "Sergei Prokofiev", "Dmitri Shostakovich", "Alexander Scriabin", "Béla Bartók", "Zoltán Kodály", "Leoš Janáček", "Bedřich Smetana", "Anton Bruckner", "Arnold Schoenberg",
+    "Alban Berg", "Anton Webern", "Paul Hindemith", "Carl Orff", "Gabriel Fauré", "César Franck", "Jacques Offenbach", "Charles Gounod", "Olivier Messiaen", "Francis Poulenc",
+    "Manuel de Falla|Falla", "Isaac Albéniz", "Enrique Granados", "Joaquín Rodrigo", "Heitor Villa-Lobos", "Astor Piazzolla", "Aaron Copland", "George Gershwin", "Leonard Bernstein",
+    "Samuel Barber", "Charles Ives", "John Cage", "Philip Glass", "Steve Reich", "John Williams", "Scott Joplin", "Arvo Pärt", "Karlheinz Stockhausen", "Pierre Boulez", "György Ligeti",
+    "Krzysztof Penderecki", "Henryk Górecki", "Ottorino Respighi", "Pietro Mascagni", "Ruggero Leoncavallo", "Tomaso Albinoni", "Luigi Boccherini", "Antonio Salieri",
+    "Carl Philipp Emanuel Bach|C.P.E. Bach", "Carl Nielsen", "Max Bruch", "Franz Lehár", "Mikhail Glinka", "Aram Khachaturian", "Ennio Morricone", "Hans Zimmer",
+  ] },
+  "Name a famous painting": { answers: [
+    "Mona Lisa|La Gioconda", "The Last Supper|Last Supper", "The Starry Night|Starry Night", "The Scream|Scream", "Girl with a Pearl Earring", "Guernica",
+    "The Persistence of Memory|Persistence of Memory|Melting Clocks", "The Birth of Venus|Birth of Venus", "The Creation of Adam|Creation of Adam", "The Night Watch|Night Watch",
+    "The Kiss", "American Gothic", "Water Lilies", "Sunflowers", "The Great Wave off Kanagawa|The Great Wave|Great Wave", "Las Meninas",
+    "The Garden of Earthly Delights|Garden of Earthly Delights", "The School of Athens|School of Athens", "Liberty Leading the People",
+    "A Sunday Afternoon on the Island of La Grande Jatte|A Sunday on La Grande Jatte|La Grande Jatte", "Nighthawks", "The Son of Man|Son of Man",
+    "Whistler's Mother|Arrangement in Grey and Black No. 1", "The Arnolfini Portrait|Arnolfini Portrait", "Impression, Sunrise|Impression Sunrise", "Les Demoiselles d'Avignon",
+    "The Third of May 1808|Third of May", "Café Terrace at Night", "The Hay Wain|Hay Wain", "The Fighting Temeraire|Fighting Temeraire", "Olympia",
+    "Luncheon on the Grass|Le Déjeuner sur l'herbe", "A Bar at the Folies-Bergère", "The Raft of the Medusa|Raft of the Medusa", "The Death of Marat|Death of Marat",
+    "Napoleon Crossing the Alps", "The Swing", "The Ambassadors", "The Anatomy Lesson of Dr. Nicolaes Tulp|The Anatomy Lesson", "The Milkmaid", "View of Delft",
+    "The Tower of Babel|Tower of Babel", "The Hunters in the Snow|Hunters in the Snow", "Primavera|La Primavera", "Lady with an Ermine", "Vitruvian Man", "Salvator Mundi",
+    "The Sistine Madonna|Sistine Madonna", "The Last Judgment|Last Judgment", "Venus of Urbino", "Bacchus and Ariadne", "The Calling of Saint Matthew|Calling of St Matthew",
+    "Judith Slaying Holofernes", "The Return of the Prodigal Son", "Saturn Devouring His Son", "The Naked Maja|La Maja Desnuda", "The Burial of the Count of Orgaz",
+    "Wanderer above the Sea of Fog", "The Gleaners", "The Angelus", "Bal du moulin de la Galette|Dance at Le Moulin de la Galette", "Luncheon of the Boating Party",
+    "The Card Players", "The Bathers", "Mont Sainte-Victoire", "The Potato Eaters", "Irises", "Bedroom in Arles|The Bedroom", "Wheatfield with Crows",
+    "Self-Portrait with Bandaged Ear", "Where Do We Come From? What Are We? Where Are We Going?|Where Do We Come From", "The Dance|Dance", "The Sleeping Gypsy", "The Dream",
+    "Portrait of Adele Bloch-Bauer I|Woman in Gold|Adele Bloch-Bauer", "Composition VIII", "Black Square", "Broadway Boogie Woogie",
+    "Composition with Red, Blue and Yellow|Composition II in Red, Blue, and Yellow", "The Treachery of Images|This Is Not a Pipe|Ceci n'est pas une pipe", "The Two Fridas|Two Fridas",
+    "The Weeping Woman|Weeping Woman", "The Old Guitarist|Old Guitarist", "Christina's World", "Campbell's Soup Cans", "Marilyn Diptych", "No. 5, 1948|Number 5", "Drowning Girl",
+    "A Bigger Splash", "Girl with Balloon|Balloon Girl", "Dogs Playing Poker", "Washington Crossing the Delaware", "The Gross Clinic",
+    "Nude Descending a Staircase, No. 2|Nude Descending a Staircase", "The Ninth Wave", "Barge Haulers on the Volga", "The Lady of Shalott", "Ophelia", "The Blue Boy|Blue Boy",
+    "The Laughing Cavalier|Laughing Cavalier", "The Storm on the Sea of Galilee", "The Night Café", "Starry Night Over the Rhône", "The Tribute Money",
+    "The Ghent Altarpiece|Ghent Altarpiece|Adoration of the Mystic Lamb", "The Isenheim Altarpiece|Isenheim Altarpiece", "The Triumph of Death", "Netherlandish Proverbs", "The Tempest",
+    "Sleeping Venus", "Assumption of the Virgin", "The Wedding at Cana|Wedding at Cana", "La Grande Odalisque|Grande Odalisque", "The Oath of the Horatii|Oath of the Horatii",
+    "The Coronation of Napoleon|Coronation of Napoleon", "Rain, Steam and Speed",
+  ] },
+  "Name a space mission": { answers: [
+    "Apollo 11", "Apollo 13", "Apollo 8", "Apollo 1", "Apollo 17", "Sputnik 1|Sputnik", "Vostok 1", "Voyager 1", "Voyager 2", "Hubble Space Telescope|Hubble",
+    "James Webb Space Telescope|JWST|James Webb|Webb", "International Space Station|ISS", "Mir", "Skylab", "Apollo–Soyuz|Apollo-Soyuz Test Project",
+    "Space Shuttle Challenger|Challenger|STS-51-L", "Space Shuttle Columbia|Columbia|STS-107", "STS-1", "Friendship 7|Mercury-Atlas 6", "Freedom 7|Mercury-Redstone 3", "Gemini 4",
+    "Gemini 8", "Project Mercury|Mercury program", "Project Gemini|Gemini program", "Apollo program|Project Apollo", "Artemis I|Artemis 1", "Artemis II|Artemis 2",
+    "Artemis program|Artemis", "Luna 2", "Luna 3", "Luna 9", "Lunokhod 1", "Sputnik 2|Laika", "Voskhod 2", "Vostok 6", "Soyuz 1", "Soyuz 11", "Salyut 1",
+    "Tiangong|Tiangong space station", "Shenzhou 5", "Chang'e 4", "Chang'e 5", "Tianwen-1|Zhurong", "Chandrayaan-1", "Chandrayaan-3", "Mangalyaan|Mars Orbiter Mission", "Hayabusa",
+    "Hayabusa2", "SLIM", "Rosetta|Philae", "Giotto", "Cassini–Huygens|Cassini", "Galileo", "Juno", "New Horizons", "Pioneer 10", "Pioneer 11", "Mariner 4", "Mariner 9", "Mariner 10",
+    "Viking 1", "Viking 2", "Mars Pathfinder|Sojourner", "Spirit", "Opportunity", "Curiosity|Mars Science Laboratory", "Perseverance|Mars 2020", "Ingenuity", "InSight",
+    "Mars Reconnaissance Orbiter", "Mars Express", "Venera 7", "Magellan", "MESSENGER", "BepiColombo", "Parker Solar Probe", "SOHO", "Ulysses", "Kepler|Kepler space telescope",
+    "TESS", "Chandra|Chandra X-ray Observatory", "Spitzer|Spitzer Space Telescope", "Gaia", "Planck", "COBE", "WMAP", "Dawn", "OSIRIS-REx", "DART", "Deep Impact", "Stardust",
+    "NEAR Shoemaker", "Lucy", "Europa Clipper", "JUICE", "Crew Dragon Demo-2|Demo-2|SpaceX Demo-2", "Inspiration4", "SpaceShipOne", "Explorer 1", "Telstar",
+    "Lunar Reconnaissance Orbiter|LRO", "Surveyor 1", "Ranger 7", "Zond 5", "Beresheet",
+  ] },
+  "Name a film director": { surnames: true, answers: [
+    "Steven Spielberg", "Martin Scorsese", "Alfred Hitchcock", "Stanley Kubrick", "Quentin Tarantino", "Christopher Nolan", "Francis Ford Coppola|Coppola", "James Cameron",
+    "Ridley Scott", "George Lucas", "Peter Jackson", "Tim Burton", "David Fincher", "Wes Anderson", "Paul Thomas Anderson|PTA", "Akira Kurosawa", "Hayao Miyazaki", "Ingmar Bergman",
+    "Federico Fellini", "Orson Welles", "Woody Allen", "Clint Eastwood", "Spike Lee", "Coen Brothers|Joel Coen|Ethan Coen|The Coen Brothers|Coen", "David Lynch", "Denis Villeneuve",
+    "Greta Gerwig", "Bong Joon-ho|Bong Joon Ho", "Guillermo del Toro", "Alfonso Cuarón", "Alejandro González Iñárritu|Iñárritu", "Pedro Almodóvar", "Jean-Luc Godard",
+    "François Truffaut", "Sergio Leone", "Roman Polanski", "Billy Wilder", "John Ford", "Howard Hawks", "Frank Capra", "Charlie Chaplin", "Buster Keaton", "Fritz Lang",
+    "Sergei Eisenstein", "Andrei Tarkovsky", "Yasujirō Ozu", "Satyajit Ray", "Wong Kar-wai", "Ang Lee", "Zhang Yimou", "Park Chan-wook", "Hirokazu Kore-eda", "Takeshi Kitano",
+    "Werner Herzog", "Wim Wenders", "Rainer Werner Fassbinder", "Lars von Trier", "Michael Haneke", "Luis Buñuel", "Michelangelo Antonioni", "Vittorio De Sica",
+    "Bernardo Bertolucci", "Luchino Visconti", "Roberto Rossellini", "Jean Renoir", "Agnès Varda", "Robert Bresson", "Jacques Tati", "Luc Besson", "Jean-Pierre Jeunet", "David Lean",
+    "Danny Boyle", "Ken Loach", "Mike Leigh", "Guy Ritchie", "Sam Mendes", "Edgar Wright", "Steve McQueen", "Terry Gilliam", "Michael Powell", "Carol Reed", "Robert Zemeckis",
+    "Ron Howard", "Oliver Stone", "Brian De Palma", "Michael Mann", "Sidney Lumet", "Robert Altman", "Mike Nichols", "Elia Kazan", "John Huston", "William Wyler", "George Cukor",
+    "Victor Fleming", "Michael Curtiz", "Cecil B. DeMille", "D. W. Griffith", "Terrence Malick", "Darren Aronofsky", "Sofia Coppola", "Kathryn Bigelow", "Jane Campion", "Chloé Zhao",
+    "Ava DuVernay", "Jordan Peele", "Damien Chazelle", "Barry Jenkins", "Ryan Coogler", "Taika Waititi", "Yorgos Lanthimos", "Richard Linklater", "Steven Soderbergh", "Gus Van Sant",
+    "Jim Jarmusch", "John Carpenter", "Wes Craven", "George A. Romero|George Romero", "Sam Raimi", "David Cronenberg", "Paul Verhoeven", "Tony Scott", "Michael Bay", "J.J. Abrams",
+    "Zack Snyder", "Joss Whedon", "Jon Favreau", "James Gunn", "Russo Brothers|Anthony Russo|Joe Russo|Russo", "The Wachowskis|Lana Wachowski|Lilly Wachowski|Wachowski", "John Lasseter",
+    "Pete Docter", "Brad Bird", "Walt Disney", "Mel Brooks", "John Hughes", "Rob Reiner", "Nora Ephron", "Baz Luhrmann", "George Miller", "Peter Weir", "Mel Gibson",
+    "Kenneth Branagh", "M. Night Shyamalan|Shyamalan", "Robert Rodriguez", "Kevin Smith", "Ari Aster", "Robert Eggers", "Sean Baker", "S. S. Rajamouli|Rajamouli", "Abbas Kiarostami",
+    "Asghar Farhadi", "Krzysztof Kieślowski", "Andrzej Wajda", "Miloš Forman",
+  ] },
+  "Name a U.S. president": { surnames: true, answers: [
+    "George Washington", "Abraham Lincoln|Abe Lincoln", "Thomas Jefferson", "Franklin D. Roosevelt|FDR|Franklin Roosevelt|Franklin Delano Roosevelt", "John F. Kennedy|JFK|John Kennedy",
+    "Barack Obama", "Donald Trump", "Joe Biden", "Ronald Reagan", "Bill Clinton", "George W. Bush|George Bush|Dubya|Bush Jr.", "Theodore Roosevelt|Teddy Roosevelt",
+    "Richard Nixon", "Jimmy Carter", "Dwight D. Eisenhower|Dwight Eisenhower|Ike", "Harry S. Truman|Harry Truman", "Lyndon B. Johnson|LBJ|Lyndon Johnson",
+    "George H. W. Bush|George Bush Sr.|Bush Senior|George HW Bush", "Gerald Ford", "John Adams", "James Madison", "James Monroe", "John Quincy Adams", "Andrew Jackson",
+    "Martin Van Buren", "William Henry Harrison", "John Tyler", "James K. Polk|James Polk", "Zachary Taylor", "Millard Fillmore", "Franklin Pierce", "James Buchanan",
+    "Andrew Johnson", "Ulysses S. Grant|Ulysses Grant", "Rutherford B. Hayes|Rutherford Hayes", "James A. Garfield|James Garfield", "Chester A. Arthur|Chester Arthur",
+    "Grover Cleveland", "Benjamin Harrison", "William McKinley", "William Howard Taft", "Woodrow Wilson", "Warren G. Harding|Warren Harding", "Calvin Coolidge", "Herbert Hoover",
   ] },
 };
 /* BANK-END */
@@ -686,10 +781,21 @@ function matchAnswer(index, input) {
 const PLAYABLE = {};
 for (const [cat, qs] of Object.entries(QUESTION_BANK)) { const ok = qs.filter(q => ANSWER_BANK[q]); if (ok.length) PLAYABLE[cat] = ok; }
 const catOf = q => (Object.entries(PLAYABLE).find(([, qs]) => qs.includes(q)) || [""])[0];
-const demo = (DEMO_QUESTIONS || []).filter(q => ANSWER_BANK[q]).map(q => ({ cat: catOf(q), q }));
-const questions = demo.length ? demo : pickQuestions(PLAYABLE, QUESTIONS_PER_GAME, QUESTION_SEED);
+// Easy mode asks EASY_QUESTIONS; hard mode draws from everything else.
+const HARD_POOL = {};
+for (const [cat, qs] of Object.entries(PLAYABLE)) { const rest = qs.filter(q => !EASY_QUESTIONS.includes(q)); if (rest.length) HARD_POOL[cat] = rest; }
+const SETS = {
+  easy: EASY_QUESTIONS.filter(q => ANSWER_BANK[q]).map(q => ({ cat: catOf(q), q })),
+  hard: pickQuestions(HARD_POOL, QUESTIONS_PER_GAME, QUESTION_SEED),
+};
+let mode = "easy", questions = SETS.easy;
+function setMode(m) { mode = SETS[m] && SETS[m].length ? m : (SETS.easy.length ? "easy" : "hard"); questions = SETS[mode]; }
+setMode("easy");
+// A link ending in ?mode=hard opens with hard mode put first.
+let preferred = "easy";
+try { if (new URLSearchParams(location.search).get("mode") === "hard") preferred = "hard"; } catch (e) {}
 // A saved game is only restored if it was played with this same set of questions.
-const GAME_SET = questions.map(x => x.q).join("|");
+const gameSet = () => mode + ":" + questions.map(x => x.q).join("|");
 const indexes = new Map();
 function indexFor(q) { if (!indexes.has(q)) indexes.set(q, buildIndex(ANSWER_BANK[q])); return indexes.get(q); }
 let lastNote = "";              // what happened to the previous question
@@ -744,7 +850,7 @@ async function pool(items, n, fn) {
 
 /* ================= Per-browser storage (a convenience; the shared cache is the record) ================= */
 function saveGame() {
-  try { localStorage.setItem("tcj.game", JSON.stringify({ seed: GAME_SET, phase: phase === "scoring" ? "arrange" : phase, tiles: tiles.map(t => ({ label: t.label, cat: t.cat, q: t.q })) })); } catch (e) {}
+  try { localStorage.setItem("tcj.game", JSON.stringify({ seed: gameSet(), mode, phase: phase === "scoring" ? "arrange" : phase, tiles: tiles.map(t => ({ label: t.label, cat: t.cat, q: t.q })) })); } catch (e) {}
 }
 function saveLocal() {
   try {
@@ -764,7 +870,8 @@ function loadLocal() {
   // A reload after the questions keeps the tiles, with the loop locked as it was.
   try {
     const g = JSON.parse(localStorage.getItem("tcj.game") || "null");
-    if (g && g.seed === GAME_SET && Array.isArray(g.tiles) && (g.phase === "arrange" || g.phase === "result")) {
+    if (g && SETS[g.mode]) setMode(g.mode);
+    if (g && g.seed === gameSet() && Array.isArray(g.tiles) && (g.phase === "arrange" || g.phase === "result")) {
       const seen = new Set();
       for (const t of g.tiles.slice(0, QUESTIONS_PER_GAME)) {
         if (!t || typeof t.label !== "string") continue;
@@ -970,8 +1077,8 @@ async function startGame() {
   try { localStorage.removeItem("tcj.game"); } catch (e) {}
   askQuestion();
 }
-function startButton(label, tag) {
-  return el("button", { class: "btn primary", type: "button", "data-f": tag, text: label, onclick: ev => { ev.currentTarget.disabled = true; ev.currentTarget.textContent = "Starting…"; startGame(); } });
+function startButton(label, tag, m, quiet) {
+  return el("button", { class: quiet ? "btn" : "btn primary", type: "button", "data-f": tag, text: label, onclick: ev => { ev.currentTarget.disabled = true; ev.currentTarget.textContent = "Starting…"; if (m) setMode(m); startGame(); } });
 }
 function askQuestion() {
   render();
@@ -1143,7 +1250,7 @@ function renderIntro(stage) {
   const b = id => BANDS.find(x => x.id === id);
   put(stage,
     el("ol", { class: "rules" },
-      rule("Answer.", questions.length + " questions, one at a time, " + SECONDS_PER_QUESTION + " seconds each. Each answer becomes a tile. Answers are checked against an answer bank: near-miss spellings are corrected, and anything else is turned away."),
+      rule("Answer.", QUESTIONS_PER_GAME + " questions, one at a time, " + SECONDS_PER_QUESTION + " seconds each. Each answer becomes a tile. Answers are checked against an answer bank: near-miss spellings are corrected, and anything else is turned away."),
       rule("Arrange.", "You get " + ARRANGE_SECONDS + " seconds to drag your tiles into a loop. Every tile touches two neighbors, and the last links back to the first."),
       rule("Score.", (REMOTE ? "An AI judge" : "Claude") + " scores each link in your loop from 0 to 100 and gives its reason. Your score is the sum.")),
     el("div", { class: "sample", "aria-label": "Example links, using the judge's calibration bands" },
@@ -1154,8 +1261,9 @@ function renderIntro(stage) {
       el("span", { class: "badge " + b("90-100").cls, text: "90\u2013100" }),
       el("span", { class: "tile" }, el("span", { text: "Mona Lisa" }))),
     el("div", { class: "row" },
-      startButton("Start", "start"),
-      el("p", { class: "status", text: "The questions are the same every game for now, so you and your friends get the same set." })));
+      startButton(preferred === "hard" ? "Play hard" : "Play easy", "start", preferred),
+      startButton(preferred === "hard" ? "Play easy" : "Play hard", "start-other", preferred === "hard" ? "easy" : "hard", true),
+      el("p", { class: "status", text: "Easy asks everyday questions whose answers connect readily. Hard draws from the whole bank. Each mode asks the same questions every game for now, so you and your friends get the same set." })));
 }
 
 function renderPlay(stage) {
@@ -1236,7 +1344,7 @@ function renderResult(stage) {
     el("p", { class: "lede", text: total >= best.total ? "That is the best loop these tiles allow." : "The best loop for these tiles scores " + best.total + ". You were " + (best.total - total) + " short." }),
     buildRing(false, links),
     list,
-    el("div", { class: "row" }, copyBtn, startButton("Play again", "again")),
+    el("div", { class: "row" }, copyBtn, startButton("Play again", "again"), startButton(mode === "hard" ? "Try easy" : "Try hard", "switch", mode === "hard" ? "easy" : "hard", true)),
     out,
     el("details", null, el("summary", { text: "Best possible loop (" + best.total + ")" }), el("p", { text: best.order.map(i => tiles[i].label).join(" \u2192 ") + (n > 2 ? " \u2192 back to " + tiles[best.order[0]].label : "") })),
     el("details", null, el("summary", { text: "All " + plural(n * (n - 1) / 2, "pair") }), el("div", { class: "matrix-scroll" }, table)));
