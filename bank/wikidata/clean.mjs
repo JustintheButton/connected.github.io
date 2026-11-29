@@ -60,7 +60,11 @@ for (const [q, spec] of Object.entries(SPECS)) {
   }
   // Hand additions (answers Wikidata misses or ranks too low), placed by the rank given.
   for (const a of extra.add || []) {
-    if (byName.has(normTile(a.name))) continue;
+    if (byName.has(normTile(a.name))) { // already listed: only its extra spellings are added
+      const have = answers.find(x => normTile(x.name) === normTile(a.name));
+      if (have) have.aliases.push(...(a.aliases || []));
+      continue;
+    }
     byName.add(normTile(a.name));
     answers.splice(Math.min(a.at ?? answers.length, answers.length), 0, { name: a.name, aliases: a.aliases || [], wiki: a.wiki, n: 0, qid: "", desc: "added by hand" });
   }

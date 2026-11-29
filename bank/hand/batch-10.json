@@ -1,0 +1,1130 @@
+{
+ "Name an opera or musical": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Hamilton",
+    "aliases": [],
+    "wiki": "Hamilton (musical)"
+   },
+   {
+    "name": "Cats",
+    "aliases": [],
+    "wiki": "Cats (musical)"
+   },
+   {
+    "name": "Les Misérables",
+    "aliases": [
+     "Les Mis",
+     "Les Miz",
+     "Les Miserables"
+    ],
+    "wiki": "Les Misérables (musical)"
+   },
+   {
+    "name": "The Phantom of the Opera",
+    "aliases": [
+     "Phantom of the Opera",
+     "Phantom"
+    ],
+    "wiki": "The Phantom of the Opera (1986 musical)"
+   },
+   {
+    "name": "Wicked",
+    "aliases": [],
+    "wiki": "Wicked (musical)"
+   },
+   {
+    "name": "The Lion King",
+    "aliases": [
+     "Lion King"
+    ],
+    "wiki": "The Lion King (musical)"
+   },
+   {
+    "name": "Chicago",
+    "aliases": [],
+    "wiki": "Chicago (musical)"
+   },
+   {
+    "name": "Rent",
+    "aliases": [],
+    "wiki": "Rent (musical)"
+   },
+   {
+    "name": "Grease",
+    "aliases": [],
+    "wiki": "Grease (musical)"
+   },
+   {
+    "name": "Mamma Mia!",
+    "aliases": [
+     "Mamma Mia"
+    ],
+    "wiki": "Mamma Mia! (musical)"
+   },
+   {
+    "name": "The Book of Mormon",
+    "aliases": [
+     "Book of Mormon"
+    ],
+    "wiki": "The Book of Mormon (musical)"
+   },
+   {
+    "name": "The Sound of Music",
+    "aliases": [
+     "Sound of Music"
+    ],
+    "wiki": "The Sound of Music"
+   },
+   {
+    "name": "West Side Story",
+    "aliases": [],
+    "wiki": "West Side Story"
+   },
+   {
+    "name": "Oklahoma!",
+    "aliases": [
+     "Oklahoma"
+    ],
+    "wiki": "Oklahoma!"
+   },
+   {
+    "name": "Evita",
+    "aliases": [],
+    "wiki": "Evita (musical)"
+   },
+   {
+    "name": "Jesus Christ Superstar",
+    "aliases": [],
+    "wiki": "Jesus Christ Superstar"
+   },
+   {
+    "name": "Hairspray",
+    "aliases": [],
+    "wiki": "Hairspray (musical)"
+   },
+   {
+    "name": "Dear Evan Hansen",
+    "aliases": [],
+    "wiki": "Dear Evan Hansen"
+   },
+   {
+    "name": "Fiddler on the Roof",
+    "aliases": [
+     "Fiddler"
+    ],
+    "wiki": "Fiddler on the Roof"
+   },
+   {
+    "name": "Cabaret",
+    "aliases": [],
+    "wiki": "Cabaret (musical)"
+   },
+   {
+    "name": "My Fair Lady",
+    "aliases": [],
+    "wiki": "My Fair Lady"
+   },
+   {
+    "name": "Annie",
+    "aliases": [],
+    "wiki": "Annie (musical)"
+   },
+   {
+    "name": "Miss Saigon",
+    "aliases": [],
+    "wiki": "Miss Saigon"
+   },
+   {
+    "name": "Into the Woods",
+    "aliases": [],
+    "wiki": "Into the Woods"
+   },
+   {
+    "name": "Sweeney Todd",
+    "aliases": [
+     "Sweeney Todd: The Demon Barber of Fleet Street"
+    ],
+    "wiki": "Sweeney Todd: The Demon Barber of Fleet Street"
+   },
+   {
+    "name": "A Chorus Line",
+    "aliases": [
+     "Chorus Line"
+    ],
+    "wiki": "A Chorus Line"
+   },
+   {
+    "name": "Guys and Dolls",
+    "aliases": [],
+    "wiki": "Guys and Dolls"
+   },
+   {
+    "name": "The King and I",
+    "aliases": [
+     "King and I"
+    ],
+    "wiki": "The King and I"
+   },
+   {
+    "name": "South Pacific",
+    "aliases": [],
+    "wiki": "South Pacific (musical)"
+   },
+   {
+    "name": "Carousel",
+    "aliases": [],
+    "wiki": "Carousel (musical)"
+   },
+   {
+    "name": "Hello, Dolly!",
+    "aliases": [
+     "Hello Dolly"
+    ],
+    "wiki": "Hello, Dolly! (musical)"
+   },
+   {
+    "name": "The Music Man",
+    "aliases": [
+     "Music Man"
+    ],
+    "wiki": "The Music Man"
+   },
+   {
+    "name": "Mary Poppins",
+    "aliases": [],
+    "wiki": "Mary Poppins (musical)"
+   },
+   {
+    "name": "Matilda the Musical",
+    "aliases": [
+     "Matilda"
+    ],
+    "wiki": "Matilda the Musical"
+   },
+   {
+    "name": "Aladdin",
+    "aliases": [],
+    "wiki": "Aladdin (2011 musical)"
+   },
+   {
+    "name": "Frozen",
+    "aliases": [],
+    "wiki": "Frozen (musical)"
+   },
+   {
+    "name": "Beauty and the Beast",
+    "aliases": [],
+    "wiki": "Beauty and the Beast (musical)"
+   },
+   {
+    "name": "The Little Mermaid",
+    "aliases": [
+     "Little Mermaid"
+    ],
+    "wiki": "The Little Mermaid (musical)"
+   },
+   {
+    "name": "Six",
+    "aliases": [],
+    "wiki": "Six (musical)"
+   },
+   {
+    "name": "Hadestown",
+    "aliases": [],
+    "wiki": "Hadestown"
+   },
+   {
+    "name": "In the Heights",
+    "aliases": [],
+    "wiki": "In the Heights"
+   },
+   {
+    "name": "Avenue Q",
+    "aliases": [],
+    "wiki": "Avenue Q"
+   },
+   {
+    "name": "Spring Awakening",
+    "aliases": [],
+    "wiki": "Spring Awakening (musical)"
+   },
+   {
+    "name": "Kinky Boots",
+    "aliases": [],
+    "wiki": "Kinky Boots (musical)"
+   },
+   {
+    "name": "Jersey Boys",
+    "aliases": [],
+    "wiki": "Jersey Boys"
+   },
+   {
+    "name": "The Producers",
+    "aliases": [],
+    "wiki": "The Producers (musical)"
+   },
+   {
+    "name": "Spamalot",
+    "aliases": [
+     "Monty Python's Spamalot"
+    ],
+    "wiki": "Spamalot"
+   },
+   {
+    "name": "Mean Girls",
+    "aliases": [],
+    "wiki": "Mean Girls (musical)"
+   },
+   {
+    "name": "Legally Blonde",
+    "aliases": [],
+    "wiki": "Legally Blonde (musical)"
+   },
+   {
+    "name": "Waitress",
+    "aliases": [],
+    "wiki": "Waitress (musical)"
+   },
+   {
+    "name": "Come from Away",
+    "aliases": [],
+    "wiki": "Come from Away"
+   },
+   {
+    "name": "Moulin Rouge!",
+    "aliases": [
+     "Moulin Rouge"
+    ],
+    "wiki": "Moulin Rouge! (musical)"
+   },
+   {
+    "name": "Little Shop of Horrors",
+    "aliases": [],
+    "wiki": "Little Shop of Horrors (musical)"
+   },
+   {
+    "name": "The Rocky Horror Show",
+    "aliases": [
+     "Rocky Horror Show",
+     "Rocky Horror",
+     "The Rocky Horror Picture Show",
+     "Rocky Horror Picture Show"
+    ],
+    "wiki": "The Rocky Horror Show"
+   },
+   {
+    "name": "Joseph and the Amazing Technicolor Dreamcoat",
+    "aliases": [
+     "Joseph",
+     "Technicolor Dreamcoat"
+    ],
+    "wiki": "Joseph and the Amazing Technicolor Dreamcoat"
+   },
+   {
+    "name": "Starlight Express",
+    "aliases": [],
+    "wiki": "Starlight Express"
+   },
+   {
+    "name": "Sunset Boulevard",
+    "aliases": [],
+    "wiki": "Sunset Boulevard (musical)"
+   },
+   {
+    "name": "Godspell",
+    "aliases": [],
+    "wiki": "Godspell"
+   },
+   {
+    "name": "Pippin",
+    "aliases": [],
+    "wiki": "Pippin (musical)"
+   },
+   {
+    "name": "Company",
+    "aliases": [],
+    "wiki": "Company (musical)"
+   },
+   {
+    "name": "Follies",
+    "aliases": [],
+    "wiki": "Follies"
+   },
+   {
+    "name": "Sunday in the Park with George",
+    "aliases": [],
+    "wiki": "Sunday in the Park with George"
+   },
+   {
+    "name": "Gypsy",
+    "aliases": [],
+    "wiki": "Gypsy (musical)"
+   },
+   {
+    "name": "Anything Goes",
+    "aliases": [],
+    "wiki": "Anything Goes"
+   },
+   {
+    "name": "Kiss Me, Kate",
+    "aliases": [
+     "Kiss Me Kate"
+    ],
+    "wiki": "Kiss Me, Kate"
+   },
+   {
+    "name": "Show Boat",
+    "aliases": [
+     "Showboat"
+    ],
+    "wiki": "Show Boat"
+   },
+   {
+    "name": "Dreamgirls",
+    "aliases": [],
+    "wiki": "Dreamgirls"
+   },
+   {
+    "name": "The Wiz",
+    "aliases": [],
+    "wiki": "The Wiz"
+   },
+   {
+    "name": "Hair",
+    "aliases": [],
+    "wiki": "Hair (musical)"
+   },
+   {
+    "name": "The Color Purple",
+    "aliases": [
+     "Color Purple"
+    ],
+    "wiki": "The Color Purple (musical)"
+   },
+   {
+    "name": "Billy Elliot the Musical",
+    "aliases": [
+     "Billy Elliot"
+    ],
+    "wiki": "Billy Elliot the Musical"
+   },
+   {
+    "name": "Shrek the Musical",
+    "aliases": [
+     "Shrek"
+    ],
+    "wiki": "Shrek the Musical"
+   },
+   {
+    "name": "School of Rock",
+    "aliases": [],
+    "wiki": "School of Rock (musical)"
+   },
+   {
+    "name": "Newsies",
+    "aliases": [],
+    "wiki": "Newsies (musical)"
+   },
+   {
+    "name": "Heathers",
+    "aliases": [
+     "Heathers: The Musical"
+    ],
+    "wiki": "Heathers: The Musical"
+   },
+   {
+    "name": "Be More Chill",
+    "aliases": [],
+    "wiki": "Be More Chill (musical)"
+   },
+   {
+    "name": "Beetlejuice",
+    "aliases": [],
+    "wiki": "Beetlejuice (musical)"
+   },
+   {
+    "name": "Next to Normal",
+    "aliases": [],
+    "wiki": "Next to Normal"
+   },
+   {
+    "name": "Fun Home",
+    "aliases": [],
+    "wiki": "Fun Home (musical)"
+   },
+   {
+    "name": "Man of La Mancha",
+    "aliases": [],
+    "wiki": "Man of La Mancha"
+   },
+   {
+    "name": "Camelot",
+    "aliases": [],
+    "wiki": "Camelot (musical)"
+   },
+   {
+    "name": "Bye Bye Birdie",
+    "aliases": [],
+    "wiki": "Bye Bye Birdie"
+   },
+   {
+    "name": "Funny Girl",
+    "aliases": [],
+    "wiki": "Funny Girl (musical)"
+   },
+   {
+    "name": "42nd Street",
+    "aliases": [],
+    "wiki": "42nd Street (musical)"
+   },
+   {
+    "name": "Chess",
+    "aliases": [],
+    "wiki": "Chess (musical)"
+   },
+   {
+    "name": "Blood Brothers",
+    "aliases": [],
+    "wiki": "Blood Brothers (musical)"
+   },
+   {
+    "name": "Oliver!",
+    "aliases": [
+     "Oliver"
+    ],
+    "wiki": "Oliver!"
+   },
+   {
+    "name": "We Will Rock You",
+    "aliases": [],
+    "wiki": "We Will Rock You (musical)"
+   },
+   {
+    "name": "Anastasia",
+    "aliases": [],
+    "wiki": "Anastasia (musical)"
+   },
+   {
+    "name": "Seussical",
+    "aliases": [],
+    "wiki": "Seussical"
+   },
+   {
+    "name": "Urinetown",
+    "aliases": [],
+    "wiki": "Urinetown"
+   },
+   {
+    "name": "The Last Five Years",
+    "aliases": [
+     "Last Five Years"
+    ],
+    "wiki": "The Last Five Years"
+   },
+   {
+    "name": "Ragtime",
+    "aliases": [],
+    "wiki": "Ragtime (musical)"
+   },
+   {
+    "name": "Tick, Tick... Boom!",
+    "aliases": [
+     "Tick Tick Boom"
+    ],
+    "wiki": "Tick, Tick... Boom!"
+   },
+   {
+    "name": "Singin' in the Rain",
+    "aliases": [
+     "Singing in the Rain"
+    ],
+    "wiki": "Singin' in the Rain"
+   },
+   {
+    "name": "The Greatest Showman",
+    "aliases": [
+     "Greatest Showman"
+    ],
+    "wiki": "The Greatest Showman"
+   },
+   {
+    "name": "La La Land",
+    "aliases": [],
+    "wiki": "La La Land"
+   },
+   {
+    "name": "High School Musical",
+    "aliases": [],
+    "wiki": "High School Musical"
+   },
+   {
+    "name": "The Wizard of Oz",
+    "aliases": [
+     "Wizard of Oz"
+    ],
+    "wiki": "The Wizard of Oz (1939 film)"
+   },
+   {
+    "name": "Carmen",
+    "aliases": [],
+    "wiki": "Carmen"
+   },
+   {
+    "name": "The Magic Flute",
+    "aliases": [
+     "Magic Flute",
+     "Die Zauberflöte"
+    ],
+    "wiki": "The Magic Flute"
+   },
+   {
+    "name": "La traviata",
+    "aliases": [
+     "La Traviata"
+    ],
+    "wiki": "La traviata"
+   },
+   {
+    "name": "Madama Butterfly",
+    "aliases": [
+     "Madame Butterfly"
+    ],
+    "wiki": "Madama Butterfly"
+   },
+   {
+    "name": "Aida",
+    "aliases": [
+     "Aïda"
+    ],
+    "wiki": "Aida"
+   },
+   {
+    "name": "Don Giovanni",
+    "aliases": [],
+    "wiki": "Don Giovanni"
+   },
+   {
+    "name": "The Marriage of Figaro",
+    "aliases": [
+     "Marriage of Figaro",
+     "Le nozze di Figaro",
+     "Figaro"
+    ],
+    "wiki": "The Marriage of Figaro"
+   },
+   {
+    "name": "Tosca",
+    "aliases": [],
+    "wiki": "Tosca"
+   },
+   {
+    "name": "Rigoletto",
+    "aliases": [],
+    "wiki": "Rigoletto"
+   },
+   {
+    "name": "La bohème",
+    "aliases": [
+     "La Boheme"
+    ],
+    "wiki": "La bohème"
+   },
+   {
+    "name": "The Barber of Seville",
+    "aliases": [
+     "Barber of Seville",
+     "Il barbiere di Siviglia"
+    ],
+    "wiki": "The Barber of Seville"
+   },
+   {
+    "name": "Turandot",
+    "aliases": [],
+    "wiki": "Turandot"
+   },
+   {
+    "name": "Nabucco",
+    "aliases": [],
+    "wiki": "Nabucco"
+   },
+   {
+    "name": "Otello",
+    "aliases": [],
+    "wiki": "Otello"
+   },
+   {
+    "name": "Il trovatore",
+    "aliases": [],
+    "wiki": "Il trovatore"
+   },
+   {
+    "name": "Der Ring des Nibelungen",
+    "aliases": [
+     "The Ring Cycle",
+     "Ring Cycle",
+     "The Ring of the Nibelung",
+     "Ring of the Nibelung"
+    ],
+    "wiki": "Der Ring des Nibelungen"
+   },
+   {
+    "name": "Die Walküre",
+    "aliases": [
+     "The Valkyrie",
+     "Die Walkure"
+    ],
+    "wiki": "Die Walküre"
+   },
+   {
+    "name": "Das Rheingold",
+    "aliases": [
+     "The Rhinegold"
+    ],
+    "wiki": "Das Rheingold"
+   },
+   {
+    "name": "Siegfried",
+    "aliases": [],
+    "wiki": "Siegfried (opera)"
+   },
+   {
+    "name": "Götterdämmerung",
+    "aliases": [
+     "Twilight of the Gods"
+    ],
+    "wiki": "Götterdämmerung"
+   },
+   {
+    "name": "Tristan und Isolde",
+    "aliases": [
+     "Tristan and Isolde"
+    ],
+    "wiki": "Tristan und Isolde"
+   },
+   {
+    "name": "Lohengrin",
+    "aliases": [],
+    "wiki": "Lohengrin (opera)"
+   },
+   {
+    "name": "Parsifal",
+    "aliases": [],
+    "wiki": "Parsifal"
+   },
+   {
+    "name": "Tannhäuser",
+    "aliases": [],
+    "wiki": "Tannhäuser (opera)"
+   },
+   {
+    "name": "The Flying Dutchman",
+    "aliases": [
+     "Flying Dutchman",
+     "Der fliegende Holländer"
+    ],
+    "wiki": "The Flying Dutchman (opera)"
+   },
+   {
+    "name": "Fidelio",
+    "aliases": [],
+    "wiki": "Fidelio"
+   },
+   {
+    "name": "Orfeo ed Euridice",
+    "aliases": [
+     "Orpheus and Eurydice"
+    ],
+    "wiki": "Orfeo ed Euridice"
+   },
+   {
+    "name": "L'Orfeo",
+    "aliases": [],
+    "wiki": "L'Orfeo"
+   },
+   {
+    "name": "Dido and Aeneas",
+    "aliases": [],
+    "wiki": "Dido and Aeneas"
+   },
+   {
+    "name": "Cavalleria rusticana",
+    "aliases": [],
+    "wiki": "Cavalleria rusticana"
+   },
+   {
+    "name": "Pagliacci",
+    "aliases": [],
+    "wiki": "Pagliacci"
+   },
+   {
+    "name": "Salome",
+    "aliases": [],
+    "wiki": "Salome (opera)"
+   },
+   {
+    "name": "Der Rosenkavalier",
+    "aliases": [],
+    "wiki": "Der Rosenkavalier"
+   },
+   {
+    "name": "Elektra",
+    "aliases": [],
+    "wiki": "Elektra (opera)"
+   },
+   {
+    "name": "Eugene Onegin",
+    "aliases": [],
+    "wiki": "Eugene Onegin (opera)"
+   },
+   {
+    "name": "The Queen of Spades",
+    "aliases": [
+     "Queen of Spades"
+    ],
+    "wiki": "The Queen of Spades (opera)"
+   },
+   {
+    "name": "Boris Godunov",
+    "aliases": [],
+    "wiki": "Boris Godunov (opera)"
+   },
+   {
+    "name": "Prince Igor",
+    "aliases": [],
+    "wiki": "Prince Igor"
+   },
+   {
+    "name": "Porgy and Bess",
+    "aliases": [],
+    "wiki": "Porgy and Bess"
+   },
+   {
+    "name": "Peter Grimes",
+    "aliases": [],
+    "wiki": "Peter Grimes"
+   },
+   {
+    "name": "Wozzeck",
+    "aliases": [],
+    "wiki": "Wozzeck"
+   },
+   {
+    "name": "Lucia di Lammermoor",
+    "aliases": [],
+    "wiki": "Lucia di Lammermoor"
+   },
+   {
+    "name": "L'elisir d'amore",
+    "aliases": [
+     "The Elixir of Love"
+    ],
+    "wiki": "L'elisir d'amore"
+   },
+   {
+    "name": "Norma",
+    "aliases": [],
+    "wiki": "Norma (opera)"
+   },
+   {
+    "name": "La Cenerentola",
+    "aliases": [],
+    "wiki": "La Cenerentola"
+   },
+   {
+    "name": "William Tell",
+    "aliases": [
+     "Guillaume Tell"
+    ],
+    "wiki": "William Tell (opera)"
+   },
+   {
+    "name": "Così fan tutte",
+    "aliases": [
+     "Cosi fan tutte"
+    ],
+    "wiki": "Così fan tutte"
+   },
+   {
+    "name": "Don Carlos",
+    "aliases": [
+     "Don Carlo"
+    ],
+    "wiki": "Don Carlos"
+   },
+   {
+    "name": "Falstaff",
+    "aliases": [],
+    "wiki": "Falstaff (opera)"
+   },
+   {
+    "name": "Macbeth",
+    "aliases": [],
+    "wiki": "Macbeth (Verdi)"
+   },
+   {
+    "name": "Un ballo in maschera",
+    "aliases": [
+     "A Masked Ball"
+    ],
+    "wiki": "Un ballo in maschera"
+   },
+   {
+    "name": "La forza del destino",
+    "aliases": [
+     "The Force of Destiny"
+    ],
+    "wiki": "La forza del destino"
+   },
+   {
+    "name": "Faust",
+    "aliases": [],
+    "wiki": "Faust (opera)"
+   },
+   {
+    "name": "Samson and Delilah",
+    "aliases": [],
+    "wiki": "Samson and Delilah (opera)"
+   },
+   {
+    "name": "The Tales of Hoffmann",
+    "aliases": [
+     "Tales of Hoffmann",
+     "Les contes d'Hoffmann"
+    ],
+    "wiki": "The Tales of Hoffmann"
+   },
+   {
+    "name": "Manon",
+    "aliases": [],
+    "wiki": "Manon"
+   },
+   {
+    "name": "Werther",
+    "aliases": [],
+    "wiki": "Werther"
+   },
+   {
+    "name": "Lakmé",
+    "aliases": [
+     "Lakme"
+    ],
+    "wiki": "Lakmé"
+   },
+   {
+    "name": "The Pearl Fishers",
+    "aliases": [
+     "Les pêcheurs de perles"
+    ],
+    "wiki": "Les pêcheurs de perles"
+   },
+   {
+    "name": "Hansel and Gretel",
+    "aliases": [],
+    "wiki": "Hansel and Gretel (opera)"
+   },
+   {
+    "name": "The Mikado",
+    "aliases": [
+     "Mikado"
+    ],
+    "wiki": "The Mikado"
+   },
+   {
+    "name": "HMS Pinafore",
+    "aliases": [
+     "H.M.S. Pinafore",
+     "Pinafore"
+    ],
+    "wiki": "HMS Pinafore"
+   },
+   {
+    "name": "The Pirates of Penzance",
+    "aliases": [
+     "Pirates of Penzance"
+    ],
+    "wiki": "The Pirates of Penzance"
+   },
+   {
+    "name": "Die Fledermaus",
+    "aliases": [
+     "Fledermaus"
+    ],
+    "wiki": "Die Fledermaus"
+   },
+   {
+    "name": "The Merry Widow",
+    "aliases": [
+     "Merry Widow"
+    ],
+    "wiki": "The Merry Widow"
+   },
+   {
+    "name": "Orpheus in the Underworld",
+    "aliases": [],
+    "wiki": "Orpheus in the Underworld"
+   },
+   {
+    "name": "Gianni Schicchi",
+    "aliases": [],
+    "wiki": "Gianni Schicchi"
+   },
+   {
+    "name": "Manon Lescaut",
+    "aliases": [],
+    "wiki": "Manon Lescaut (Puccini)"
+   },
+   {
+    "name": "La fanciulla del West",
+    "aliases": [
+     "The Girl of the Golden West"
+    ],
+    "wiki": "La fanciulla del West"
+   },
+   {
+    "name": "Einstein on the Beach",
+    "aliases": [],
+    "wiki": "Einstein on the Beach"
+   },
+   {
+    "name": "Nixon in China",
+    "aliases": [],
+    "wiki": "Nixon in China (opera)"
+   },
+   {
+    "name": "The Rake's Progress",
+    "aliases": [
+     "Rake's Progress"
+    ],
+    "wiki": "The Rake's Progress"
+   },
+   {
+    "name": "Billy Budd",
+    "aliases": [],
+    "wiki": "Billy Budd (opera)"
+   },
+   {
+    "name": "Dialogues of the Carmelites",
+    "aliases": [
+     "Dialogues des Carmélites"
+    ],
+    "wiki": "Dialogues des Carmélites"
+   },
+   {
+    "name": "Pelléas et Mélisande",
+    "aliases": [],
+    "wiki": "Pelléas et Mélisande (opera)"
+   },
+   {
+    "name": "Rusalka",
+    "aliases": [],
+    "wiki": "Rusalka (opera)"
+   },
+   {
+    "name": "The Bartered Bride",
+    "aliases": [
+     "Bartered Bride"
+    ],
+    "wiki": "The Bartered Bride"
+   },
+   {
+    "name": "Jenůfa",
+    "aliases": [
+     "Jenufa"
+    ],
+    "wiki": "Jenůfa"
+   },
+   {
+    "name": "Giulio Cesare",
+    "aliases": [],
+    "wiki": "Giulio Cesare"
+   },
+   {
+    "name": "Der Freischütz",
+    "aliases": [
+     "Freischutz"
+    ],
+    "wiki": "Der Freischütz"
+   },
+   {
+    "name": "Idomeneo",
+    "aliases": [],
+    "wiki": "Idomeneo"
+   },
+   {
+    "name": "The Abduction from the Seraglio",
+    "aliases": [
+     "Die Entführung aus dem Serail"
+    ],
+    "wiki": "Die Entführung aus dem Serail"
+   },
+   {
+    "name": "La clemenza di Tito",
+    "aliases": [],
+    "wiki": "La clemenza di Tito"
+   },
+   {
+    "name": "Andrea Chénier",
+    "aliases": [
+     "Andrea Chenier"
+    ],
+    "wiki": "Andrea Chénier"
+   },
+   {
+    "name": "Mefistofele",
+    "aliases": [],
+    "wiki": "Mefistofele"
+   },
+   {
+    "name": "La Gioconda",
+    "aliases": [],
+    "wiki": "La Gioconda (opera)"
+   },
+   {
+    "name": "The Love for Three Oranges",
+    "aliases": [
+     "Love for Three Oranges"
+    ],
+    "wiki": "The Love for Three Oranges"
+   },
+   {
+    "name": "Lady Macbeth of Mtsensk",
+    "aliases": [
+     "Lady Macbeth of the Mtsensk District"
+    ],
+    "wiki": "Lady Macbeth of the Mtsensk District (opera)"
+   },
+   {
+    "name": "Simon Boccanegra",
+    "aliases": [],
+    "wiki": "Simon Boccanegra"
+   },
+   {
+    "name": "Ernani",
+    "aliases": [],
+    "wiki": "Ernani"
+   },
+   {
+    "name": "Les Troyens",
+    "aliases": [
+     "The Trojans"
+    ],
+    "wiki": "Les Troyens"
+   },
+   {
+    "name": "The Threepenny Opera",
+    "aliases": [
+     "Threepenny Opera",
+     "Die Dreigroschenoper"
+    ],
+    "wiki": "The Threepenny Opera"
+   },
+   {
+    "name": "Candide",
+    "aliases": [],
+    "wiki": "Candide (operetta)"
+   }
+  ]
+ }
+}

@@ -68,7 +68,8 @@ export const SPECS = {
   "Name a musical instrument": { min: 15, limit: 250, where: kind("Q34379") },
   "Name a rock band": { min: 20, limit: 300, where: `?item wdt:P31 ?t . ?t wdt:P279* wd:Q215380 . ?item wdt:P136 ?g . ?g wdt:P279* wd:Q11399 .` },
   "Name a jazz musician": { desc: /jazz|trumpet|saxophon|band ?leader|clarinet|vibraphon|bebop|swing|big band|ragtime|scat/i, pool: 1500, surnames: true, min: 15, limit: 250, where: `?item wdt:P31 wd:Q5 . { ?item wdt:P106 wd:Q15981151 } UNION { ?item wdt:P136 ?g . ?g wdt:P279* wd:Q8341 }` },
-  "Name an opera or musical": { min: 8, limit: 250, pool: 1200, notDesc: /film|television|album|song|singer|composer|musician|soprano|mezzo|tenor|baritone|bass-baritone|conductor|librettist|company|house|theatre|theater|festival|actor|actress|dancer|director|lyricist|writer|genre|record/i, where: `VALUES ?g { wd:Q1344 wd:Q2743 } { ?item wdt:P31 ?g } UNION { ?item wdt:P136 ?g }` },
+  // "Name an opera or musical" is written by hand (bank/hand/batch-10.json): ranked by Wikipedia
+  // coverage, obscure operas with stubs in many languages crowded out Cats and Hamilton.
   "Name a music festival": { notName: /\b(19|20)\d\d\b/, min: 8, limit: 200, where: isa("Q868557") },
   "Name a record label": { min: 8, limit: 200, where: isa("Q18127") },
   "Name a rapper": { desc: /rap|hip.?hop|\bMC\b|musician|singer|songwriter|producer/i, min: 15, limit: 300, where: occ("Q2252262") },

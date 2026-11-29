@@ -36,7 +36,7 @@ if (isMain) {
   const handDir = join(wikiDir, "..", "bank", "hand");
   const files = readdirSync(handDir).filter(f => /^batch-\d+\.json$/.test(f));
   const items = [];
-  for (const f of files) for (const [q, b] of Object.entries(JSON.parse(readFileSync(join(handDir, f), "utf8")))) for (const a of b.answers) items.push({ f, q, a });
+  for (const f of files) for (const [q, b] of Object.entries(JSON.parse(readFileSync(join(handDir, f), "utf8")))) for (const a of b.answers) if (a.wiki) items.push({ f, q, a }); // null: no article on purpose
   const res = await checkTitles(items.map(x => x.a.wiki));
   const bad = items.filter(x => { const r = res[x.a.wiki]; return r.missing || r.disambig || r.list; });
   for (const x of bad) { const r = res[x.a.wiki]; console.log([x.f, x.q, x.a.name, x.a.wiki, r.missing ? "MISSING" : r.disambig ? "DISAMBIG" : "LIST"].join("\t")); }

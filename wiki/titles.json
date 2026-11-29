@@ -1503,6 +1503,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "42nd street musical": {
+  "name": "42nd Street (musical)",
+  "kind": "an opera or musical",
+  "title": "42nd Street (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "43 ariadne": {
   "name": "43 Ariadne",
   "kind": "a comet, asteroid or star",
@@ -2301,6 +2309,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "a chorus line": {
+  "name": "A Chorus Line",
+  "kind": "an opera or musical",
+  "title": "A Chorus Line",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "a christmas carol": {
   "name": "A Christmas Carol",
   "kind": "an animated film",
@@ -2385,14 +2401,6 @@
   "name": "A. Le Coq Arena",
   "kind": "a stadium",
   "title": "Lilleküla Stadium",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "a life for the tsar": {
-  "name": "A Life for the Tsar",
-  "kind": "an opera or musical",
-  "title": "A Life for the Tsar",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -4480,14 +4488,6 @@
   "how": "wikidata",
   "generated": true
  },
- "adriana lecouvreur": {
-  "name": "Adriana Lecouvreur",
-  "kind": "an opera or musical",
-  "title": "Adriana Lecouvreur",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "adrien de gerlache": {
   "name": "Adrien de Gerlache",
   "kind": "an explorer",
@@ -5498,7 +5498,7 @@
   "kind": "an opera or musical",
   "title": "Aida",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "aidi": {
@@ -6780,6 +6780,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "aladdin 2011 musical": {
+  "name": "Aladdin (2011 musical)",
+  "kind": "an opera or musical",
+  "title": "Aladdin (2011 musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "aladdin and the king of thieves": {
   "name": "Aladdin and the King of Thieves",
   "kind": "an animated film",
@@ -7454,14 +7462,6 @@
   "how": "wikidata",
   "generated": true
  },
- "alceste": {
-  "name": "Alceste",
-  "kind": "an opera or musical",
-  "title": "Alceste (Gluck)",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "alcock and brown": {
   "name": "Alcock and Brown",
   "kind": "an aviation pioneer",
@@ -8085,14 +8085,6 @@
   "name": "Alexander Khalifman",
   "kind": "a chess grandmaster",
   "title": "Alexander Khalifman",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "alexander kipnis": {
-  "name": "Alexander Kipnis",
-  "kind": "an opera or musical",
-  "title": "Alexander Kipnis",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -10083,14 +10075,6 @@
   "how": "wikidata",
   "generated": true
  },
- "alzira": {
-  "name": "Alzira",
-  "kind": "an opera or musical",
-  "title": "Alzira (opera)",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "amadeus": {
   "name": "Amadeus",
   "kind": "a movie that won Best Picture",
@@ -11439,7 +11423,7 @@
   "kind": "an opera or musical",
   "title": "Anastasia (musical)",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "anastasia myskina": {
@@ -11966,7 +11950,7 @@
   "kind": "an opera or musical",
   "title": "Andrea Chénier",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "andrea del sarto": {
@@ -13191,14 +13175,6 @@
   "how": "wikidata",
   "generated": true
  },
- "anna bolena": {
-  "name": "Anna Bolena",
-  "kind": "an opera or musical",
-  "title": "Anna Bolena",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "anna karenina": {
   "name": "Anna Karenina",
   "kind": "a novel published before 1900",
@@ -13384,8 +13360,8 @@
  },
  "annie": {
   "name": "Annie",
-  "kind": "a pop star with a one-word stage name",
-  "title": "Annie (singer)",
+  "kind": "an opera or musical",
+  "title": "Annie (musical)",
   "description": "",
   "how": "hand",
   "generated": true
@@ -13420,6 +13396,14 @@
   "title": "Annie Leibovitz",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "annie singer": {
+  "name": "Annie (singer)",
+  "kind": "a pop star with a one-word stage name",
+  "title": "Annie (singer)",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "annie wilkes": {
@@ -14208,14 +14192,6 @@
   "how": "wikidata",
   "generated": true
  },
- "antoni radziwiłł": {
-  "name": "Antoni Radziwiłł",
-  "kind": "an opera or musical",
-  "title": "Antoni Radziwiłł",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "antoni tapies": {
   "name": "Antoni Tàpies",
   "kind": "a sculptor",
@@ -14497,6 +14473,14 @@
   "title": "Anwar Sadat",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "anything goes": {
+  "name": "Anything Goes",
+  "kind": "an opera or musical",
+  "title": "Anything Goes",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "anzac biscuit": {
@@ -15450,14 +15434,6 @@
   "how": "wikidata",
   "generated": true
  },
- "arabella": {
-  "name": "Arabella",
-  "kind": "an opera or musical",
-  "title": "Arabella",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "arabia deserta": {
   "name": "Arabia Deserta",
   "kind": "a desert",
@@ -16394,14 +16370,6 @@
   "how": "wikidata",
   "generated": true
  },
- "ariodante": {
-  "name": "Ariodante",
-  "kind": "an opera or musical",
-  "title": "Ariodante",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "ariola": {
   "name": "Ariola",
   "kind": "a record label",
@@ -16964,14 +16932,6 @@
   "name": "Arnor",
   "kind": "a fictional place",
   "title": "Geography of Middle-earth",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "aroldo": {
-  "name": "Aroldo",
-  "kind": "an opera or musical",
-  "title": "Aroldo",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -19212,14 +19172,6 @@
   "how": "wikidata",
   "generated": true
  },
- "attila opera": {
-  "name": "Attila (opera)",
-  "kind": "an opera or musical",
-  "title": "Attila (opera)",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "atum": {
   "name": "Atum",
   "kind": "an Egyptian god or pharaoh",
@@ -19581,14 +19533,6 @@
   "name": "Aurelian",
   "kind": "a Roman emperor",
   "title": "Aurelian",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "aureliano in palmira": {
-  "name": "Aureliano in Palmira",
-  "kind": "an opera or musical",
-  "title": "Aureliano in Palmira",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -20193,6 +20137,14 @@
   "title": "Avenue Montaigne",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "avenue q": {
+  "name": "Avenue Q",
+  "kind": "an opera or musical",
+  "title": "Avenue Q",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "averroes": {
@@ -24359,14 +24311,6 @@
   "how": "hand",
   "generated": true
  },
- "bastien und bastienne": {
-  "name": "Bastien und Bastienne",
-  "kind": "an opera or musical",
-  "title": "Bastien und Bastienne",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "bastille": {
   "name": "Bastille",
   "kind": "a castle or fortress",
@@ -26910,6 +26854,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "be more chill": {
+  "name": "Be More Chill",
+  "kind": "an opera or musical",
+  "title": "Be More Chill (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "beach bag": {
   "name": "Beach bag",
   "kind": "something you would pack for a beach trip",
@@ -27184,7 +27136,7 @@
   "kind": "an opera or musical",
   "title": "Beauty and the Beast (musical)",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "beauvais cathedral": {
@@ -27486,6 +27438,14 @@
   "title": "Beeston Castle",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "beetlejuice": {
+  "name": "Beetlejuice",
+  "kind": "an opera or musical",
+  "title": "Beetlejuice (musical)",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "befunge": {
@@ -29026,14 +28986,6 @@
   "how": "wikidata",
   "generated": true
  },
- "bernard germain de lacepede": {
-  "name": "Bernard Germain de Lacépède",
-  "kind": "an opera or musical",
-  "title": "Bernard Germain de Lacépède",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "bernard le bovier de fontenelle": {
   "name": "Bernard Le Bovier de Fontenelle",
   "kind": "a philosopher",
@@ -30323,12 +30275,28 @@
   "how": "wikidata",
   "generated": true
  },
+ "billy budd": {
+  "name": "Billy Budd",
+  "kind": "an opera or musical",
+  "title": "Billy Budd (opera)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "billy cobham": {
   "name": "Billy Cobham",
   "kind": "a jazz musician",
   "title": "Billy Cobham",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "billy elliot the musical": {
+  "name": "Billy Elliot the Musical",
+  "kind": "an opera or musical",
+  "title": "Billy Elliot the Musical",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "billy mitchell": {
@@ -31867,6 +31835,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "blood brothers": {
+  "name": "Blood Brothers",
+  "kind": "an opera or musical",
+  "title": "Blood Brothers (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "blood diamond": {
   "name": "Blood diamond",
   "kind": "a gemstone or mineral",
@@ -32453,14 +32429,6 @@
   "title": "BNY",
   "description": "",
   "how": "hand",
-  "generated": true
- },
- "bo burnham": {
-  "name": "Bo Burnham",
-  "kind": "an opera or musical",
-  "title": "Bo Burnham",
-  "description": "",
-  "how": "wikidata",
   "generated": true
  },
  "board games": {
@@ -33824,6 +33792,14 @@
   "title": "Boris Gelfand",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "boris godunov": {
+  "name": "Boris Godunov",
+  "kind": "an opera or musical",
+  "title": "Boris Godunov (opera)",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "boris gulko": {
@@ -38090,6 +38066,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "bye bye birdie": {
+  "name": "Bye Bye Birdie",
+  "kind": "an opera or musical",
+  "title": "Bye Bye Birdie",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "bye bye bye": {
   "name": "Bye Bye Bye",
   "kind": "a song almost everyone knows",
@@ -38312,6 +38296,14 @@
   "title": "Cab Calloway",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "cabaret": {
+  "name": "Cabaret",
+  "kind": "an opera or musical",
+  "title": "Cabaret (musical)",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "cabbage patch kids": {
@@ -39275,6 +39267,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "camelot musical": {
+  "name": "Camelot (musical)",
+  "kind": "an opera or musical",
+  "title": "Camelot (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "camelot software planning": {
   "name": "Camelot Software Planning",
   "kind": "a game studio",
@@ -39808,6 +39808,14 @@
   "title": "Candide",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "candide operetta": {
+  "name": "Candide (operetta)",
+  "kind": "an opera or musical",
+  "title": "Candide (operetta)",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "candies": {
@@ -41345,6 +41353,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "carmen": {
+  "name": "Carmen",
+  "kind": "an opera or musical",
+  "title": "Carmen",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "carmen electra": {
   "name": "Carmen Electra",
   "kind": "a rapper",
@@ -41580,6 +41596,14 @@
   "name": "Caron",
   "kind": "a punctuation mark or symbol",
   "title": "Caron",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "carousel": {
+  "name": "Carousel",
+  "kind": "an opera or musical",
+  "title": "Carousel (musical)",
   "description": "",
   "how": "hand",
   "generated": true
@@ -42716,6 +42740,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "cats": {
+  "name": "Cats",
+  "kind": "an opera or musical",
+  "title": "Cats (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "cattedrale di monreale": {
   "name": "Cattedrale di Monreale",
   "kind": "a cathedral, mosque or temple",
@@ -42817,7 +42849,7 @@
   "kind": "an opera or musical",
   "title": "Cavalleria rusticana",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "cavatappi": {
@@ -46041,6 +46073,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "chess musical": {
+  "name": "Chess (musical)",
+  "kind": "an opera or musical",
+  "title": "Chess (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "chess problem": {
   "name": "Chess Problem",
   "kind": "a kind of puzzle",
@@ -46336,6 +46376,14 @@
   "name": "Chicago Marathon",
   "kind": "a famous race",
   "title": "Chicago Marathon",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "chicago musical": {
+  "name": "Chicago (musical)",
+  "kind": "an opera or musical",
+  "title": "Chicago (musical)",
   "description": "",
   "how": "hand",
   "generated": true
@@ -51224,6 +51272,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "come from away": {
+  "name": "Come from Away",
+  "kind": "an opera or musical",
+  "title": "Come from Away",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "come together": {
   "name": "Come Together",
   "kind": "a song almost everyone knows",
@@ -51550,6 +51606,14 @@
   "title": "Comoros",
   "description": "African island country in the Indian Ocean",
   "how": "name"
+ },
+ "company": {
+  "name": "Company",
+  "kind": "an opera or musical",
+  "title": "Company (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
  },
  "compaq portable": {
   "name": "Compaq Portable",
@@ -53139,6 +53203,14 @@
   "title": "Cosenza",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "cosi fan tutte": {
+  "name": "Così fan tutte",
+  "kind": "an opera or musical",
+  "title": "Così fan tutte",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "cosmas indicopleustes": {
@@ -57432,7 +57504,7 @@
   "kind": "an opera or musical",
   "title": "Das Rheingold",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "dash": {
@@ -58315,6 +58387,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "dear evan hansen": {
+  "name": "Dear Evan Hansen",
+  "kind": "an opera or musical",
+  "title": "Dear Evan Hansen",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "dears": {
   "name": "DearS",
   "kind": "a film franchise",
@@ -58991,14 +59071,6 @@
   "how": "wikidata",
   "generated": true
  },
- "demetrio e polibio": {
-  "name": "Demetrio e Polibio",
-  "kind": "an opera or musical",
-  "title": "Demetrio e Polibio",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "demis hassabis": {
   "name": "Demis Hassabis",
   "kind": "a tech founder",
@@ -59374,7 +59446,7 @@
   "kind": "an opera or musical",
   "title": "Der Freischütz",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "der giftpilz": {
@@ -59389,6 +59461,22 @@
   "name": "Der Klassiker",
   "kind": "a famous sports rivalry",
   "title": "Der Klassiker",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "der ring des nibelungen": {
+  "name": "Der Ring des Nibelungen",
+  "kind": "an opera or musical",
+  "title": "Der Ring des Nibelungen",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "der rosenkavalier": {
+  "name": "Der Rosenkavalier",
+  "kind": "an opera or musical",
+  "title": "Der Rosenkavalier",
   "description": "",
   "how": "hand",
   "generated": true
@@ -60122,7 +60210,7 @@
   "kind": "an opera or musical",
   "title": "Dialogues of the Carmelites",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "dialysis": {
@@ -60424,7 +60512,7 @@
   "kind": "an opera or musical",
   "title": "Dido and Aeneas",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "didymos": {
@@ -60451,26 +60539,18 @@
   "how": "wikidata",
   "generated": true
  },
- "die entfuhrung aus dem serail": {
-  "name": "Die Entführung aus dem Serail",
+ "die fledermaus": {
+  "name": "Die Fledermaus",
   "kind": "an opera or musical",
-  "title": "Die Entführung aus dem Serail",
+  "title": "Die Fledermaus",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "die hard": {
   "name": "Die Hard",
   "kind": "a film franchise",
   "title": "Die Hard (franchise)",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "die meistersinger von nurnberg": {
-  "name": "Die Meistersinger von Nürnberg",
-  "kind": "an opera or musical",
-  "title": "Die Meistersinger von Nürnberg",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -60496,7 +60576,7 @@
   "kind": "an opera or musical",
   "title": "Die Walküre",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "die wende and peaceful revolution": {
@@ -62271,14 +62351,6 @@
   "description": "Islamic building in Al-Aqsa, Jerusalem",
   "how": "name"
  },
- "domenico bartolucci": {
-  "name": "Domenico Bartolucci",
-  "kind": "an opera or musical",
-  "title": "Domenico Bartolucci",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "domenico beccafumi": {
   "name": "Domenico Beccafumi",
   "kind": "a Renaissance artist",
@@ -62449,7 +62521,7 @@
   "kind": "an opera or musical",
   "title": "Don Carlos",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "don cheadle": {
@@ -62473,7 +62545,7 @@
   "kind": "an opera or musical",
   "title": "Don Giovanni",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "don mccullin": {
@@ -62488,14 +62560,6 @@
   "name": "Don Omar",
   "kind": "a rapper",
   "title": "Don Omar",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "don pasquale": {
-  "name": "Don Pasquale",
-  "kind": "an opera or musical",
-  "title": "Don Pasquale",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -63794,6 +63858,14 @@
   "title": "Dreamcast",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "dreamgirls": {
+  "name": "Dreamgirls",
+  "kind": "an opera or musical",
+  "title": "Dreamgirls",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "dreams from my father": {
@@ -65922,14 +65994,6 @@
   "how": "hand",
   "generated": true
  },
- "edgar": {
-  "name": "Edgar",
-  "kind": "an opera or musical",
-  "title": "Edgar (opera)",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "edgar allan poe": {
   "name": "Edgar Allan Poe",
   "kind": "a poet",
@@ -66924,14 +66988,6 @@
   "how": "hand",
   "generated": true
  },
- "eicca toppinen": {
-  "name": "Eicca Toppinen",
-  "kind": "an opera or musical",
-  "title": "Eicca Toppinen",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "eid al adha": {
   "name": "Eid al-Adha",
   "kind": "a religious festival or holiday",
@@ -67137,6 +67193,14 @@
   "title": "Einstein Observatory",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "einstein on the beach": {
+  "name": "Einstein on the Beach",
+  "kind": "an opera or musical",
+  "title": "Einstein on the Beach",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "einstein oppenheimer chess game": {
@@ -67753,6 +67817,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "elektra opera": {
+  "name": "Elektra (opera)",
+  "kind": "an opera or musical",
+  "title": "Elektra (opera)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "elemental": {
   "name": "Elemental",
   "kind": "a monster from a role-playing game",
@@ -68054,14 +68126,6 @@
   "how": "wikidata",
   "generated": true
  },
- "elisabetta regina d inghilterra": {
-  "name": "Elisabetta, regina d'Inghilterra",
-  "kind": "an opera or musical",
-  "title": "Elisabetta, regina d'Inghilterra",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "elisha gray": {
   "name": "Elisha Gray",
   "kind": "an inventor",
@@ -68106,14 +68170,6 @@
   "name": "Elizabeth Blackburn",
   "kind": "a Nobel Prize winner",
   "title": "Elizabeth Blackburn",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "elizabeth craven": {
-  "name": "Elizabeth Craven",
-  "kind": "an opera or musical",
-  "title": "Elizabeth, Princess Berkeley",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -68180,14 +68236,6 @@
   "title": "Elk",
   "description": "",
   "how": "hand",
-  "generated": true
- },
- "ella adayevskaya": {
-  "name": "Ella Adayevskaya",
-  "kind": "an opera or musical",
-  "title": "Ella Adayevskaya",
-  "description": "",
-  "how": "wikidata",
   "generated": true
  },
  "ella emhoff": {
@@ -68689,14 +68737,6 @@
   "name": "Émile Borel",
   "kind": "a mathematician",
   "title": "Émile Borel",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "emile etienne guimet": {
-  "name": "Émile Étienne Guimet",
-  "kind": "an opera or musical",
-  "title": "Émile Guimet",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -70591,7 +70631,7 @@
   "kind": "an opera or musical",
   "title": "Ernani",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "ernest b schoedsack": {
@@ -70606,14 +70646,6 @@
   "name": "Ernest Hemingway",
   "kind": "a playwright",
   "title": "Ernest Hemingway",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "ernest ii duke of saxe coburg and gotha": {
-  "name": "Ernest II, Duke of Saxe-Coburg and Gotha",
-  "kind": "an opera or musical",
-  "title": "Ernest II of Saxe-Coburg and Gotha",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -71810,6 +71842,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "eugene onegin opera": {
+  "name": "Eugene Onegin (opera)",
+  "kind": "an opera or musical",
+  "title": "Eugene Onegin (opera)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "eugene paul wigner": {
   "name": "Eugene Paul Wigner",
   "kind": "a physicist",
@@ -72022,14 +72062,6 @@
   "name": "Eurasier",
   "kind": "a dog breed",
   "title": "Eurasier",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "euridice": {
-  "name": "Euridice",
-  "kind": "an opera or musical",
-  "title": "Euridice (Peri)",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -72756,6 +72788,14 @@
   "name": "Evil Queen",
   "kind": "a literary villain",
   "title": "Evil Queen",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "evita": {
+  "name": "Evita",
+  "kind": "an opera or musical",
+  "title": "Evita (musical)",
   "description": "",
   "how": "hand",
   "generated": true
@@ -73705,7 +73745,7 @@
   "kind": "an opera or musical",
   "title": "Falstaff (opera)",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "falu red": {
@@ -74303,7 +74343,7 @@
   "kind": "an opera or musical",
   "title": "Faust (opera)",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "fauvism": {
@@ -75801,6 +75841,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "fiddler on the roof": {
+  "name": "Fiddler on the Roof",
+  "kind": "an opera or musical",
+  "title": "Fiddler on the Roof",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "fideism": {
   "name": "Fideism",
   "kind": "a school of philosophy",
@@ -75814,7 +75862,7 @@
   "kind": "an opera or musical",
   "title": "Fidelio",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "fidget spinner": {
@@ -77258,14 +77306,6 @@
   "how": "hand",
   "generated": true
  },
- "flight of the bumblebee": {
-  "name": "Flight of the Bumblebee",
-  "kind": "an opera or musical",
-  "title": "Flight of the Bumblebee",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "flightless cormorant": {
   "name": "Flightless cormorant",
   "kind": "a bird that cannot fly",
@@ -77769,6 +77809,14 @@
   "name": "Folk rock",
   "kind": "a music genre born in the 20th century",
   "title": "Folk rock",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "follies": {
+  "name": "Follies",
+  "kind": "an opera or musical",
+  "title": "Follies",
   "description": "",
   "how": "hand",
   "generated": true
@@ -78637,14 +78685,6 @@
   "name": "Fra Bartolomeo",
   "kind": "a Renaissance artist",
   "title": "Fra Bartolomeo",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "fra diavolo": {
-  "name": "Fra Diavolo",
-  "kind": "an opera or musical",
-  "title": "Fra Diavolo (opera)",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -80829,6 +80869,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "frozen musical": {
+  "name": "Frozen (musical)",
+  "kind": "an opera or musical",
+  "title": "Frozen (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "frozen planet": {
   "name": "Frozen Planet",
   "kind": "a nature documentary or its presenter",
@@ -81147,6 +81195,14 @@
   "description": "Graphic memoir by Alison Bechdel",
   "how": "name"
  },
+ "fun home musical": {
+  "name": "Fun Home (musical)",
+  "kind": "an opera or musical",
+  "title": "Fun Home (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "funafuti": {
   "name": "Funafuti",
   "kind": "a capital city",
@@ -81263,6 +81319,14 @@
   "name": "Funnel-web spider",
   "kind": "a venomous animal",
   "title": "Funnel-web spider",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "funny girl": {
+  "name": "Funny Girl",
+  "kind": "an opera or musical",
+  "title": "Funny Girl (musical)",
   "description": "",
   "how": "hand",
   "generated": true
@@ -85730,7 +85794,7 @@
   "kind": "an opera or musical",
   "title": "Gianni Schicchi",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "gianni versace": {
@@ -86131,14 +86195,6 @@
   "how": "hand",
   "generated": true
  },
- "gilbert and sullivan": {
-  "name": "Gilbert and Sullivan",
-  "kind": "an opera or musical",
-  "title": "Gilbert and Sullivan",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "gilbert islands": {
   "name": "Gilbert Islands",
   "kind": "an island",
@@ -86476,14 +86532,6 @@
   "name": "Giotto's Campanile",
   "kind": "a famous tower",
   "title": "Giotto's Campanile",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "giovanna d arco": {
-  "name": "Giovanna d'Arco",
-  "kind": "an opera or musical",
-  "title": "Giovanna d'Arco",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -86826,6 +86874,14 @@
   "title": "Giuliano da Sangallo",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "giulio cesare": {
+  "name": "Giulio Cesare",
+  "kind": "an opera or musical",
+  "title": "Giulio Cesare",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "giulio clovio": {
@@ -87722,6 +87778,14 @@
   "title": "Godsmack",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "godspell": {
+  "name": "Godspell",
+  "kind": "an opera or musical",
+  "title": "Godspell",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "godzilla": {
@@ -88777,7 +88841,7 @@
   "kind": "an opera or musical",
   "title": "Götterdämmerung",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "gottfried bohm": {
@@ -89709,6 +89773,14 @@
   "title": "Grazia Deledda",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "grease": {
+  "name": "Grease",
+  "kind": "an opera or musical",
+  "title": "Grease (musical)",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "greased lightnin": {
@@ -92180,6 +92252,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "guys and dolls": {
+  "name": "Guys and Dolls",
+  "kind": "an opera or musical",
+  "title": "Guys and Dolls",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "guzheng": {
   "name": "Guzheng",
   "kind": "a musical instrument",
@@ -92304,6 +92384,14 @@
   "title": "Gypsum",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "gypsy": {
+  "name": "Gypsy",
+  "kind": "an opera or musical",
+  "title": "Gypsy (musical)",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "gyro": {
@@ -92534,6 +92622,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "hadestown": {
+  "name": "Hadestown",
+  "kind": "an opera or musical",
+  "title": "Hadestown",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "hadrian": {
   "name": "Hadrian",
   "kind": "a Roman emperor",
@@ -92745,6 +92841,14 @@
   "how": "hand",
   "generated": true
  },
+ "hair musical": {
+  "name": "Hair (musical)",
+  "kind": "an opera or musical",
+  "title": "Hair (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "hair ties": {
   "name": "Hair ties",
   "kind": "something you would pack for a beach trip",
@@ -92757,6 +92861,14 @@
   "name": "Hairbrush",
   "kind": "something you would pack for a beach trip",
   "title": "Hairbrush",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "hairspray": {
+  "name": "Hairspray",
+  "kind": "an opera or musical",
+  "title": "Hairspray (musical)",
   "description": "",
   "how": "hand",
   "generated": true
@@ -93201,8 +93313,8 @@
  },
  "hamilton": {
   "name": "Hamilton",
-  "kind": "a watchmaker",
-  "title": "Hamilton Watch Company",
+  "kind": "an opera or musical",
+  "title": "Hamilton (musical)",
   "description": "",
   "how": "hand",
   "generated": true
@@ -93219,6 +93331,14 @@
   "name": "Hamilton–Verstappen rivalry",
   "kind": "a famous sports rivalry",
   "title": "2021 Formula One World Championship",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "hamilton watch company": {
+  "name": "Hamilton Watch Company",
+  "kind": "a watchmaker",
+  "title": "Hamilton Watch Company",
   "description": "",
   "how": "hand",
   "generated": true
@@ -93924,12 +94044,12 @@
   "how": "wikidata",
   "generated": true
  },
- "hansel und gretel": {
-  "name": "Hänsel und Gretel",
+ "hansel and gretel": {
+  "name": "Hansel and Gretel",
   "kind": "an opera or musical",
   "title": "Hansel and Gretel (opera)",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "hanukkah": {
@@ -95198,7 +95318,7 @@
  },
  "hazbin hotel": {
   "name": "Hazbin Hotel",
-  "kind": "an opera or musical",
+  "kind": "a sitcom",
   "title": "Hazbin Hotel",
   "description": "",
   "how": "wikidata",
@@ -95391,6 +95511,14 @@
   "name": "Heather",
   "kind": "a flower",
   "title": "Calluna",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "heathers": {
+  "name": "Heathers",
+  "kind": "an opera or musical",
+  "title": "Heathers: The Musical",
   "description": "",
   "how": "hand",
   "generated": true
@@ -96121,6 +96249,14 @@
   "name": "Hello (Adele song)",
   "kind": "a song almost everyone knows",
   "title": "Hello (Adele song)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "hello dolly": {
+  "name": "Hello, Dolly!",
+  "kind": "an opera or musical",
+  "title": "Hello, Dolly! (musical)",
   "description": "",
   "how": "hand",
   "generated": true
@@ -97826,6 +97962,14 @@
  },
  "high school musical": {
   "name": "High School Musical",
+  "kind": "an opera or musical",
+  "title": "High School Musical",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "high school musical franchise": {
+  "name": "High School Musical (franchise)",
   "kind": "a film franchise",
   "title": "High School Musical (franchise)",
   "description": "",
@@ -98692,6 +98836,14 @@
   "name": "HMS Hood",
   "kind": "a famous ship",
   "title": "HMS Hood",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "hms pinafore": {
+  "name": "HMS Pinafore",
+  "kind": "an opera or musical",
+  "title": "H.M.S. Pinafore",
   "description": "",
   "how": "hand",
   "generated": true
@@ -102095,14 +102247,6 @@
   "how": "hand",
   "generated": true
  },
- "i capuleti e i montecchi": {
-  "name": "I Capuleti e i Montecchi",
-  "kind": "an opera or musical",
-  "title": "I Capuleti e i Montecchi",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "i didn t do it": {
   "name": "I Didn't Do It",
   "kind": "a sitcom",
@@ -102115,14 +102259,6 @@
   "name": "I Dream of Jeannie",
   "kind": "a sitcom",
   "title": "I Dream of Jeannie",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "i due foscari": {
-  "name": "I due Foscari",
-  "kind": "an opera or musical",
-  "title": "I due Foscari",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -102141,14 +102277,6 @@
   "title": "I Know Why the Caged Bird Sings",
   "description": "1969 autobiography by Maya Angelou",
   "how": "name"
- },
- "i lombardi alla prima crociata": {
-  "name": "I Lombardi alla prima crociata",
-  "kind": "an opera or musical",
-  "title": "I Lombardi alla prima crociata",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
  },
  "i love lucy": {
   "name": "I Love Lucy",
@@ -102185,22 +102313,6 @@
   "name": "I. M. Pei",
   "kind": "an architect",
   "title": "I. M. Pei",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "i masnadieri": {
-  "name": "I masnadieri",
-  "kind": "an opera or musical",
-  "title": "I masnadieri",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "i puritani": {
-  "name": "I puritani",
-  "kind": "an opera or musical",
-  "title": "I puritani",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -102924,6 +103036,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "idomeneo": {
+  "name": "Idomeneo",
+  "kind": "an opera or musical",
+  "title": "Idomeneo",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "idun": {
   "name": "Idun",
   "kind": "a Norse god",
@@ -103145,14 +103265,6 @@
   "how": "hand",
   "generated": true
  },
- "il corsaro": {
-  "name": "Il corsaro",
-  "kind": "an opera or musical",
-  "title": "Il corsaro",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "il lombardia": {
   "name": "Il Lombardia",
   "kind": "a famous race",
@@ -103161,34 +103273,10 @@
   "how": "hand",
   "generated": true
  },
- "il matrimonio segreto": {
-  "name": "Il matrimonio segreto",
-  "kind": "an opera or musical",
-  "title": "Il matrimonio segreto",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "il pirata": {
-  "name": "Il pirata",
-  "kind": "an opera or musical",
-  "title": "Il pirata",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "il pordenone": {
   "name": "Il Pordenone",
   "kind": "a Renaissance artist",
   "title": "Il Pordenone",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "il signor bruschino": {
-  "name": "Il signor Bruschino",
-  "kind": "an opera or musical",
-  "title": "Il signor Bruschino",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -103201,42 +103289,18 @@
   "how": "wikidata",
   "generated": true
  },
- "il tabarro": {
-  "name": "Il tabarro",
-  "kind": "an opera or musical",
-  "title": "Il tabarro",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "il trovatore": {
   "name": "Il trovatore",
   "kind": "an opera or musical",
   "title": "Il trovatore",
   "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "il viaggio a reims": {
-  "name": "Il viaggio a Reims",
-  "kind": "an opera or musical",
-  "title": "Il viaggio a Reims",
-  "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "ilan ramon": {
   "name": "Ilan Ramon",
   "kind": "an astronaut or cosmonaut",
   "title": "Ilan Ramon",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "ildar abdrazakov": {
-  "name": "Ildar Abdrazakov",
-  "kind": "an opera or musical",
-  "title": "Ildar Abdrazakov",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -103789,6 +103853,14 @@
   "title": "In the Heat of the Night (film)",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "in the heights": {
+  "name": "In the Heights",
+  "kind": "an opera or musical",
+  "title": "In the Heights",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "in vitro fertilization": {
@@ -105273,6 +105345,14 @@
   "how": "hand",
   "generated": true
  },
+ "into the woods": {
+  "name": "Into the Woods",
+  "kind": "an opera or musical",
+  "title": "Into the Woods",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "intracoastal waterway": {
   "name": "Intracoastal Waterway",
   "kind": "a canal, tunnel or dam",
@@ -105560,14 +105640,6 @@
   "how": "wikidata",
   "generated": true
  },
- "iphigenie en aulide": {
-  "name": "Iphigénie en Aulide",
-  "kind": "an opera or musical",
-  "title": "Iphigénie en Aulide",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "ipod": {
   "name": "iPod",
   "kind": "a gadget that is now obsolete",
@@ -105809,14 +105881,6 @@
   "name": "Iris Murdoch",
   "kind": "a philosopher",
   "title": "Iris Murdoch",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "iris opera": {
-  "name": "Iris (opera)",
-  "kind": "an opera or musical",
-  "title": "Iris (opera)",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -110760,6 +110824,14 @@
   "description": "British racing driver (born 1980)",
   "how": "name"
  },
+ "jenufa": {
+  "name": "Jenůfa",
+  "kind": "an opera or musical",
+  "title": "Jenůfa",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "jeon soyeon": {
   "name": "Jeon Soyeon",
   "kind": "a rapper",
@@ -110894,6 +110966,14 @@
   "how": "hand",
   "generated": true
  },
+ "jersey boys": {
+  "name": "Jersey Boys",
+  "kind": "an opera or musical",
+  "title": "Jersey Boys",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "jersey devil": {
   "name": "Jersey Devil",
   "kind": "a mythical creature",
@@ -110928,14 +111008,6 @@
   "name": "Jerusalem Chords Bridge",
   "kind": "a bridge",
   "title": "Chords Bridge",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "jerusalem opera": {
-  "name": "Jérusalem (opera)",
-  "kind": "an opera or musical",
-  "title": "Jérusalem",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -111002,6 +111074,14 @@
   "title": "Ještěd Tower",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "jesus christ superstar": {
+  "name": "Jesus Christ Superstar",
+  "kind": "an opera or musical",
+  "title": "Jesus Christ Superstar",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "jet": {
@@ -112071,14 +112151,6 @@
   "title": "Johann Strauss II",
   "description": "Austrian composer (1825–1899)",
   "how": "name"
- },
- "johann von rist": {
-  "name": "Johann von Rist",
-  "kind": "an opera or musical",
-  "title": "Johann Rist",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
  },
  "johann wilhelm baur": {
   "name": "Johann Wilhelm Baur",
@@ -113734,6 +113806,14 @@
   "title": "Joseph Addison",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "joseph and the amazing technicolor dreamcoat": {
+  "name": "Joseph and the Amazing Technicolor Dreamcoat",
+  "kind": "an opera or musical",
+  "title": "Joseph and the Amazing Technicolor Dreamcoat",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "joseph andrews": {
@@ -115652,14 +115732,6 @@
   "name": "Kaithi",
   "kind": "an alphabet or writing system",
   "title": "Kaithi",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "kaj": {
-  "name": "KAJ",
-  "kind": "an opera or musical",
-  "title": "KAJ (group)",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -119619,6 +119691,14 @@
   "how": "hand",
   "generated": true
  },
+ "kinky boots": {
+  "name": "Kinky Boots",
+  "kind": "an opera or musical",
+  "title": "Kinky Boots (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "kinmen": {
   "name": "Kinmen",
   "kind": "an island",
@@ -119823,6 +119903,14 @@
   "title": "Kiss (band)",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "kiss me kate": {
+  "name": "Kiss Me, Kate",
+  "kind": "an opera or musical",
+  "title": "Kiss Me, Kate",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "kiswahili": {
@@ -122632,7 +122720,7 @@
   "kind": "an opera or musical",
   "title": "L'elisir d'amore",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "l etivaz": {
@@ -122651,22 +122739,6 @@
   "how": "hand",
   "generated": true
  },
- "l incoronazione di poppea": {
-  "name": "L'incoronazione di Poppea",
-  "kind": "an opera or musical",
-  "title": "L'incoronazione di Poppea",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "l italiana in algeri": {
-  "name": "L'italiana in Algeri",
-  "kind": "an opera or musical",
-  "title": "L'italiana in Algeri",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "l l zamenhof": {
   "name": "L. L. Zamenhof",
   "kind": "an inventor",
@@ -122679,6 +122751,14 @@
   "name": "L'Oréal",
   "kind": "a company more than 100 years old",
   "title": "L'Oréal",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "l orfeo": {
+  "name": "L'Orfeo",
+  "kind": "an opera or musical",
+  "title": "L'Orfeo",
   "description": "",
   "how": "hand",
   "generated": true
@@ -122715,28 +122795,12 @@
   "how": "hand",
   "generated": true
  },
- "la battaglia di legnano": {
-  "name": "La battaglia di Legnano",
-  "kind": "an opera or musical",
-  "title": "La battaglia di Legnano",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "la belle helene": {
-  "name": "La Belle Hélène",
-  "kind": "an opera or musical",
-  "title": "La belle Hélène",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "la boheme": {
   "name": "La bohème",
   "kind": "an opera or musical",
   "title": "La bohème",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "la bombonera": {
@@ -122747,20 +122811,12 @@
   "how": "wikidata",
   "generated": true
  },
- "la cambiale di matrimonio": {
-  "name": "La cambiale di matrimonio",
-  "kind": "an opera or musical",
-  "title": "La cambiale di matrimonio",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "la cenerentola": {
   "name": "La Cenerentola",
   "kind": "an opera or musical",
   "title": "La Cenerentola",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "la clemenza di tito": {
@@ -122768,37 +122824,13 @@
   "kind": "an opera or musical",
   "title": "La clemenza di Tito",
   "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "la damnation de faust": {
-  "name": "La damnation de Faust",
-  "kind": "an opera or musical",
-  "title": "La Damnation de Faust",
-  "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "la debacle": {
   "name": "La Débâcle",
   "kind": "a novel published before 1900",
   "title": "La Débâcle",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "la donna del lago": {
-  "name": "La donna del lago",
-  "kind": "an opera or musical",
-  "title": "La donna del lago",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "la donna e mobile": {
-  "name": "La donna è mobile",
-  "kind": "an opera or musical",
-  "title": "La donna è mobile",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -122816,31 +122848,7 @@
   "kind": "an opera or musical",
   "title": "La fanciulla del West",
   "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "la favorite": {
-  "name": "La favorite",
-  "kind": "an opera or musical",
-  "title": "La Favorite",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "la fille du regiment": {
-  "name": "La Fille du régiment",
-  "kind": "an opera or musical",
-  "title": "La Fille du régiment",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "la finta semplice": {
-  "name": "La finta semplice",
-  "kind": "an opera or musical",
-  "title": "La finta semplice",
-  "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "la folle journee": {
@@ -122864,21 +122872,13 @@
   "kind": "an opera or musical",
   "title": "La forza del destino",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "la galaxy": {
   "name": "LA Galaxy",
   "kind": "a football club",
   "title": "LA Galaxy",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "la gazza ladra": {
-  "name": "La gazza ladra",
-  "kind": "an opera or musical",
-  "title": "La gazza ladra",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -122896,7 +122896,7 @@
   "kind": "an opera or musical",
   "title": "La Gioconda (opera)",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "la gomera": {
@@ -122922,12 +122922,12 @@
   "how": "wikidata",
   "generated": true
  },
- "la juive": {
-  "name": "La Juive",
+ "la la land": {
+  "name": "La La Land",
   "kind": "an opera or musical",
-  "title": "La Juive",
+  "title": "La La Land",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "la maddalena": {
@@ -122959,14 +122959,6 @@
   "title": "La Marseillaise",
   "description": "",
   "how": "hand",
-  "generated": true
- },
- "la muette de portici": {
-  "name": "La muette de Portici",
-  "kind": "an opera or musical",
-  "title": "La muette de Portici",
-  "description": "",
-  "how": "wikidata",
   "generated": true
  },
  "la palma": {
@@ -123048,14 +123040,6 @@
   "description": "Opera house in Milan, Italy",
   "how": "name"
  },
- "la scala di seta": {
-  "name": "La scala di seta",
-  "kind": "an opera or musical",
-  "title": "La scala di seta",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "la serena cheese": {
   "name": "La Serena cheese",
   "kind": "a cheese",
@@ -123064,26 +123048,10 @@
   "how": "wikidata",
   "generated": true
  },
- "la serva padrona": {
-  "name": "La serva padrona",
-  "kind": "an opera or musical",
-  "title": "La serva padrona",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "la silla observatory": {
   "name": "La Silla Observatory",
   "kind": "a telescope or observatory",
   "title": "La Silla Observatory",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "la sonnambula": {
-  "name": "La sonnambula",
-  "kind": "an opera or musical",
-  "title": "La sonnambula",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -123101,23 +123069,7 @@
   "kind": "an opera or musical",
   "title": "La traviata",
   "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "la vestale": {
-  "name": "La vestale",
-  "kind": "an opera or musical",
-  "title": "La vestale (Spontini)",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "la wally": {
-  "name": "La Wally",
-  "kind": "an opera or musical",
-  "title": "La Wally",
-  "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "lab rats": {
@@ -123305,6 +123257,14 @@
   "name": "Lady Macbeth",
   "kind": "a literary villain",
   "title": "Lady Macbeth",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "lady macbeth of mtsensk": {
+  "name": "Lady Macbeth of Mtsensk",
+  "kind": "an opera or musical",
+  "title": "Lady Macbeth of Mtsensk (opera)",
   "description": "",
   "how": "hand",
   "generated": true
@@ -123676,6 +123636,14 @@
   "name": "Lakitu",
   "kind": "a video game character",
   "title": "List of Mario franchise enemies",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "lakme": {
+  "name": "Lakmé",
+  "kind": "an opera or musical",
+  "title": "Lakmé",
   "description": "",
   "how": "hand",
   "generated": true
@@ -125497,14 +125465,6 @@
   "how": "hand",
   "generated": true
  },
- "le comte ory": {
-  "name": "Le comte Ory",
-  "kind": "an opera or musical",
-  "title": "Le comte Ory",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "le coq sportif": {
   "name": "Le Coq Sportif",
   "kind": "a sneaker brand",
@@ -125552,14 +125512,6 @@
   "how": "wikidata",
   "generated": true
  },
- "le prophete": {
-  "name": "Le prophète",
-  "kind": "an opera or musical",
-  "title": "Le prophète",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "le quang liem": {
   "name": "Lê Quang Liêm",
   "kind": "a chess grandmaster",
@@ -125572,14 +125524,6 @@
   "name": "Le Rêve",
   "kind": "a novel published before 1900",
   "title": "Le Rêve (novel)",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "le villi": {
-  "name": "Le Villi",
-  "kind": "an opera or musical",
-  "title": "Le Villi",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -126044,6 +125988,14 @@
   "title": "Legalism (Chinese philosophy)",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "legally blonde": {
+  "name": "Legally Blonde",
+  "kind": "an opera or musical",
+  "title": "Legally Blonde (musical)",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "legend": {
@@ -126888,14 +126840,6 @@
   "description": "1907 painting by Pablo Picasso",
   "how": "name"
  },
- "les huguenots": {
-  "name": "Les Huguenots",
-  "kind": "an opera or musical",
-  "title": "Les Huguenots",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "les liaisons dangereuses": {
   "name": "Les Liaisons dangereuses",
   "kind": "a novel published before 1900",
@@ -126912,6 +126856,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "les miserables": {
+  "name": "Les Misérables",
+  "kind": "an opera or musical",
+  "title": "Les Misérables (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "les nabis": {
   "name": "Les Nabis",
   "kind": "an art movement",
@@ -126926,6 +126878,14 @@
   "title": "Les Paul",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "les troyens": {
+  "name": "Les Troyens",
+  "kind": "an opera or musical",
+  "title": "Les Troyens",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "lesbian feminism": {
@@ -127651,14 +127611,6 @@
   "name": "Liberty Statue",
   "kind": "a famous statue",
   "title": "Liberty Statue (Budapest)",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "libiamo ne lieti calici": {
-  "name": "Libiamo ne' lieti calici",
-  "kind": "an opera or musical",
-  "title": "Libiamo ne' lieti calici",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -129332,6 +129284,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "little shop of horrors": {
+  "name": "Little Shop of Horrors",
+  "kind": "an opera or musical",
+  "title": "Little Shop of Horrors (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "little simz": {
   "name": "Little Simz",
   "kind": "a rapper",
@@ -130041,7 +130001,7 @@
   "kind": "an opera or musical",
   "title": "Lohengrin (opera)",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "lohri": {
@@ -131694,7 +131654,7 @@
   "kind": "an opera or musical",
   "title": "Lucia di Lammermoor",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "lucian freud": {
@@ -131789,14 +131749,6 @@
   "name": "Lucretius",
   "kind": "a poet",
   "title": "Lucretius",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "lucrezia borgia": {
-  "name": "Lucrezia Borgia",
-  "kind": "an opera or musical",
-  "title": "Lucrezia Borgia (opera)",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -132120,14 +132072,6 @@
   "name": "Luis Walter Alvarez",
   "kind": "a physicist",
   "title": "Luis Walter Alvarez",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "luisa miller": {
-  "name": "Luisa Miller",
-  "kind": "an opera or musical",
-  "title": "Luisa Miller",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -133202,7 +133146,7 @@
   "kind": "an opera or musical",
   "title": "Macbeth (Verdi)",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "macbook": {
@@ -133552,7 +133496,7 @@
   "kind": "an opera or musical",
   "title": "Madama Butterfly",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "madame bovary": {
@@ -135176,7 +135120,15 @@
   "generated": true
  },
  "mamma mia": {
-  "name": "Mamma Mia",
+  "name": "Mamma Mia!",
+  "kind": "an opera or musical",
+  "title": "Mamma Mia! (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "mamma mia abba song": {
+  "name": "Mamma Mia (ABBA song)",
   "kind": "a song almost everyone knows",
   "title": "Mamma Mia (ABBA song)",
   "description": "",
@@ -135213,6 +135165,14 @@
   "title": "Mamoré River",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "man of la mancha": {
+  "name": "Man of La Mancha",
+  "kind": "an opera or musical",
+  "title": "Man of La Mancha",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "man portable air defense system": {
@@ -135764,7 +135724,7 @@
   "kind": "an opera or musical",
   "title": "Manon",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "manon lescaut": {
@@ -135780,7 +135740,7 @@
   "kind": "an opera or musical",
   "title": "Manon Lescaut (Puccini)",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "manouri": {
@@ -135937,14 +135897,6 @@
   "name": "Maoism",
   "kind": "a political movement",
   "title": "Maoism",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "maometto ii": {
-  "name": "Maometto II",
-  "kind": "an opera or musical",
-  "title": "Maometto II",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -136742,14 +136694,6 @@
   "how": "hand",
   "generated": true
  },
- "maria stuarda": {
-  "name": "Maria Stuarda",
-  "kind": "an opera or musical",
-  "title": "Maria Stuarda",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "maria telkes": {
   "name": "Mária Telkes",
   "kind": "an inventor",
@@ -136890,14 +136834,6 @@
   "name": "Marienplatz",
   "kind": "a famous street or square",
   "title": "Marienplatz",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "marietta alboni": {
-  "name": "Marietta Alboni",
-  "kind": "an opera or musical",
-  "title": "Marietta Alboni",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -137784,14 +137720,6 @@
   "how": "hand",
   "generated": true
  },
- "martha": {
-  "name": "Martha",
-  "kind": "an opera or musical",
-  "title": "Martha (opera)",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "martha stewart": {
   "name": "Martha Stewart",
   "kind": "a famous entrepreneur",
@@ -138100,14 +138028,6 @@
   "how": "wikidata",
   "generated": true
  },
- "martti talvela": {
-  "name": "Martti Talvela",
-  "kind": "an opera or musical",
-  "title": "Martti Talvela",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "marty": {
   "name": "Marty",
   "kind": "a movie that won Best Picture",
@@ -138410,6 +138330,14 @@
   "title": "Mary Poppins (film)",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "mary poppins musical": {
+  "name": "Mary Poppins (musical)",
+  "kind": "an opera or musical",
+  "title": "Mary Poppins (musical)",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "mary quant": {
@@ -139008,6 +138936,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "matilda the musical": {
+  "name": "Matilda the Musical",
+  "kind": "an opera or musical",
+  "title": "Matilda the Musical",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "matisyahu": {
   "name": "Matisyahu",
   "kind": "a rapper",
@@ -139268,14 +139204,6 @@
   "title": "Maureen Connolly",
   "description": "",
   "how": "hand",
-  "generated": true
- },
- "maureen forrester": {
-  "name": "Maureen Forrester",
-  "kind": "an opera or musical",
-  "title": "Maureen Forrester",
-  "description": "",
-  "how": "wikidata",
   "generated": true
  },
  "mauretania": {
@@ -140361,6 +140289,14 @@
   "description": "2000 essay collection by David Sedaris",
   "how": "name"
  },
+ "mean girls": {
+  "name": "Mean Girls",
+  "kind": "an opera or musical",
+  "title": "Mean Girls (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "measles": {
   "name": "Measles",
   "kind": "a disease that has a vaccine",
@@ -140458,14 +140394,6 @@
   "name": "Médecins Sans Frontières",
   "kind": "a Nobel Prize winner",
   "title": "Médecins Sans Frontières",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "medee": {
-  "name": "Médée",
-  "kind": "an opera or musical",
-  "title": "Médée (Cherubini)",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -140687,7 +140615,7 @@
   "kind": "an opera or musical",
   "title": "Mefistofele",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "meg whitman": {
@@ -143505,14 +143433,6 @@
   "how": "wikidata",
   "generated": true
  },
- "mignon": {
-  "name": "Mignon",
-  "kind": "an opera or musical",
-  "title": "Mignon",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "migration": {
   "name": "Migration",
   "kind": "an animated film",
@@ -143815,14 +143735,6 @@
   "name": "Mikhail Lomonosov",
   "kind": "a poet",
   "title": "Mikhail Lomonosov",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "mikhail matyushin": {
-  "name": "Mikhail Matyushin",
-  "kind": "an opera or musical",
-  "title": "Mikhail Matyushin",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -145000,6 +144912,14 @@
   "name": "Miss Marple",
   "kind": "a fictional detective",
   "title": "Miss Marple",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "miss saigon": {
+  "name": "Miss Saigon",
+  "kind": "an opera or musical",
+  "title": "Miss Saigon",
   "description": "",
   "how": "hand",
   "generated": true
@@ -147665,14 +147585,6 @@
   "how": "wikidata",
   "generated": true
  },
- "mose in egitto": {
-  "name": "Mosè in Egitto",
-  "kind": "an opera or musical",
-  "title": "Mosè in Egitto",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "mosel": {
   "name": "Mosel",
   "kind": "a wine region",
@@ -147962,6 +147874,14 @@
   "title": "Moulin Rouge",
   "description": "Cabaret in Paris, France",
   "how": "name"
+ },
+ "moulin rouge musical": {
+  "name": "Moulin Rouge! (musical)",
+  "kind": "an opera or musical",
+  "title": "Moulin Rouge! (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
  },
  "mount abu": {
   "name": "Mount Abu",
@@ -150246,6 +150166,14 @@
  },
  "my fair lady": {
   "name": "My Fair Lady",
+  "kind": "an opera or musical",
+  "title": "My Fair Lady",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "my fair lady film": {
+  "name": "My Fair Lady (film)",
   "kind": "a movie that won Best Picture",
   "title": "My Fair Lady (film)",
   "description": "",
@@ -150573,7 +150501,7 @@
   "kind": "an opera or musical",
   "title": "Nabucco",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "nabulsi cheese": {
@@ -152832,14 +152760,6 @@
   "how": "hand",
   "generated": true
  },
- "neapolitan school": {
-  "name": "Neapolitan School",
-  "kind": "an opera or musical",
-  "title": "Neapolitan School",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "near shoemaker": {
   "name": "NEAR Shoemaker",
   "kind": "a space mission",
@@ -153719,14 +153639,6 @@
   "how": "hand",
   "generated": true
  },
- "nessun dorma": {
-  "name": "Nessun dorma",
-  "kind": "an opera or musical",
-  "title": "Nessun dorma",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "nesting tables": {
   "name": "Nesting tables",
   "kind": "a piece of furniture",
@@ -154528,6 +154440,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "newsies": {
+  "name": "Newsies",
+  "kind": "an opera or musical",
+  "title": "Newsies (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "newton": {
   "name": "Newton",
   "kind": "a unit of measurement",
@@ -154582,6 +154502,14 @@
   "title": "Next Level Games",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "next to normal": {
+  "name": "Next to Normal",
+  "kind": "an opera or musical",
+  "title": "Next to Normal",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "nextstep": {
@@ -155234,14 +155162,6 @@
   "name": "Nidaros Cathedral",
   "kind": "a cathedral, mosque or temple",
   "title": "Nidaros Cathedral",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "nie er": {
-  "name": "Nie Er",
-  "kind": "an opera or musical",
-  "title": "Nie Er",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -156184,6 +156104,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "nixon in china": {
+  "name": "Nixon in China",
+  "kind": "an opera or musical",
+  "title": "Nixon in China",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "nizam al mulk": {
   "name": "Nizam al-Mulk",
   "kind": "a historical figure who was assassinated",
@@ -156665,7 +156593,7 @@
   "kind": "an opera or musical",
   "title": "Norma (opera)",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "norman": {
@@ -158020,22 +157948,6 @@
   "how": "wikidata",
   "generated": true
  },
- "oberon weber": {
-  "name": "Oberon (Weber)",
-  "kind": "an opera or musical",
-  "title": "Oberon (Weber)",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "oberto": {
-  "name": "Oberto",
-  "kind": "an opera or musical",
-  "title": "Oberto (opera)",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "obesity paradox": {
   "name": "Obesity paradox",
   "kind": "a paradox or logical fallacy",
@@ -158492,14 +158404,6 @@
   "how": "wikidata",
   "generated": true
  },
- "oedipus rex": {
-  "name": "Oedipus Rex",
-  "kind": "an opera or musical",
-  "title": "Oedipus rex (opera)",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "oenone": {
   "name": "Oenone",
   "kind": "a Greek god or goddess",
@@ -158878,6 +158782,14 @@
   "title": "Okinawan martial arts",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "oklahoma": {
+  "name": "Oklahoma!",
+  "kind": "an opera or musical",
+  "title": "Oklahoma!",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "oklahoma city thunder": {
@@ -159496,10 +159408,10 @@
  },
  "oliver": {
   "name": "Oliver!",
-  "kind": "a movie that won Best Picture",
-  "title": "Oliver! (film)",
+  "kind": "an opera or musical",
+  "title": "Oliver!",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "oliver bearman": {
@@ -159521,6 +159433,14 @@
   "name": "Oliver E. Williamson",
   "kind": "an economist",
   "title": "Oliver E. Williamson",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "oliver film": {
+  "name": "Oliver! (film)",
+  "kind": "a movie that won Best Picture",
+  "title": "Oliver! (film)",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -160959,7 +160879,7 @@
   "kind": "an opera or musical",
   "title": "Orfeo ed Euridice",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "organ": {
@@ -161253,6 +161173,14 @@
   "name": "Orpheus",
   "kind": "a legendary hero",
   "title": "Orpheus",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "orpheus in the underworld": {
+  "name": "Orpheus in the Underworld",
+  "kind": "an opera or musical",
+  "title": "Orpheus in the Underworld",
   "description": "",
   "how": "hand",
   "generated": true
@@ -161752,7 +161680,7 @@
   "kind": "an opera or musical",
   "title": "Otello",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "othello": {
@@ -162887,6 +162815,14 @@
   "name": "Pager",
   "kind": "a gadget that is now obsolete",
   "title": "Pager",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "pagliacci": {
+  "name": "Pagliacci",
+  "kind": "an opera or musical",
+  "title": "Pagliacci",
   "description": "",
   "how": "hand",
   "generated": true
@@ -165701,7 +165637,7 @@
   "kind": "an opera or musical",
   "title": "Parsifal",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "parson russell terrier": {
@@ -166601,14 +166537,6 @@
   "name": "Paul Landowski",
   "kind": "a sculptor",
   "title": "Paul Landowski",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "paul laurence dunbar": {
-  "name": "Paul Laurence Dunbar",
-  "kind": "an opera or musical",
-  "title": "Paul Laurence Dunbar",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -167704,6 +167632,14 @@
   "title": "Pelješac Bridge",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "pelleas et melisande": {
+  "name": "Pelléas et Mélisande",
+  "kind": "an opera or musical",
+  "title": "Pelléas et Mélisande (opera)",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "pellegrini tiballdi": {
@@ -168823,6 +168759,14 @@
   "title": "Peter Forsskål",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "peter grimes": {
+  "name": "Peter Grimes",
+  "kind": "an opera or musical",
+  "title": "Peter Grimes",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "peter grunberg": {
@@ -170932,14 +170876,6 @@
   "how": "wikidata",
   "generated": true
  },
- "pietro canonica": {
-  "name": "Pietro Canonica",
-  "kind": "an opera or musical",
-  "title": "Pietro Canonica",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "pietro da cortona": {
   "name": "Pietro da Cortona",
   "kind": "an architect",
@@ -171461,6 +171397,14 @@
   "title": "Piper retrofractum",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "pippin": {
+  "name": "Pippin",
+  "kind": "an opera or musical",
+  "title": "Pippin (musical)",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "pique": {
@@ -173401,14 +173345,6 @@
   "how": "wikidata",
   "generated": true
  },
- "poliuto": {
-  "name": "Poliuto",
-  "kind": "an opera or musical",
-  "title": "Poliuto",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "pollo campero": {
   "name": "Pollo Campero",
   "kind": "a fast-food chain",
@@ -174273,6 +174209,14 @@
   "title": "Pordenone",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "porgy and bess": {
+  "name": "Porgy and Bess",
+  "kind": "an opera or musical",
+  "title": "Porgy and Bess",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "pori jazz": {
@@ -175574,6 +175518,14 @@
   "title": "Prince Egon von Fürstenberg",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "prince igor": {
+  "name": "Prince Igor",
+  "kind": "an opera or musical",
+  "title": "Prince Igor",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "prince john": {
@@ -179254,6 +179206,14 @@
   "how": "hand",
   "generated": true
  },
+ "ragtime musical": {
+  "name": "Ragtime (musical)",
+  "kind": "an opera or musical",
+  "title": "Ragtime (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "ragusa": {
   "name": "Ragusa",
   "kind": "an Italian city",
@@ -182166,14 +182126,6 @@
   "how": "wikidata",
   "generated": true
  },
- "rene pape": {
-  "name": "René Pape",
-  "kind": "an opera or musical",
-  "title": "René Pape",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "rene redzepi": {
   "name": "René Redzepi",
   "kind": "a famous chef",
@@ -182244,6 +182196,14 @@
   "title": "Renren",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "rent": {
+  "name": "Rent",
+  "kind": "an opera or musical",
+  "title": "Rent (musical)",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "rentenmark": {
@@ -182964,14 +182924,6 @@
   "how": "wikidata",
   "generated": true
  },
- "riccardo drigo": {
-  "name": "Riccardo Drigo",
-  "kind": "an opera or musical",
-  "title": "Riccardo Drigo",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "riccardo giacconi": {
   "name": "Riccardo Giacconi",
   "kind": "a physicist",
@@ -183518,14 +183470,6 @@
   "how": "hand",
   "generated": true
  },
- "rienzi": {
-  "name": "Rienzi",
-  "kind": "an opera or musical",
-  "title": "Rienzi",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "rieti": {
   "name": "Rieti",
   "kind": "an Italian city",
@@ -183636,6 +183580,14 @@
   "title": "Rigoberta Menchú",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "rigoletto": {
+  "name": "Rigoletto",
+  "kind": "an opera or musical",
+  "title": "Rigoletto",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "rigotte de condrieu": {
@@ -184760,14 +184712,6 @@
   "how": "wikidata",
   "generated": true
  },
- "robert le diable": {
-  "name": "Robert le diable",
-  "kind": "an opera or musical",
-  "title": "Robert le diable",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "robert louis stevenson": {
   "name": "Robert Louis Stevenson",
   "kind": "a poet",
@@ -185001,14 +184945,6 @@
   "name": "Roberto Cavalli",
   "kind": "a fashion designer",
   "title": "Roberto Cavalli",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "roberto devereux": {
-  "name": "Roberto Devereux",
-  "kind": "an opera or musical",
-  "title": "Roberto Devereux",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -186178,14 +186114,6 @@
   "name": "Romeo",
   "kind": "a social network",
   "title": "Romeo (social network)",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "romeo et juliete": {
-  "name": "Roméo et Juliete",
-  "kind": "an opera or musical",
-  "title": "Roméo et Juliette",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -188210,6 +188138,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "rusalka": {
+  "name": "Rusalka",
+  "kind": "an opera or musical",
+  "title": "Rusalka (opera)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "rush": {
   "name": "Rush",
   "kind": "a rock band",
@@ -188230,14 +188166,6 @@
   "name": "Rusk",
   "kind": "a kind of bread",
   "title": "Rusk",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "ruslan and lyudmila": {
-  "name": "Ruslan and Lyudmila",
-  "kind": "an opera or musical",
-  "title": "Ruslan and Lyudmila (opera)",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -190450,7 +190378,7 @@
   "kind": "an opera or musical",
   "title": "Salome (opera)",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "salomon": {
@@ -191082,7 +191010,7 @@
   "kind": "an opera or musical",
   "title": "Samson and Delilah (opera)",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "samsø cheese": {
@@ -193517,6 +193445,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "school of rock musical": {
+  "name": "School of Rock (musical)",
+  "kind": "an opera or musical",
+  "title": "School of Rock (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "schoolboy q": {
   "name": "Schoolboy Q",
   "kind": "a rapper",
@@ -195268,14 +195204,6 @@
   "how": "wikidata",
   "generated": true
  },
- "semiramide": {
-  "name": "Semiramide",
-  "kind": "an opera or musical",
-  "title": "Semiramide",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "semla": {
   "name": "Semla",
   "kind": "a kind of bread",
@@ -195375,14 +195303,6 @@
   "name": "Senenmut",
   "kind": "an architect",
   "title": "Senenmut",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "senesino": {
-  "name": "Senesino",
-  "kind": "an opera or musical",
-  "title": "Senesino",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -196181,6 +196101,14 @@
   "name": "Settle",
   "kind": "a piece of furniture",
   "title": "Settle (furniture)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "seussical": {
+  "name": "Seussical",
+  "kind": "an opera or musical",
+  "title": "Seussical",
   "description": "",
   "how": "hand",
   "generated": true
@@ -198206,6 +198134,14 @@
   "how": "hand",
   "generated": true
  },
+ "show boat": {
+  "name": "Show Boat",
+  "kind": "an opera or musical",
+  "title": "Show Boat",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "show jumping": {
   "name": "Show Jumping",
   "kind": "a sport",
@@ -198259,6 +198195,14 @@
   "title": "Shrek (franchise)",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "shrek the musical": {
+  "name": "Shrek the Musical",
+  "kind": "an opera or musical",
+  "title": "Shrek the Musical",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "shrek the third": {
@@ -198919,7 +198863,7 @@
   "kind": "an opera or musical",
   "title": "Siegfried (opera)",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "siegfried legendary hero": {
@@ -199442,7 +199386,7 @@
   "kind": "an opera or musical",
   "title": "Simon Boccanegra",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "simon cowell": {
@@ -199810,6 +199754,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "singin in the rain": {
+  "name": "Singin' in the Rain",
+  "kind": "an opera or musical",
+  "title": "Singin' in the Rain",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "singing": {
   "name": "Singing",
   "kind": "a hobby",
@@ -200141,6 +200093,14 @@
   "title": "Sivalik Hills",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "six": {
+  "name": "Six",
+  "kind": "an opera or musical",
+  "title": "Six (musical)",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "six eyed sand spider": {
@@ -203519,6 +203479,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "south pacific": {
+  "name": "South Pacific",
+  "kind": "an opera or musical",
+  "title": "South Pacific (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "south park bigger longer uncut": {
   "name": "South Park: Bigger, Longer & Uncut",
   "kind": "an animated film",
@@ -203957,6 +203925,14 @@
   "title": "Spain",
   "description": "Country in Southern and Western Europe",
   "how": "name"
+ },
+ "spamalot": {
+  "name": "Spamalot",
+  "kind": "an opera or musical",
+  "title": "Spamalot",
+  "description": "",
+  "how": "hand",
+  "generated": true
  },
  "span": {
   "name": "Span",
@@ -205017,6 +204993,14 @@
   "title": "Spreuerhofstraße",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "spring awakening": {
+  "name": "Spring Awakening",
+  "kind": "an opera or musical",
+  "title": "Spring Awakening (musical)",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "spring roll": {
@@ -206615,6 +206599,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "starlight express": {
+  "name": "Starlight Express",
+  "kind": "an opera or musical",
+  "title": "Starlight Express",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "starling": {
   "name": "Starling",
   "kind": "an animal that migrates",
@@ -207628,14 +207620,6 @@
   "name": "Stick fighting",
   "kind": "a martial art",
   "title": "Stick-fighting",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "stiffelio": {
-  "name": "Stiffelio",
-  "kind": "an opera or musical",
-  "title": "Stiffelio",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -209416,14 +209400,6 @@
   "how": "wikidata",
   "generated": true
  },
- "summertime": {
-  "name": "Summertime",
-  "kind": "an opera or musical",
-  "title": "Summertime (George Gershwin song)",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "summit": {
   "name": "Summit",
   "kind": "a famous computer",
@@ -209552,6 +209528,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "sunday in the park with george": {
+  "name": "Sunday in the Park with George",
+  "kind": "an opera or musical",
+  "title": "Sunday in the Park with George",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "sunderland": {
   "name": "Sunderland",
   "kind": "a football club",
@@ -209640,6 +209624,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "sunset boulevard musical": {
+  "name": "Sunset Boulevard (musical)",
+  "kind": "an opera or musical",
+  "title": "Sunset Boulevard (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "sunshine 60": {
   "name": "Sunshine 60",
   "kind": "a skyscraper",
@@ -209684,14 +209676,6 @@
   "name": "Suomenlinna",
   "kind": "a castle or fortress",
   "title": "Suomenlinna",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "suor angelica": {
-  "name": "Suor Angelica",
-  "kind": "an opera or musical",
-  "title": "Suor Angelica",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -210796,6 +210780,14 @@
   "title": "Swedish Vallhund",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "sweeney todd": {
+  "name": "Sweeney Todd",
+  "kind": "an opera or musical",
+  "title": "Sweeney Todd: The Demon Barber of Fleet Street",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "sweet alyssum": {
@@ -212746,14 +212738,6 @@
   "how": "wikidata",
   "generated": true
  },
- "tancredi": {
-  "name": "Tancredi",
-  "kind": "an opera or musical",
-  "title": "Tancredi",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "tandem bicycle": {
   "name": "Tandem bicycle",
   "kind": "a mode of transport",
@@ -212901,7 +212885,7 @@
   "kind": "an opera or musical",
   "title": "Tannhäuser (opera)",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "tanpura": {
@@ -214028,14 +214012,6 @@
   "title": "Tefnut",
   "description": "",
   "how": "hand",
-  "generated": true
- },
- "tefta tashko koco": {
-  "name": "Tefta Tashko-Koço",
-  "kind": "an opera or musical",
-  "title": "Tefta Tashko-Koço",
-  "description": "",
-  "how": "wikidata",
   "generated": true
  },
  "tego calderon": {
@@ -215562,6 +215538,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "the abduction from the seraglio": {
+  "name": "The Abduction from the Seraglio",
+  "kind": "an opera or musical",
+  "title": "Die Entführung aus dem Serail",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "the addams family": {
   "name": "The Addams Family",
   "kind": "a sitcom",
@@ -215895,7 +215879,15 @@
   "kind": "an opera or musical",
   "title": "The Barber of Seville",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
+  "generated": true
+ },
+ "the bartered bride": {
+  "name": "The Bartered Bride",
+  "kind": "an opera or musical",
+  "title": "The Bartered Bride",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "the bathers": {
@@ -216040,6 +216032,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "the book of mormon": {
+  "name": "The Book of Mormon",
+  "kind": "an opera or musical",
+  "title": "The Book of Mormon (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "the borrowers": {
   "name": "The Borrowers",
   "kind": "a children's book",
@@ -216092,14 +216092,6 @@
   "name": "The Breadwinner",
   "kind": "a children's book",
   "title": "The Breadwinner (novel)",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "the bremen town musicians": {
-  "name": "The Bremen Town Musicians",
-  "kind": "an opera or musical",
-  "title": "The Bremen Town Musicians (1969 film)",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -216313,6 +216305,14 @@
   "name": "The Coca-Cola Company",
   "kind": "a company more than 100 years old",
   "title": "The Coca-Cola Company",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "the color purple": {
+  "name": "The Color Purple",
+  "kind": "an opera or musical",
+  "title": "The Color Purple (musical)",
   "description": "",
   "how": "hand",
   "generated": true
@@ -216704,7 +216704,7 @@
   "kind": "an opera or musical",
   "title": "Der fliegende Holländer",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "the forum": {
@@ -216987,6 +216987,14 @@
   "title": "The Greatest Show on Earth (film)",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "the greatest showman": {
+  "name": "The Greatest Showman",
+  "kind": "an opera or musical",
+  "title": "The Greatest Showman",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "the gremlins": {
@@ -217330,6 +217338,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "the king and i": {
+  "name": "The King and I",
+  "kind": "an opera or musical",
+  "title": "The King and I",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "the king of fighters": {
   "name": "The King of Fighters",
   "kind": "a video game franchise",
@@ -217439,6 +217455,14 @@
   "title": "The Last Emperor",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "the last five years": {
+  "name": "The Last Five Years",
+  "kind": "an opera or musical",
+  "title": "The Last Five Years",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "the last judgment": {
@@ -217638,6 +217662,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "the lion king musical": {
+  "name": "The Lion King (musical)",
+  "kind": "an opera or musical",
+  "title": "The Lion King (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "the lion sleeps tonight": {
   "name": "The Lion Sleeps Tonight",
   "kind": "a song almost everyone knows",
@@ -217676,6 +217708,14 @@
   "title": "The Little Mermaid II: Return to the Sea",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "the little mermaid musical": {
+  "name": "The Little Mermaid (musical)",
+  "kind": "an opera or musical",
+  "title": "The Little Mermaid (musical)",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "the little mermaid statue": {
@@ -217782,6 +217822,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "the love for three oranges": {
+  "name": "The Love for Three Oranges",
+  "kind": "an opera or musical",
+  "title": "The Love for Three Oranges",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "the lucy show": {
   "name": "The Lucy Show",
   "kind": "a sitcom",
@@ -217811,7 +217859,7 @@
   "kind": "an opera or musical",
   "title": "The Magic Flute",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "the mamas the papas": {
@@ -217867,7 +217915,7 @@
   "kind": "an opera or musical",
   "title": "The Marriage of Figaro",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "the marrow thieves": {
@@ -217910,6 +217958,14 @@
   "how": "hand",
   "generated": true
  },
+ "the merry widow": {
+  "name": "The Merry Widow",
+  "kind": "an opera or musical",
+  "title": "The Merry Widow",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "the mick": {
   "name": "The Mick",
   "kind": "a sitcom",
@@ -217932,6 +217988,14 @@
   "title": "The Mighty Orinoco",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "the mikado": {
+  "name": "The Mikado",
+  "kind": "an opera or musical",
+  "title": "The Mikado",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "the milkmaid": {
@@ -218019,6 +218083,14 @@
   "title": "The Munsters",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "the music man": {
+  "name": "The Music Man",
+  "kind": "an opera or musical",
+  "title": "The Music Man",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "the mysteries of paris": {
@@ -218260,7 +218332,7 @@
   "kind": "an opera or musical",
   "title": "Les pêcheurs de perles",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "the pebble and the penguin": {
@@ -218301,6 +218373,14 @@
   "title": "The Persistence of Memory",
   "description": "1931 painting by Salvador Dalí",
   "how": "name"
+ },
+ "the phantom of the opera": {
+  "name": "The Phantom of the Opera",
+  "kind": "an opera or musical",
+  "title": "The Phantom of the Opera (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
  },
  "the pickwick papers": {
   "name": "The Pickwick Papers",
@@ -218347,6 +218427,14 @@
   "title": "The Pirates! In an Adventure with Scientists!",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "the pirates of penzance": {
+  "name": "The Pirates of Penzance",
+  "kind": "an opera or musical",
+  "title": "The Pirates of Penzance",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "the polar express": {
@@ -218435,6 +218523,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "the producers": {
+  "name": "The Producers",
+  "kind": "an opera or musical",
+  "title": "The Producers (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "the promised land": {
   "name": "The Promised Land",
   "kind": "a novel published before 1900",
@@ -218459,6 +218555,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "the queen of spades": {
+  "name": "The Queen of Spades",
+  "kind": "an opera or musical",
+  "title": "The Queen of Spades (opera)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "the raft of the medusa": {
   "name": "The Raft of the Medusa",
   "kind": "a famous painting",
@@ -218480,6 +218584,14 @@
   "title": "The Railway Series",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "the rake s progress": {
+  "name": "The Rake's Progress",
+  "kind": "an opera or musical",
+  "title": "The Rake's Progress",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "the rape of proserpina": {
@@ -218600,6 +218712,14 @@
   "title": "Rockefeller University",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "the rocky horror show": {
+  "name": "The Rocky Horror Show",
+  "kind": "an opera or musical",
+  "title": "The Rocky Horror Show",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "the rolling stones": {
@@ -218877,14 +218997,6 @@
   "how": "wikidata",
   "generated": true
  },
- "the snow maiden": {
-  "name": "The Snow Maiden",
-  "kind": "an opera or musical",
-  "title": "The Snow Maiden",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
  "the snowman": {
   "name": "The Snowman",
   "kind": "a children's book",
@@ -218918,6 +219030,14 @@
  },
  "the sound of music": {
   "name": "The Sound of Music",
+  "kind": "an opera or musical",
+  "title": "The Sound of Music",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "the sound of music film": {
+  "name": "The Sound of Music (film)",
   "kind": "a movie that won Best Picture",
   "title": "The Sound of Music (film)",
   "description": "",
@@ -219166,7 +219286,7 @@
   "kind": "an opera or musical",
   "title": "The Tales of Hoffmann",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "the tempest": {
@@ -219247,12 +219367,12 @@
   "how": "wikidata",
   "generated": true
  },
- "the three tenors": {
-  "name": "The Three Tenors",
+ "the threepenny opera": {
+  "name": "The Threepenny Opera",
   "kind": "an opera or musical",
-  "title": "The Three Tenors",
+  "title": "The Threepenny Opera",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "the thundermans": {
@@ -219598,6 +219718,22 @@
   "name": "The Witcher",
   "kind": "a TV drama",
   "title": "The Witcher (TV series)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "the wiz": {
+  "name": "The Wiz",
+  "kind": "an opera or musical",
+  "title": "The Wiz",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "the wizard of oz": {
+  "name": "The Wizard of Oz",
+  "kind": "an opera or musical",
+  "title": "The Wizard of Oz",
   "description": "",
   "how": "hand",
   "generated": true
@@ -221354,6 +221490,14 @@
   "name": "Tick-borne encephalitis",
   "kind": "a disease that has a vaccine",
   "title": "Tick-borne encephalitis",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "tick tick boom": {
+  "name": "Tick, Tick... Boom!",
+  "kind": "an opera or musical",
+  "title": "Tick, Tick... Boom!",
   "description": "",
   "how": "hand",
   "generated": true
@@ -223817,7 +223961,7 @@
   "kind": "an opera or musical",
   "title": "Tosca",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "tose": {
@@ -226052,7 +226196,7 @@
   "kind": "an opera or musical",
   "title": "Tristan und Isolde",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "tristao da cunha": {
@@ -227156,7 +227300,7 @@
   "kind": "an opera or musical",
   "title": "Turandot",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "turanism": {
@@ -228947,23 +229091,7 @@
   "kind": "an opera or musical",
   "title": "Un ballo in maschera",
   "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "un giorno di regno": {
-  "name": "Un giorno di regno",
-  "kind": "an opera or musical",
-  "title": "Un giorno di regno",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "una furtiva lagrima": {
-  "name": "Una furtiva lagrima",
-  "kind": "an opera or musical",
-  "title": "Una furtiva lagrima",
-  "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "unas": {
@@ -229820,6 +229948,14 @@
   "name": "Urien",
   "kind": "a figure from Arthurian legend",
   "title": "Urien Rheged",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "urinetown": {
+  "name": "Urinetown",
+  "kind": "an opera or musical",
+  "title": "Urinetown",
   "description": "",
   "how": "hand",
   "generated": true
@@ -235393,6 +235529,14 @@
   "how": "hand",
   "generated": true
  },
+ "waitress": {
+  "name": "Waitress",
+  "kind": "an opera or musical",
+  "title": "Waitress (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "waka okami wa shogakusei": {
   "name": "Waka Okami wa Shōgakusei!",
   "kind": "a children's book",
@@ -236836,6 +236980,14 @@
   "how": "hand",
   "generated": true
  },
+ "we will rock you musical": {
+  "name": "We Will Rock You (musical)",
+  "kind": "an opera or musical",
+  "title": "We Will Rock You (musical)",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "wear os": {
   "name": "Wear OS",
   "kind": "an operating system",
@@ -237350,6 +237502,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "werther": {
+  "name": "Werther",
+  "kind": "an opera or musical",
+  "title": "Werther",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "wes anderson": {
   "name": "Wes Anderson",
   "kind": "a film director",
@@ -237478,6 +237638,14 @@
  },
  "west side story": {
   "name": "West Side Story",
+  "kind": "an opera or musical",
+  "title": "West Side Story",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "west side story 1961 film": {
+  "name": "West Side Story (1961 film)",
   "kind": "a movie that won Best Picture",
   "title": "West Side Story (1961 film)",
   "description": "",
@@ -238344,7 +238512,7 @@
   "kind": "an opera or musical",
   "title": "Wicked (musical)",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "wicked pictures": {
@@ -239449,7 +239617,7 @@
   "kind": "an opera or musical",
   "title": "William Tell (opera)",
   "description": "",
-  "how": "wikidata",
+  "how": "hand",
   "generated": true
  },
  "william the conqueror": {
@@ -241116,6 +241284,14 @@
   "name": "WowWee",
   "kind": "a toy company",
   "title": "WowWee",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "wozzeck": {
+  "name": "Wozzeck",
+  "kind": "an opera or musical",
+  "title": "Wozzeck",
   "description": "",
   "how": "hand",
   "generated": true
