@@ -1,0 +1,6218 @@
+{
+ "Name an ancient civilization": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Ancient Egypt",
+    "aliases": [],
+    "wiki": "Ancient Egypt"
+   },
+   {
+    "name": "Ancient Greece",
+    "aliases": [],
+    "wiki": "Ancient Greece"
+   },
+   {
+    "name": "Ancient Rome",
+    "aliases": [],
+    "wiki": "Ancient Rome"
+   },
+   {
+    "name": "Maya civilization",
+    "aliases": [
+     "Maya",
+     "Mayans",
+     "Mayan"
+    ],
+    "wiki": "Maya civilization"
+   },
+   {
+    "name": "Aztec Empire",
+    "aliases": [
+     "Aztecs",
+     "Aztec"
+    ],
+    "wiki": "Aztecs"
+   },
+   {
+    "name": "Inca Empire",
+    "aliases": [
+     "Inca",
+     "Incas"
+    ],
+    "wiki": "Inca Empire"
+   },
+   {
+    "name": "Mesopotamia",
+    "aliases": [
+     "Ancient Mesopotamia"
+    ],
+    "wiki": "Mesopotamia"
+   },
+   {
+    "name": "Sumer",
+    "aliases": [
+     "Sumerians",
+     "Sumerian civilization"
+    ],
+    "wiki": "Sumer"
+   },
+   {
+    "name": "Babylon",
+    "aliases": [
+     "Babylonia",
+     "Babylonians",
+     "Babylonian Empire"
+    ],
+    "wiki": "Babylon"
+   },
+   {
+    "name": "Assyria",
+    "aliases": [
+     "Assyrians",
+     "Assyrian Empire"
+    ],
+    "wiki": "Assyria"
+   },
+   {
+    "name": "Akkadian Empire",
+    "aliases": [
+     "Akkad",
+     "Akkadians"
+    ],
+    "wiki": "Akkadian Empire"
+   },
+   {
+    "name": "Persian Empire",
+    "aliases": [
+     "Persia",
+     "Achaemenid Empire",
+     "Ancient Persia"
+    ],
+    "wiki": "Achaemenid Empire"
+   },
+   {
+    "name": "Phoenicia",
+    "aliases": [
+     "Phoenicians"
+    ],
+    "wiki": "Phoenicia"
+   },
+   {
+    "name": "Carthage",
+    "aliases": [
+     "Carthaginians",
+     "Carthaginian Empire"
+    ],
+    "wiki": "Carthage"
+   },
+   {
+    "name": "Etruscans",
+    "aliases": [
+     "Etruscan civilization"
+    ],
+    "wiki": "Etruscan civilization"
+   },
+   {
+    "name": "Minoan civilization",
+    "aliases": [
+     "Minoans",
+     "Minoan"
+    ],
+    "wiki": "Minoan civilization"
+   },
+   {
+    "name": "Mycenaean Greece",
+    "aliases": [
+     "Mycenaeans",
+     "Mycenaean civilization"
+    ],
+    "wiki": "Mycenaean Greece"
+   },
+   {
+    "name": "Indus Valley Civilization",
+    "aliases": [
+     "Harappan civilization",
+     "Indus Valley",
+     "Harappa"
+    ],
+    "wiki": "Indus Valley Civilisation"
+   },
+   {
+    "name": "Ancient China",
+    "aliases": [
+     "Chinese civilization"
+    ],
+    "wiki": "History of China"
+   },
+   {
+    "name": "Hittites",
+    "aliases": [
+     "Hittite Empire"
+    ],
+    "wiki": "Hittites"
+   },
+   {
+    "name": "Olmec",
+    "aliases": [
+     "Olmecs",
+     "Olmec civilization"
+    ],
+    "wiki": "Olmecs"
+   },
+   {
+    "name": "Zapotec",
+    "aliases": [
+     "Zapotecs",
+     "Zapotec civilization"
+    ],
+    "wiki": "Zapotec civilization"
+   },
+   {
+    "name": "Toltec",
+    "aliases": [
+     "Toltecs",
+     "Toltec Empire"
+    ],
+    "wiki": "Toltec"
+   },
+   {
+    "name": "Nubia",
+    "aliases": [
+     "Kingdom of Kush",
+     "Kush",
+     "Nubians"
+    ],
+    "wiki": "Nubia"
+   },
+   {
+    "name": "Aksum",
+    "aliases": [
+     "Kingdom of Aksum",
+     "Axum"
+    ],
+    "wiki": "Kingdom of Aksum"
+   },
+   {
+    "name": "Parthian Empire",
+    "aliases": [
+     "Parthia",
+     "Parthians"
+    ],
+    "wiki": "Parthian Empire"
+   },
+   {
+    "name": "Sasanian Empire",
+    "aliases": [
+     "Sassanid Empire",
+     "Sassanids"
+    ],
+    "wiki": "Sasanian Empire"
+   },
+   {
+    "name": "Byzantine Empire",
+    "aliases": [
+     "Byzantium",
+     "Eastern Roman Empire"
+    ],
+    "wiki": "Byzantine Empire"
+   },
+   {
+    "name": "Maurya Empire",
+    "aliases": [
+     "Mauryan Empire"
+    ],
+    "wiki": "Maurya Empire"
+   },
+   {
+    "name": "Gupta Empire",
+    "aliases": [],
+    "wiki": "Gupta Empire"
+   },
+   {
+    "name": "Han dynasty",
+    "aliases": [
+     "Han Dynasty"
+    ],
+    "wiki": "Han dynasty"
+   },
+   {
+    "name": "Qin dynasty",
+    "aliases": [
+     "Qin Dynasty"
+    ],
+    "wiki": "Qin dynasty"
+   },
+   {
+    "name": "Shang dynasty",
+    "aliases": [
+     "Shang Dynasty"
+    ],
+    "wiki": "Shang dynasty"
+   },
+   {
+    "name": "Zhou dynasty",
+    "aliases": [
+     "Zhou Dynasty"
+    ],
+    "wiki": "Zhou dynasty"
+   },
+   {
+    "name": "Sparta",
+    "aliases": [
+     "Spartans"
+    ],
+    "wiki": "Sparta"
+   },
+   {
+    "name": "Macedonia",
+    "aliases": [
+     "Ancient Macedon",
+     "Kingdom of Macedon"
+    ],
+    "wiki": "Macedonia (ancient kingdom)"
+   },
+   {
+    "name": "Celts",
+    "aliases": [
+     "Celtic civilization"
+    ],
+    "wiki": "Celts"
+   },
+   {
+    "name": "Scythians",
+    "aliases": [
+     "Scythia"
+    ],
+    "wiki": "Scythians"
+   },
+   {
+    "name": "Elam",
+    "aliases": [
+     "Elamites"
+    ],
+    "wiki": "Elam"
+   },
+   {
+    "name": "Urartu",
+    "aliases": [
+     "Kingdom of Urartu"
+    ],
+    "wiki": "Urartu"
+   },
+   {
+    "name": "Lydia",
+    "aliases": [
+     "Lydians"
+    ],
+    "wiki": "Lydia"
+   },
+   {
+    "name": "Phrygia",
+    "aliases": [
+     "Phrygians"
+    ],
+    "wiki": "Phrygia"
+   },
+   {
+    "name": "Teotihuacan",
+    "aliases": [
+     "Teotihuacano"
+    ],
+    "wiki": "Teotihuacan"
+   },
+   {
+    "name": "Moche",
+    "aliases": [
+     "Moche culture"
+    ],
+    "wiki": "Moche culture"
+   },
+   {
+    "name": "Nazca",
+    "aliases": [
+     "Nazca culture"
+    ],
+    "wiki": "Nazca culture"
+   },
+   {
+    "name": "Tiwanaku",
+    "aliases": [
+     "Tiahuanaco"
+    ],
+    "wiki": "Tiwanaku"
+   },
+   {
+    "name": "Caral",
+    "aliases": [
+     "Norte Chico civilization"
+    ],
+    "wiki": "Caral–Supe civilization"
+   },
+   {
+    "name": "Chavin",
+    "aliases": [
+     "Chavín culture"
+    ],
+    "wiki": "Chavín culture"
+   },
+   {
+    "name": "Mississippian culture",
+    "aliases": [
+     "Mississippians"
+    ],
+    "wiki": "Mississippian period (archaeology)"
+   },
+   {
+    "name": "Ancestral Puebloans",
+    "aliases": [
+     "Anasazi"
+    ],
+    "wiki": "Ancestral Puebloans"
+   },
+   {
+    "name": "Khmer Empire",
+    "aliases": [
+     "Angkor Empire"
+    ],
+    "wiki": "Khmer Empire"
+   },
+   {
+    "name": "Dacia",
+    "aliases": [
+     "Dacians"
+    ],
+    "wiki": "Dacia"
+   },
+   {
+    "name": "Thracians",
+    "aliases": [
+     "Thrace"
+    ],
+    "wiki": "Thracians"
+   },
+   {
+    "name": "Gauls",
+    "aliases": [
+     "Gaul"
+    ],
+    "wiki": "Gauls"
+   },
+   {
+    "name": "Ptolemaic Kingdom",
+    "aliases": [
+     "Ptolemaic Egypt"
+    ],
+    "wiki": "Ptolemaic Kingdom"
+   },
+   {
+    "name": "Seleucid Empire",
+    "aliases": [
+     "Seleucids"
+    ],
+    "wiki": "Seleucid Empire"
+   },
+   {
+    "name": "Hellenistic Greece",
+    "aliases": [
+     "Hellenistic period"
+    ],
+    "wiki": "Hellenistic Greece"
+   },
+   {
+    "name": "Israelites",
+    "aliases": [
+     "Ancient Israel"
+    ],
+    "wiki": "Israelites"
+   },
+   {
+    "name": "Ancient India",
+    "aliases": [
+     "History of India"
+    ],
+    "wiki": "Outline of ancient India"
+   },
+   {
+    "name": "Ancient Japan",
+    "aliases": [
+     "Yamato period"
+    ],
+    "wiki": "History of Japan"
+   },
+   {
+    "name": "Chimu",
+    "aliases": [
+     "Chimú culture"
+    ],
+    "wiki": "Chimor"
+   },
+   {
+    "name": "Hyksos",
+    "aliases": [],
+    "wiki": "Hyksos"
+   },
+   {
+    "name": "Canaanites",
+    "aliases": [
+     "Canaan"
+    ],
+    "wiki": "Canaan"
+   },
+   {
+    "name": "Philistines",
+    "aliases": [],
+    "wiki": "Philistines"
+   },
+   {
+    "name": "Medes",
+    "aliases": [
+     "Median Empire"
+    ],
+    "wiki": "Medes"
+   },
+   {
+    "name": "Sogdiana",
+    "aliases": [
+     "Sogdians"
+    ],
+    "wiki": "Sogdia"
+   },
+   {
+    "name": "Bactria",
+    "aliases": [],
+    "wiki": "Bactria"
+   },
+   {
+    "name": "Ancient Korea",
+    "aliases": [
+     "Gojoseon"
+    ],
+    "wiki": "History of Korea"
+   },
+   {
+    "name": "Ancient Germanic peoples",
+    "aliases": [
+     "Germanic tribes"
+    ],
+    "wiki": "Germanic peoples"
+   },
+   {
+    "name": "Cahokia",
+    "aliases": [],
+    "wiki": "Cahokia"
+   }
+  ]
+ },
+ "Name a wonder of the ancient or modern world": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Great Pyramid of Giza",
+    "aliases": [
+     "Pyramids of Giza",
+     "Pyramids",
+     "Great Pyramid",
+     "Giza Pyramid",
+     "Pyramid of Giza",
+     "Pyramid of Khufu"
+    ],
+    "wiki": "Great Pyramid of Giza"
+   },
+   {
+    "name": "Great Wall of China",
+    "aliases": [
+     "Great Wall"
+    ],
+    "wiki": "Great Wall of China"
+   },
+   {
+    "name": "Taj Mahal",
+    "aliases": [],
+    "wiki": "Taj Mahal"
+   },
+   {
+    "name": "Colosseum",
+    "aliases": [
+     "Roman Colosseum",
+     "Coliseum"
+    ],
+    "wiki": "Colosseum"
+   },
+   {
+    "name": "Machu Picchu",
+    "aliases": [],
+    "wiki": "Machu Picchu"
+   },
+   {
+    "name": "Chichen Itza",
+    "aliases": [
+     "Chichén Itzá"
+    ],
+    "wiki": "Chichen Itza"
+   },
+   {
+    "name": "Christ the Redeemer",
+    "aliases": [
+     "Christ the Redeemer statue"
+    ],
+    "wiki": "Christ the Redeemer (statue)"
+   },
+   {
+    "name": "Petra",
+    "aliases": [],
+    "wiki": "Petra"
+   },
+   {
+    "name": "Hanging Gardens of Babylon",
+    "aliases": [
+     "Hanging Gardens"
+    ],
+    "wiki": "Hanging Gardens of Babylon"
+   },
+   {
+    "name": "Colossus of Rhodes",
+    "aliases": [
+     "Colossus"
+    ],
+    "wiki": "Colossus of Rhodes"
+   },
+   {
+    "name": "Lighthouse of Alexandria",
+    "aliases": [
+     "Pharos of Alexandria",
+     "Pharos",
+     "Alexandria Lighthouse"
+    ],
+    "wiki": "Lighthouse of Alexandria"
+   },
+   {
+    "name": "Temple of Artemis",
+    "aliases": [
+     "Temple of Artemis at Ephesus"
+    ],
+    "wiki": "Temple of Artemis"
+   },
+   {
+    "name": "Statue of Zeus at Olympia",
+    "aliases": [
+     "Statue of Zeus"
+    ],
+    "wiki": "Statue of Zeus at Olympia"
+   },
+   {
+    "name": "Mausoleum at Halicarnassus",
+    "aliases": [
+     "Mausoleum of Halicarnassus",
+     "Mausoleum of Maussollos"
+    ],
+    "wiki": "Mausoleum at Halicarnassus"
+   },
+   {
+    "name": "Stonehenge",
+    "aliases": [],
+    "wiki": "Stonehenge"
+   },
+   {
+    "name": "Angkor Wat",
+    "aliases": [],
+    "wiki": "Angkor Wat"
+   },
+   {
+    "name": "Eiffel Tower",
+    "aliases": [],
+    "wiki": "Eiffel Tower"
+   },
+   {
+    "name": "Great Sphinx of Giza",
+    "aliases": [
+     "Sphinx",
+     "Great Sphinx"
+    ],
+    "wiki": "Great Sphinx of Giza"
+   },
+   {
+    "name": "Statue of Liberty",
+    "aliases": [],
+    "wiki": "Statue of Liberty"
+   },
+   {
+    "name": "Golden Gate Bridge",
+    "aliases": [],
+    "wiki": "Golden Gate Bridge"
+   },
+   {
+    "name": "Hagia Sophia",
+    "aliases": [],
+    "wiki": "Hagia Sophia"
+   },
+   {
+    "name": "Parthenon",
+    "aliases": [],
+    "wiki": "Parthenon"
+   },
+   {
+    "name": "Acropolis",
+    "aliases": [
+     "Acropolis of Athens"
+    ],
+    "wiki": "Acropolis"
+   },
+   {
+    "name": "Grand Canyon",
+    "aliases": [],
+    "wiki": "Grand Canyon"
+   },
+   {
+    "name": "Great Barrier Reef",
+    "aliases": [],
+    "wiki": "Great Barrier Reef"
+   },
+   {
+    "name": "Mount Everest",
+    "aliases": [
+     "Everest"
+    ],
+    "wiki": "Mount Everest"
+   },
+   {
+    "name": "Victoria Falls",
+    "aliases": [],
+    "wiki": "Victoria Falls"
+   },
+   {
+    "name": "Niagara Falls",
+    "aliases": [],
+    "wiki": "Niagara Falls"
+   },
+   {
+    "name": "Northern Lights",
+    "aliases": [
+     "Aurora",
+     "Aurora Borealis"
+    ],
+    "wiki": "Aurora"
+   },
+   {
+    "name": "Paricutin",
+    "aliases": [
+     "Parícutin"
+    ],
+    "wiki": "Parícutin"
+   },
+   {
+    "name": "Harbour of Rio de Janeiro",
+    "aliases": [
+     "Rio Harbour",
+     "Guanabara Bay"
+    ],
+    "wiki": "Guanabara Bay"
+   },
+   {
+    "name": "Panama Canal",
+    "aliases": [],
+    "wiki": "Panama Canal"
+   },
+   {
+    "name": "Burj Khalifa",
+    "aliases": [],
+    "wiki": "Burj Khalifa"
+   },
+   {
+    "name": "Sydney Opera House",
+    "aliases": [],
+    "wiki": "Sydney Opera House"
+   },
+   {
+    "name": "Empire State Building",
+    "aliases": [],
+    "wiki": "Empire State Building"
+   },
+   {
+    "name": "Hoover Dam",
+    "aliases": [],
+    "wiki": "Hoover Dam"
+   },
+   {
+    "name": "Leaning Tower of Pisa",
+    "aliases": [
+     "Tower of Pisa"
+    ],
+    "wiki": "Leaning Tower of Pisa"
+   },
+   {
+    "name": "Sagrada Familia",
+    "aliases": [
+     "Sagrada Família"
+    ],
+    "wiki": "Sagrada Família"
+   },
+   {
+    "name": "Alhambra",
+    "aliases": [],
+    "wiki": "Alhambra"
+   },
+   {
+    "name": "Pantheon",
+    "aliases": [
+     "Pantheon, Rome"
+    ],
+    "wiki": "Pantheon, Rome"
+   },
+   {
+    "name": "Abu Simbel",
+    "aliases": [],
+    "wiki": "Abu Simbel"
+   },
+   {
+    "name": "Moai",
+    "aliases": [
+     "Easter Island statues",
+     "Easter Island"
+    ],
+    "wiki": "Moai"
+   },
+   {
+    "name": "Borobudur",
+    "aliases": [],
+    "wiki": "Borobudur"
+   },
+   {
+    "name": "Mount Rushmore",
+    "aliases": [],
+    "wiki": "Mount Rushmore"
+   },
+   {
+    "name": "Brooklyn Bridge",
+    "aliases": [],
+    "wiki": "Brooklyn Bridge"
+   },
+   {
+    "name": "Channel Tunnel",
+    "aliases": [
+     "Chunnel"
+    ],
+    "wiki": "Channel Tunnel"
+   },
+   {
+    "name": "CN Tower",
+    "aliases": [],
+    "wiki": "CN Tower"
+   },
+   {
+    "name": "Forbidden City",
+    "aliases": [],
+    "wiki": "Forbidden City"
+   },
+   {
+    "name": "Terracotta Army",
+    "aliases": [
+     "Terracotta Warriors"
+    ],
+    "wiki": "Terracotta Army"
+   },
+   {
+    "name": "Ha Long Bay",
+    "aliases": [
+     "Halong Bay"
+    ],
+    "wiki": "Hạ Long Bay"
+   },
+   {
+    "name": "Iguazu Falls",
+    "aliases": [
+     "Iguazú Falls"
+    ],
+    "wiki": "Iguazu Falls"
+   },
+   {
+    "name": "Amazon rainforest",
+    "aliases": [
+     "Amazon"
+    ],
+    "wiki": "Amazon rainforest"
+   },
+   {
+    "name": "Table Mountain",
+    "aliases": [],
+    "wiki": "Table Mountain"
+   },
+   {
+    "name": "Komodo Island",
+    "aliases": [
+     "Komodo"
+    ],
+    "wiki": "Komodo (island)"
+   },
+   {
+    "name": "Jeju Island",
+    "aliases": [
+     "Jeju"
+    ],
+    "wiki": "Jeju Province"
+   },
+   {
+    "name": "Puerto Princesa Underground River",
+    "aliases": [
+     "Puerto Princesa Subterranean River National Park"
+    ],
+    "wiki": "Puerto Princesa Subterranean River National Park"
+   },
+   {
+    "name": "Karnak",
+    "aliases": [
+     "Karnak Temple Complex"
+    ],
+    "wiki": "Karnak"
+   }
+  ]
+ },
+ "Name a historical figure who was assassinated": {
+  "surnames": true,
+  "answers": [
+   {
+    "name": "Julius Caesar",
+    "aliases": [],
+    "wiki": "Julius Caesar"
+   },
+   {
+    "name": "Abraham Lincoln",
+    "aliases": [],
+    "wiki": "Abraham Lincoln"
+   },
+   {
+    "name": "John F. Kennedy",
+    "aliases": [
+     "JFK"
+    ],
+    "wiki": "John F. Kennedy"
+   },
+   {
+    "name": "Martin Luther King Jr.",
+    "aliases": [
+     "MLK",
+     "Martin Luther King"
+    ],
+    "wiki": "Martin Luther King Jr."
+   },
+   {
+    "name": "Mahatma Gandhi",
+    "aliases": [
+     "Gandhi"
+    ],
+    "wiki": "Mahatma Gandhi"
+   },
+   {
+    "name": "Archduke Franz Ferdinand",
+    "aliases": [
+     "Franz Ferdinand"
+    ],
+    "wiki": "Archduke Franz Ferdinand of Austria"
+   },
+   {
+    "name": "Robert F. Kennedy",
+    "aliases": [
+     "RFK",
+     "Bobby Kennedy"
+    ],
+    "wiki": "Robert F. Kennedy"
+   },
+   {
+    "name": "Malcolm X",
+    "aliases": [],
+    "wiki": "Malcolm X"
+   },
+   {
+    "name": "John Lennon",
+    "aliases": [],
+    "wiki": "John Lennon"
+   },
+   {
+    "name": "Indira Gandhi",
+    "aliases": [],
+    "wiki": "Indira Gandhi"
+   },
+   {
+    "name": "Rajiv Gandhi",
+    "aliases": [],
+    "wiki": "Rajiv Gandhi"
+   },
+   {
+    "name": "Benazir Bhutto",
+    "aliases": [],
+    "wiki": "Benazir Bhutto"
+   },
+   {
+    "name": "Yitzhak Rabin",
+    "aliases": [],
+    "wiki": "Yitzhak Rabin"
+   },
+   {
+    "name": "Anwar Sadat",
+    "aliases": [],
+    "wiki": "Anwar Sadat"
+   },
+   {
+    "name": "Olof Palme",
+    "aliases": [],
+    "wiki": "Olof Palme"
+   },
+   {
+    "name": "Rasputin",
+    "aliases": [
+     "Grigori Rasputin"
+    ],
+    "wiki": "Grigori Rasputin"
+   },
+   {
+    "name": "Leon Trotsky",
+    "aliases": [
+     "Trotsky"
+    ],
+    "wiki": "Leon Trotsky"
+   },
+   {
+    "name": "Caligula",
+    "aliases": [],
+    "wiki": "Caligula"
+   },
+   {
+    "name": "Commodus",
+    "aliases": [],
+    "wiki": "Commodus"
+   },
+   {
+    "name": "Thomas Becket",
+    "aliases": [],
+    "wiki": "Thomas Becket"
+   },
+   {
+    "name": "Tsar Alexander II",
+    "aliases": [
+     "Alexander II"
+    ],
+    "wiki": "Alexander II of Russia"
+   },
+   {
+    "name": "Tsar Nicholas II",
+    "aliases": [
+     "Nicholas II"
+    ],
+    "wiki": "Nicholas II"
+   },
+   {
+    "name": "William McKinley",
+    "aliases": [],
+    "wiki": "William McKinley"
+   },
+   {
+    "name": "James A. Garfield",
+    "aliases": [
+     "James Garfield"
+    ],
+    "wiki": "James A. Garfield"
+   },
+   {
+    "name": "Spencer Perceval",
+    "aliases": [],
+    "wiki": "Spencer Perceval"
+   },
+   {
+    "name": "Gustav III of Sweden",
+    "aliases": [
+     "Gustav III"
+    ],
+    "wiki": "Gustav III"
+   },
+   {
+    "name": "Henry IV of France",
+    "aliases": [
+     "Henri IV"
+    ],
+    "wiki": "Henry IV of France"
+   },
+   {
+    "name": "Henry III of France",
+    "aliases": [],
+    "wiki": "Henry III of France"
+   },
+   {
+    "name": "William the Silent",
+    "aliases": [],
+    "wiki": "William the Silent"
+   },
+   {
+    "name": "Harvey Milk",
+    "aliases": [],
+    "wiki": "Harvey Milk"
+   },
+   {
+    "name": "Medgar Evers",
+    "aliases": [],
+    "wiki": "Medgar Evers"
+   },
+   {
+    "name": "Fred Hampton",
+    "aliases": [],
+    "wiki": "Fred Hampton"
+   },
+   {
+    "name": "Patrice Lumumba",
+    "aliases": [],
+    "wiki": "Patrice Lumumba"
+   },
+   {
+    "name": "Jean-Paul Marat",
+    "aliases": [
+     "Marat"
+    ],
+    "wiki": "Jean-Paul Marat"
+   },
+   {
+    "name": "Philip II of Macedon",
+    "aliases": [
+     "Philip of Macedon"
+    ],
+    "wiki": "Philip II of Macedon"
+   },
+   {
+    "name": "Cicero",
+    "aliases": [],
+    "wiki": "Cicero"
+   },
+   {
+    "name": "Pompey",
+    "aliases": [],
+    "wiki": "Pompey"
+   },
+   {
+    "name": "Domitian",
+    "aliases": [],
+    "wiki": "Domitian"
+   },
+   {
+    "name": "Caracalla",
+    "aliases": [],
+    "wiki": "Caracalla"
+   },
+   {
+    "name": "Pertinax",
+    "aliases": [],
+    "wiki": "Pertinax"
+   },
+   {
+    "name": "Galba",
+    "aliases": [],
+    "wiki": "Galba"
+   },
+   {
+    "name": "Tiberius Gracchus",
+    "aliases": [],
+    "wiki": "Tiberius Gracchus"
+   },
+   {
+    "name": "Gaius Gracchus",
+    "aliases": [],
+    "wiki": "Gaius Gracchus"
+   },
+   {
+    "name": "Paul I of Russia",
+    "aliases": [
+     "Tsar Paul I"
+    ],
+    "wiki": "Paul I of Russia"
+   },
+   {
+    "name": "Peter III of Russia",
+    "aliases": [
+     "Peter III"
+    ],
+    "wiki": "Peter III of Russia"
+   },
+   {
+    "name": "Oscar Romero",
+    "aliases": [
+     "Óscar Romero"
+    ],
+    "wiki": "Óscar Romero"
+   },
+   {
+    "name": "Ngo Dinh Diem",
+    "aliases": [
+     "Ngô Đình Diệm"
+    ],
+    "wiki": "Ngo Dinh Diem"
+   },
+   {
+    "name": "Park Chung-hee",
+    "aliases": [],
+    "wiki": "Park Chung Hee"
+   },
+   {
+    "name": "Hendrik Verwoerd",
+    "aliases": [],
+    "wiki": "Hendrik Verwoerd"
+   },
+   {
+    "name": "Steve Biko",
+    "aliases": [],
+    "wiki": "Steve Biko"
+   },
+   {
+    "name": "Chris Hani",
+    "aliases": [],
+    "wiki": "Chris Hani"
+   },
+   {
+    "name": "Liaquat Ali Khan",
+    "aliases": [],
+    "wiki": "Liaquat Ali Khan"
+   },
+   {
+    "name": "Sheikh Mujibur Rahman",
+    "aliases": [
+     "Mujibur Rahman"
+    ],
+    "wiki": "Sheikh Mujibur Rahman"
+   },
+   {
+    "name": "Louis Mountbatten",
+    "aliases": [
+     "Lord Mountbatten"
+    ],
+    "wiki": "Lord Mountbatten"
+   },
+   {
+    "name": "Airey Neave",
+    "aliases": [],
+    "wiki": "Airey Neave"
+   },
+   {
+    "name": "Pim Fortuyn",
+    "aliases": [],
+    "wiki": "Pim Fortuyn"
+   },
+   {
+    "name": "Anna Politkovskaya",
+    "aliases": [],
+    "wiki": "Anna Politkovskaya"
+   },
+   {
+    "name": "Jamal Khashoggi",
+    "aliases": [],
+    "wiki": "Jamal Khashoggi"
+   },
+   {
+    "name": "Boris Nemtsov",
+    "aliases": [],
+    "wiki": "Boris Nemtsov"
+   },
+   {
+    "name": "Shinzo Abe",
+    "aliases": [],
+    "wiki": "Shinzo Abe"
+   },
+   {
+    "name": "Jovenel Moise",
+    "aliases": [
+     "Jovenel Moïse"
+    ],
+    "wiki": "Jovenel Moïse"
+   },
+   {
+    "name": "Jo Cox",
+    "aliases": [],
+    "wiki": "Jo Cox"
+   },
+   {
+    "name": "Giovanni Falcone",
+    "aliases": [],
+    "wiki": "Giovanni Falcone"
+   },
+   {
+    "name": "Aldo Moro",
+    "aliases": [],
+    "wiki": "Aldo Moro"
+   },
+   {
+    "name": "Walther Rathenau",
+    "aliases": [],
+    "wiki": "Walther Rathenau"
+   },
+   {
+    "name": "Engelbert Dollfuss",
+    "aliases": [],
+    "wiki": "Engelbert Dollfuss"
+   },
+   {
+    "name": "Reinhard Heydrich",
+    "aliases": [],
+    "wiki": "Reinhard Heydrich"
+   },
+   {
+    "name": "Kurt Eisner",
+    "aliases": [],
+    "wiki": "Kurt Eisner"
+   },
+   {
+    "name": "Rosa Luxemburg",
+    "aliases": [],
+    "wiki": "Rosa Luxemburg"
+   },
+   {
+    "name": "Karl Liebknecht",
+    "aliases": [],
+    "wiki": "Karl Liebknecht"
+   },
+   {
+    "name": "Umberto I of Italy",
+    "aliases": [
+     "Umberto I"
+    ],
+    "wiki": "Umberto I of Italy"
+   },
+   {
+    "name": "Empress Elisabeth of Austria",
+    "aliases": [
+     "Empress Sisi",
+     "Sisi"
+    ],
+    "wiki": "Empress Elisabeth of Austria"
+   },
+   {
+    "name": "Carlos I of Portugal",
+    "aliases": [
+     "King Carlos I"
+    ],
+    "wiki": "Carlos I of Portugal"
+   },
+   {
+    "name": "Alexander I of Yugoslavia",
+    "aliases": [
+     "King Alexander I"
+    ],
+    "wiki": "Alexander I of Yugoslavia"
+   },
+   {
+    "name": "Sergei Kirov",
+    "aliases": [],
+    "wiki": "Sergei Kirov"
+   },
+   {
+    "name": "Anastasio Somoza Garcia",
+    "aliases": [
+     "Somoza"
+    ],
+    "wiki": "Anastasio Somoza García"
+   },
+   {
+    "name": "Rafael Trujillo",
+    "aliases": [],
+    "wiki": "Rafael Trujillo"
+   },
+   {
+    "name": "Francisco Madero",
+    "aliases": [
+     "Francisco I. Madero"
+    ],
+    "wiki": "Francisco I. Madero"
+   },
+   {
+    "name": "Emiliano Zapata",
+    "aliases": [],
+    "wiki": "Emiliano Zapata"
+   },
+   {
+    "name": "Pancho Villa",
+    "aliases": [
+     "Francisco Villa"
+    ],
+    "wiki": "Pancho Villa"
+   },
+   {
+    "name": "Venustiano Carranza",
+    "aliases": [],
+    "wiki": "Venustiano Carranza"
+   },
+   {
+    "name": "Alvaro Obregon",
+    "aliases": [
+     "Álvaro Obregón"
+    ],
+    "wiki": "Álvaro Obregón"
+   },
+   {
+    "name": "Jorge Eliecer Gaitan",
+    "aliases": [
+     "Jorge Eliécer Gaitán"
+    ],
+    "wiki": "Jorge Eliécer Gaitán"
+   },
+   {
+    "name": "Sitting Bull",
+    "aliases": [],
+    "wiki": "Sitting Bull"
+   },
+   {
+    "name": "Wild Bill Hickok",
+    "aliases": [
+     "Wild Bill"
+    ],
+    "wiki": "Wild Bill Hickok"
+   },
+   {
+    "name": "Jesse James",
+    "aliases": [],
+    "wiki": "Jesse James"
+   },
+   {
+    "name": "Huey Long",
+    "aliases": [],
+    "wiki": "Huey Long"
+   },
+   {
+    "name": "Rafic Hariri",
+    "aliases": [],
+    "wiki": "Rafic Hariri"
+   },
+   {
+    "name": "Bashir Gemayel",
+    "aliases": [],
+    "wiki": "Bachir Gemayel"
+   },
+   {
+    "name": "Benigno Aquino Jr.",
+    "aliases": [
+     "Ninoy Aquino"
+    ],
+    "wiki": "Ninoy Aquino"
+   },
+   {
+    "name": "Ahmad Shah Massoud",
+    "aliases": [
+     "Massoud"
+    ],
+    "wiki": "Ahmad Shah Massoud"
+   },
+   {
+    "name": "Qasem Soleimani",
+    "aliases": [
+     "Qassem Soleimani"
+    ],
+    "wiki": "Qasem Soleimani"
+   },
+   {
+    "name": "Thomas Sankara",
+    "aliases": [],
+    "wiki": "Thomas Sankara"
+   },
+   {
+    "name": "Amilcar Cabral",
+    "aliases": [
+     "Amílcar Cabral"
+    ],
+    "wiki": "Amílcar Cabral"
+   },
+   {
+    "name": "Laurent-Desire Kabila",
+    "aliases": [
+     "Laurent Kabila"
+    ],
+    "wiki": "Laurent-Désiré Kabila"
+   },
+   {
+    "name": "Zoran Djindjic",
+    "aliases": [
+     "Zoran Đinđić"
+    ],
+    "wiki": "Zoran Đinđić"
+   },
+   {
+    "name": "Lord Darnley",
+    "aliases": [
+     "Henry Stuart, Lord Darnley"
+    ],
+    "wiki": "Henry Stuart, Lord Darnley"
+   },
+   {
+    "name": "George Villiers",
+    "aliases": [
+     "Duke of Buckingham"
+    ],
+    "wiki": "George Villiers, 1st Duke of Buckingham"
+   },
+   {
+    "name": "Ali ibn Abi Talib",
+    "aliases": [
+     "Ali"
+    ],
+    "wiki": "Ali"
+   },
+   {
+    "name": "Uthman",
+    "aliases": [
+     "Uthman ibn Affan"
+    ],
+    "wiki": "Uthman"
+   },
+   {
+    "name": "Umar",
+    "aliases": [
+     "Umar ibn al-Khattab"
+    ],
+    "wiki": "Umar"
+   },
+   {
+    "name": "Nizam al-Mulk",
+    "aliases": [],
+    "wiki": "Nizam al-Mulk"
+   }
+  ]
+ },
+ "Name a famous ship": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Titanic",
+    "aliases": [
+     "RMS Titanic"
+    ],
+    "wiki": "Titanic"
+   },
+   {
+    "name": "Mayflower",
+    "aliases": [],
+    "wiki": "Mayflower"
+   },
+   {
+    "name": "HMS Victory",
+    "aliases": [
+     "Victory"
+    ],
+    "wiki": "HMS Victory"
+   },
+   {
+    "name": "Santa Maria",
+    "aliases": [
+     "Santa María"
+    ],
+    "wiki": "Santa María (ship)"
+   },
+   {
+    "name": "Black Pearl",
+    "aliases": [
+     "The Black Pearl"
+    ],
+    "wiki": "Black Pearl (Pirates of the Caribbean)"
+   },
+   {
+    "name": "Queen Mary",
+    "aliases": [
+     "RMS Queen Mary"
+    ],
+    "wiki": "RMS Queen Mary"
+   },
+   {
+    "name": "Queen Mary 2",
+    "aliases": [
+     "RMS Queen Mary 2"
+    ],
+    "wiki": "Queen Mary 2"
+   },
+   {
+    "name": "Queen Elizabeth 2",
+    "aliases": [
+     "QE2"
+    ],
+    "wiki": "Queen Elizabeth 2"
+   },
+   {
+    "name": "Lusitania",
+    "aliases": [
+     "RMS Lusitania"
+    ],
+    "wiki": "Lusitania"
+   },
+   {
+    "name": "Bismarck",
+    "aliases": [
+     "German battleship Bismarck"
+    ],
+    "wiki": "German battleship Bismarck"
+   },
+   {
+    "name": "Cutty Sark",
+    "aliases": [],
+    "wiki": "Cutty Sark"
+   },
+   {
+    "name": "USS Constitution",
+    "aliases": [
+     "Old Ironsides"
+    ],
+    "wiki": "USS Constitution"
+   },
+   {
+    "name": "HMS Endeavour",
+    "aliases": [
+     "Endeavour"
+    ],
+    "wiki": "HMS Endeavour"
+   },
+   {
+    "name": "HMS Beagle",
+    "aliases": [
+     "Beagle"
+    ],
+    "wiki": "HMS Beagle"
+   },
+   {
+    "name": "HMS Bounty",
+    "aliases": [
+     "Bounty"
+    ],
+    "wiki": "HMS Bounty"
+   },
+   {
+    "name": "Golden Hind",
+    "aliases": [],
+    "wiki": "Golden Hind"
+   },
+   {
+    "name": "Mary Rose",
+    "aliases": [],
+    "wiki": "Mary Rose"
+   },
+   {
+    "name": "Vasa",
+    "aliases": [
+     "Vasa (ship)"
+    ],
+    "wiki": "Vasa (ship)"
+   },
+   {
+    "name": "Argo",
+    "aliases": [
+     "Argo (mythology)"
+    ],
+    "wiki": "Argo"
+   },
+   {
+    "name": "Noah's Ark",
+    "aliases": [
+     "Ark",
+     "Noah's Ark"
+    ],
+    "wiki": "Noah's Ark"
+   },
+   {
+    "name": "Kon-Tiki",
+    "aliases": [],
+    "wiki": "Kon-Tiki expedition"
+   },
+   {
+    "name": "Carpathia",
+    "aliases": [
+     "RMS Carpathia"
+    ],
+    "wiki": "RMS Carpathia"
+   },
+   {
+    "name": "Britannic",
+    "aliases": [
+     "HMHS Britannic"
+    ],
+    "wiki": "HMHS Britannic"
+   },
+   {
+    "name": "Olympic",
+    "aliases": [
+     "RMS Olympic"
+    ],
+    "wiki": "RMS Olympic"
+   },
+   {
+    "name": "Andrea Doria",
+    "aliases": [
+     "SS Andrea Doria"
+    ],
+    "wiki": "Andrea Doria"
+   },
+   {
+    "name": "Costa Concordia",
+    "aliases": [],
+    "wiki": "Costa Concordia"
+   },
+   {
+    "name": "Edmund Fitzgerald",
+    "aliases": [
+     "SS Edmund Fitzgerald"
+    ],
+    "wiki": "SS Edmund Fitzgerald"
+   },
+   {
+    "name": "Exxon Valdez",
+    "aliases": [],
+    "wiki": "Exxon Valdez"
+   },
+   {
+    "name": "Rainbow Warrior",
+    "aliases": [],
+    "wiki": "Rainbow Warrior (1955)"
+   },
+   {
+    "name": "Amistad",
+    "aliases": [
+     "La Amistad"
+    ],
+    "wiki": "La Amistad"
+   },
+   {
+    "name": "USS Arizona",
+    "aliases": [],
+    "wiki": "USS Arizona"
+   },
+   {
+    "name": "USS Missouri",
+    "aliases": [],
+    "wiki": "USS Missouri"
+   },
+   {
+    "name": "USS Indianapolis",
+    "aliases": [],
+    "wiki": "USS Indianapolis"
+   },
+   {
+    "name": "HMS Hood",
+    "aliases": [],
+    "wiki": "HMS Hood"
+   },
+   {
+    "name": "Admiral Graf Spee",
+    "aliases": [
+     "Graf Spee"
+    ],
+    "wiki": "German cruiser Admiral Graf Spee"
+   },
+   {
+    "name": "Tirpitz",
+    "aliases": [
+     "German battleship Tirpitz"
+    ],
+    "wiki": "German battleship Tirpitz"
+   },
+   {
+    "name": "Yamato",
+    "aliases": [
+     "Japanese battleship Yamato"
+    ],
+    "wiki": "Japanese battleship Yamato"
+   },
+   {
+    "name": "Battleship Potemkin",
+    "aliases": [
+     "Potemkin"
+    ],
+    "wiki": "Battleship Potemkin"
+   },
+   {
+    "name": "Mary Celeste",
+    "aliases": [],
+    "wiki": "Mary Celeste"
+   },
+   {
+    "name": "Pinta",
+    "aliases": [
+     "Pinta (ship)"
+    ],
+    "wiki": "Pinta (ship)"
+   },
+   {
+    "name": "Nina",
+    "aliases": [
+     "Niña"
+    ],
+    "wiki": "Niña (ship)"
+   },
+   {
+    "name": "Endurance",
+    "aliases": [
+     "Endurance (1912 ship)"
+    ],
+    "wiki": "Endurance"
+   },
+   {
+    "name": "Fram",
+    "aliases": [
+     "Fram"
+    ],
+    "wiki": "Fram (ship)"
+   },
+   {
+    "name": "Terra Nova",
+    "aliases": [
+     "Terra Nova (ship)"
+    ],
+    "wiki": "Terra Nova (ship)"
+   },
+   {
+    "name": "HMS Erebus",
+    "aliases": [
+     "Erebus"
+    ],
+    "wiki": "HMS Erebus"
+   },
+   {
+    "name": "HMS Terror",
+    "aliases": [
+     "Terror"
+    ],
+    "wiki": "HMS Terror (1813)"
+   },
+   {
+    "name": "Calypso",
+    "aliases": [
+     "RV Calypso"
+    ],
+    "wiki": "RV Calypso"
+   },
+   {
+    "name": "Batavia",
+    "aliases": [
+     "Batavia (1628 ship)"
+    ],
+    "wiki": "Batavia (1628 ship)"
+   },
+   {
+    "name": "SS Great Britain",
+    "aliases": [
+     "Great Britain"
+    ],
+    "wiki": "SS Great Britain"
+   },
+   {
+    "name": "Great Eastern",
+    "aliases": [
+     "SS Great Eastern"
+    ],
+    "wiki": "SS Great Eastern"
+   },
+   {
+    "name": "Normandie",
+    "aliases": [
+     "SS Normandie"
+    ],
+    "wiki": "SS Normandie"
+   },
+   {
+    "name": "Queen Anne's Revenge",
+    "aliases": [],
+    "wiki": "Queen Anne's Revenge"
+   },
+   {
+    "name": "Whydah",
+    "aliases": [
+     "Whydah Gally"
+    ],
+    "wiki": "Whydah Gally"
+   },
+   {
+    "name": "Pequod",
+    "aliases": [],
+    "wiki": "Pequod (Moby-Dick)"
+   },
+   {
+    "name": "Nautilus",
+    "aliases": [
+     "Nautilus (Verne)"
+    ],
+    "wiki": "Nautilus (fictional submarine)"
+   },
+   {
+    "name": "Flying Dutchman",
+    "aliases": [],
+    "wiki": "Flying Dutchman"
+   },
+   {
+    "name": "Jolly Roger",
+    "aliases": [],
+    "wiki": "Jolly Roger"
+   },
+   {
+    "name": "USS Enterprise",
+    "aliases": [
+     "Enterprise"
+    ],
+    "wiki": "USS Enterprise (NCC-1701)"
+   },
+   {
+    "name": "Millennium Falcon",
+    "aliases": [],
+    "wiki": "Millennium Falcon"
+   },
+   {
+    "name": "Red October",
+    "aliases": [],
+    "wiki": "October Revolution"
+   },
+   {
+    "name": "Hispaniola",
+    "aliases": [],
+    "wiki": "Hispaniola"
+   },
+   {
+    "name": "Dawn Treader",
+    "aliases": [
+     "Voyage of the Dawn Treader"
+    ],
+    "wiki": "The Voyage of the Dawn Treader"
+   },
+   {
+    "name": "African Queen",
+    "aliases": [
+     "The African Queen"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Orca",
+    "aliases": [
+     "Orca (Jaws)"
+    ],
+    "wiki": "Orca"
+   },
+   {
+    "name": "Going Merry",
+    "aliases": [],
+    "wiki": "Straw Hats"
+   },
+   {
+    "name": "Thousand Sunny",
+    "aliases": [],
+    "wiki": "Straw Hats"
+   },
+   {
+    "name": "Pacific Princess",
+    "aliases": [],
+    "wiki": "Azamara Onward"
+   },
+   {
+    "name": "SS Minnow",
+    "aliases": [
+     "Minnow"
+    ],
+    "wiki": "Gilligan's Island"
+   },
+   {
+    "name": "Ever Given",
+    "aliases": [],
+    "wiki": "Ever Given"
+   },
+   {
+    "name": "Savannah",
+    "aliases": [
+     "NS Savannah"
+    ],
+    "wiki": "Savanna"
+   },
+   {
+    "name": "Clermont",
+    "aliases": [
+     "North River Steamboat"
+    ],
+    "wiki": "North River Steamboat"
+   },
+   {
+    "name": "HMS Dreadnought",
+    "aliases": [
+     "Dreadnought"
+    ],
+    "wiki": "HMS Dreadnought (1906)"
+   },
+   {
+    "name": "HMS Belfast",
+    "aliases": [],
+    "wiki": "HMS Belfast"
+   },
+   {
+    "name": "HMS Warrior",
+    "aliases": [],
+    "wiki": "HMS Warrior"
+   },
+   {
+    "name": "Bluenose",
+    "aliases": [],
+    "wiki": "Bluenose"
+   },
+   {
+    "name": "USS Nautilus",
+    "aliases": [
+     "Nautilus (1954)"
+    ],
+    "wiki": "USS Nautilus (SSN-571)"
+   },
+   {
+    "name": "Kursk",
+    "aliases": [
+     "Russian submarine Kursk (K-141)"
+    ],
+    "wiki": "Russian submarine Kursk"
+   },
+   {
+    "name": "Discovery",
+    "aliases": [
+     "RRS Discovery"
+    ],
+    "wiki": "RRS Discovery"
+   },
+   {
+    "name": "SS Great Western",
+    "aliases": [],
+    "wiki": "SS Great Western"
+   },
+   {
+    "name": "Aurora",
+    "aliases": [
+     "Russian cruiser Aurora"
+    ],
+    "wiki": "Aurora"
+   },
+   {
+    "name": "Cap Arcona",
+    "aliases": [],
+    "wiki": "SS Cap Arcona"
+   },
+   {
+    "name": "Wilhelm Gustloff",
+    "aliases": [
+     "MV Wilhelm Gustloff"
+    ],
+    "wiki": "Wilhelm Gustloff"
+   },
+   {
+    "name": "Struma",
+    "aliases": [
+     "MV Struma"
+    ],
+    "wiki": "MV Struma"
+   },
+   {
+    "name": "Lancastria",
+    "aliases": [
+     "RMS Lancastria"
+    ],
+    "wiki": "RMS Lancastria"
+   },
+   {
+    "name": "Empress of Ireland",
+    "aliases": [
+     "RMS Empress of Ireland"
+    ],
+    "wiki": "RMS Empress of Ireland"
+   },
+   {
+    "name": "Baychimo",
+    "aliases": [
+     "SS Baychimo"
+    ],
+    "wiki": "SS Baychimo"
+   },
+   {
+    "name": "HMS Royal Oak",
+    "aliases": [],
+    "wiki": "HMS Royal Oak"
+   },
+   {
+    "name": "USS Maine",
+    "aliases": [],
+    "wiki": "USS Maine"
+   },
+   {
+    "name": "Sultana",
+    "aliases": [
+     "SS Sultana"
+    ],
+    "wiki": "Sultana (steamboat)"
+   },
+   {
+    "name": "USS Monitor",
+    "aliases": [],
+    "wiki": "USS Monitor"
+   },
+   {
+    "name": "CSS Virginia",
+    "aliases": [],
+    "wiki": "CSS Virginia"
+   },
+   {
+    "name": "HMS Warspite",
+    "aliases": [],
+    "wiki": "HMS Warspite"
+   },
+   {
+    "name": "USS Nimitz",
+    "aliases": [],
+    "wiki": "USS Nimitz"
+   },
+   {
+    "name": "USS Pueblo",
+    "aliases": [],
+    "wiki": "USS Pueblo"
+   },
+   {
+    "name": "HMS Sheffield",
+    "aliases": [],
+    "wiki": "HMS Sheffield"
+   },
+   {
+    "name": "Belgrano",
+    "aliases": [
+     "ARA General Belgrano"
+    ],
+    "wiki": "ARA General Belgrano"
+   },
+   {
+    "name": "Mauretania",
+    "aliases": [
+     "RMS Mauretania (1906)"
+    ],
+    "wiki": "Mauretania"
+   }
+  ]
+ },
+ "Name a fantasy author": {
+  "surnames": true,
+  "answers": [
+   {
+    "name": "J. R. R. Tolkien",
+    "aliases": [
+     "Tolkien",
+     "JRR Tolkien"
+    ],
+    "wiki": "J. R. R. Tolkien"
+   },
+   {
+    "name": "J. K. Rowling",
+    "aliases": [
+     "JK Rowling",
+     "Rowling"
+    ],
+    "wiki": "J. K. Rowling"
+   },
+   {
+    "name": "George R. R. Martin",
+    "aliases": [
+     "GRRM",
+     "George RR Martin"
+    ],
+    "wiki": "George R. R. Martin"
+   },
+   {
+    "name": "C. S. Lewis",
+    "aliases": [
+     "CS Lewis",
+     "Lewis"
+    ],
+    "wiki": "C. S. Lewis"
+   },
+   {
+    "name": "Terry Pratchett",
+    "aliases": [],
+    "wiki": "Terry Pratchett"
+   },
+   {
+    "name": "Brandon Sanderson",
+    "aliases": [],
+    "wiki": "Brandon Sanderson"
+   },
+   {
+    "name": "Patrick Rothfuss",
+    "aliases": [],
+    "wiki": "Patrick Rothfuss"
+   },
+   {
+    "name": "Robert Jordan",
+    "aliases": [],
+    "wiki": "Robert Jordan"
+   },
+   {
+    "name": "Ursula K. Le Guin",
+    "aliases": [
+     "Le Guin",
+     "Ursula Le Guin"
+    ],
+    "wiki": "Ursula K. Le Guin"
+   },
+   {
+    "name": "Neil Gaiman",
+    "aliases": [],
+    "wiki": "Neil Gaiman"
+   },
+   {
+    "name": "Terry Brooks",
+    "aliases": [],
+    "wiki": "Terry Brooks"
+   },
+   {
+    "name": "Robin Hobb",
+    "aliases": [],
+    "wiki": "Robin Hobb"
+   },
+   {
+    "name": "Raymond E. Feist",
+    "aliases": [
+     "Raymond Feist"
+    ],
+    "wiki": "Raymond E. Feist"
+   },
+   {
+    "name": "David Eddings",
+    "aliases": [],
+    "wiki": "David Eddings"
+   },
+   {
+    "name": "Michael Moorcock",
+    "aliases": [],
+    "wiki": "Michael Moorcock"
+   },
+   {
+    "name": "Robert E. Howard",
+    "aliases": [],
+    "wiki": "Robert E. Howard"
+   },
+   {
+    "name": "Lloyd Alexander",
+    "aliases": [],
+    "wiki": "Lloyd Alexander"
+   },
+   {
+    "name": "Philip Pullman",
+    "aliases": [],
+    "wiki": "Philip Pullman"
+   },
+   {
+    "name": "Rick Riordan",
+    "aliases": [],
+    "wiki": "Rick Riordan"
+   },
+   {
+    "name": "Christopher Paolini",
+    "aliases": [],
+    "wiki": "Christopher Paolini"
+   },
+   {
+    "name": "Andrzej Sapkowski",
+    "aliases": [],
+    "wiki": "Andrzej Sapkowski"
+   },
+   {
+    "name": "N. K. Jemisin",
+    "aliases": [
+     "NK Jemisin"
+    ],
+    "wiki": "N. K. Jemisin"
+   },
+   {
+    "name": "Joe Abercrombie",
+    "aliases": [],
+    "wiki": "Joe Abercrombie"
+   },
+   {
+    "name": "Steven Erikson",
+    "aliases": [],
+    "wiki": "Steven Erikson"
+   },
+   {
+    "name": "Tad Williams",
+    "aliases": [],
+    "wiki": "Tad Williams"
+   },
+   {
+    "name": "Anne McCaffrey",
+    "aliases": [],
+    "wiki": "Anne McCaffrey"
+   },
+   {
+    "name": "Marion Zimmer Bradley",
+    "aliases": [],
+    "wiki": "Marion Zimmer Bradley"
+   },
+   {
+    "name": "Diana Wynne Jones",
+    "aliases": [],
+    "wiki": "Diana Wynne Jones"
+   },
+   {
+    "name": "Garth Nix",
+    "aliases": [],
+    "wiki": "Garth Nix"
+   },
+   {
+    "name": "Jim Butcher",
+    "aliases": [],
+    "wiki": "Jim Butcher"
+   },
+   {
+    "name": "Sarah J. Maas",
+    "aliases": [
+     "Sarah Maas"
+    ],
+    "wiki": "Sarah J. Maas"
+   },
+   {
+    "name": "Leigh Bardugo",
+    "aliases": [],
+    "wiki": "Leigh Bardugo"
+   },
+   {
+    "name": "Naomi Novik",
+    "aliases": [],
+    "wiki": "Naomi Novik"
+   },
+   {
+    "name": "Susanna Clarke",
+    "aliases": [],
+    "wiki": "Susanna Clarke"
+   },
+   {
+    "name": "Lev Grossman",
+    "aliases": [],
+    "wiki": "Lev Grossman"
+   },
+   {
+    "name": "Mercedes Lackey",
+    "aliases": [],
+    "wiki": "Mercedes Lackey"
+   },
+   {
+    "name": "Katherine Kurtz",
+    "aliases": [],
+    "wiki": "Katherine Kurtz"
+   },
+   {
+    "name": "Guy Gavriel Kay",
+    "aliases": [],
+    "wiki": "Guy Gavriel Kay"
+   },
+   {
+    "name": "Gene Wolfe",
+    "aliases": [],
+    "wiki": "Gene Wolfe"
+   },
+   {
+    "name": "Jack Vance",
+    "aliases": [],
+    "wiki": "Jack Vance"
+   },
+   {
+    "name": "Fritz Leiber",
+    "aliases": [],
+    "wiki": "Fritz Leiber"
+   },
+   {
+    "name": "L. Frank Baum",
+    "aliases": [
+     "Frank Baum"
+    ],
+    "wiki": "L. Frank Baum"
+   },
+   {
+    "name": "Lewis Carroll",
+    "aliases": [],
+    "wiki": "Lewis Carroll"
+   },
+   {
+    "name": "Roald Dahl",
+    "aliases": [],
+    "wiki": "Roald Dahl"
+   },
+   {
+    "name": "Madeleine L'Engle",
+    "aliases": [],
+    "wiki": "Madeleine L'Engle"
+   },
+   {
+    "name": "E. Nesbit",
+    "aliases": [],
+    "wiki": "E. Nesbit"
+   },
+   {
+    "name": "Lord Dunsany",
+    "aliases": [],
+    "wiki": "Lord Dunsany"
+   },
+   {
+    "name": "E. R. Eddison",
+    "aliases": [],
+    "wiki": "E. R. Eddison"
+   },
+   {
+    "name": "Mervyn Peake",
+    "aliases": [],
+    "wiki": "Mervyn Peake"
+   },
+   {
+    "name": "T. H. White",
+    "aliases": [],
+    "wiki": "T. H. White"
+   },
+   {
+    "name": "Peter S. Beagle",
+    "aliases": [
+     "Peter Beagle"
+    ],
+    "wiki": "Peter S. Beagle"
+   },
+   {
+    "name": "Eoin Colfer",
+    "aliases": [],
+    "wiki": "Eoin Colfer"
+   },
+   {
+    "name": "Cressida Cowell",
+    "aliases": [],
+    "wiki": "Cressida Cowell"
+   },
+   {
+    "name": "Cornelia Funke",
+    "aliases": [],
+    "wiki": "Cornelia Funke"
+   },
+   {
+    "name": "Michael Ende",
+    "aliases": [],
+    "wiki": "Michael Ende"
+   },
+   {
+    "name": "Jonathan Stroud",
+    "aliases": [],
+    "wiki": "Jonathan Stroud"
+   },
+   {
+    "name": "Trudi Canavan",
+    "aliases": [],
+    "wiki": "Trudi Canavan"
+   },
+   {
+    "name": "Juliet Marillier",
+    "aliases": [],
+    "wiki": "Juliet Marillier"
+   },
+   {
+    "name": "Kate Elliott",
+    "aliases": [],
+    "wiki": "Kate Elliott (writer)"
+   },
+   {
+    "name": "Patricia A. McKillip",
+    "aliases": [
+     "Patricia McKillip"
+    ],
+    "wiki": "Patricia A. McKillip"
+   },
+   {
+    "name": "Tamora Pierce",
+    "aliases": [],
+    "wiki": "Tamora Pierce"
+   },
+   {
+    "name": "Holly Black",
+    "aliases": [],
+    "wiki": "Holly Black"
+   },
+   {
+    "name": "Cassandra Clare",
+    "aliases": [],
+    "wiki": "Cassandra Clare"
+   },
+   {
+    "name": "Brent Weeks",
+    "aliases": [],
+    "wiki": "Brent Weeks"
+   },
+   {
+    "name": "Peter V. Brett",
+    "aliases": [],
+    "wiki": "Peter V. Brett"
+   },
+   {
+    "name": "Scott Lynch",
+    "aliases": [],
+    "wiki": "Scott Lynch"
+   },
+   {
+    "name": "Mark Lawrence",
+    "aliases": [],
+    "wiki": "Mark Lawrence (author)"
+   },
+   {
+    "name": "R. F. Kuang",
+    "aliases": [
+     "Rebecca Kuang"
+    ],
+    "wiki": "R. F. Kuang"
+   },
+   {
+    "name": "Rebecca Yarros",
+    "aliases": [],
+    "wiki": "Rebecca Yarros"
+   },
+   {
+    "name": "Sabaa Tahir",
+    "aliases": [],
+    "wiki": "Sabaa Tahir"
+   },
+   {
+    "name": "Tomi Adeyemi",
+    "aliases": [],
+    "wiki": "Tomi Adeyemi"
+   },
+   {
+    "name": "Nnedi Okorafor",
+    "aliases": [],
+    "wiki": "Nnedi Okorafor"
+   },
+   {
+    "name": "Samantha Shannon",
+    "aliases": [],
+    "wiki": "Samantha Shannon"
+   },
+   {
+    "name": "V. E. Schwab",
+    "aliases": [
+     "Victoria Schwab"
+    ],
+    "wiki": "V. E. Schwab"
+   },
+   {
+    "name": "Erin Morgenstern",
+    "aliases": [],
+    "wiki": "Erin Morgenstern"
+   },
+   {
+    "name": "Madeline Miller",
+    "aliases": [],
+    "wiki": "Madeline Miller"
+   },
+   {
+    "name": "Katherine Arden",
+    "aliases": [],
+    "wiki": "Katherine Arden"
+   },
+   {
+    "name": "Ben Aaronovitch",
+    "aliases": [],
+    "wiki": "Ben Aaronovitch"
+   },
+   {
+    "name": "Robert Holdstock",
+    "aliases": [],
+    "wiki": "Robert Holdstock"
+   },
+   {
+    "name": "Stephen R. Donaldson",
+    "aliases": [],
+    "wiki": "Stephen R. Donaldson"
+   },
+   {
+    "name": "Ed Greenwood",
+    "aliases": [],
+    "wiki": "Ed Greenwood"
+   },
+   {
+    "name": "R. A. Salvatore",
+    "aliases": [],
+    "wiki": "R. A. Salvatore"
+   },
+   {
+    "name": "Margaret Weis",
+    "aliases": [],
+    "wiki": "Margaret Weis"
+   },
+   {
+    "name": "Tracy Hickman",
+    "aliases": [],
+    "wiki": "Tracy Hickman"
+   },
+   {
+    "name": "Piers Anthony",
+    "aliases": [],
+    "wiki": "Piers Anthony"
+   },
+   {
+    "name": "Terry Goodkind",
+    "aliases": [],
+    "wiki": "Terry Goodkind"
+   },
+   {
+    "name": "Orson Scott Card",
+    "aliases": [],
+    "wiki": "Orson Scott Card"
+   },
+   {
+    "name": "Roger Zelazny",
+    "aliases": [],
+    "wiki": "Roger Zelazny"
+   },
+   {
+    "name": "Poul Anderson",
+    "aliases": [],
+    "wiki": "Poul Anderson"
+   },
+   {
+    "name": "Andre Norton",
+    "aliases": [],
+    "wiki": "Andre Norton"
+   },
+   {
+    "name": "Barbara Hambly",
+    "aliases": [],
+    "wiki": "Barbara Hambly"
+   },
+   {
+    "name": "Glen Cook",
+    "aliases": [],
+    "wiki": "Glen Cook"
+   },
+   {
+    "name": "Steven Brust",
+    "aliases": [],
+    "wiki": "Steven Brust"
+   },
+   {
+    "name": "Jacqueline Carey",
+    "aliases": [],
+    "wiki": "Jacqueline Carey"
+   },
+   {
+    "name": "Elizabeth Moon",
+    "aliases": [],
+    "wiki": "Elizabeth Moon"
+   },
+   {
+    "name": "Lois McMaster Bujold",
+    "aliases": [],
+    "wiki": "Lois McMaster Bujold"
+   },
+   {
+    "name": "Alan Garner",
+    "aliases": [],
+    "wiki": "Alan Garner"
+   },
+   {
+    "name": "Susan Cooper",
+    "aliases": [],
+    "wiki": "Susan Cooper"
+   },
+   {
+    "name": "Brian Jacques",
+    "aliases": [],
+    "wiki": "Brian Jacques"
+   },
+   {
+    "name": "Daniel Abraham",
+    "aliases": [],
+    "wiki": "Daniel Abraham (author)"
+   },
+   {
+    "name": "Robin McKinley",
+    "aliases": [],
+    "wiki": "Robin McKinley"
+   },
+   {
+    "name": "Gail Carson Levine",
+    "aliases": [],
+    "wiki": "Gail Carson Levine"
+   },
+   {
+    "name": "Shannon Hale",
+    "aliases": [],
+    "wiki": "Shannon Hale"
+   },
+   {
+    "name": "Patricia C. Wrede",
+    "aliases": [],
+    "wiki": "Patricia Wrede"
+   },
+   {
+    "name": "Angie Sage",
+    "aliases": [],
+    "wiki": "Angie Sage"
+   },
+   {
+    "name": "Jenny Nimmo",
+    "aliases": [],
+    "wiki": "Jenny Nimmo"
+   },
+   {
+    "name": "Roshani Chokshi",
+    "aliases": [],
+    "wiki": "Roshani Chokshi"
+   },
+   {
+    "name": "Ken Liu",
+    "aliases": [],
+    "wiki": "Ken Liu"
+   },
+   {
+    "name": "Fonda Lee",
+    "aliases": [],
+    "wiki": "Fonda Lee"
+   },
+   {
+    "name": "Kristin Cashore",
+    "aliases": [],
+    "wiki": "Kristin Cashore"
+   },
+   {
+    "name": "Maggie Stiefvater",
+    "aliases": [],
+    "wiki": "Maggie Stiefvater"
+   },
+   {
+    "name": "Laini Taylor",
+    "aliases": [],
+    "wiki": "Laini Taylor"
+   },
+   {
+    "name": "George MacDonald",
+    "aliases": [],
+    "wiki": "George MacDonald"
+   },
+   {
+    "name": "William Morris",
+    "aliases": [],
+    "wiki": "William Morris"
+   },
+   {
+    "name": "Clark Ashton Smith",
+    "aliases": [],
+    "wiki": "Clark Ashton Smith"
+   },
+   {
+    "name": "Brandon Mull",
+    "aliases": [],
+    "wiki": "Brandon Mull"
+   },
+   {
+    "name": "Derek Landy",
+    "aliases": [],
+    "wiki": "Derek Landy"
+   },
+   {
+    "name": "Erin Hunter",
+    "aliases": [],
+    "wiki": "Erin Hunter"
+   },
+   {
+    "name": "Charlaine Harris",
+    "aliases": [],
+    "wiki": "Charlaine Harris"
+   },
+   {
+    "name": "Laurell K. Hamilton",
+    "aliases": [],
+    "wiki": "Laurell K. Hamilton"
+   },
+   {
+    "name": "Richard Adams",
+    "aliases": [],
+    "wiki": "Richard Adams"
+   },
+   {
+    "name": "Joanne Harris",
+    "aliases": [],
+    "wiki": "Joanne Harris"
+   },
+   {
+    "name": "Ilona Andrews",
+    "aliases": [],
+    "wiki": "Ilona Andrews"
+   }
+  ]
+ },
+ "Name a fictional detective": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Sherlock Holmes",
+    "aliases": [
+     "Sherlock"
+    ],
+    "wiki": "Sherlock Holmes"
+   },
+   {
+    "name": "Hercule Poirot",
+    "aliases": [
+     "Poirot"
+    ],
+    "wiki": "Hercule Poirot"
+   },
+   {
+    "name": "Miss Marple",
+    "aliases": [
+     "Jane Marple"
+    ],
+    "wiki": "Miss Marple"
+   },
+   {
+    "name": "Nancy Drew",
+    "aliases": [],
+    "wiki": "Nancy Drew"
+   },
+   {
+    "name": "Hardy Boys",
+    "aliases": [
+     "Frank and Joe Hardy",
+     "Joe Hardy",
+     "Frank Hardy"
+    ],
+    "wiki": "The Hardy Boys"
+   },
+   {
+    "name": "Columbo",
+    "aliases": [
+     "Lieutenant Columbo"
+    ],
+    "wiki": "Columbo"
+   },
+   {
+    "name": "Inspector Clouseau",
+    "aliases": [
+     "Jacques Clouseau"
+    ],
+    "wiki": "Inspector Clouseau"
+   },
+   {
+    "name": "Philip Marlowe",
+    "aliases": [
+     "Marlowe"
+    ],
+    "wiki": "Philip Marlowe"
+   },
+   {
+    "name": "Sam Spade",
+    "aliases": [],
+    "wiki": "Sam Spade"
+   },
+   {
+    "name": "Encyclopedia Brown",
+    "aliases": [],
+    "wiki": "Encyclopedia Brown"
+   },
+   {
+    "name": "Dick Tracy",
+    "aliases": [],
+    "wiki": "Dick Tracy"
+   },
+   {
+    "name": "Inspector Gadget",
+    "aliases": [],
+    "wiki": "Inspector Gadget"
+   },
+   {
+    "name": "Inspector Morse",
+    "aliases": [
+     "Endeavour Morse"
+    ],
+    "wiki": "Inspector Morse"
+   },
+   {
+    "name": "Jessica Fletcher",
+    "aliases": [],
+    "wiki": "Jessica Fletcher"
+   },
+   {
+    "name": "Father Brown",
+    "aliases": [],
+    "wiki": "Father Brown"
+   },
+   {
+    "name": "Lord Peter Wimsey",
+    "aliases": [
+     "Peter Wimsey"
+    ],
+    "wiki": "Lord Peter Wimsey"
+   },
+   {
+    "name": "Adam Dalgliesh",
+    "aliases": [],
+    "wiki": "Adam Dalgliesh"
+   },
+   {
+    "name": "Precious Ramotswe",
+    "aliases": [
+     "Mma Ramotswe"
+    ],
+    "wiki": "The No. 1 Ladies' Detective Agency"
+   },
+   {
+    "name": "Kinsey Millhone",
+    "aliases": [],
+    "wiki": "Sue Grafton"
+   },
+   {
+    "name": "V. I. Warshawski",
+    "aliases": [
+     "Vic Warshawski"
+    ],
+    "wiki": "V. I. Warshawski"
+   },
+   {
+    "name": "Kurt Wallander",
+    "aliases": [],
+    "wiki": "Kurt Wallander"
+   },
+   {
+    "name": "Harry Hole",
+    "aliases": [],
+    "wiki": "Harry Hole"
+   },
+   {
+    "name": "Jules Maigret",
+    "aliases": [
+     "Inspector Maigret",
+     "Maigret"
+    ],
+    "wiki": "Jules Maigret"
+   },
+   {
+    "name": "Auguste Dupin",
+    "aliases": [
+     "C. Auguste Dupin",
+     "Dupin"
+    ],
+    "wiki": "C. Auguste Dupin"
+   },
+   {
+    "name": "Nero Wolfe",
+    "aliases": [],
+    "wiki": "Nero Wolfe"
+   },
+   {
+    "name": "Ellery Queen",
+    "aliases": [
+     "Ellery Queen (character)"
+    ],
+    "wiki": "Ellery Queen"
+   },
+   {
+    "name": "Perry Mason",
+    "aliases": [
+     "Perry Mason"
+    ],
+    "wiki": "Perry Mason"
+   },
+   {
+    "name": "Mike Hammer",
+    "aliases": [],
+    "wiki": "Mike Hammer (character)"
+   },
+   {
+    "name": "Jim Rockford",
+    "aliases": [
+     "Rockford"
+    ],
+    "wiki": "Jim Rockford"
+   },
+   {
+    "name": "Thomas Magnum",
+    "aliases": [
+     "Magnum"
+    ],
+    "wiki": "Thomas Magnum"
+   },
+   {
+    "name": "Kojak",
+    "aliases": [
+     "Theo Kojak"
+    ],
+    "wiki": "Kojak"
+   },
+   {
+    "name": "Adrian Monk",
+    "aliases": [
+     "Monk"
+    ],
+    "wiki": "Adrian Monk"
+   },
+   {
+    "name": "Veronica Mars",
+    "aliases": [],
+    "wiki": "Veronica Mars"
+   },
+   {
+    "name": "Jonathan Creek",
+    "aliases": [],
+    "wiki": "Jonathan Creek"
+   },
+   {
+    "name": "Inspector Lewis",
+    "aliases": [
+     "Robbie Lewis"
+    ],
+    "wiki": "Inspector Lewis"
+   },
+   {
+    "name": "Jane Tennison",
+    "aliases": [],
+    "wiki": "Prime Suspect"
+   },
+   {
+    "name": "John Rebus",
+    "aliases": [
+     "Inspector Rebus"
+    ],
+    "wiki": "John Rebus"
+   },
+   {
+    "name": "Thomas Lynley",
+    "aliases": [
+     "Inspector Lynley"
+    ],
+    "wiki": "The Inspector Lynley Mysteries"
+   },
+   {
+    "name": "Tom Barnaby",
+    "aliases": [
+     "Inspector Barnaby"
+    ],
+    "wiki": "Tom Barnaby"
+   },
+   {
+    "name": "Dr. Watson",
+    "aliases": [
+     "John Watson",
+     "Watson"
+    ],
+    "wiki": "Dr. Watson"
+   },
+   {
+    "name": "Lisbeth Salander",
+    "aliases": [],
+    "wiki": "Lisbeth Salander"
+   },
+   {
+    "name": "Jack Reacher",
+    "aliases": [],
+    "wiki": "Jack Reacher"
+   },
+   {
+    "name": "Harry Bosch",
+    "aliases": [],
+    "wiki": "Harry Bosch"
+   },
+   {
+    "name": "Alex Cross",
+    "aliases": [],
+    "wiki": "Alex Cross"
+   },
+   {
+    "name": "Lincoln Rhyme",
+    "aliases": [],
+    "wiki": "Jeffery Deaver"
+   },
+   {
+    "name": "Kay Scarpetta",
+    "aliases": [],
+    "wiki": "Kay Scarpetta"
+   },
+   {
+    "name": "Temperance Brennan",
+    "aliases": [
+     "Bones"
+    ],
+    "wiki": "Temperance Brennan"
+   },
+   {
+    "name": "Jane Rizzoli",
+    "aliases": [],
+    "wiki": "Rizzoli & Isles"
+   },
+   {
+    "name": "Stephanie Plum",
+    "aliases": [],
+    "wiki": "Stephanie Plum"
+   },
+   {
+    "name": "Cormoran Strike",
+    "aliases": [],
+    "wiki": "Cormoran Strike"
+   },
+   {
+    "name": "Easy Rawlins",
+    "aliases": [],
+    "wiki": "Ezekiel \"Easy\" Rawlins"
+   },
+   {
+    "name": "Armand Gamache",
+    "aliases": [
+     "Inspector Gamache"
+    ],
+    "wiki": "Chief Inspector Armand Gamache"
+   },
+   {
+    "name": "Spenser",
+    "aliases": [
+     "Spenser (character)"
+    ],
+    "wiki": "Spenser (character)"
+   },
+   {
+    "name": "Travis McGee",
+    "aliases": [],
+    "wiki": "Travis McGee"
+   },
+   {
+    "name": "Lew Archer",
+    "aliases": [],
+    "wiki": "Lew Archer"
+   },
+   {
+    "name": "Matt Scudder",
+    "aliases": [],
+    "wiki": "Matthew Scudder"
+   },
+   {
+    "name": "Dirk Gently",
+    "aliases": [],
+    "wiki": "Dirk Gently"
+   },
+   {
+    "name": "Hamish Macbeth",
+    "aliases": [],
+    "wiki": "Hamish Macbeth"
+   },
+   {
+    "name": "Brother Cadfael",
+    "aliases": [
+     "Cadfael"
+    ],
+    "wiki": "Cadfael"
+   },
+   {
+    "name": "Judge Dee",
+    "aliases": [
+     "Di Renjie"
+    ],
+    "wiki": "Judge Dee"
+   },
+   {
+    "name": "Charlie Chan",
+    "aliases": [],
+    "wiki": "Charlie Chan"
+   },
+   {
+    "name": "Mr. Moto",
+    "aliases": [
+     "Mr. Moto"
+    ],
+    "wiki": "Mr. Moto"
+   },
+   {
+    "name": "Inspector Japp",
+    "aliases": [
+     "Japp"
+    ],
+    "wiki": "Inspector Japp"
+   },
+   {
+    "name": "Detective Pikachu",
+    "aliases": [
+     "Pikachu"
+    ],
+    "wiki": "Detective Pikachu (film)"
+   },
+   {
+    "name": "Phoenix Wright",
+    "aliases": [],
+    "wiki": "Phoenix Wright"
+   },
+   {
+    "name": "Dana Scully",
+    "aliases": [
+     "Scully"
+    ],
+    "wiki": "Dana Scully"
+   },
+   {
+    "name": "Fox Mulder",
+    "aliases": [
+     "Mulder"
+    ],
+    "wiki": "Fox Mulder"
+   },
+   {
+    "name": "Gil Grissom",
+    "aliases": [
+     "Grissom"
+    ],
+    "wiki": "Gil Grissom"
+   },
+   {
+    "name": "Horatio Caine",
+    "aliases": [],
+    "wiki": "Horatio Caine"
+   },
+   {
+    "name": "Olivia Benson",
+    "aliases": [],
+    "wiki": "Olivia Benson"
+   },
+   {
+    "name": "Jake Peralta",
+    "aliases": [],
+    "wiki": "List of Brooklyn Nine-Nine characters"
+   },
+   {
+    "name": "Rust Cohle",
+    "aliases": [],
+    "wiki": "Rust Cohle"
+   },
+   {
+    "name": "Sarah Lund",
+    "aliases": [],
+    "wiki": "The Killing (Danish TV series)"
+   },
+   {
+    "name": "Saga Noren",
+    "aliases": [
+     "Saga Norén"
+    ],
+    "wiki": "Saga Norén"
+   },
+   {
+    "name": "Vera Stanhope",
+    "aliases": [
+     "Vera"
+    ],
+    "wiki": "Ann Cleeves"
+   },
+   {
+    "name": "John Luther",
+    "aliases": [
+     "Luther"
+    ],
+    "wiki": "Luther (TV series)"
+   },
+   {
+    "name": "Dr. Quincy",
+    "aliases": [
+     "Quincy"
+    ],
+    "wiki": "Quincy, M.E."
+   },
+   {
+    "name": "Nick and Nora Charles",
+    "aliases": [
+     "Nick Charles",
+     "Nora Charles"
+    ],
+    "wiki": "Nick and Nora Charles"
+   },
+   {
+    "name": "Tommy and Tuppence",
+    "aliases": [
+     "Tommy and Tuppence Beresford"
+    ],
+    "wiki": "Tommy and Tuppence"
+   },
+   {
+    "name": "Albert Campion",
+    "aliases": [],
+    "wiki": "Albert Campion"
+   },
+   {
+    "name": "Roderick Alleyn",
+    "aliases": [
+     "Inspector Alleyn"
+    ],
+    "wiki": "Roderick Alleyn"
+   },
+   {
+    "name": "Bernie Gunther",
+    "aliases": [],
+    "wiki": "Bernie Gunther"
+   },
+   {
+    "name": "Salvo Montalbano",
+    "aliases": [
+     "Inspector Montalbano",
+     "Montalbano"
+    ],
+    "wiki": "Salvo Montalbano"
+   },
+   {
+    "name": "Guido Brunetti",
+    "aliases": [
+     "Commissario Brunetti"
+    ],
+    "wiki": "Guido Brunetti novels"
+   },
+   {
+    "name": "Aurelio Zen",
+    "aliases": [],
+    "wiki": "Michael Dibdin"
+   },
+   {
+    "name": "Martin Beck",
+    "aliases": [],
+    "wiki": "Martin Beck"
+   },
+   {
+    "name": "Erlendur Sveinsson",
+    "aliases": [
+     "Erlendur"
+    ],
+    "wiki": "Detective Erlendur series"
+   },
+   {
+    "name": "Reg Wexford",
+    "aliases": [
+     "Inspector Wexford"
+    ],
+    "wiki": "Inspector Wexford"
+   },
+   {
+    "name": "Jack Frost",
+    "aliases": [
+     "Inspector Frost"
+    ],
+    "wiki": "Jack Frost"
+   },
+   {
+    "name": "Jim Bergerac",
+    "aliases": [
+     "Bergerac"
+    ],
+    "wiki": "Bergerac (TV series)"
+   },
+   {
+    "name": "Taggart",
+    "aliases": [],
+    "wiki": "Taggart"
+   },
+   {
+    "name": "William Murdoch",
+    "aliases": [
+     "Detective Murdoch",
+     "Murdoch"
+    ],
+    "wiki": "William Murdoch"
+   },
+   {
+    "name": "Phryne Fisher",
+    "aliases": [
+     "Miss Fisher"
+    ],
+    "wiki": "Phryne Fisher"
+   },
+   {
+    "name": "Enola Holmes",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Harriet Vane",
+    "aliases": [],
+    "wiki": "Harriet Vane"
+   },
+   {
+    "name": "Flavia de Luce",
+    "aliases": [],
+    "wiki": "The Sweetness at the Bottom of the Pie"
+   },
+   {
+    "name": "Agatha Raisin",
+    "aliases": [],
+    "wiki": "Agatha Raisin"
+   },
+   {
+    "name": "Conan Edogawa",
+    "aliases": [
+     "Detective Conan",
+     "Jimmy Kudo"
+    ],
+    "wiki": "Jimmy Kudo"
+   },
+   {
+    "name": "L",
+    "aliases": [
+     "L Lawliet"
+    ],
+    "wiki": "L (Death Note)"
+   },
+   {
+    "name": "Nate the Great",
+    "aliases": [],
+    "wiki": "Nate the Great"
+   },
+   {
+    "name": "Cam Jansen",
+    "aliases": [],
+    "wiki": "Cam Jansen"
+   },
+   {
+    "name": "Basil of Baker Street",
+    "aliases": [],
+    "wiki": "Basil of Baker Street"
+   },
+   {
+    "name": "Ace Ventura",
+    "aliases": [],
+    "wiki": "Ace Ventura"
+   },
+   {
+    "name": "Jimmy McNulty",
+    "aliases": [
+     "McNulty"
+    ],
+    "wiki": "Jimmy McNulty"
+   },
+   {
+    "name": "Gene Hunt",
+    "aliases": [],
+    "wiki": "Gene Hunt"
+   },
+   {
+    "name": "Hetty Wainthropp",
+    "aliases": [],
+    "wiki": "Hetty Wainthropp Investigates"
+   },
+   {
+    "name": "Randall and Hopkirk",
+    "aliases": [],
+    "wiki": "Randall and Hopkirk (Deceased)"
+   },
+   {
+    "name": "Cagney and Lacey",
+    "aliases": [
+     "Cagney & Lacey"
+    ],
+    "wiki": "Cagney & Lacey"
+   },
+   {
+    "name": "Starsky and Hutch",
+    "aliases": [
+     "Starsky & Hutch"
+    ],
+    "wiki": "Starsky & Hutch"
+   },
+   {
+    "name": "Velma Dinkley",
+    "aliases": [
+     "Velma"
+    ],
+    "wiki": "Velma Dinkley"
+   },
+   {
+    "name": "Ironside",
+    "aliases": [
+     "Robert Ironside"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Cannon",
+    "aliases": [],
+    "wiki": "Cannon"
+   },
+   {
+    "name": "Barnaby Jones",
+    "aliases": [],
+    "wiki": "Barnaby Jones"
+   },
+   {
+    "name": "Banacek",
+    "aliases": [],
+    "wiki": "Banacek"
+   },
+   {
+    "name": "Joe Friday",
+    "aliases": [
+     "Sergeant Friday"
+    ],
+    "wiki": "Joe Friday"
+   },
+   {
+    "name": "Inspector Gently",
+    "aliases": [
+     "George Gently"
+    ],
+    "wiki": "Inspector George Gently"
+   },
+   {
+    "name": "Inspector Rex",
+    "aliases": [
+     "Rex"
+    ],
+    "wiki": "Inspector Rex"
+   },
+   {
+    "name": "Inspector Lestrade",
+    "aliases": [
+     "Lestrade"
+    ],
+    "wiki": "Inspector Lestrade"
+   },
+   {
+    "name": "Remington Steele",
+    "aliases": [],
+    "wiki": "Remington Steele"
+   },
+   {
+    "name": "Harry Dresden",
+    "aliases": [],
+    "wiki": "The Dresden Files"
+   },
+   {
+    "name": "Rick Deckard",
+    "aliases": [
+     "Deckard"
+    ],
+    "wiki": "Rick Deckard"
+   },
+   {
+    "name": "Shaft",
+    "aliases": [
+     "John Shaft"
+    ],
+    "wiki": "Shaft (novel)"
+   },
+   {
+    "name": "Dave Robicheaux",
+    "aliases": [],
+    "wiki": "Dave Robicheaux"
+   },
+   {
+    "name": "Dr. Thorndyke",
+    "aliases": [
+     "John Thorndyke"
+    ],
+    "wiki": "Dr. Thorndyke"
+   },
+   {
+    "name": "Max Carrados",
+    "aliases": [],
+    "wiki": "Max Carrados"
+   },
+   {
+    "name": "Father Dowling",
+    "aliases": [],
+    "wiki": "Father Dowling Mysteries"
+   },
+   {
+    "name": "Inspector Bucket",
+    "aliases": [],
+    "wiki": "Bleak House"
+   },
+   {
+    "name": "Sergeant Cuff",
+    "aliases": [],
+    "wiki": "Sergeant Cuff"
+   }
+  ]
+ },
+ "Name a dystopian novel": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Nineteen Eighty-Four",
+    "aliases": [
+     "1984",
+     "Nineteen Eighty Four"
+    ],
+    "wiki": "Nineteen Eighty-Four"
+   },
+   {
+    "name": "Brave New World",
+    "aliases": [],
+    "wiki": "Brave New World"
+   },
+   {
+    "name": "Fahrenheit 451",
+    "aliases": [],
+    "wiki": "Fahrenheit 451"
+   },
+   {
+    "name": "The Handmaid's Tale",
+    "aliases": [
+     "Handmaid's Tale"
+    ],
+    "wiki": "The Handmaid's Tale"
+   },
+   {
+    "name": "The Hunger Games",
+    "aliases": [
+     "Hunger Games"
+    ],
+    "wiki": "The Hunger Games"
+   },
+   {
+    "name": "Divergent",
+    "aliases": [
+     "Divergent Series"
+    ],
+    "wiki": "Divergent (novel)"
+   },
+   {
+    "name": "A Clockwork Orange",
+    "aliases": [
+     "Clockwork Orange"
+    ],
+    "wiki": "A Clockwork Orange (novel)"
+   },
+   {
+    "name": "We",
+    "aliases": [
+     "We (Zamyatin)"
+    ],
+    "wiki": "We (novel)"
+   },
+   {
+    "name": "Animal Farm",
+    "aliases": [],
+    "wiki": "Animal Farm"
+   },
+   {
+    "name": "The Giver",
+    "aliases": [
+     "Giver"
+    ],
+    "wiki": "The Giver"
+   },
+   {
+    "name": "Never Let Me Go",
+    "aliases": [
+     "Never Let Me Go (novel)"
+    ],
+    "wiki": "Never Let Me Go (novel)"
+   },
+   {
+    "name": "Station Eleven",
+    "aliases": [],
+    "wiki": "Station Eleven"
+   },
+   {
+    "name": "The Road",
+    "aliases": [
+     "Road"
+    ],
+    "wiki": "The Road"
+   },
+   {
+    "name": "Children of Men",
+    "aliases": [
+     "The Children of Men"
+    ],
+    "wiki": "Children of Men"
+   },
+   {
+    "name": "Do Androids Dream of Electric Sheep?",
+    "aliases": [
+     "Blade Runner"
+    ],
+    "wiki": "Do Androids Dream of Electric Sheep?"
+   },
+   {
+    "name": "Snow Crash",
+    "aliases": [],
+    "wiki": "Snow Crash"
+   },
+   {
+    "name": "Ready Player One",
+    "aliases": [],
+    "wiki": "Ready Player One"
+   },
+   {
+    "name": "Oryx and Crake",
+    "aliases": [],
+    "wiki": "Oryx and Crake"
+   },
+   {
+    "name": "The Testaments",
+    "aliases": [],
+    "wiki": "The Testaments"
+   },
+   {
+    "name": "The Maze Runner",
+    "aliases": [
+     "Maze Runner"
+    ],
+    "wiki": "The Maze Runner"
+   },
+   {
+    "name": "Uglies",
+    "aliases": [],
+    "wiki": "Uglies"
+   },
+   {
+    "name": "Delirium",
+    "aliases": [
+     "Delirium (Oliver novel)"
+    ],
+    "wiki": "Delirium"
+   },
+   {
+    "name": "Matched",
+    "aliases": [
+     "Matched (Condie novel)"
+    ],
+    "wiki": "Matched trilogy"
+   },
+   {
+    "name": "Legend",
+    "aliases": [
+     "Legend (Lu novel)"
+    ],
+    "wiki": "Legend"
+   },
+   {
+    "name": "Red Rising",
+    "aliases": [],
+    "wiki": "Red Rising"
+   },
+   {
+    "name": "Metro 2033",
+    "aliases": [],
+    "wiki": "Metro 2033 (novel)"
+   },
+   {
+    "name": "The Windup Girl",
+    "aliases": [
+     "Windup Girl"
+    ],
+    "wiki": "The Windup Girl"
+   },
+   {
+    "name": "Wool",
+    "aliases": [
+     "Wool (novel)"
+    ],
+    "wiki": "Wool"
+   },
+   {
+    "name": "Battle Royale",
+    "aliases": [
+     "Battle Royale (novel)"
+    ],
+    "wiki": "Battle Royale (novel)"
+   },
+   {
+    "name": "Blindness",
+    "aliases": [
+     "Blindness (novel)"
+    ],
+    "wiki": "Visual impairment"
+   },
+   {
+    "name": "Anthem",
+    "aliases": [
+     "Anthem (novella)"
+    ],
+    "wiki": "Anthem"
+   },
+   {
+    "name": "The Running Man",
+    "aliases": [
+     "Running Man"
+    ],
+    "wiki": "The Running Man (novel)"
+   },
+   {
+    "name": "The Long Walk",
+    "aliases": [],
+    "wiki": "The Long Walk (novel)"
+   },
+   {
+    "name": "Logan's Run",
+    "aliases": [
+     "Logan's Run (novel)"
+    ],
+    "wiki": "Logan's Run"
+   },
+   {
+    "name": "Make Room! Make Room!",
+    "aliases": [
+     "Soylent Green"
+    ],
+    "wiki": "Make Room! Make Room!"
+   },
+   {
+    "name": "High-Rise",
+    "aliases": [
+     "High-Rise (novel)"
+    ],
+    "wiki": "High-Rise (novel)"
+   },
+   {
+    "name": "Swastika Night",
+    "aliases": [],
+    "wiki": "Swastika Night"
+   },
+   {
+    "name": "It Can't Happen Here",
+    "aliases": [],
+    "wiki": "It Can't Happen Here"
+   },
+   {
+    "name": "Player Piano",
+    "aliases": [],
+    "wiki": "Player piano"
+   },
+   {
+    "name": "The Space Merchants",
+    "aliases": [],
+    "wiki": "The Space Merchants"
+   },
+   {
+    "name": "The Iron Heel",
+    "aliases": [],
+    "wiki": "The Iron Heel"
+   },
+   {
+    "name": "Parable of the Sower",
+    "aliases": [],
+    "wiki": "Parable of the Sower"
+   },
+   {
+    "name": "Catching Fire",
+    "aliases": [],
+    "wiki": "Catching Fire"
+   },
+   {
+    "name": "Mockingjay",
+    "aliases": [],
+    "wiki": "Mockingjay"
+   },
+   {
+    "name": "Insurgent",
+    "aliases": [
+     "Insurgent (novel)"
+    ],
+    "wiki": "Insurgency"
+   },
+   {
+    "name": "Allegiant",
+    "aliases": [
+     "Allegiant (novel)"
+    ],
+    "wiki": "Allegiant (novel)"
+   },
+   {
+    "name": "Scythe",
+    "aliases": [
+     "Scythe (novel)"
+    ],
+    "wiki": "Scythe"
+   },
+   {
+    "name": "The Knife of Never Letting Go",
+    "aliases": [],
+    "wiki": "The Knife of Never Letting Go"
+   },
+   {
+    "name": "Shatter Me",
+    "aliases": [],
+    "wiki": "Shatter Me"
+   },
+   {
+    "name": "The Selection",
+    "aliases": [
+     "The Selection (novel)"
+    ],
+    "wiki": "The Selection"
+   },
+   {
+    "name": "Unwind",
+    "aliases": [
+     "Unwind (novel)"
+    ],
+    "wiki": "Unwind (novel)"
+   },
+   {
+    "name": "Feed",
+    "aliases": [
+     "Feed (Anderson novel)"
+    ],
+    "wiki": "Feed (Anderson novel)"
+   },
+   {
+    "name": "Little Brother",
+    "aliases": [
+     "Little Brother (Doctorow novel)"
+    ],
+    "wiki": "Little Brother (Doctorow novel)"
+   },
+   {
+    "name": "Riddley Walker",
+    "aliases": [],
+    "wiki": "Riddley Walker"
+   },
+   {
+    "name": "Vox",
+    "aliases": [
+     "Vox (novel)"
+    ],
+    "wiki": "Vox (Baker novel)"
+   },
+   {
+    "name": "The Water Knife",
+    "aliases": [],
+    "wiki": "The Water Knife"
+   },
+   {
+    "name": "The Machine Stops",
+    "aliases": [],
+    "wiki": "The Machine Stops"
+   },
+   {
+    "name": "The Marrow Thieves",
+    "aliases": [],
+    "wiki": "The Marrow Thieves"
+   },
+   {
+    "name": "Kallocain",
+    "aliases": [],
+    "wiki": "Kallocain"
+   },
+   {
+    "name": "The Chrysalids",
+    "aliases": [],
+    "wiki": "The Chrysalids"
+   },
+   {
+    "name": "The Death of Grass",
+    "aliases": [],
+    "wiki": "The Death of Grass"
+   },
+   {
+    "name": "The Circle",
+    "aliases": [
+     "The Circle (Eggers novel)"
+    ],
+    "wiki": "The Circle (Eggers novel)"
+   },
+   {
+    "name": "The Year of the Flood",
+    "aliases": [],
+    "wiki": "The Year of the Flood"
+   },
+   {
+    "name": "MaddAddam",
+    "aliases": [],
+    "wiki": "MaddAddam"
+   }
+  ]
+ },
+ "Name a literary villain": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Lord Voldemort",
+    "aliases": [
+     "Voldemort",
+     "Tom Riddle"
+    ],
+    "wiki": "Voldemort"
+   },
+   {
+    "name": "Sauron",
+    "aliases": [],
+    "wiki": "Sauron"
+   },
+   {
+    "name": "Iago",
+    "aliases": [],
+    "wiki": "Iago"
+   },
+   {
+    "name": "Count Dracula",
+    "aliases": [
+     "Dracula"
+    ],
+    "wiki": "Count Dracula"
+   },
+   {
+    "name": "Captain Hook",
+    "aliases": [],
+    "wiki": "Captain Hook"
+   },
+   {
+    "name": "Long John Silver",
+    "aliases": [],
+    "wiki": "Long John Silver"
+   },
+   {
+    "name": "Mr. Hyde",
+    "aliases": [
+     "Edward Hyde"
+    ],
+    "wiki": "Strange Case of Dr Jekyll and Mr Hyde"
+   },
+   {
+    "name": "Big Brother",
+    "aliases": [
+     "Big Brother (Nineteen Eighty-Four)"
+    ],
+    "wiki": "Big Brother (Nineteen Eighty-Four)"
+   },
+   {
+    "name": "Cruella de Vil",
+    "aliases": [
+     "Cruella"
+    ],
+    "wiki": "Cruella de Vil"
+   },
+   {
+    "name": "Uriah Heep",
+    "aliases": [],
+    "wiki": "Uriah Heep (David Copperfield)"
+   },
+   {
+    "name": "Fagin",
+    "aliases": [],
+    "wiki": "Fagin"
+   },
+   {
+    "name": "Bill Sikes",
+    "aliases": [
+     "Sikes"
+    ],
+    "wiki": "Bill Sikes"
+   },
+   {
+    "name": "Mrs. Danvers",
+    "aliases": [
+     "Mrs Danvers"
+    ],
+    "wiki": "Mrs. Danvers"
+   },
+   {
+    "name": "Hannibal Lecter",
+    "aliases": [],
+    "wiki": "Hannibal Lecter"
+   },
+   {
+    "name": "Annie Wilkes",
+    "aliases": [],
+    "wiki": "Annie Wilkes"
+   },
+   {
+    "name": "Patrick Bateman",
+    "aliases": [],
+    "wiki": "Patrick Bateman"
+   },
+   {
+    "name": "Claudius",
+    "aliases": [
+     "Claudius (Hamlet)"
+    ],
+    "wiki": "Claudius"
+   },
+   {
+    "name": "Macbeth",
+    "aliases": [],
+    "wiki": "Macbeth"
+   },
+   {
+    "name": "Lady Macbeth",
+    "aliases": [],
+    "wiki": "Lady Macbeth"
+   },
+   {
+    "name": "Richard III",
+    "aliases": [
+     "Richard III (play)"
+    ],
+    "wiki": "Richard III of England"
+   },
+   {
+    "name": "Edmund",
+    "aliases": [
+     "Edmund (King Lear)"
+    ],
+    "wiki": "Edmund"
+   },
+   {
+    "name": "Goneril",
+    "aliases": [],
+    "wiki": "Goneril"
+   },
+   {
+    "name": "Regan",
+    "aliases": [],
+    "wiki": "Regan"
+   },
+   {
+    "name": "Shylock",
+    "aliases": [],
+    "wiki": "Shylock"
+   },
+   {
+    "name": "Satan",
+    "aliases": [
+     "Milton's Satan",
+     "Lucifer"
+    ],
+    "wiki": "Satan"
+   },
+   {
+    "name": "Mordred",
+    "aliases": [],
+    "wiki": "Mordred"
+   },
+   {
+    "name": "Morgan le Fay",
+    "aliases": [],
+    "wiki": "Morgan le Fay"
+   },
+   {
+    "name": "Grendel",
+    "aliases": [],
+    "wiki": "Grendel"
+   },
+   {
+    "name": "The White Witch",
+    "aliases": [
+     "Jadis",
+     "White Witch"
+    ],
+    "wiki": "White Witch"
+   },
+   {
+    "name": "Saruman",
+    "aliases": [],
+    "wiki": "Saruman"
+   },
+   {
+    "name": "Gollum",
+    "aliases": [],
+    "wiki": "Gollum"
+   },
+   {
+    "name": "Smaug",
+    "aliases": [],
+    "wiki": "Smaug"
+   },
+   {
+    "name": "Morgoth",
+    "aliases": [],
+    "wiki": "Morgoth"
+   },
+   {
+    "name": "Grima Wormtongue",
+    "aliases": [
+     "Wormtongue",
+     "Gríma Wormtongue"
+    ],
+    "wiki": "Gríma Wormtongue"
+   },
+   {
+    "name": "Dolores Umbridge",
+    "aliases": [
+     "Umbridge"
+    ],
+    "wiki": "Dolores Umbridge"
+   },
+   {
+    "name": "Bellatrix Lestrange",
+    "aliases": [
+     "Bellatrix"
+    ],
+    "wiki": "Bellatrix Lestrange"
+   },
+   {
+    "name": "Draco Malfoy",
+    "aliases": [
+     "Malfoy"
+    ],
+    "wiki": "Draco Malfoy"
+   },
+   {
+    "name": "Lucius Malfoy",
+    "aliases": [],
+    "wiki": "Death Eater"
+   },
+   {
+    "name": "Fenrir Greyback",
+    "aliases": [],
+    "wiki": "List of Harry Potter characters"
+   },
+   {
+    "name": "Peter Pettigrew",
+    "aliases": [
+     "Wormtail"
+    ],
+    "wiki": "Peter Pettigrew"
+   },
+   {
+    "name": "Severus Snape",
+    "aliases": [
+     "Snape"
+    ],
+    "wiki": "Severus Snape"
+   },
+   {
+    "name": "Cersei Lannister",
+    "aliases": [
+     "Cersei"
+    ],
+    "wiki": "Cersei Lannister"
+   },
+   {
+    "name": "Joffrey Baratheon",
+    "aliases": [
+     "Joffrey"
+    ],
+    "wiki": "Joffrey Baratheon"
+   },
+   {
+    "name": "Ramsay Bolton",
+    "aliases": [
+     "Ramsay Snow"
+    ],
+    "wiki": "Ramsay Bolton"
+   },
+   {
+    "name": "Tywin Lannister",
+    "aliases": [],
+    "wiki": "Tywin Lannister"
+   },
+   {
+    "name": "Queen of Hearts",
+    "aliases": [],
+    "wiki": "Queen of Hearts (Alice's Adventures in Wonderland)"
+   },
+   {
+    "name": "Count Olaf",
+    "aliases": [
+     "Olaf"
+    ],
+    "wiki": "List of A Series of Unfortunate Events characters"
+   },
+   {
+    "name": "Mephistopheles",
+    "aliases": [],
+    "wiki": "Mephistopheles"
+   },
+   {
+    "name": "Nurse Ratched",
+    "aliases": [
+     "Nurse Ratchet"
+    ],
+    "wiki": "Nurse Ratched"
+   },
+   {
+    "name": "Alex DeLarge",
+    "aliases": [
+     "Alex"
+    ],
+    "wiki": "Alex (A Clockwork Orange)"
+   },
+   {
+    "name": "Humbert Humbert",
+    "aliases": [],
+    "wiki": "Lolita"
+   },
+   {
+    "name": "Javert",
+    "aliases": [
+     "Inspector Javert"
+    ],
+    "wiki": "Javert"
+   },
+   {
+    "name": "Thenardier",
+    "aliases": [
+     "Thénardier"
+    ],
+    "wiki": "Thénardiers"
+   },
+   {
+    "name": "Madame Defarge",
+    "aliases": [],
+    "wiki": "Madame Defarge"
+   },
+   {
+    "name": "Miss Trunchbull",
+    "aliases": [
+     "Trunchbull"
+    ],
+    "wiki": "Miss Trunchbull"
+   },
+   {
+    "name": "The Grand High Witch",
+    "aliases": [
+     "Grand High Witch"
+    ],
+    "wiki": "The Witches (novel)"
+   },
+   {
+    "name": "Mr. Wormwood",
+    "aliases": [],
+    "wiki": "Matilda (novel)"
+   },
+   {
+    "name": "Pennywise",
+    "aliases": [],
+    "wiki": "Pennywise"
+   },
+   {
+    "name": "Randall Flagg",
+    "aliases": [],
+    "wiki": "Randall Flagg"
+   },
+   {
+    "name": "Jack Torrance",
+    "aliases": [],
+    "wiki": "Jack Torrance"
+   },
+   {
+    "name": "Sheriff of Nottingham",
+    "aliases": [],
+    "wiki": "Sheriff of Nottingham"
+   },
+   {
+    "name": "Prince John",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Gaston",
+    "aliases": [],
+    "wiki": "Gaston"
+   },
+   {
+    "name": "Maleficent",
+    "aliases": [],
+    "wiki": "Maleficent"
+   },
+   {
+    "name": "Judge Holden",
+    "aliases": [],
+    "wiki": "Judge Holden"
+   },
+   {
+    "name": "Anton Chigurh",
+    "aliases": [
+     "Chigurh"
+    ],
+    "wiki": "Anton Chigurh"
+   },
+   {
+    "name": "Kurtz",
+    "aliases": [
+     "Mr. Kurtz"
+    ],
+    "wiki": "Kurtz (Heart of Darkness)"
+   },
+   {
+    "name": "O'Brien",
+    "aliases": [
+     "O'Brien (Nineteen Eighty-Four)"
+    ],
+    "wiki": "O'Brien (Nineteen Eighty-Four)"
+   },
+   {
+    "name": "Napoleon",
+    "aliases": [
+     "Napoleon (Animal Farm)"
+    ],
+    "wiki": "Napoleon"
+   },
+   {
+    "name": "Aunt Lydia",
+    "aliases": [],
+    "wiki": "The Handmaid's Tale"
+   },
+   {
+    "name": "Mr. Murdstone",
+    "aliases": [
+     "Murdstone"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Wackford Squeers",
+    "aliases": [
+     "Squeers"
+    ],
+    "wiki": "Nicholas Nickleby"
+   },
+   {
+    "name": "Daniel Quilp",
+    "aliases": [
+     "Quilp"
+    ],
+    "wiki": "Quilp"
+   },
+   {
+    "name": "Count Fosco",
+    "aliases": [],
+    "wiki": "The Woman in White (novel)"
+   },
+   {
+    "name": "Lady Audley",
+    "aliases": [],
+    "wiki": "Lady Audley's Secret"
+   },
+   {
+    "name": "Colonel Moran",
+    "aliases": [
+     "Sebastian Moran"
+    ],
+    "wiki": "Colonel Moran"
+   },
+   {
+    "name": "Charles Augustus Milverton",
+    "aliases": [],
+    "wiki": "The Adventure of Charles Augustus Milverton"
+   },
+   {
+    "name": "Fu Manchu",
+    "aliases": [
+     "Dr. Fu Manchu"
+    ],
+    "wiki": "Fu Manchu"
+   },
+   {
+    "name": "Ernst Stavro Blofeld",
+    "aliases": [
+     "Blofeld"
+    ],
+    "wiki": "Ernst Stavro Blofeld"
+   },
+   {
+    "name": "Dr. No",
+    "aliases": [],
+    "wiki": "Dr. No (novel)"
+   },
+   {
+    "name": "Auric Goldfinger",
+    "aliases": [
+     "Goldfinger"
+    ],
+    "wiki": "Auric Goldfinger"
+   },
+   {
+    "name": "Le Chiffre",
+    "aliases": [],
+    "wiki": "Le Chiffre"
+   },
+   {
+    "name": "Francisco Scaramanga",
+    "aliases": [
+     "Scaramanga"
+    ],
+    "wiki": "List of James Bond villains"
+   },
+   {
+    "name": "Hugo Drax",
+    "aliases": [
+     "Drax"
+    ],
+    "wiki": "Hugo Drax"
+   },
+   {
+    "name": "The Wicked Witch of the West",
+    "aliases": [
+     "Wicked Witch",
+     "Wicked Witch of the West"
+    ],
+    "wiki": "Wicked Witch of the West"
+   },
+   {
+    "name": "Dr. Moreau",
+    "aliases": [
+     "Doctor Moreau"
+    ],
+    "wiki": "The Island of Doctor Moreau"
+   },
+   {
+    "name": "Mrs. Coulter",
+    "aliases": [
+     "Marisa Coulter"
+    ],
+    "wiki": "Mrs. Coulter"
+   },
+   {
+    "name": "Rumpelstiltskin",
+    "aliases": [],
+    "wiki": "Rumpelstiltskin"
+   },
+   {
+    "name": "Big Bad Wolf",
+    "aliases": [],
+    "wiki": "Big Bad Wolf"
+   },
+   {
+    "name": "Evil Queen",
+    "aliases": [
+     "Wicked Queen"
+    ],
+    "wiki": "Evil Queen"
+   },
+   {
+    "name": "Wicked Stepmother",
+    "aliases": [],
+    "wiki": "Wicked Stepmother"
+   },
+   {
+    "name": "John Claggart",
+    "aliases": [
+     "Claggart"
+    ],
+    "wiki": "Billy Budd"
+   },
+   {
+    "name": "Barty Crouch Jr.",
+    "aliases": [],
+    "wiki": "Death Eater"
+   },
+   {
+    "name": "Tash",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Witch-king of Angmar",
+    "aliases": [
+     "Witch-King",
+     "Lord of the Nazgul"
+    ],
+    "wiki": "Witch-king of Angmar"
+   },
+   {
+    "name": "Shelob",
+    "aliases": [],
+    "wiki": "Shelob"
+   },
+   {
+    "name": "Balrog",
+    "aliases": [],
+    "wiki": "Balrog"
+   },
+   {
+    "name": "Alec d'Urberville",
+    "aliases": [],
+    "wiki": "Tess of the d'Urbervilles"
+   },
+   {
+    "name": "Wickham",
+    "aliases": [
+     "George Wickham"
+    ],
+    "wiki": "George Wickham"
+   },
+   {
+    "name": "Shere Khan",
+    "aliases": [],
+    "wiki": "Shere Khan"
+   },
+   {
+    "name": "Tybalt",
+    "aliases": [],
+    "wiki": "Tybalt"
+   },
+   {
+    "name": "Fernand Mondego",
+    "aliases": [
+     "Mondego"
+    ],
+    "wiki": "Fernand de Morcerf"
+   },
+   {
+    "name": "Milady de Winter",
+    "aliases": [
+     "Milady"
+    ],
+    "wiki": "Milady de Winter"
+   },
+   {
+    "name": "Cardinal Richelieu",
+    "aliases": [
+     "Richelieu"
+    ],
+    "wiki": "Cardinal Richelieu"
+   },
+   {
+    "name": "Rochefort",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Valmont",
+    "aliases": [
+     "Vicomte de Valmont"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Marquise de Merteuil",
+    "aliases": [],
+    "wiki": "Les Liaisons dangereuses"
+   },
+   {
+    "name": "Mr. Brocklehurst",
+    "aliases": [
+     "Brocklehurst"
+    ],
+    "wiki": "Jane Eyre"
+   },
+   {
+    "name": "Legree",
+    "aliases": [
+     "Simon Legree"
+    ],
+    "wiki": "Uncle Tom's Cabin"
+   },
+   {
+    "name": "Roger Chillingworth",
+    "aliases": [
+     "Chillingworth"
+    ],
+    "wiki": "Roger Chillingworth"
+   },
+   {
+    "name": "Mr. Bumble",
+    "aliases": [
+     "Bumble"
+    ],
+    "wiki": "Mr. Bumble"
+   }
+  ]
+ },
+ "Name a street artist or muralist": {
+  "surnames": true,
+  "answers": [
+   {
+    "name": "Banksy",
+    "aliases": [],
+    "wiki": "Banksy"
+   },
+   {
+    "name": "Keith Haring",
+    "aliases": [],
+    "wiki": "Keith Haring"
+   },
+   {
+    "name": "Jean-Michel Basquiat",
+    "aliases": [
+     "Basquiat"
+    ],
+    "wiki": "Jean-Michel Basquiat"
+   },
+   {
+    "name": "Shepard Fairey",
+    "aliases": [
+     "Obey"
+    ],
+    "wiki": "Shepard Fairey"
+   },
+   {
+    "name": "Invader",
+    "aliases": [
+     "Space Invader"
+    ],
+    "wiki": "Invader (artist)"
+   },
+   {
+    "name": "JR",
+    "aliases": [
+     "JR (artist)"
+    ],
+    "wiki": "JR (artist)"
+   },
+   {
+    "name": "Os Gemeos",
+    "aliases": [
+     "Os Gêmeos",
+     "OSGEMEOS"
+    ],
+    "wiki": "OSGEMEOS"
+   },
+   {
+    "name": "Blu",
+    "aliases": [
+     "Blu (artist)"
+    ],
+    "wiki": "Blu (artist)"
+   },
+   {
+    "name": "Vhils",
+    "aliases": [
+     "Alexandre Farto"
+    ],
+    "wiki": "Vhils"
+   },
+   {
+    "name": "Eduardo Kobra",
+    "aliases": [
+     "Kobra"
+    ],
+    "wiki": "Eduardo Kobra"
+   },
+   {
+    "name": "Futura 2000",
+    "aliases": [
+     "Futura"
+    ],
+    "wiki": "Futura (graffiti artist)"
+   },
+   {
+    "name": "Lady Pink",
+    "aliases": [],
+    "wiki": "Lady Pink"
+   },
+   {
+    "name": "Swoon",
+    "aliases": [
+     "Swoon (artist)"
+    ],
+    "wiki": "Swoon (artist)"
+   },
+   {
+    "name": "Faith47",
+    "aliases": [],
+    "wiki": "Faith47"
+   },
+   {
+    "name": "ROA",
+    "aliases": [
+     "Roa (artist)"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Ernest Zacharevic",
+    "aliases": [],
+    "wiki": "Ernest Zacharevic"
+   },
+   {
+    "name": "KAWS",
+    "aliases": [
+     "Brian Donnelly"
+    ],
+    "wiki": "Kaws"
+   },
+   {
+    "name": "Stik",
+    "aliases": [
+     "Stik (artist)"
+    ],
+    "wiki": "Stik"
+   },
+   {
+    "name": "Pixel Pancho",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Seth",
+    "aliases": [
+     "Seth Globepainter"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "C215",
+    "aliases": [
+     "Christian Guémy"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Miss.Tic",
+    "aliases": [
+     "Miss Tic"
+    ],
+    "wiki": "Miss.Tic"
+   },
+   {
+    "name": "Blek le Rat",
+    "aliases": [],
+    "wiki": "Blek le Rat"
+   },
+   {
+    "name": "Jef Aerosol",
+    "aliases": [
+     "Jef Aérosol"
+    ],
+    "wiki": "Jef Aérosol"
+   },
+   {
+    "name": "Mr. Brainwash",
+    "aliases": [
+     "Thierry Guetta"
+    ],
+    "wiki": "Mr. Brainwash"
+   },
+   {
+    "name": "Retna",
+    "aliases": [],
+    "wiki": "Retna"
+   },
+   {
+    "name": "Cleon Peterson",
+    "aliases": [],
+    "wiki": "Cleon Peterson"
+   },
+   {
+    "name": "Aryz",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Escif",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Okuda San Miguel",
+    "aliases": [
+     "Okuda"
+    ],
+    "wiki": "Okuda San Miguel"
+   },
+   {
+    "name": "Etam Cru",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Nychos",
+    "aliases": [],
+    "wiki": "Nychos"
+   },
+   {
+    "name": "Case Maclaim",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Hense",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Insa",
+    "aliases": [
+     "Insa (artist)"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "JonOne",
+    "aliases": [
+     "Jon One"
+    ],
+    "wiki": "JonOne"
+   },
+   {
+    "name": "Seen",
+    "aliases": [
+     "Seen (artist)"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Taki 183",
+    "aliases": [],
+    "wiki": "TAKI 183"
+   },
+   {
+    "name": "Cornbread",
+    "aliases": [
+     "Cornbread (graffiti artist)"
+    ],
+    "wiki": "Cornbread"
+   },
+   {
+    "name": "Daze",
+    "aliases": [
+     "Chris Ellis"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Crash",
+    "aliases": [
+     "John Matos"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Lee Quinones",
+    "aliases": [
+     "Lee Quiñones"
+    ],
+    "wiki": "Lee Quiñones"
+   },
+   {
+    "name": "Dondi",
+    "aliases": [
+     "Dondi White"
+    ],
+    "wiki": "Dondi"
+   },
+   {
+    "name": "Phase 2",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Rammellzee",
+    "aliases": [],
+    "wiki": "Rammellzee"
+   },
+   {
+    "name": "Cope2",
+    "aliases": [],
+    "wiki": "Cope2"
+   },
+   {
+    "name": "Tats Cru",
+    "aliases": [],
+    "wiki": "Tats Cru"
+   },
+   {
+    "name": "Tristan Eaton",
+    "aliases": [],
+    "wiki": "Tristan Eaton"
+   },
+   {
+    "name": "Kenny Scharf",
+    "aliases": [],
+    "wiki": "Kenny Scharf"
+   },
+   {
+    "name": "Richard Hambleton",
+    "aliases": [],
+    "wiki": "Richard Hambleton"
+   },
+   {
+    "name": "Diego Rivera",
+    "aliases": [],
+    "wiki": "Diego Rivera"
+   },
+   {
+    "name": "Jose Clemente Orozco",
+    "aliases": [
+     "José Clemente Orozco"
+    ],
+    "wiki": "José Clemente Orozco"
+   },
+   {
+    "name": "David Alfaro Siqueiros",
+    "aliases": [
+     "Siqueiros"
+    ],
+    "wiki": "David Alfaro Siqueiros"
+   },
+   {
+    "name": "Judy Baca",
+    "aliases": [],
+    "wiki": "Judy Baca"
+   },
+   {
+    "name": "Maser",
+    "aliases": [
+     "Maser (artist)"
+    ],
+    "wiki": "Maser"
+   },
+   {
+    "name": "Vexta",
+    "aliases": [],
+    "wiki": "Vexta"
+   },
+   {
+    "name": "Rone",
+    "aliases": [
+     "Rone (artist)"
+    ],
+    "wiki": "Rone"
+   },
+   {
+    "name": "Adnate",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Smug",
+    "aliases": [
+     "Smug (artist)"
+    ],
+    "wiki": "Smug, Poland"
+   },
+   {
+    "name": "Guido van Helten",
+    "aliases": [],
+    "wiki": "Guido van Helten"
+   },
+   {
+    "name": "Fintan Magee",
+    "aliases": [],
+    "wiki": "Fintan Magee"
+   },
+   {
+    "name": "Ben Eine",
+    "aliases": [
+     "Eine"
+    ],
+    "wiki": "Ben Eine"
+   },
+   {
+    "name": "D*Face",
+    "aliases": [
+     "D-Face"
+    ],
+    "wiki": "D*Face"
+   },
+   {
+    "name": "Dscreet",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Phlegm",
+    "aliases": [],
+    "wiki": "Phlegm"
+   },
+   {
+    "name": "Mobstr",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Pure Evil",
+    "aliases": [],
+    "wiki": "Night of the Stormrider"
+   },
+   {
+    "name": "Thierry Noir",
+    "aliases": [],
+    "wiki": "Thierry Noir"
+   },
+   {
+    "name": "Nick Walker",
+    "aliases": [
+     "Nick Walker (artist)"
+    ],
+    "wiki": "Nick Walker (artist)"
+   },
+   {
+    "name": "Bordalo II",
+    "aliases": [],
+    "wiki": "Bordalo II"
+   },
+   {
+    "name": "Millo",
+    "aliases": [
+     "Millo (artist)"
+    ],
+    "wiki": "Millo"
+   },
+   {
+    "name": "Ericailcane",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Jorit",
+    "aliases": [
+     "Jorit Agoch"
+    ],
+    "wiki": "Jorit"
+   },
+   {
+    "name": "Tvboy",
+    "aliases": [
+     "TvBoy"
+    ],
+    "wiki": "TVBoy"
+   },
+   {
+    "name": "Clet Abraham",
+    "aliases": [
+     "Clet"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Zevs",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Alice Pasquini",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Gaia",
+    "aliases": [
+     "Gaia (artist)"
+    ],
+    "wiki": "Gaia"
+   },
+   {
+    "name": "Hush",
+    "aliases": [
+     "Hush (artist)"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Sam3",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Remi Rough",
+    "aliases": [],
+    "wiki": "Remi Rough"
+   },
+   {
+    "name": "Maya Hayuk",
+    "aliases": [],
+    "wiki": "Maya Hayuk"
+   },
+   {
+    "name": "Shantell Martin",
+    "aliases": [],
+    "wiki": "Shantell Martin"
+   },
+   {
+    "name": "Hueman",
+    "aliases": [],
+    "wiki": "Allison Hueman"
+   },
+   {
+    "name": "Natalia Rak",
+    "aliases": [],
+    "wiki": "Natalia Rak"
+   },
+   {
+    "name": "Elle",
+    "aliases": [
+     "Elle (artist)"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "DALeast",
+    "aliases": [
+     "Daleast"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Nunca",
+    "aliases": [],
+    "wiki": "Francisco Rodrigues da Silva"
+   },
+   {
+    "name": "Martin Ron",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Remed",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Kid Acne",
+    "aliases": [],
+    "wiki": "Kid Acne"
+   },
+   {
+    "name": "Ron English",
+    "aliases": [],
+    "wiki": "Ron English"
+   },
+   {
+    "name": "Above",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Louis Masai",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "El Mac",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Lady Aiko",
+    "aliases": [],
+    "wiki": "Lady Aiko"
+   },
+   {
+    "name": "Faile",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Hanksy",
+    "aliases": [],
+    "wiki": "Adam Himebauch"
+   },
+   {
+    "name": "Lush",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Dolk",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Sickboy",
+    "aliases": [],
+    "wiki": null
+   }
+  ]
+ },
+ "Name a university town": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Oxford",
+    "aliases": [],
+    "wiki": "Oxford"
+   },
+   {
+    "name": "Cambridge",
+    "aliases": [],
+    "wiki": "Cambridge"
+   },
+   {
+    "name": "Ann Arbor",
+    "aliases": [
+     "Ann Arbor, Michigan"
+    ],
+    "wiki": "Ann Arbor, Michigan"
+   },
+   {
+    "name": "Berkeley",
+    "aliases": [
+     "Berkeley, California"
+    ],
+    "wiki": "Berkeley, California"
+   },
+   {
+    "name": "Boulder",
+    "aliases": [
+     "Boulder, Colorado"
+    ],
+    "wiki": "Boulder, Colorado"
+   },
+   {
+    "name": "Ithaca",
+    "aliases": [
+     "Ithaca, New York"
+    ],
+    "wiki": "Ithaca, New York"
+   },
+   {
+    "name": "New Haven",
+    "aliases": [
+     "New Haven, Connecticut"
+    ],
+    "wiki": "New Haven, Connecticut"
+   },
+   {
+    "name": "Palo Alto",
+    "aliases": [
+     "Stanford",
+     "Palo Alto, California"
+    ],
+    "wiki": "Palo Alto, California"
+   },
+   {
+    "name": "Amherst",
+    "aliases": [
+     "Amherst, Massachusetts"
+    ],
+    "wiki": "Amherst, Massachusetts"
+   },
+   {
+    "name": "Hanover",
+    "aliases": [
+     "Hanover, New Hampshire"
+    ],
+    "wiki": "Hanover, New Hampshire"
+   },
+   {
+    "name": "Bloomington",
+    "aliases": [
+     "Bloomington, Indiana"
+    ],
+    "wiki": "Bloomington, Indiana"
+   },
+   {
+    "name": "Madison",
+    "aliases": [
+     "Madison, Wisconsin"
+    ],
+    "wiki": "Madison, Wisconsin"
+   },
+   {
+    "name": "Chapel Hill",
+    "aliases": [
+     "Chapel Hill, North Carolina"
+    ],
+    "wiki": "Chapel Hill, North Carolina"
+   },
+   {
+    "name": "Charlottesville",
+    "aliases": [
+     "Charlottesville, Virginia"
+    ],
+    "wiki": "Charlottesville, Virginia"
+   },
+   {
+    "name": "Durham",
+    "aliases": [
+     "Durham, England"
+    ],
+    "wiki": "Durham, England"
+   },
+   {
+    "name": "St Andrews",
+    "aliases": [
+     "St. Andrews",
+     "Saint Andrews"
+    ],
+    "wiki": "St Andrews"
+   },
+   {
+    "name": "Bath",
+    "aliases": [
+     "Bath, Somerset"
+    ],
+    "wiki": "Bath, Somerset"
+   },
+   {
+    "name": "Exeter",
+    "aliases": [],
+    "wiki": "Exeter"
+   },
+   {
+    "name": "York",
+    "aliases": [],
+    "wiki": "York"
+   },
+   {
+    "name": "Heidelberg",
+    "aliases": [],
+    "wiki": "Heidelberg"
+   },
+   {
+    "name": "Gottingen",
+    "aliases": [
+     "Göttingen"
+    ],
+    "wiki": "Göttingen"
+   },
+   {
+    "name": "Tubingen",
+    "aliases": [
+     "Tübingen"
+    ],
+    "wiki": "Tübingen"
+   },
+   {
+    "name": "Marburg",
+    "aliases": [],
+    "wiki": "Marburg"
+   },
+   {
+    "name": "Freiburg",
+    "aliases": [
+     "Freiburg im Breisgau"
+    ],
+    "wiki": "Freiburg im Breisgau"
+   },
+   {
+    "name": "Jena",
+    "aliases": [],
+    "wiki": "Jena"
+   },
+   {
+    "name": "Leuven",
+    "aliases": [
+     "Louvain"
+    ],
+    "wiki": "Leuven"
+   },
+   {
+    "name": "Uppsala",
+    "aliases": [],
+    "wiki": "Uppsala"
+   },
+   {
+    "name": "Lund",
+    "aliases": [],
+    "wiki": "Lund"
+   },
+   {
+    "name": "Coimbra",
+    "aliases": [],
+    "wiki": "Coimbra"
+   },
+   {
+    "name": "Salamanca",
+    "aliases": [],
+    "wiki": "Salamanca"
+   },
+   {
+    "name": "Bologna",
+    "aliases": [],
+    "wiki": "Bologna"
+   },
+   {
+    "name": "Padua",
+    "aliases": [
+     "Padova"
+    ],
+    "wiki": "Padua"
+   },
+   {
+    "name": "Pisa",
+    "aliases": [],
+    "wiki": "Pisa"
+   },
+   {
+    "name": "Pavia",
+    "aliases": [],
+    "wiki": "Pavia"
+   },
+   {
+    "name": "Siena",
+    "aliases": [],
+    "wiki": "Siena"
+   },
+   {
+    "name": "Leiden",
+    "aliases": [],
+    "wiki": "Leiden"
+   },
+   {
+    "name": "Utrecht",
+    "aliases": [],
+    "wiki": "Utrecht"
+   },
+   {
+    "name": "Groningen",
+    "aliases": [],
+    "wiki": "Groningen"
+   },
+   {
+    "name": "Delft",
+    "aliases": [],
+    "wiki": "Delft"
+   },
+   {
+    "name": "Wageningen",
+    "aliases": [],
+    "wiki": "Wageningen"
+   },
+   {
+    "name": "Montpellier",
+    "aliases": [],
+    "wiki": "Montpellier"
+   },
+   {
+    "name": "Aix-en-Provence",
+    "aliases": [],
+    "wiki": "Aix-en-Provence"
+   },
+   {
+    "name": "Grenoble",
+    "aliases": [],
+    "wiki": "Grenoble"
+   },
+   {
+    "name": "Bonn",
+    "aliases": [],
+    "wiki": "Bonn"
+   },
+   {
+    "name": "Konstanz",
+    "aliases": [],
+    "wiki": "Konstanz"
+   },
+   {
+    "name": "Munster",
+    "aliases": [
+     "Münster"
+    ],
+    "wiki": "Münster"
+   },
+   {
+    "name": "Greifswald",
+    "aliases": [],
+    "wiki": "Greifswald"
+   },
+   {
+    "name": "Halle",
+    "aliases": [
+     "Halle (Saale)"
+    ],
+    "wiki": "Halle (Saale)"
+   },
+   {
+    "name": "Giessen",
+    "aliases": [
+     "Gießen"
+    ],
+    "wiki": "Giessen"
+   },
+   {
+    "name": "Aarhus",
+    "aliases": [],
+    "wiki": "Aarhus"
+   },
+   {
+    "name": "Waterloo",
+    "aliases": [
+     "Waterloo, Ontario"
+    ],
+    "wiki": "Waterloo, Ontario"
+   },
+   {
+    "name": "Kingston",
+    "aliases": [
+     "Kingston, Ontario"
+    ],
+    "wiki": "Kingston, Ontario"
+   },
+   {
+    "name": "Guelph",
+    "aliases": [],
+    "wiki": "Guelph"
+   },
+   {
+    "name": "Wolfville",
+    "aliases": [],
+    "wiki": "Wolfville"
+   },
+   {
+    "name": "Dunedin",
+    "aliases": [],
+    "wiki": "Dunedin"
+   },
+   {
+    "name": "Tsukuba",
+    "aliases": [],
+    "wiki": "Tsukuba"
+   },
+   {
+    "name": "State College",
+    "aliases": [
+     "State College, Pennsylvania"
+    ],
+    "wiki": "State College, Pennsylvania"
+   },
+   {
+    "name": "Evanston",
+    "aliases": [
+     "Evanston, Illinois"
+    ],
+    "wiki": "Evanston, Illinois"
+   },
+   {
+    "name": "Athens",
+    "aliases": [
+     "Athens, Georgia"
+    ],
+    "wiki": "Athens, Georgia"
+   },
+   {
+    "name": "Gainesville",
+    "aliases": [
+     "Gainesville, Florida"
+    ],
+    "wiki": "Gainesville, Florida"
+   },
+   {
+    "name": "Tuscaloosa",
+    "aliases": [
+     "Tuscaloosa, Alabama"
+    ],
+    "wiki": "Tuscaloosa, Alabama"
+   },
+   {
+    "name": "Auburn",
+    "aliases": [
+     "Auburn, Alabama"
+    ],
+    "wiki": "Auburn, Alabama"
+   },
+   {
+    "name": "Lawrence",
+    "aliases": [
+     "Lawrence, Kansas"
+    ],
+    "wiki": "Lawrence, Kansas"
+   },
+   {
+    "name": "Norman",
+    "aliases": [
+     "Norman, Oklahoma"
+    ],
+    "wiki": "Norman, Oklahoma"
+   },
+   {
+    "name": "Stillwater",
+    "aliases": [
+     "Stillwater, Oklahoma"
+    ],
+    "wiki": "Stillwater, Oklahoma"
+   },
+   {
+    "name": "College Station",
+    "aliases": [
+     "College Station, Texas"
+    ],
+    "wiki": "College Station, Texas"
+   },
+   {
+    "name": "Iowa City",
+    "aliases": [
+     "Iowa City, Iowa"
+    ],
+    "wiki": "Iowa City, Iowa"
+   },
+   {
+    "name": "Champaign",
+    "aliases": [
+     "Champaign, Illinois"
+    ],
+    "wiki": "Champaign, Illinois"
+   },
+   {
+    "name": "Urbana",
+    "aliases": [
+     "Urbana, Illinois"
+    ],
+    "wiki": "Urbana, Illinois"
+   },
+   {
+    "name": "West Lafayette",
+    "aliases": [
+     "West Lafayette, Indiana"
+    ],
+    "wiki": "West Lafayette, Indiana"
+   },
+   {
+    "name": "East Lansing",
+    "aliases": [
+     "East Lansing, Michigan"
+    ],
+    "wiki": "East Lansing, Michigan"
+   },
+   {
+    "name": "Eugene",
+    "aliases": [
+     "Eugene, Oregon"
+    ],
+    "wiki": "Eugene, Oregon"
+   },
+   {
+    "name": "Corvallis",
+    "aliases": [
+     "Corvallis, Oregon"
+    ],
+    "wiki": "Corvallis, Oregon"
+   },
+   {
+    "name": "Pullman",
+    "aliases": [
+     "Pullman, Washington"
+    ],
+    "wiki": "Pullman, Washington"
+   },
+   {
+    "name": "Davis",
+    "aliases": [
+     "Davis, California"
+    ],
+    "wiki": "Davis, California"
+   },
+   {
+    "name": "Santa Cruz",
+    "aliases": [
+     "Santa Cruz, California"
+    ],
+    "wiki": "Santa Cruz, California"
+   },
+   {
+    "name": "Williamstown",
+    "aliases": [
+     "Williamstown, Massachusetts"
+    ],
+    "wiki": "Williamstown, Massachusetts"
+   },
+   {
+    "name": "Middlebury",
+    "aliases": [
+     "Middlebury, Vermont"
+    ],
+    "wiki": "Middlebury, Vermont"
+   },
+   {
+    "name": "Storrs",
+    "aliases": [
+     "Storrs, Connecticut"
+    ],
+    "wiki": "Storrs, Connecticut"
+   },
+   {
+    "name": "Blacksburg",
+    "aliases": [
+     "Blacksburg, Virginia"
+    ],
+    "wiki": "Blacksburg, Virginia"
+   },
+   {
+    "name": "Morgantown",
+    "aliases": [
+     "Morgantown, West Virginia"
+    ],
+    "wiki": "Morgantown, West Virginia"
+   },
+   {
+    "name": "Knoxville",
+    "aliases": [
+     "Knoxville, Tennessee"
+    ],
+    "wiki": "Knoxville, Tennessee"
+   },
+   {
+    "name": "Boone",
+    "aliases": [
+     "Boone, North Carolina"
+    ],
+    "wiki": "Boone, North Carolina"
+   },
+   {
+    "name": "Provo",
+    "aliases": [
+     "Provo, Utah"
+    ],
+    "wiki": "Provo, Utah"
+   },
+   {
+    "name": "Missoula",
+    "aliases": [
+     "Missoula, Montana"
+    ],
+    "wiki": "Missoula, Montana"
+   },
+   {
+    "name": "Bozeman",
+    "aliases": [
+     "Bozeman, Montana"
+    ],
+    "wiki": "Bozeman, Montana"
+   },
+   {
+    "name": "Oberlin",
+    "aliases": [
+     "Oberlin, Ohio"
+    ],
+    "wiki": "Oberlin, Ohio"
+   },
+   {
+    "name": "Northfield",
+    "aliases": [
+     "Northfield, Minnesota"
+    ],
+    "wiki": "Northfield, Minnesota"
+   },
+   {
+    "name": "Swarthmore",
+    "aliases": [
+     "Swarthmore, Pennsylvania"
+    ],
+    "wiki": "Swarthmore, Pennsylvania"
+   },
+   {
+    "name": "Wellesley",
+    "aliases": [
+     "Wellesley, Massachusetts"
+    ],
+    "wiki": "Wellesley, Massachusetts"
+   },
+   {
+    "name": "Gambier",
+    "aliases": [
+     "Gambier, Ohio"
+    ],
+    "wiki": "Gambier, Ohio"
+   },
+   {
+    "name": "Aberystwyth",
+    "aliases": [],
+    "wiki": "Aberystwyth"
+   },
+   {
+    "name": "Bangor",
+    "aliases": [
+     "Bangor, Gwynedd"
+    ],
+    "wiki": "Bangor, Gwynedd"
+   },
+   {
+    "name": "Loughborough",
+    "aliases": [],
+    "wiki": "Loughborough"
+   },
+   {
+    "name": "Lancaster",
+    "aliases": [
+     "Lancaster, Lancashire"
+    ],
+    "wiki": "Lancaster, Lancashire"
+   },
+   {
+    "name": "Canterbury",
+    "aliases": [],
+    "wiki": "Canterbury"
+   },
+   {
+    "name": "Maynooth",
+    "aliases": [],
+    "wiki": "Maynooth"
+   },
+   {
+    "name": "Hsinchu",
+    "aliases": [],
+    "wiki": "Hsinchu"
+   },
+   {
+    "name": "Louvain-la-Neuve",
+    "aliases": [],
+    "wiki": "Louvain-la-Neuve"
+   },
+   {
+    "name": "Tartu",
+    "aliases": [],
+    "wiki": "Tartu"
+   },
+   {
+    "name": "Alcala de Henares",
+    "aliases": [
+     "Alcalá de Henares"
+    ],
+    "wiki": "Alcalá de Henares"
+   },
+   {
+    "name": "Perugia",
+    "aliases": [],
+    "wiki": "Perugia"
+   },
+   {
+    "name": "Urbino",
+    "aliases": [],
+    "wiki": "Urbino"
+   },
+   {
+    "name": "Notre Dame",
+    "aliases": [
+     "Notre Dame, Indiana"
+    ],
+    "wiki": "Notre Dame, Indiana"
+   }
+  ]
+ },
+ "Name a country on the Mediterranean": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Italy",
+    "aliases": [],
+    "wiki": "Italy"
+   },
+   {
+    "name": "Spain",
+    "aliases": [],
+    "wiki": "Spain"
+   },
+   {
+    "name": "France",
+    "aliases": [],
+    "wiki": "France"
+   },
+   {
+    "name": "Greece",
+    "aliases": [],
+    "wiki": "Greece"
+   },
+   {
+    "name": "Turkey",
+    "aliases": [
+     "Türkiye",
+     "Turkiye"
+    ],
+    "wiki": "Turkey"
+   },
+   {
+    "name": "Egypt",
+    "aliases": [],
+    "wiki": "Egypt"
+   },
+   {
+    "name": "Morocco",
+    "aliases": [],
+    "wiki": "Morocco"
+   },
+   {
+    "name": "Tunisia",
+    "aliases": [],
+    "wiki": "Tunisia"
+   },
+   {
+    "name": "Algeria",
+    "aliases": [],
+    "wiki": "Algeria"
+   },
+   {
+    "name": "Libya",
+    "aliases": [],
+    "wiki": "Libya"
+   },
+   {
+    "name": "Israel",
+    "aliases": [],
+    "wiki": "Israel"
+   },
+   {
+    "name": "Lebanon",
+    "aliases": [],
+    "wiki": "Lebanon"
+   },
+   {
+    "name": "Syria",
+    "aliases": [],
+    "wiki": "Syria"
+   },
+   {
+    "name": "Cyprus",
+    "aliases": [],
+    "wiki": "Cyprus"
+   },
+   {
+    "name": "Malta",
+    "aliases": [],
+    "wiki": "Malta"
+   },
+   {
+    "name": "Croatia",
+    "aliases": [],
+    "wiki": "Croatia"
+   },
+   {
+    "name": "Albania",
+    "aliases": [],
+    "wiki": "Albania"
+   },
+   {
+    "name": "Slovenia",
+    "aliases": [],
+    "wiki": "Slovenia"
+   },
+   {
+    "name": "Montenegro",
+    "aliases": [],
+    "wiki": "Montenegro"
+   },
+   {
+    "name": "Bosnia and Herzegovina",
+    "aliases": [
+     "Bosnia",
+     "Bosnia-Herzegovina"
+    ],
+    "wiki": "Bosnia and Herzegovina"
+   },
+   {
+    "name": "Monaco",
+    "aliases": [],
+    "wiki": "Monaco"
+   },
+   {
+    "name": "Palestine",
+    "aliases": [
+     "State of Palestine"
+    ],
+    "wiki": "Palestine"
+   }
+  ]
+ },
+ "Name a city that has hosted the Olympics": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Paris",
+    "aliases": [],
+    "wiki": "Paris"
+   },
+   {
+    "name": "London",
+    "aliases": [],
+    "wiki": "London"
+   },
+   {
+    "name": "Athens",
+    "aliases": [],
+    "wiki": "Athens"
+   },
+   {
+    "name": "Tokyo",
+    "aliases": [],
+    "wiki": "Tokyo"
+   },
+   {
+    "name": "Los Angeles",
+    "aliases": [
+     "LA"
+    ],
+    "wiki": "Los Angeles"
+   },
+   {
+    "name": "Rio de Janeiro",
+    "aliases": [
+     "Rio"
+    ],
+    "wiki": "Rio de Janeiro"
+   },
+   {
+    "name": "Beijing",
+    "aliases": [
+     "Peking"
+    ],
+    "wiki": "Beijing"
+   },
+   {
+    "name": "Sydney",
+    "aliases": [],
+    "wiki": "Sydney"
+   },
+   {
+    "name": "Atlanta",
+    "aliases": [],
+    "wiki": "Atlanta"
+   },
+   {
+    "name": "Barcelona",
+    "aliases": [],
+    "wiki": "Barcelona"
+   },
+   {
+    "name": "Seoul",
+    "aliases": [],
+    "wiki": "Seoul"
+   },
+   {
+    "name": "Moscow",
+    "aliases": [],
+    "wiki": "Moscow"
+   },
+   {
+    "name": "Montreal",
+    "aliases": [
+     "Montréal"
+    ],
+    "wiki": "Montreal"
+   },
+   {
+    "name": "Munich",
+    "aliases": [],
+    "wiki": "Munich"
+   },
+   {
+    "name": "Mexico City",
+    "aliases": [],
+    "wiki": "Mexico City"
+   },
+   {
+    "name": "Rome",
+    "aliases": [],
+    "wiki": "Rome"
+   },
+   {
+    "name": "Melbourne",
+    "aliases": [],
+    "wiki": "Melbourne"
+   },
+   {
+    "name": "Helsinki",
+    "aliases": [],
+    "wiki": "Helsinki"
+   },
+   {
+    "name": "Berlin",
+    "aliases": [],
+    "wiki": "Berlin"
+   },
+   {
+    "name": "Amsterdam",
+    "aliases": [],
+    "wiki": "Amsterdam"
+   },
+   {
+    "name": "Antwerp",
+    "aliases": [],
+    "wiki": "Antwerp"
+   },
+   {
+    "name": "Stockholm",
+    "aliases": [],
+    "wiki": "Stockholm"
+   },
+   {
+    "name": "St. Louis",
+    "aliases": [
+     "Saint Louis",
+     "St Louis"
+    ],
+    "wiki": "St. Louis"
+   },
+   {
+    "name": "Brisbane",
+    "aliases": [],
+    "wiki": "Brisbane"
+   },
+   {
+    "name": "Chamonix",
+    "aliases": [],
+    "wiki": "Chamonix"
+   },
+   {
+    "name": "St. Moritz",
+    "aliases": [
+     "St Moritz",
+     "Saint Moritz"
+    ],
+    "wiki": "St. Moritz"
+   },
+   {
+    "name": "Lake Placid",
+    "aliases": [],
+    "wiki": "Lake Placid, New York"
+   },
+   {
+    "name": "Garmisch-Partenkirchen",
+    "aliases": [
+     "Garmisch"
+    ],
+    "wiki": "Garmisch-Partenkirchen"
+   },
+   {
+    "name": "Oslo",
+    "aliases": [],
+    "wiki": "Oslo"
+   },
+   {
+    "name": "Cortina d'Ampezzo",
+    "aliases": [
+     "Cortina"
+    ],
+    "wiki": "Cortina d'Ampezzo"
+   },
+   {
+    "name": "Squaw Valley",
+    "aliases": [
+     "Olympic Valley",
+     "Palisades Tahoe"
+    ],
+    "wiki": "Palisades Tahoe"
+   },
+   {
+    "name": "Innsbruck",
+    "aliases": [],
+    "wiki": "Innsbruck"
+   },
+   {
+    "name": "Grenoble",
+    "aliases": [],
+    "wiki": "Grenoble"
+   },
+   {
+    "name": "Sapporo",
+    "aliases": [],
+    "wiki": "Sapporo"
+   },
+   {
+    "name": "Sarajevo",
+    "aliases": [],
+    "wiki": "Sarajevo"
+   },
+   {
+    "name": "Calgary",
+    "aliases": [],
+    "wiki": "Calgary"
+   },
+   {
+    "name": "Albertville",
+    "aliases": [],
+    "wiki": "Albertville"
+   },
+   {
+    "name": "Lillehammer",
+    "aliases": [],
+    "wiki": "Lillehammer"
+   },
+   {
+    "name": "Nagano",
+    "aliases": [],
+    "wiki": "Nagano (city)"
+   },
+   {
+    "name": "Salt Lake City",
+    "aliases": [],
+    "wiki": "Salt Lake City"
+   },
+   {
+    "name": "Turin",
+    "aliases": [
+     "Torino"
+    ],
+    "wiki": "Turin"
+   },
+   {
+    "name": "Vancouver",
+    "aliases": [],
+    "wiki": "Vancouver"
+   },
+   {
+    "name": "Sochi",
+    "aliases": [],
+    "wiki": "Sochi"
+   },
+   {
+    "name": "Pyeongchang",
+    "aliases": [
+     "PyeongChang"
+    ],
+    "wiki": "Pyeongchang County"
+   },
+   {
+    "name": "Milan",
+    "aliases": [
+     "Milano"
+    ],
+    "wiki": "Milan"
+   }
+  ]
+ }
+}

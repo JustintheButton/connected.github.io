@@ -1,0 +1,8158 @@
+{
+ "Name a scientific theory or law": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Theory of relativity",
+    "aliases": [
+     "Relativity",
+     "General relativity",
+     "Special relativity",
+     "Einstein's theory of relativity"
+    ],
+    "wiki": "Theory of relativity"
+   },
+   {
+    "name": "Theory of evolution",
+    "aliases": [
+     "Evolution",
+     "Evolution by natural selection",
+     "Natural selection",
+     "Darwin's theory of evolution"
+    ],
+    "wiki": "Evolution"
+   },
+   {
+    "name": "Big Bang theory",
+    "aliases": [
+     "Big Bang"
+    ],
+    "wiki": "Big Bang"
+   },
+   {
+    "name": "Law of gravity",
+    "aliases": [
+     "Gravity",
+     "Universal gravitation",
+     "Newton's law of universal gravitation",
+     "Law of universal gravitation"
+    ],
+    "wiki": "Newton's law of universal gravitation"
+   },
+   {
+    "name": "Newton's laws of motion",
+    "aliases": [
+     "Laws of motion",
+     "Newton's first law",
+     "Newton's second law",
+     "Newton's third law",
+     "Newton's laws"
+    ],
+    "wiki": "Newton's laws of motion"
+   },
+   {
+    "name": "Quantum mechanics",
+    "aliases": [
+     "Quantum theory"
+    ],
+    "wiki": "Quantum mechanics"
+   },
+   {
+    "name": "Germ theory",
+    "aliases": [
+     "Germ theory of disease"
+    ],
+    "wiki": "Germ theory of disease"
+   },
+   {
+    "name": "Cell theory",
+    "aliases": [],
+    "wiki": "Cell theory"
+   },
+   {
+    "name": "Plate tectonics",
+    "aliases": [
+     "Continental drift"
+    ],
+    "wiki": "Plate tectonics"
+   },
+   {
+    "name": "Atomic theory",
+    "aliases": [
+     "Atomic model"
+    ],
+    "wiki": "History of atomic theory"
+   },
+   {
+    "name": "String theory",
+    "aliases": [],
+    "wiki": "String theory"
+   },
+   {
+    "name": "Laws of thermodynamics",
+    "aliases": [
+     "Thermodynamics",
+     "First law of thermodynamics",
+     "Second law of thermodynamics",
+     "Third law of thermodynamics"
+    ],
+    "wiki": "Laws of thermodynamics"
+   },
+   {
+    "name": "Conservation of energy",
+    "aliases": [
+     "Law of conservation of energy",
+     "Energy conservation"
+    ],
+    "wiki": "Conservation of energy"
+   },
+   {
+    "name": "Conservation of mass",
+    "aliases": [
+     "Law of conservation of mass"
+    ],
+    "wiki": "Conservation of mass"
+   },
+   {
+    "name": "Conservation of momentum",
+    "aliases": [
+     "Law of conservation of momentum"
+    ],
+    "wiki": "Momentum"
+   },
+   {
+    "name": "Ohm's law",
+    "aliases": [],
+    "wiki": "Ohm's law"
+   },
+   {
+    "name": "Boyle's law",
+    "aliases": [],
+    "wiki": "Boyle's law"
+   },
+   {
+    "name": "Charles's law",
+    "aliases": [
+     "Charles law"
+    ],
+    "wiki": "Charles's law"
+   },
+   {
+    "name": "Ideal gas law",
+    "aliases": [
+     "Gas laws"
+    ],
+    "wiki": "Ideal gas law"
+   },
+   {
+    "name": "Hooke's law",
+    "aliases": [],
+    "wiki": "Hooke's law"
+   },
+   {
+    "name": "Kepler's laws",
+    "aliases": [
+     "Kepler's laws of planetary motion",
+     "Laws of planetary motion"
+    ],
+    "wiki": "Kepler's laws of planetary motion"
+   },
+   {
+    "name": "Coulomb's law",
+    "aliases": [],
+    "wiki": "Coulomb's law"
+   },
+   {
+    "name": "Faraday's law",
+    "aliases": [
+     "Faraday's law of induction",
+     "Law of induction"
+    ],
+    "wiki": "Faraday's law of induction"
+   },
+   {
+    "name": "Gauss's law",
+    "aliases": [
+     "Gauss law"
+    ],
+    "wiki": "Gauss's law"
+   },
+   {
+    "name": "Maxwell's equations",
+    "aliases": [
+     "Electromagnetism",
+     "Electromagnetic theory"
+    ],
+    "wiki": "Maxwell's equations"
+   },
+   {
+    "name": "Heliocentrism",
+    "aliases": [
+     "Heliocentric theory",
+     "Heliocentric model",
+     "Copernican theory"
+    ],
+    "wiki": "Heliocentrism"
+   },
+   {
+    "name": "Uncertainty principle",
+    "aliases": [
+     "Heisenberg uncertainty principle",
+     "Heisenberg's uncertainty principle"
+    ],
+    "wiki": "Uncertainty principle"
+   },
+   {
+    "name": "Pauli exclusion principle",
+    "aliases": [
+     "Exclusion principle"
+    ],
+    "wiki": "Pauli exclusion principle"
+   },
+   {
+    "name": "Law of Archimedes",
+    "aliases": [
+     "Archimedes' principle",
+     "Buoyancy"
+    ],
+    "wiki": "Archimedes' principle"
+   },
+   {
+    "name": "Bernoulli's principle",
+    "aliases": [
+     "Bernoulli's law",
+     "Bernoulli principle"
+    ],
+    "wiki": "Bernoulli's principle"
+   },
+   {
+    "name": "Pascal's law",
+    "aliases": [
+     "Pascal's principle"
+    ],
+    "wiki": "Pascal's law"
+   },
+   {
+    "name": "Avogadro's law",
+    "aliases": [
+     "Avogadro's hypothesis"
+    ],
+    "wiki": "Avogadro's law"
+   },
+   {
+    "name": "Hubble's law",
+    "aliases": [
+     "Hubble law",
+     "Hubble-Lemaitre law"
+    ],
+    "wiki": "Hubble's law"
+   },
+   {
+    "name": "Mendel's laws",
+    "aliases": [
+     "Mendelian inheritance",
+     "Laws of inheritance",
+     "Genetics"
+    ],
+    "wiki": "Mendelian inheritance"
+   },
+   {
+    "name": "Germ-line theory",
+    "aliases": [],
+    "wiki": "Germ theory of disease"
+   },
+   {
+    "name": "Steady state theory",
+    "aliases": [
+     "Steady-state model"
+    ],
+    "wiki": "Steady-state model"
+   },
+   {
+    "name": "Chaos theory",
+    "aliases": [
+     "Butterfly effect"
+    ],
+    "wiki": "Chaos theory"
+   },
+   {
+    "name": "Game theory",
+    "aliases": [],
+    "wiki": "Game theory"
+   },
+   {
+    "name": "Kinetic theory of gases",
+    "aliases": [
+     "Kinetic theory"
+    ],
+    "wiki": "Kinetic theory of gases"
+   },
+   {
+    "name": "Theory of everything",
+    "aliases": [
+     "Grand unified theory"
+    ],
+    "wiki": "Theory of everything"
+   },
+   {
+    "name": "Inflation theory",
+    "aliases": [
+     "Cosmic inflation"
+    ],
+    "wiki": "Cosmic inflation"
+   },
+   {
+    "name": "Dark matter",
+    "aliases": [],
+    "wiki": "Dark matter"
+   },
+   {
+    "name": "Standard Model",
+    "aliases": [
+     "Standard model of particle physics"
+    ],
+    "wiki": "Standard Model"
+   },
+   {
+    "name": "Quantum field theory",
+    "aliases": [],
+    "wiki": "Quantum field theory"
+   },
+   {
+    "name": "Wave-particle duality",
+    "aliases": [],
+    "wiki": "Wave–particle duality"
+   },
+   {
+    "name": "Snell's law",
+    "aliases": [
+     "Law of refraction"
+    ],
+    "wiki": "Snell's law"
+   },
+   {
+    "name": "Law of reflection",
+    "aliases": [],
+    "wiki": "Specular reflection"
+   },
+   {
+    "name": "Fourier's law",
+    "aliases": [],
+    "wiki": "Thermal conduction"
+   },
+   {
+    "name": "Le Chatelier's principle",
+    "aliases": [
+     "Le Chatelier"
+    ],
+    "wiki": "Le Chatelier's principle"
+   },
+   {
+    "name": "Periodic law",
+    "aliases": [
+     "Periodic table"
+    ],
+    "wiki": "Periodic table"
+   },
+   {
+    "name": "Law of definite proportions",
+    "aliases": [
+     "Proust's law"
+    ],
+    "wiki": "Law of definite proportions"
+   },
+   {
+    "name": "Dalton's law",
+    "aliases": [
+     "Dalton's law of partial pressures"
+    ],
+    "wiki": "Dalton's law"
+   },
+   {
+    "name": "Graham's law",
+    "aliases": [],
+    "wiki": "Graham's law"
+   },
+   {
+    "name": "Henry's law",
+    "aliases": [],
+    "wiki": "Henry's law"
+   },
+   {
+    "name": "Lamarckism",
+    "aliases": [
+     "Lamarck's theory"
+    ],
+    "wiki": "Lamarckism"
+   },
+   {
+    "name": "Endosymbiotic theory",
+    "aliases": [
+     "Endosymbiosis"
+    ],
+    "wiki": "Symbiogenesis"
+   },
+   {
+    "name": "Gaia hypothesis",
+    "aliases": [
+     "Gaia theory"
+    ],
+    "wiki": "Gaia hypothesis"
+   },
+   {
+    "name": "Spontaneous generation",
+    "aliases": [],
+    "wiki": "Spontaneous generation"
+   },
+   {
+    "name": "Phlogiston theory",
+    "aliases": [
+     "Phlogiston"
+    ],
+    "wiki": "Phlogiston theory"
+   },
+   {
+    "name": "Plum pudding model",
+    "aliases": [],
+    "wiki": "Plum pudding model"
+   },
+   {
+    "name": "Bohr model",
+    "aliases": [
+     "Bohr's atomic model"
+    ],
+    "wiki": "Bohr model"
+   },
+   {
+    "name": "Law of large numbers",
+    "aliases": [],
+    "wiki": "Law of large numbers"
+   },
+   {
+    "name": "Moore's law",
+    "aliases": [],
+    "wiki": "Moore's law"
+   },
+   {
+    "name": "Murphy's law",
+    "aliases": [],
+    "wiki": "Murphy's law"
+   },
+   {
+    "name": "Law of supply and demand",
+    "aliases": [
+     "Supply and demand"
+    ],
+    "wiki": "Supply and demand"
+   },
+   {
+    "name": "Theory of plate tectonics",
+    "aliases": [],
+    "wiki": "Plate tectonics"
+   },
+   {
+    "name": "Multiverse theory",
+    "aliases": [
+     "Multiverse"
+    ],
+    "wiki": "Multiverse"
+   },
+   {
+    "name": "Black hole theory",
+    "aliases": [
+     "Black hole"
+    ],
+    "wiki": "Black hole"
+   },
+   {
+    "name": "Superconductivity",
+    "aliases": [
+     "BCS theory"
+    ],
+    "wiki": "BCS theory"
+   },
+   {
+    "name": "Cosmic microwave background",
+    "aliases": [],
+    "wiki": "Cosmic microwave background"
+   },
+   {
+    "name": "Law of inertia",
+    "aliases": [
+     "Inertia"
+    ],
+    "wiki": "Inertia"
+   },
+   {
+    "name": "Law of conservation of charge",
+    "aliases": [
+     "Conservation of charge"
+    ],
+    "wiki": "Charge conservation"
+   },
+   {
+    "name": "Stefan-Boltzmann law",
+    "aliases": [],
+    "wiki": "Stefan–Boltzmann law"
+   },
+   {
+    "name": "Planck's law",
+    "aliases": [
+     "Blackbody radiation"
+    ],
+    "wiki": "Planck's law"
+   },
+   {
+    "name": "Biot-Savart law",
+    "aliases": [],
+    "wiki": "Biot–Savart law"
+   },
+   {
+    "name": "Lenz's law",
+    "aliases": [],
+    "wiki": "Lenz's law"
+   },
+   {
+    "name": "Kirchhoff's laws",
+    "aliases": [
+     "Kirchhoff's circuit laws"
+    ],
+    "wiki": "Kirchhoff's circuit laws"
+   },
+   {
+    "name": "Joule's law",
+    "aliases": [],
+    "wiki": "Joule heating"
+   },
+   {
+    "name": "Theory of punctuated equilibrium",
+    "aliases": [
+     "Punctuated equilibrium"
+    ],
+    "wiki": "Punctuated equilibrium"
+   },
+   {
+    "name": "Kin selection",
+    "aliases": [],
+    "wiki": "Kin selection"
+   },
+   {
+    "name": "Central dogma of molecular biology",
+    "aliases": [
+     "Central dogma"
+    ],
+    "wiki": "Central dogma of molecular biology"
+   }
+  ]
+ },
+ "Name a famous experiment": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Double-slit experiment",
+    "aliases": [
+     "Young's double-slit experiment",
+     "Double slit"
+    ],
+    "wiki": "Double-slit experiment"
+   },
+   {
+    "name": "Schrodinger's cat",
+    "aliases": [],
+    "wiki": "Schrödinger's cat"
+   },
+   {
+    "name": "Pavlov's dogs",
+    "aliases": [
+     "Pavlov's experiment",
+     "Classical conditioning",
+     "Pavlov's dog experiment"
+    ],
+    "wiki": "Classical conditioning"
+   },
+   {
+    "name": "Stanford prison experiment",
+    "aliases": [
+     "Zimbardo prison experiment",
+     "Prison experiment"
+    ],
+    "wiki": "Stanford prison experiment"
+   },
+   {
+    "name": "Milgram experiment",
+    "aliases": [
+     "Milgram obedience experiment",
+     "Obedience experiment",
+     "Milgram shock experiment"
+    ],
+    "wiki": "Milgram experiment"
+   },
+   {
+    "name": "Miller-Urey experiment",
+    "aliases": [
+     "Miller experiment"
+    ],
+    "wiki": "Miller–Urey experiment"
+   },
+   {
+    "name": "Michelson-Morley experiment",
+    "aliases": [],
+    "wiki": "Michelson–Morley experiment"
+   },
+   {
+    "name": "Rutherford gold foil experiment",
+    "aliases": [
+     "Gold foil experiment",
+     "Geiger-Marsden experiment",
+     "Rutherford experiment"
+    ],
+    "wiki": "Rutherford scattering experiments"
+   },
+   {
+    "name": "Oil drop experiment",
+    "aliases": [
+     "Millikan oil drop experiment",
+     "Millikan experiment"
+    ],
+    "wiki": "Oil drop experiment"
+   },
+   {
+    "name": "Cavendish experiment",
+    "aliases": [
+     "Cavendish torsion balance"
+    ],
+    "wiki": "Cavendish experiment"
+   },
+   {
+    "name": "Galileo's Leaning Tower of Pisa experiment",
+    "aliases": [
+     "Leaning Tower of Pisa experiment",
+     "Galileo's falling bodies experiment",
+     "Galileo's experiment"
+    ],
+    "wiki": "Galileo's Leaning Tower of Pisa experiment"
+   },
+   {
+    "name": "Franklin's kite experiment",
+    "aliases": [
+     "Kite experiment",
+     "Benjamin Franklin kite experiment",
+     "Ben Franklin's kite"
+    ],
+    "wiki": "Benjamin Franklin"
+   },
+   {
+    "name": "Bobo doll experiment",
+    "aliases": [
+     "Bobo doll"
+    ],
+    "wiki": "Bobo doll experiment"
+   },
+   {
+    "name": "Marshmallow test",
+    "aliases": [
+     "Stanford marshmallow experiment",
+     "Marshmallow experiment"
+    ],
+    "wiki": "Stanford marshmallow experiment"
+   },
+   {
+    "name": "Little Albert experiment",
+    "aliases": [
+     "Little Albert"
+    ],
+    "wiki": "Little Albert experiment"
+   },
+   {
+    "name": "Asch conformity experiments",
+    "aliases": [
+     "Asch experiment",
+     "Asch conformity experiment",
+     "Asch line experiment"
+    ],
+    "wiki": "Asch conformity experiments"
+   },
+   {
+    "name": "Hershey-Chase experiment",
+    "aliases": [],
+    "wiki": "Hershey–Chase experiment"
+   },
+   {
+    "name": "Meselson-Stahl experiment",
+    "aliases": [],
+    "wiki": "Meselson–Stahl experiment"
+   },
+   {
+    "name": "Griffith's experiment",
+    "aliases": [
+     "Griffith experiment"
+    ],
+    "wiki": "Griffith's experiment"
+   },
+   {
+    "name": "Mendel's pea plant experiments",
+    "aliases": [
+     "Mendel's pea experiment",
+     "Pea plant experiment",
+     "Mendel's experiments"
+    ],
+    "wiki": "Mendelian inheritance"
+   },
+   {
+    "name": "Skinner box",
+    "aliases": [
+     "Operant conditioning chamber",
+     "Skinner's box",
+     "Operant conditioning"
+    ],
+    "wiki": "Operant conditioning chamber"
+   },
+   {
+    "name": "Harlow's monkey experiments",
+    "aliases": [
+     "Harlow monkey experiment",
+     "Rhesus monkey experiment",
+     "Harlow's monkeys"
+    ],
+    "wiki": "Harry Harlow"
+   },
+   {
+    "name": "Stanford Milgram",
+    "aliases": [],
+    "wiki": "Milgram experiment"
+   },
+   {
+    "name": "Large Hadron Collider experiments",
+    "aliases": [
+     "LHC",
+     "Large Hadron Collider"
+    ],
+    "wiki": "Large Hadron Collider"
+   },
+   {
+    "name": "Eratosthenes' measurement of Earth",
+    "aliases": [
+     "Eratosthenes experiment",
+     "Eratosthenes"
+    ],
+    "wiki": "Eratosthenes"
+   },
+   {
+    "name": "Foucault pendulum",
+    "aliases": [
+     "Foucault's pendulum"
+    ],
+    "wiki": "Foucault pendulum"
+   },
+   {
+    "name": "Stern-Gerlach experiment",
+    "aliases": [],
+    "wiki": "Stern–Gerlach experiment"
+   },
+   {
+    "name": "Davisson-Germer experiment",
+    "aliases": [],
+    "wiki": "Davisson–Germer experiment"
+   },
+   {
+    "name": "Photoelectric effect experiment",
+    "aliases": [
+     "Photoelectric effect"
+    ],
+    "wiki": "Photoelectric effect"
+   },
+   {
+    "name": "Eddington experiment",
+    "aliases": [
+     "1919 eclipse experiment",
+     "Eddington eclipse experiment",
+     "Eddington's eclipse"
+    ],
+    "wiki": "Eddington experiment"
+   },
+   {
+    "name": "Pasteur's swan neck flask experiment",
+    "aliases": [
+     "Swan neck flask experiment",
+     "Pasteur's experiment",
+     "Pasteur swan neck"
+    ],
+    "wiki": "Spontaneous generation"
+   },
+   {
+    "name": "Redi's experiment",
+    "aliases": [
+     "Francesco Redi experiment"
+    ],
+    "wiki": "Francesco Redi"
+   },
+   {
+    "name": "Pavlov's conditioning",
+    "aliases": [],
+    "wiki": "Classical conditioning"
+   },
+   {
+    "name": "Rosenhan experiment",
+    "aliases": [
+     "Rosenhan's pseudopatient study",
+     "On Being Sane in Insane Places"
+    ],
+    "wiki": "Rosenhan experiment"
+   },
+   {
+    "name": "Robbers Cave experiment",
+    "aliases": [
+     "Robbers Cave"
+    ],
+    "wiki": "Realistic conflict theory"
+   },
+   {
+    "name": "Invisible gorilla experiment",
+    "aliases": [
+     "Invisible gorilla",
+     "Gorilla experiment",
+     "Selective attention test"
+    ],
+    "wiki": "Inattentional blindness"
+   },
+   {
+    "name": "Monster study",
+    "aliases": [],
+    "wiki": "Monster Study"
+   },
+   {
+    "name": "Tuskegee experiment",
+    "aliases": [
+     "Tuskegee syphilis study",
+     "Tuskegee study"
+    ],
+    "wiki": "Tuskegee Syphilis Study"
+   },
+   {
+    "name": "Wow experiment",
+    "aliases": [],
+    "wiki": "Wow! signal"
+   },
+   {
+    "name": "Trinity test",
+    "aliases": [
+     "Trinity"
+    ],
+    "wiki": "Trinity (nuclear test)"
+   },
+   {
+    "name": "Chicago Pile-1",
+    "aliases": [
+     "CP-1"
+    ],
+    "wiki": "Chicago Pile-1"
+   },
+   {
+    "name": "Cosmic ray experiment",
+    "aliases": [],
+    "wiki": "Cosmic ray"
+   },
+   {
+    "name": "Fizeau experiment",
+    "aliases": [
+     "Fizeau's experiment"
+    ],
+    "wiki": "Fizeau experiment"
+   },
+   {
+    "name": "Joule's paddle wheel experiment",
+    "aliases": [
+     "Joule experiment"
+    ],
+    "wiki": "James Prescott Joule"
+   },
+   {
+    "name": "Oersted's experiment",
+    "aliases": [
+     "Ørsted's experiment"
+    ],
+    "wiki": "Hans Christian Ørsted"
+   },
+   {
+    "name": "Wilhelm Wundt lab",
+    "aliases": [],
+    "wiki": "Wilhelm Wundt"
+   },
+   {
+    "name": "Lord of the Flies experiment",
+    "aliases": [],
+    "wiki": "Realistic conflict theory"
+   },
+   {
+    "name": "Hawthorne experiments",
+    "aliases": [
+     "Hawthorne effect",
+     "Hawthorne studies"
+    ],
+    "wiki": "Hawthorne effect"
+   },
+   {
+    "name": "Pigeon experiment",
+    "aliases": [],
+    "wiki": "Operant conditioning chamber"
+   },
+   {
+    "name": "Kitty Genovese",
+    "aliases": [],
+    "wiki": "Murder of Kitty Genovese"
+   },
+   {
+    "name": "Visual cliff experiment",
+    "aliases": [
+     "Visual cliff"
+    ],
+    "wiki": "Visual cliff"
+   },
+   {
+    "name": "Strange situation",
+    "aliases": [
+     "Ainsworth strange situation"
+    ],
+    "wiki": "Strange situation"
+   },
+   {
+    "name": "Blue Brain Project",
+    "aliases": [],
+    "wiki": "Blue Brain Project"
+   },
+   {
+    "name": "Biosphere 2",
+    "aliases": [],
+    "wiki": "Biosphere 2"
+   },
+   {
+    "name": "LIGO",
+    "aliases": [
+     "Gravitational wave detection"
+    ],
+    "wiki": "LIGO"
+   },
+   {
+    "name": "Dolly the sheep",
+    "aliases": [
+     "Dolly",
+     "Cloning of Dolly the sheep"
+    ],
+    "wiki": "Dolly (sheep)"
+   },
+   {
+    "name": "Franklin's electricity experiment",
+    "aliases": [],
+    "wiki": "Benjamin Franklin"
+   },
+   {
+    "name": "Newton's prism experiment",
+    "aliases": [
+     "Prism experiment",
+     "Newton's prism"
+    ],
+    "wiki": "Prism (optics)"
+   },
+   {
+    "name": "Pitch drop experiment",
+    "aliases": [
+     "Pitch drop"
+    ],
+    "wiki": "Pitch drop experiment"
+   },
+   {
+    "name": "Quantum eraser experiment",
+    "aliases": [
+     "Delayed-choice quantum eraser"
+    ],
+    "wiki": "Quantum eraser experiment"
+   },
+   {
+    "name": "Bell test",
+    "aliases": [
+     "Bell test experiments",
+     "Bell's theorem experiment"
+    ],
+    "wiki": "Bell test"
+   },
+   {
+    "name": "Torricelli's barometer",
+    "aliases": [
+     "Torricelli experiment"
+    ],
+    "wiki": "Evangelista Torricelli"
+   },
+   {
+    "name": "Magdeburg hemispheres",
+    "aliases": [],
+    "wiki": "Magdeburg hemispheres"
+   },
+   {
+    "name": "Lavoisier's experiments",
+    "aliases": [
+     "Lavoisier"
+    ],
+    "wiki": "Antoine Lavoisier"
+   },
+   {
+    "name": "Wason selection task",
+    "aliases": [
+     "Wason task"
+    ],
+    "wiki": "Wason selection task"
+   },
+   {
+    "name": "Ames room",
+    "aliases": [],
+    "wiki": "Ames room"
+   },
+   {
+    "name": "Stroop test",
+    "aliases": [
+     "Stroop effect"
+    ],
+    "wiki": "Stroop effect"
+   },
+   {
+    "name": "Cat in a box",
+    "aliases": [
+     "Thorndike's puzzle box",
+     "Puzzle box"
+    ],
+    "wiki": "Edward Thorndike"
+   }
+  ]
+ },
+ "Name a disease that has a vaccine": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Measles",
+    "aliases": [
+     "MMR"
+    ],
+    "wiki": "Measles"
+   },
+   {
+    "name": "Polio",
+    "aliases": [
+     "Poliomyelitis"
+    ],
+    "wiki": "Polio"
+   },
+   {
+    "name": "Smallpox",
+    "aliases": [],
+    "wiki": "Smallpox"
+   },
+   {
+    "name": "Influenza",
+    "aliases": [
+     "Flu",
+     "The flu",
+     "Seasonal flu"
+    ],
+    "wiki": "Influenza"
+   },
+   {
+    "name": "COVID-19",
+    "aliases": [
+     "Covid",
+     "Coronavirus",
+     "SARS-CoV-2"
+    ],
+    "wiki": "COVID-19"
+   },
+   {
+    "name": "Mumps",
+    "aliases": [],
+    "wiki": "Mumps"
+   },
+   {
+    "name": "Rubella",
+    "aliases": [
+     "German measles"
+    ],
+    "wiki": "Rubella"
+   },
+   {
+    "name": "Chickenpox",
+    "aliases": [
+     "Varicella"
+    ],
+    "wiki": "Chickenpox"
+   },
+   {
+    "name": "Tetanus",
+    "aliases": [
+     "Lockjaw"
+    ],
+    "wiki": "Tetanus"
+   },
+   {
+    "name": "Diphtheria",
+    "aliases": [],
+    "wiki": "Diphtheria"
+   },
+   {
+    "name": "Whooping cough",
+    "aliases": [
+     "Pertussis"
+    ],
+    "wiki": "Whooping cough"
+   },
+   {
+    "name": "Hepatitis B",
+    "aliases": [
+     "Hep B"
+    ],
+    "wiki": "Hepatitis B"
+   },
+   {
+    "name": "Hepatitis A",
+    "aliases": [
+     "Hep A"
+    ],
+    "wiki": "Hepatitis A"
+   },
+   {
+    "name": "HPV",
+    "aliases": [
+     "Human papillomavirus",
+     "Gardasil"
+    ],
+    "wiki": "Human papillomavirus infection"
+   },
+   {
+    "name": "Rabies",
+    "aliases": [],
+    "wiki": "Rabies"
+   },
+   {
+    "name": "Shingles",
+    "aliases": [
+     "Herpes zoster"
+    ],
+    "wiki": "Shingles"
+   },
+   {
+    "name": "Tuberculosis",
+    "aliases": [
+     "TB",
+     "BCG"
+    ],
+    "wiki": "Tuberculosis"
+   },
+   {
+    "name": "Yellow fever",
+    "aliases": [],
+    "wiki": "Yellow fever"
+   },
+   {
+    "name": "Typhoid",
+    "aliases": [
+     "Typhoid fever"
+    ],
+    "wiki": "Typhoid fever"
+   },
+   {
+    "name": "Cholera",
+    "aliases": [],
+    "wiki": "Cholera"
+   },
+   {
+    "name": "Meningitis",
+    "aliases": [
+     "Meningococcal disease",
+     "Meningococcal meningitis"
+    ],
+    "wiki": "Meningococcal disease"
+   },
+   {
+    "name": "Pneumonia",
+    "aliases": [
+     "Pneumococcal disease",
+     "Pneumococcal pneumonia"
+    ],
+    "wiki": "Pneumococcal infection"
+   },
+   {
+    "name": "Rotavirus",
+    "aliases": [],
+    "wiki": "Rotavirus"
+   },
+   {
+    "name": "Japanese encephalitis",
+    "aliases": [],
+    "wiki": "Japanese encephalitis"
+   },
+   {
+    "name": "Malaria",
+    "aliases": [],
+    "wiki": "Malaria"
+   },
+   {
+    "name": "Ebola",
+    "aliases": [
+     "Ebola virus disease"
+    ],
+    "wiki": "Ebola"
+   },
+   {
+    "name": "Anthrax",
+    "aliases": [],
+    "wiki": "Anthrax"
+   },
+   {
+    "name": "Hib",
+    "aliases": [
+     "Haemophilus influenzae type b",
+     "Haemophilus influenzae"
+    ],
+    "wiki": "Haemophilus influenzae"
+   },
+   {
+    "name": "RSV",
+    "aliases": [
+     "Respiratory syncytial virus"
+    ],
+    "wiki": "Respiratory syncytial virus"
+   },
+   {
+    "name": "Dengue",
+    "aliases": [
+     "Dengue fever"
+    ],
+    "wiki": "Dengue fever"
+   },
+   {
+    "name": "Tick-borne encephalitis",
+    "aliases": [
+     "TBE"
+    ],
+    "wiki": "Tick-borne encephalitis"
+   },
+   {
+    "name": "Plague",
+    "aliases": [
+     "Bubonic plague"
+    ],
+    "wiki": "Plague (disease)"
+   },
+   {
+    "name": "Mpox",
+    "aliases": [
+     "Monkeypox"
+    ],
+    "wiki": "Mpox"
+   },
+   {
+    "name": "Lyme disease",
+    "aliases": [
+     "Lyme"
+    ],
+    "wiki": "Lyme disease"
+   },
+   {
+    "name": "Zika",
+    "aliases": [
+     "Zika virus"
+    ],
+    "wiki": "Zika fever"
+   },
+   {
+    "name": "Chikungunya",
+    "aliases": [],
+    "wiki": "Chikungunya"
+   },
+   {
+    "name": "Hepatitis E",
+    "aliases": [],
+    "wiki": "Hepatitis E"
+   },
+   {
+    "name": "Cervical cancer",
+    "aliases": [],
+    "wiki": "Cervical cancer"
+   },
+   {
+    "name": "Q fever",
+    "aliases": [],
+    "wiki": "Q fever"
+   },
+   {
+    "name": "Adenovirus",
+    "aliases": [],
+    "wiki": "Adenoviridae"
+   },
+   {
+    "name": "Brucellosis",
+    "aliases": [],
+    "wiki": "Brucellosis"
+   },
+   {
+    "name": "Leprosy",
+    "aliases": [],
+    "wiki": "Leprosy"
+   },
+   {
+    "name": "Swine flu",
+    "aliases": [
+     "H1N1"
+    ],
+    "wiki": "2009 swine flu pandemic"
+   },
+   {
+    "name": "Bird flu",
+    "aliases": [
+     "Avian influenza",
+     "H5N1"
+    ],
+    "wiki": "Avian influenza"
+   },
+   {
+    "name": "Hepatitis",
+    "aliases": [],
+    "wiki": "Hepatitis"
+   },
+   {
+    "name": "Lassa fever",
+    "aliases": [],
+    "wiki": "Lassa fever"
+   },
+   {
+    "name": "Cytomegalovirus",
+    "aliases": [
+     "CMV"
+    ],
+    "wiki": "Cytomegalovirus"
+   },
+   {
+    "name": "Hand, foot and mouth disease",
+    "aliases": [
+     "Hand foot and mouth"
+    ],
+    "wiki": "Hand, foot, and mouth disease"
+   },
+   {
+    "name": "Marburg",
+    "aliases": [
+     "Marburg virus disease"
+    ],
+    "wiki": "Marburg virus disease"
+   },
+   {
+    "name": "Haemophilus",
+    "aliases": [],
+    "wiki": "Haemophilus influenzae"
+   },
+   {
+    "name": "Pneumococcus",
+    "aliases": [],
+    "wiki": "Streptococcus pneumoniae"
+   },
+   {
+    "name": "Lung infection",
+    "aliases": [],
+    "wiki": "Pneumonia"
+   },
+   {
+    "name": "Foot-and-mouth disease",
+    "aliases": [],
+    "wiki": "Foot-and-mouth disease"
+   },
+   {
+    "name": "Canine distemper",
+    "aliases": [
+     "Distemper"
+    ],
+    "wiki": "Canine distemper"
+   },
+   {
+    "name": "Parvovirus",
+    "aliases": [
+     "Parvo",
+     "Canine parvovirus"
+    ],
+    "wiki": "Canine parvovirus"
+   },
+   {
+    "name": "Kennel cough",
+    "aliases": [],
+    "wiki": "Kennel cough"
+   },
+   {
+    "name": "Feline leukemia",
+    "aliases": [
+     "FeLV"
+    ],
+    "wiki": "Feline leukemia virus"
+   },
+   {
+    "name": "Cowpox",
+    "aliases": [],
+    "wiki": "Cowpox"
+   }
+  ]
+ },
+ "Name a part of the human body": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Heart",
+    "aliases": [],
+    "wiki": "Heart"
+   },
+   {
+    "name": "Brain",
+    "aliases": [],
+    "wiki": "Human brain"
+   },
+   {
+    "name": "Arm",
+    "aliases": [],
+    "wiki": "Arm"
+   },
+   {
+    "name": "Leg",
+    "aliases": [],
+    "wiki": "Human leg"
+   },
+   {
+    "name": "Hand",
+    "aliases": [],
+    "wiki": "Hand"
+   },
+   {
+    "name": "Foot",
+    "aliases": [],
+    "wiki": "Foot"
+   },
+   {
+    "name": "Head",
+    "aliases": [],
+    "wiki": "Human head"
+   },
+   {
+    "name": "Eye",
+    "aliases": [],
+    "wiki": "Human eye"
+   },
+   {
+    "name": "Ear",
+    "aliases": [],
+    "wiki": "Ear"
+   },
+   {
+    "name": "Nose",
+    "aliases": [],
+    "wiki": "Human nose"
+   },
+   {
+    "name": "Mouth",
+    "aliases": [],
+    "wiki": "Mouth"
+   },
+   {
+    "name": "Lungs",
+    "aliases": [
+     "Lung"
+    ],
+    "wiki": "Lung"
+   },
+   {
+    "name": "Liver",
+    "aliases": [],
+    "wiki": "Liver"
+   },
+   {
+    "name": "Kidney",
+    "aliases": [
+     "Kidneys"
+    ],
+    "wiki": "Kidney"
+   },
+   {
+    "name": "Stomach",
+    "aliases": [],
+    "wiki": "Stomach"
+   },
+   {
+    "name": "Skin",
+    "aliases": [],
+    "wiki": "Human skin"
+   },
+   {
+    "name": "Finger",
+    "aliases": [
+     "Fingers"
+    ],
+    "wiki": "Finger"
+   },
+   {
+    "name": "Toe",
+    "aliases": [
+     "Toes"
+    ],
+    "wiki": "Toe"
+   },
+   {
+    "name": "Knee",
+    "aliases": [],
+    "wiki": "Knee"
+   },
+   {
+    "name": "Elbow",
+    "aliases": [],
+    "wiki": "Elbow"
+   },
+   {
+    "name": "Shoulder",
+    "aliases": [],
+    "wiki": "Shoulder"
+   },
+   {
+    "name": "Neck",
+    "aliases": [],
+    "wiki": "Neck"
+   },
+   {
+    "name": "Back",
+    "aliases": [],
+    "wiki": "Human back"
+   },
+   {
+    "name": "Spine",
+    "aliases": [
+     "Backbone",
+     "Vertebral column"
+    ],
+    "wiki": "Spinal column"
+   },
+   {
+    "name": "Chest",
+    "aliases": [],
+    "wiki": "Thorax"
+   },
+   {
+    "name": "Hip",
+    "aliases": [],
+    "wiki": "Hip"
+   },
+   {
+    "name": "Ankle",
+    "aliases": [],
+    "wiki": "Ankle"
+   },
+   {
+    "name": "Wrist",
+    "aliases": [],
+    "wiki": "Wrist"
+   },
+   {
+    "name": "Thumb",
+    "aliases": [],
+    "wiki": "Thumb"
+   },
+   {
+    "name": "Tongue",
+    "aliases": [],
+    "wiki": "Tongue"
+   },
+   {
+    "name": "Teeth",
+    "aliases": [
+     "Tooth"
+    ],
+    "wiki": "Tooth"
+   },
+   {
+    "name": "Hair",
+    "aliases": [],
+    "wiki": "Hair"
+   },
+   {
+    "name": "Face",
+    "aliases": [],
+    "wiki": "Face"
+   },
+   {
+    "name": "Chin",
+    "aliases": [],
+    "wiki": "Chin"
+   },
+   {
+    "name": "Cheek",
+    "aliases": [],
+    "wiki": "Cheek"
+   },
+   {
+    "name": "Forehead",
+    "aliases": [],
+    "wiki": "Forehead"
+   },
+   {
+    "name": "Eyebrow",
+    "aliases": [],
+    "wiki": "Eyebrow"
+   },
+   {
+    "name": "Eyelid",
+    "aliases": [],
+    "wiki": "Eyelid"
+   },
+   {
+    "name": "Lip",
+    "aliases": [
+     "Lips"
+    ],
+    "wiki": "Lip"
+   },
+   {
+    "name": "Jaw",
+    "aliases": [],
+    "wiki": "Jaw"
+   },
+   {
+    "name": "Throat",
+    "aliases": [],
+    "wiki": "Throat"
+   },
+   {
+    "name": "Belly button",
+    "aliases": [
+     "Navel"
+    ],
+    "wiki": "Navel"
+   },
+   {
+    "name": "Stomach muscles",
+    "aliases": [
+     "Abs",
+     "Abdominal muscles"
+    ],
+    "wiki": "Abdomen"
+   },
+   {
+    "name": "Abdomen",
+    "aliases": [
+     "Belly",
+     "Tummy"
+    ],
+    "wiki": "Abdomen"
+   },
+   {
+    "name": "Skull",
+    "aliases": [],
+    "wiki": "Skull"
+   },
+   {
+    "name": "Rib",
+    "aliases": [
+     "Ribs",
+     "Rib cage"
+    ],
+    "wiki": "Rib cage"
+   },
+   {
+    "name": "Bone",
+    "aliases": [
+     "Bones",
+     "Skeleton"
+    ],
+    "wiki": "Human skeleton"
+   },
+   {
+    "name": "Muscle",
+    "aliases": [
+     "Muscles"
+    ],
+    "wiki": "Muscle"
+   },
+   {
+    "name": "Femur",
+    "aliases": [
+     "Thigh bone"
+    ],
+    "wiki": "Femur"
+   },
+   {
+    "name": "Thigh",
+    "aliases": [],
+    "wiki": "Thigh"
+   },
+   {
+    "name": "Calf",
+    "aliases": [],
+    "wiki": "Calf (leg)"
+   },
+   {
+    "name": "Shin",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Heel",
+    "aliases": [],
+    "wiki": "Heel"
+   },
+   {
+    "name": "Palm",
+    "aliases": [],
+    "wiki": "Hand"
+   },
+   {
+    "name": "Armpit",
+    "aliases": [
+     "Underarm"
+    ],
+    "wiki": "Axilla"
+   },
+   {
+    "name": "Bicep",
+    "aliases": [
+     "Biceps"
+    ],
+    "wiki": "Biceps"
+   },
+   {
+    "name": "Tricep",
+    "aliases": [
+     "Triceps"
+    ],
+    "wiki": "Triceps"
+   },
+   {
+    "name": "Pancreas",
+    "aliases": [],
+    "wiki": "Pancreas"
+   },
+   {
+    "name": "Spleen",
+    "aliases": [],
+    "wiki": "Spleen"
+   },
+   {
+    "name": "Gallbladder",
+    "aliases": [],
+    "wiki": "Gallbladder"
+   },
+   {
+    "name": "Bladder",
+    "aliases": [
+     "Urinary bladder"
+    ],
+    "wiki": "Bladder"
+   },
+   {
+    "name": "Intestine",
+    "aliases": [
+     "Intestines",
+     "Bowel",
+     "Small intestine",
+     "Large intestine",
+     "Gut"
+    ],
+    "wiki": "Gastrointestinal tract"
+   },
+   {
+    "name": "Colon",
+    "aliases": [],
+    "wiki": "Large intestine"
+   },
+   {
+    "name": "Appendix",
+    "aliases": [],
+    "wiki": "Appendix (anatomy)"
+   },
+   {
+    "name": "Esophagus",
+    "aliases": [
+     "Oesophagus",
+     "Gullet"
+    ],
+    "wiki": "Esophagus"
+   },
+   {
+    "name": "Trachea",
+    "aliases": [
+     "Windpipe"
+    ],
+    "wiki": "Trachea"
+   },
+   {
+    "name": "Larynx",
+    "aliases": [
+     "Voice box"
+    ],
+    "wiki": "Larynx"
+   },
+   {
+    "name": "Tonsils",
+    "aliases": [
+     "Tonsil"
+    ],
+    "wiki": "Tonsil"
+   },
+   {
+    "name": "Thyroid",
+    "aliases": [
+     "Thyroid gland"
+    ],
+    "wiki": "Thyroid"
+   },
+   {
+    "name": "Artery",
+    "aliases": [
+     "Arteries"
+    ],
+    "wiki": "Artery"
+   },
+   {
+    "name": "Vein",
+    "aliases": [
+     "Veins"
+    ],
+    "wiki": "Vein"
+   },
+   {
+    "name": "Blood",
+    "aliases": [],
+    "wiki": "Blood"
+   },
+   {
+    "name": "Nerve",
+    "aliases": [
+     "Nerves"
+    ],
+    "wiki": "Nerve"
+   },
+   {
+    "name": "Tendon",
+    "aliases": [
+     "Achilles tendon"
+    ],
+    "wiki": "Tendon"
+   },
+   {
+    "name": "Ligament",
+    "aliases": [],
+    "wiki": "Ligament"
+   },
+   {
+    "name": "Cartilage",
+    "aliases": [],
+    "wiki": "Cartilage"
+   },
+   {
+    "name": "Nail",
+    "aliases": [
+     "Fingernail",
+     "Toenail",
+     "Nails"
+    ],
+    "wiki": "Nail (anatomy)"
+   },
+   {
+    "name": "Pelvis",
+    "aliases": [],
+    "wiki": "Pelvis"
+   },
+   {
+    "name": "Collarbone",
+    "aliases": [
+     "Clavicle"
+    ],
+    "wiki": "Clavicle"
+   },
+   {
+    "name": "Shoulder blade",
+    "aliases": [
+     "Scapula"
+    ],
+    "wiki": "Scapula"
+   },
+   {
+    "name": "Kneecap",
+    "aliases": [
+     "Patella"
+    ],
+    "wiki": "Patella"
+   },
+   {
+    "name": "Tibia",
+    "aliases": [],
+    "wiki": "Tibia"
+   },
+   {
+    "name": "Humerus",
+    "aliases": [
+     "Funny bone"
+    ],
+    "wiki": "Humerus"
+   },
+   {
+    "name": "Sternum",
+    "aliases": [
+     "Breastbone"
+    ],
+    "wiki": "Sternum"
+   },
+   {
+    "name": "Eardrum",
+    "aliases": [],
+    "wiki": "Eardrum"
+   },
+   {
+    "name": "Retina",
+    "aliases": [],
+    "wiki": "Retina"
+   },
+   {
+    "name": "Pupil",
+    "aliases": [],
+    "wiki": "Pupil"
+   },
+   {
+    "name": "Cornea",
+    "aliases": [],
+    "wiki": "Cornea"
+   },
+   {
+    "name": "Iris",
+    "aliases": [],
+    "wiki": "Iris (anatomy)"
+   },
+   {
+    "name": "Nostril",
+    "aliases": [
+     "Nostrils"
+    ],
+    "wiki": "Nostril"
+   },
+   {
+    "name": "Temple",
+    "aliases": [],
+    "wiki": "Temple (anatomy)"
+   },
+   {
+    "name": "Scalp",
+    "aliases": [],
+    "wiki": "Scalp"
+   },
+   {
+    "name": "Waist",
+    "aliases": [],
+    "wiki": "Waist"
+   },
+   {
+    "name": "Buttocks",
+    "aliases": [
+     "Butt",
+     "Bottom",
+     "Glutes",
+     "Bum"
+    ],
+    "wiki": "Buttocks"
+   },
+   {
+    "name": "Groin",
+    "aliases": [],
+    "wiki": "Groin"
+   },
+   {
+    "name": "Diaphragm",
+    "aliases": [],
+    "wiki": "Thoracic diaphragm"
+   },
+   {
+    "name": "Pinky",
+    "aliases": [
+     "Little finger",
+     "Pinkie"
+    ],
+    "wiki": "Little finger"
+   },
+   {
+    "name": "Index finger",
+    "aliases": [
+     "Pointer finger",
+     "Forefinger"
+    ],
+    "wiki": "Index finger"
+   },
+   {
+    "name": "Middle finger",
+    "aliases": [],
+    "wiki": "Middle finger"
+   },
+   {
+    "name": "Ring finger",
+    "aliases": [],
+    "wiki": "Ring finger"
+   },
+   {
+    "name": "Big toe",
+    "aliases": [
+     "Hallux"
+    ],
+    "wiki": "Toe"
+   },
+   {
+    "name": "Knuckle",
+    "aliases": [
+     "Knuckles"
+    ],
+    "wiki": "Knuckle"
+   },
+   {
+    "name": "Uvula",
+    "aliases": [],
+    "wiki": "Uvula"
+   },
+   {
+    "name": "Gums",
+    "aliases": [
+     "Gum"
+    ],
+    "wiki": "Gums"
+   },
+   {
+    "name": "Ovary",
+    "aliases": [
+     "Ovaries"
+    ],
+    "wiki": "Ovary"
+   },
+   {
+    "name": "Uterus",
+    "aliases": [
+     "Womb"
+    ],
+    "wiki": "Uterus"
+   },
+   {
+    "name": "Prostate",
+    "aliases": [],
+    "wiki": "Prostate"
+   },
+   {
+    "name": "Adrenal gland",
+    "aliases": [],
+    "wiki": "Adrenal gland"
+   },
+   {
+    "name": "Pituitary gland",
+    "aliases": [
+     "Pituitary"
+    ],
+    "wiki": "Pituitary gland"
+   },
+   {
+    "name": "Hypothalamus",
+    "aliases": [],
+    "wiki": "Hypothalamus"
+   },
+   {
+    "name": "Cerebellum",
+    "aliases": [],
+    "wiki": "Cerebellum"
+   },
+   {
+    "name": "Spinal cord",
+    "aliases": [],
+    "wiki": "Spinal cord"
+   }
+  ]
+ },
+ "Name a famous equation or constant": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "E=mc2",
+    "aliases": [
+     "E equals mc squared",
+     "Mass-energy equivalence",
+     "Einstein's equation"
+    ],
+    "wiki": "Mass–energy equivalence"
+   },
+   {
+    "name": "Pi",
+    "aliases": [
+     "3.14",
+     "3.14159"
+    ],
+    "wiki": "Pi"
+   },
+   {
+    "name": "Pythagorean theorem",
+    "aliases": [
+     "Pythagoras",
+     "a2+b2=c2",
+     "Pythagorean equation",
+     "Pythagoras' theorem"
+    ],
+    "wiki": "Pythagorean theorem"
+   },
+   {
+    "name": "Euler's number",
+    "aliases": [
+     "e",
+     "Euler's constant",
+     "2.718"
+    ],
+    "wiki": "E (mathematical constant)"
+   },
+   {
+    "name": "Euler's identity",
+    "aliases": [
+     "e^(iπ)+1=0",
+     "Euler's formula"
+    ],
+    "wiki": "Euler's identity"
+   },
+   {
+    "name": "Speed of light",
+    "aliases": [
+     "c",
+     "Speed of light in vacuum"
+    ],
+    "wiki": "Speed of light"
+   },
+   {
+    "name": "Golden ratio",
+    "aliases": [
+     "Phi",
+     "Golden mean",
+     "1.618"
+    ],
+    "wiki": "Golden ratio"
+   },
+   {
+    "name": "Newton's second law",
+    "aliases": [
+     "F=ma",
+     "Force equals mass times acceleration"
+    ],
+    "wiki": "Newton's laws of motion"
+   },
+   {
+    "name": "Gravitational constant",
+    "aliases": [
+     "Big G",
+     "G",
+     "Newton's gravitational constant"
+    ],
+    "wiki": "Gravitational constant"
+   },
+   {
+    "name": "Avogadro's number",
+    "aliases": [
+     "Avogadro constant",
+     "Avogadro's constant",
+     "Mole"
+    ],
+    "wiki": "Avogadro constant"
+   },
+   {
+    "name": "Planck's constant",
+    "aliases": [
+     "Planck constant",
+     "h"
+    ],
+    "wiki": "Planck constant"
+   },
+   {
+    "name": "Boltzmann constant",
+    "aliases": [
+     "Boltzmann's constant",
+     "k"
+    ],
+    "wiki": "Boltzmann constant"
+   },
+   {
+    "name": "Schrodinger equation",
+    "aliases": [
+     "Schrodinger's equation"
+    ],
+    "wiki": "Schrödinger equation"
+   },
+   {
+    "name": "Quadratic formula",
+    "aliases": [
+     "Quadratic equation"
+    ],
+    "wiki": "Quadratic formula"
+   },
+   {
+    "name": "Maxwell's equations",
+    "aliases": [],
+    "wiki": "Maxwell's equations"
+   },
+   {
+    "name": "Navier-Stokes equations",
+    "aliases": [
+     "Navier Stokes"
+    ],
+    "wiki": "Navier–Stokes equations"
+   },
+   {
+    "name": "Drake equation",
+    "aliases": [],
+    "wiki": "Drake equation"
+   },
+   {
+    "name": "Ideal gas law",
+    "aliases": [
+     "PV=nRT",
+     "Gas equation"
+    ],
+    "wiki": "Ideal gas law"
+   },
+   {
+    "name": "Ohm's law",
+    "aliases": [
+     "V=IR"
+    ],
+    "wiki": "Ohm's law"
+   },
+   {
+    "name": "Einstein field equations",
+    "aliases": [
+     "Field equations"
+    ],
+    "wiki": "Einstein field equations"
+   },
+   {
+    "name": "Dirac equation",
+    "aliases": [],
+    "wiki": "Dirac equation"
+   },
+   {
+    "name": "Black-Scholes equation",
+    "aliases": [
+     "Black Scholes",
+     "Black-Scholes model",
+     "Black-Scholes formula"
+    ],
+    "wiki": "Black–Scholes equation"
+   },
+   {
+    "name": "Bayes' theorem",
+    "aliases": [
+     "Bayes' rule"
+    ],
+    "wiki": "Bayes' theorem"
+   },
+   {
+    "name": "Fibonacci sequence",
+    "aliases": [
+     "Fibonacci numbers",
+     "Fibonacci"
+    ],
+    "wiki": "Fibonacci sequence"
+   },
+   {
+    "name": "Imaginary unit",
+    "aliases": [
+     "i",
+     "Square root of -1",
+     "Square root of negative one"
+    ],
+    "wiki": "Imaginary unit"
+   },
+   {
+    "name": "Fine-structure constant",
+    "aliases": [
+     "Alpha",
+     "1/137"
+    ],
+    "wiki": "Fine-structure constant"
+   },
+   {
+    "name": "Gas constant",
+    "aliases": [
+     "Universal gas constant",
+     "R",
+     "Ideal gas constant"
+    ],
+    "wiki": "Gas constant"
+   },
+   {
+    "name": "Coulomb's constant",
+    "aliases": [],
+    "wiki": "Coulomb's law"
+   },
+   {
+    "name": "Absolute zero",
+    "aliases": [
+     "Zero Kelvin",
+     "-273.15"
+    ],
+    "wiki": "Absolute zero"
+   },
+   {
+    "name": "Acceleration due to gravity",
+    "aliases": [
+     "9.8",
+     "9.81",
+     "Gravitational acceleration",
+     "9.8 m/s2"
+    ],
+    "wiki": "Standard gravity"
+   },
+   {
+    "name": "Square root of 2",
+    "aliases": [
+     "Pythagoras' constant",
+     "1.414",
+     "Root 2"
+    ],
+    "wiki": "Square root of 2"
+   },
+   {
+    "name": "Tau",
+    "aliases": [
+     "Tau constant",
+     "2π"
+    ],
+    "wiki": "Pi"
+   },
+   {
+    "name": "Euler-Mascheroni constant",
+    "aliases": [
+     "Euler's gamma",
+     "Gamma"
+    ],
+    "wiki": "Euler's constant"
+   },
+   {
+    "name": "Riemann hypothesis",
+    "aliases": [
+     "Riemann zeta function"
+    ],
+    "wiki": "Riemann hypothesis"
+   },
+   {
+    "name": "Fermat's last theorem",
+    "aliases": [
+     "Fermat's theorem",
+     "a^n+b^n=c^n"
+    ],
+    "wiki": "Fermat's Last Theorem"
+   },
+   {
+    "name": "Area of a circle",
+    "aliases": [
+     "πr²",
+     "Pi r squared",
+     "Circle area formula"
+    ],
+    "wiki": "Area of a circle"
+   },
+   {
+    "name": "Heisenberg uncertainty principle",
+    "aliases": [
+     "Uncertainty principle"
+    ],
+    "wiki": "Uncertainty principle"
+   },
+   {
+    "name": "Law of cosines",
+    "aliases": [
+     "Cosine rule"
+    ],
+    "wiki": "Law of cosines"
+   },
+   {
+    "name": "Law of sines",
+    "aliases": [
+     "Sine rule"
+    ],
+    "wiki": "Law of sines"
+   },
+   {
+    "name": "Distance formula",
+    "aliases": [],
+    "wiki": "Euclidean distance"
+   },
+   {
+    "name": "Slope-intercept form",
+    "aliases": [
+     "y=mx+b"
+    ],
+    "wiki": "Linear equation"
+   },
+   {
+    "name": "Compound interest formula",
+    "aliases": [
+     "Compound interest"
+    ],
+    "wiki": "Compound interest"
+   },
+   {
+    "name": "Kinetic energy",
+    "aliases": [
+     "KE=1/2mv²",
+     "Kinetic energy formula"
+    ],
+    "wiki": "Kinetic energy"
+   },
+   {
+    "name": "Gravitational potential energy",
+    "aliases": [
+     "PE=mgh",
+     "mgh"
+    ],
+    "wiki": "Potential energy"
+   },
+   {
+    "name": "Bernoulli's equation",
+    "aliases": [
+     "Bernoulli equation"
+    ],
+    "wiki": "Bernoulli's principle"
+   },
+   {
+    "name": "Lorentz factor",
+    "aliases": [
+     "Lorentz transformation",
+     "Lorentz transformations"
+    ],
+    "wiki": "Lorentz factor"
+   },
+   {
+    "name": "Planck length",
+    "aliases": [],
+    "wiki": "Planck units"
+   },
+   {
+    "name": "Stefan-Boltzmann constant",
+    "aliases": [],
+    "wiki": "Stefan–Boltzmann law"
+   },
+   {
+    "name": "Hubble constant",
+    "aliases": [
+     "Hubble's constant"
+    ],
+    "wiki": "Hubble's law"
+   },
+   {
+    "name": "Cosmological constant",
+    "aliases": [
+     "Lambda"
+    ],
+    "wiki": "Cosmological constant"
+   },
+   {
+    "name": "Chandrasekhar limit",
+    "aliases": [],
+    "wiki": "Chandrasekhar limit"
+   },
+   {
+    "name": "Gaussian distribution",
+    "aliases": [
+     "Normal distribution",
+     "Bell curve"
+    ],
+    "wiki": "Normal distribution"
+   },
+   {
+    "name": "Central limit theorem",
+    "aliases": [],
+    "wiki": "Central limit theorem"
+   },
+   {
+    "name": "Fundamental theorem of calculus",
+    "aliases": [],
+    "wiki": "Fundamental theorem of calculus"
+   },
+   {
+    "name": "Taylor series",
+    "aliases": [],
+    "wiki": "Taylor series"
+   },
+   {
+    "name": "Fourier transform",
+    "aliases": [],
+    "wiki": "Fourier transform"
+   },
+   {
+    "name": "Pi day",
+    "aliases": [],
+    "wiki": "Pi Day"
+   },
+   {
+    "name": "Zero",
+    "aliases": [
+     "0"
+    ],
+    "wiki": "0"
+   },
+   {
+    "name": "Faraday constant",
+    "aliases": [],
+    "wiki": "Faraday constant"
+   },
+   {
+    "name": "Elementary charge",
+    "aliases": [
+     "Charge of an electron",
+     "Electron charge"
+    ],
+    "wiki": "Elementary charge"
+   },
+   {
+    "name": "Vacuum permittivity",
+    "aliases": [
+     "Permittivity of free space"
+    ],
+    "wiki": "Vacuum permittivity"
+   },
+   {
+    "name": "Kepler's third law",
+    "aliases": [],
+    "wiki": "Kepler's laws of planetary motion"
+   },
+   {
+    "name": "Snell's law",
+    "aliases": [],
+    "wiki": "Snell's law"
+   },
+   {
+    "name": "De Broglie equation",
+    "aliases": [
+     "De Broglie wavelength"
+    ],
+    "wiki": "Matter wave"
+   },
+   {
+    "name": "Arrhenius equation",
+    "aliases": [],
+    "wiki": "Arrhenius equation"
+   },
+   {
+    "name": "Nernst equation",
+    "aliases": [],
+    "wiki": "Nernst equation"
+   },
+   {
+    "name": "Henderson-Hasselbalch equation",
+    "aliases": [
+     "Henderson Hasselbalch"
+    ],
+    "wiki": "Henderson–Hasselbalch equation"
+   },
+   {
+    "name": "Michaelis-Menten equation",
+    "aliases": [
+     "Michaelis Menten"
+    ],
+    "wiki": "Michaelis–Menten kinetics"
+   },
+   {
+    "name": "Hardy-Weinberg equation",
+    "aliases": [
+     "Hardy Weinberg principle",
+     "Hardy-Weinberg"
+    ],
+    "wiki": "Hardy–Weinberg principle"
+   },
+   {
+    "name": "Lotka-Volterra equations",
+    "aliases": [
+     "Predator-prey equations"
+    ],
+    "wiki": "Lotka–Volterra equations"
+   },
+   {
+    "name": "Shannon entropy",
+    "aliases": [
+     "Entropy formula",
+     "Information entropy"
+    ],
+    "wiki": "Entropy (information theory)"
+   },
+   {
+    "name": "Boltzmann's entropy formula",
+    "aliases": [
+     "S=k log W",
+     "Entropy"
+    ],
+    "wiki": "Boltzmann's entropy formula"
+   },
+   {
+    "name": "Wave equation",
+    "aliases": [],
+    "wiki": "Wave equation"
+   },
+   {
+    "name": "Heat equation",
+    "aliases": [],
+    "wiki": "Heat equation"
+   },
+   {
+    "name": "Laplace's equation",
+    "aliases": [
+     "Laplace equation"
+    ],
+    "wiki": "Laplace's equation"
+   },
+   {
+    "name": "Poisson's equation",
+    "aliases": [
+     "Poisson equation"
+    ],
+    "wiki": "Poisson's equation"
+   },
+   {
+    "name": "Kolmogorov complexity",
+    "aliases": [],
+    "wiki": "Kolmogorov complexity"
+   },
+   {
+    "name": "Feigenbaum constant",
+    "aliases": [],
+    "wiki": "Feigenbaum constants"
+   },
+   {
+    "name": "Apery's constant",
+    "aliases": [],
+    "wiki": "Apéry's constant"
+   },
+   {
+    "name": "Catalan's constant",
+    "aliases": [],
+    "wiki": "Catalan's constant"
+   },
+   {
+    "name": "Mach number",
+    "aliases": [
+     "Mach"
+    ],
+    "wiki": "Mach number"
+   },
+   {
+    "name": "Reynolds number",
+    "aliases": [],
+    "wiki": "Reynolds number"
+   },
+   {
+    "name": "Euler's polyhedron formula",
+    "aliases": [
+     "Euler characteristic"
+    ],
+    "wiki": "Euler characteristic"
+   },
+   {
+    "name": "Binomial theorem",
+    "aliases": [],
+    "wiki": "Binomial theorem"
+   },
+   {
+    "name": "Gauss's law",
+    "aliases": [],
+    "wiki": "Gauss's law"
+   },
+   {
+    "name": "Lagrangian",
+    "aliases": [
+     "Lagrangian mechanics"
+    ],
+    "wiki": "Lagrangian mechanics"
+   }
+  ]
+ },
+ "Name a medical breakthrough": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Penicillin",
+    "aliases": [
+     "Antibiotics",
+     "Discovery of penicillin"
+    ],
+    "wiki": "Penicillin"
+   },
+   {
+    "name": "Vaccination",
+    "aliases": [
+     "Vaccines",
+     "Vaccine",
+     "Smallpox vaccine",
+     "Immunization"
+    ],
+    "wiki": "Vaccination"
+   },
+   {
+    "name": "Insulin",
+    "aliases": [
+     "Discovery of insulin",
+     "Insulin therapy"
+    ],
+    "wiki": "Insulin"
+   },
+   {
+    "name": "X-ray",
+    "aliases": [
+     "X-rays",
+     "Radiography"
+    ],
+    "wiki": "X-ray"
+   },
+   {
+    "name": "Anesthesia",
+    "aliases": [
+     "Anaesthesia",
+     "Anesthetic",
+     "General anesthesia"
+    ],
+    "wiki": "Anesthesia"
+   },
+   {
+    "name": "Polio vaccine",
+    "aliases": [
+     "Salk vaccine",
+     "Sabin vaccine"
+    ],
+    "wiki": "Polio vaccine"
+   },
+   {
+    "name": "Germ theory",
+    "aliases": [
+     "Germ theory of disease"
+    ],
+    "wiki": "Germ theory of disease"
+   },
+   {
+    "name": "Organ transplant",
+    "aliases": [
+     "Organ transplantation",
+     "Transplant",
+     "Transplantation"
+    ],
+    "wiki": "Transplantation (medicine)"
+   },
+   {
+    "name": "Heart transplant",
+    "aliases": [
+     "First heart transplant"
+    ],
+    "wiki": "Heart transplantation"
+   },
+   {
+    "name": "Kidney transplant",
+    "aliases": [],
+    "wiki": "Kidney transplantation"
+   },
+   {
+    "name": "MRI",
+    "aliases": [
+     "Magnetic resonance imaging",
+     "MRI scan"
+    ],
+    "wiki": "Magnetic resonance imaging"
+   },
+   {
+    "name": "CT scan",
+    "aliases": [
+     "CAT scan",
+     "Computed tomography"
+    ],
+    "wiki": "CT scan"
+   },
+   {
+    "name": "Ultrasound",
+    "aliases": [
+     "Sonography",
+     "Medical ultrasound"
+    ],
+    "wiki": "Medical ultrasound"
+   },
+   {
+    "name": "Blood transfusion",
+    "aliases": [
+     "Transfusion"
+    ],
+    "wiki": "Blood transfusion"
+   },
+   {
+    "name": "Blood types",
+    "aliases": [
+     "ABO blood group",
+     "Blood groups",
+     "Discovery of blood types"
+    ],
+    "wiki": "ABO blood group system"
+   },
+   {
+    "name": "DNA structure",
+    "aliases": [
+     "Double helix",
+     "Discovery of DNA",
+     "DNA double helix",
+     "Structure of DNA"
+    ],
+    "wiki": "Nucleic acid double helix"
+   },
+   {
+    "name": "Human Genome Project",
+    "aliases": [
+     "Genome sequencing",
+     "Human genome"
+    ],
+    "wiki": "Human Genome Project"
+   },
+   {
+    "name": "CRISPR",
+    "aliases": [
+     "Gene editing",
+     "CRISPR-Cas9",
+     "Genome editing"
+    ],
+    "wiki": "CRISPR"
+   },
+   {
+    "name": "mRNA vaccine",
+    "aliases": [
+     "mRNA vaccines",
+     "COVID vaccine",
+     "COVID-19 vaccine",
+     "mRNA"
+    ],
+    "wiki": "MRNA vaccine"
+   },
+   {
+    "name": "Antiseptic surgery",
+    "aliases": [
+     "Antiseptics",
+     "Antisepsis",
+     "Handwashing",
+     "Sterilization"
+    ],
+    "wiki": "Antiseptic"
+   },
+   {
+    "name": "Stethoscope",
+    "aliases": [],
+    "wiki": "Stethoscope"
+   },
+   {
+    "name": "Pacemaker",
+    "aliases": [
+     "Artificial pacemaker"
+    ],
+    "wiki": "Pacemaker"
+   },
+   {
+    "name": "Dialysis",
+    "aliases": [
+     "Kidney dialysis",
+     "Hemodialysis"
+    ],
+    "wiki": "Hemodialysis"
+   },
+   {
+    "name": "In vitro fertilization",
+    "aliases": [
+     "IVF",
+     "Test tube baby"
+    ],
+    "wiki": "In vitro fertilisation"
+   },
+   {
+    "name": "Chemotherapy",
+    "aliases": [
+     "Chemo"
+    ],
+    "wiki": "Chemotherapy"
+   },
+   {
+    "name": "Radiation therapy",
+    "aliases": [
+     "Radiotherapy"
+    ],
+    "wiki": "Radiation therapy"
+   },
+   {
+    "name": "Immunotherapy",
+    "aliases": [
+     "Cancer immunotherapy"
+    ],
+    "wiki": "Cancer immunotherapy"
+   },
+   {
+    "name": "Stem cell therapy",
+    "aliases": [
+     "Stem cells",
+     "Stem cell research",
+     "Stem cell"
+    ],
+    "wiki": "Stem-cell therapy"
+   },
+   {
+    "name": "Aspirin",
+    "aliases": [],
+    "wiki": "Aspirin"
+   },
+   {
+    "name": "Open heart surgery",
+    "aliases": [
+     "Heart surgery",
+     "Bypass surgery",
+     "Coronary artery bypass"
+    ],
+    "wiki": "Cardiac surgery"
+   },
+   {
+    "name": "Laparoscopic surgery",
+    "aliases": [
+     "Keyhole surgery",
+     "Minimally invasive surgery",
+     "Laparoscopy"
+    ],
+    "wiki": "Laparoscopy"
+   },
+   {
+    "name": "Robotic surgery",
+    "aliases": [],
+    "wiki": "Robotic surgery"
+   },
+   {
+    "name": "HIV antiretroviral therapy",
+    "aliases": [
+     "Antiretrovirals",
+     "HIV treatment",
+     "AIDS drugs",
+     "HAART"
+    ],
+    "wiki": "Management of HIV/AIDS"
+   },
+   {
+    "name": "Hepatitis C cure",
+    "aliases": [
+     "Hepatitis C treatment"
+    ],
+    "wiki": "Hepatitis C"
+   },
+   {
+    "name": "Cloning",
+    "aliases": [
+     "Dolly the sheep"
+    ],
+    "wiki": "Cloning"
+   },
+   {
+    "name": "Artificial heart",
+    "aliases": [
+     "Jarvik-7"
+    ],
+    "wiki": "Artificial heart"
+   },
+   {
+    "name": "Artificial limbs",
+    "aliases": [
+     "Prosthetics",
+     "Prosthesis",
+     "Prosthetic limb",
+     "Bionic limbs"
+    ],
+    "wiki": "Prosthesis"
+   },
+   {
+    "name": "Cochlear implant",
+    "aliases": [
+     "Bionic ear"
+    ],
+    "wiki": "Cochlear implant"
+   },
+   {
+    "name": "Contact lenses",
+    "aliases": [],
+    "wiki": "Contact lens"
+   },
+   {
+    "name": "LASIK",
+    "aliases": [
+     "Laser eye surgery"
+    ],
+    "wiki": "LASIK"
+   },
+   {
+    "name": "Cataract surgery",
+    "aliases": [],
+    "wiki": "Cataract surgery"
+   },
+   {
+    "name": "Birth control pill",
+    "aliases": [
+     "The pill",
+     "Contraceptive pill",
+     "Oral contraceptive",
+     "Birth control"
+    ],
+    "wiki": "Combined oral contraceptive pill"
+   },
+   {
+    "name": "Cesarean section",
+    "aliases": [
+     "C-section",
+     "Caesarean section",
+     "Caesarean"
+    ],
+    "wiki": "Caesarean section"
+   },
+   {
+    "name": "Defibrillator",
+    "aliases": [
+     "Defibrillation",
+     "AED"
+    ],
+    "wiki": "Defibrillation"
+   },
+   {
+    "name": "CPR",
+    "aliases": [
+     "Cardiopulmonary resuscitation"
+    ],
+    "wiki": "Cardiopulmonary resuscitation"
+   },
+   {
+    "name": "Statins",
+    "aliases": [
+     "Statin"
+    ],
+    "wiki": "Statin"
+   },
+   {
+    "name": "Gene therapy",
+    "aliases": [],
+    "wiki": "Gene therapy"
+   },
+   {
+    "name": "Smallpox eradication",
+    "aliases": [
+     "Eradication of smallpox"
+    ],
+    "wiki": "Smallpox"
+   },
+   {
+    "name": "Pasteurization",
+    "aliases": [
+     "Pasteurisation"
+    ],
+    "wiki": "Pasteurization"
+   },
+   {
+    "name": "Rabies vaccine",
+    "aliases": [],
+    "wiki": "Rabies vaccine"
+   },
+   {
+    "name": "Electrocardiogram",
+    "aliases": [
+     "ECG",
+     "EKG"
+    ],
+    "wiki": "Electrocardiography"
+   },
+   {
+    "name": "Thermometer",
+    "aliases": [
+     "Medical thermometer"
+    ],
+    "wiki": "Thermometer"
+   },
+   {
+    "name": "Hypodermic needle",
+    "aliases": [
+     "Syringe",
+     "Hypodermic syringe"
+    ],
+    "wiki": "Hypodermic needle"
+   },
+   {
+    "name": "Endoscope",
+    "aliases": [
+     "Endoscopy"
+    ],
+    "wiki": "Endoscopy"
+   },
+   {
+    "name": "PET scan",
+    "aliases": [
+     "Positron emission tomography"
+    ],
+    "wiki": "Positron emission tomography"
+   },
+   {
+    "name": "Monoclonal antibodies",
+    "aliases": [
+     "Monoclonal antibody"
+    ],
+    "wiki": "Monoclonal antibody"
+   },
+   {
+    "name": "Telemedicine",
+    "aliases": [],
+    "wiki": "Telehealth"
+   },
+   {
+    "name": "3D-printed organs",
+    "aliases": [
+     "Bioprinting",
+     "3D bioprinting"
+    ],
+    "wiki": "3D bioprinting"
+   },
+   {
+    "name": "Face transplant",
+    "aliases": [],
+    "wiki": "Face transplant"
+   },
+   {
+    "name": "Cancer screening",
+    "aliases": [
+     "Mammogram",
+     "Pap smear"
+    ],
+    "wiki": "Cancer screening"
+   },
+   {
+    "name": "Oral rehydration therapy",
+    "aliases": [
+     "Oral rehydration solution"
+    ],
+    "wiki": "Oral rehydration therapy"
+   },
+   {
+    "name": "Tuberculosis cure",
+    "aliases": [
+     "Streptomycin"
+    ],
+    "wiki": "Streptomycin"
+   },
+   {
+    "name": "Ozempic",
+    "aliases": [
+     "GLP-1",
+     "Semaglutide",
+     "Wegovy",
+     "GLP-1 agonists"
+    ],
+    "wiki": "Semaglutide"
+   },
+   {
+    "name": "Malaria vaccine",
+    "aliases": [],
+    "wiki": "Malaria vaccine"
+   },
+   {
+    "name": "CAR-T therapy",
+    "aliases": [
+     "CAR T-cell therapy",
+     "CAR-T"
+    ],
+    "wiki": "CAR T cell"
+   },
+   {
+    "name": "HPV vaccine",
+    "aliases": [],
+    "wiki": "HPV vaccine"
+   },
+   {
+    "name": "Cell theory",
+    "aliases": [],
+    "wiki": "Cell theory"
+   },
+   {
+    "name": "Circulation of blood",
+    "aliases": [
+     "Discovery of blood circulation"
+    ],
+    "wiki": "Circulatory system"
+   },
+   {
+    "name": "Hippocratic medicine",
+    "aliases": [
+     "Hippocratic Oath"
+    ],
+    "wiki": "Hippocratic Oath"
+   },
+   {
+    "name": "Morphine",
+    "aliases": [],
+    "wiki": "Morphine"
+   },
+   {
+    "name": "Sulfa drugs",
+    "aliases": [
+     "Sulfonamides"
+    ],
+    "wiki": "Sulfonamide (medicine)"
+   },
+   {
+    "name": "Lithium treatment",
+    "aliases": [
+     "Antidepressants",
+     "Prozac"
+    ],
+    "wiki": "Antidepressant"
+   },
+   {
+    "name": "Antipsychotics",
+    "aliases": [],
+    "wiki": "Antipsychotic"
+   }
+  ]
+ },
+ "Name a word English borrowed from another language": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Kindergarten",
+    "aliases": [],
+    "wiki": "Kindergarten"
+   },
+   {
+    "name": "Tsunami",
+    "aliases": [],
+    "wiki": "Tsunami"
+   },
+   {
+    "name": "Ballet",
+    "aliases": [],
+    "wiki": "Ballet"
+   },
+   {
+    "name": "Karaoke",
+    "aliases": [],
+    "wiki": "Karaoke"
+   },
+   {
+    "name": "Sushi",
+    "aliases": [],
+    "wiki": "Sushi"
+   },
+   {
+    "name": "Pizza",
+    "aliases": [],
+    "wiki": "Pizza"
+   },
+   {
+    "name": "Pasta",
+    "aliases": [],
+    "wiki": "Pasta"
+   },
+   {
+    "name": "Taco",
+    "aliases": [],
+    "wiki": "Taco"
+   },
+   {
+    "name": "Burrito",
+    "aliases": [],
+    "wiki": "Burrito"
+   },
+   {
+    "name": "Tortilla",
+    "aliases": [],
+    "wiki": "Tortilla"
+   },
+   {
+    "name": "Croissant",
+    "aliases": [],
+    "wiki": "Croissant"
+   },
+   {
+    "name": "Cafe",
+    "aliases": [],
+    "wiki": "Coffeehouse"
+   },
+   {
+    "name": "Restaurant",
+    "aliases": [],
+    "wiki": "Restaurant"
+   },
+   {
+    "name": "Safari",
+    "aliases": [],
+    "wiki": "Safari"
+   },
+   {
+    "name": "Pajamas",
+    "aliases": [
+     "Pyjamas"
+    ],
+    "wiki": "Pajamas"
+   },
+   {
+    "name": "Shampoo",
+    "aliases": [],
+    "wiki": "Shampoo"
+   },
+   {
+    "name": "Bungalow",
+    "aliases": [],
+    "wiki": "Bungalow"
+   },
+   {
+    "name": "Jungle",
+    "aliases": [],
+    "wiki": "Jungle"
+   },
+   {
+    "name": "Yoga",
+    "aliases": [],
+    "wiki": "Yoga"
+   },
+   {
+    "name": "Guru",
+    "aliases": [],
+    "wiki": "Guru"
+   },
+   {
+    "name": "Karma",
+    "aliases": [],
+    "wiki": "Karma"
+   },
+   {
+    "name": "Avatar",
+    "aliases": [],
+    "wiki": "Avatar"
+   },
+   {
+    "name": "Bazaar",
+    "aliases": [],
+    "wiki": "Bazaar"
+   },
+   {
+    "name": "Algebra",
+    "aliases": [],
+    "wiki": "Algebra"
+   },
+   {
+    "name": "Algorithm",
+    "aliases": [],
+    "wiki": "Algorithm"
+   },
+   {
+    "name": "Alcohol",
+    "aliases": [],
+    "wiki": "Alcohol (drug)"
+   },
+   {
+    "name": "Coffee",
+    "aliases": [],
+    "wiki": "Coffee"
+   },
+   {
+    "name": "Sugar",
+    "aliases": [],
+    "wiki": "Sugar"
+   },
+   {
+    "name": "Zero",
+    "aliases": [],
+    "wiki": "0"
+   },
+   {
+    "name": "Safari park",
+    "aliases": [],
+    "wiki": "Safari park"
+   },
+   {
+    "name": "Ninja",
+    "aliases": [],
+    "wiki": "Ninja"
+   },
+   {
+    "name": "Samurai",
+    "aliases": [],
+    "wiki": "Samurai"
+   },
+   {
+    "name": "Kimono",
+    "aliases": [],
+    "wiki": "Kimono"
+   },
+   {
+    "name": "Origami",
+    "aliases": [],
+    "wiki": "Origami"
+   },
+   {
+    "name": "Emoji",
+    "aliases": [],
+    "wiki": "Emoji"
+   },
+   {
+    "name": "Tycoon",
+    "aliases": [],
+    "wiki": "Business magnate"
+   },
+   {
+    "name": "Sudoku",
+    "aliases": [],
+    "wiki": "Sudoku"
+   },
+   {
+    "name": "Haiku",
+    "aliases": [],
+    "wiki": "Haiku"
+   },
+   {
+    "name": "Anime",
+    "aliases": [],
+    "wiki": "Anime"
+   },
+   {
+    "name": "Manga",
+    "aliases": [],
+    "wiki": "Manga"
+   },
+   {
+    "name": "Tofu",
+    "aliases": [],
+    "wiki": "Tofu"
+   },
+   {
+    "name": "Ketchup",
+    "aliases": [
+     "Catsup"
+    ],
+    "wiki": "Ketchup"
+   },
+   {
+    "name": "Typhoon",
+    "aliases": [],
+    "wiki": "Typhoon"
+   },
+   {
+    "name": "Kowtow",
+    "aliases": [],
+    "wiki": "Kowtow"
+   },
+   {
+    "name": "Opera",
+    "aliases": [],
+    "wiki": "Opera"
+   },
+   {
+    "name": "Piano",
+    "aliases": [],
+    "wiki": "Piano"
+   },
+   {
+    "name": "Violin",
+    "aliases": [],
+    "wiki": "Violin"
+   },
+   {
+    "name": "Soprano",
+    "aliases": [],
+    "wiki": "Soprano"
+   },
+   {
+    "name": "Studio",
+    "aliases": [],
+    "wiki": "Studio"
+   },
+   {
+    "name": "Balcony",
+    "aliases": [],
+    "wiki": "Balcony"
+   },
+   {
+    "name": "Graffiti",
+    "aliases": [],
+    "wiki": "Graffiti"
+   },
+   {
+    "name": "Fiasco",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Cappuccino",
+    "aliases": [],
+    "wiki": "Cappuccino"
+   },
+   {
+    "name": "Espresso",
+    "aliases": [],
+    "wiki": "Espresso"
+   },
+   {
+    "name": "Latte",
+    "aliases": [],
+    "wiki": "Latte"
+   },
+   {
+    "name": "Gelato",
+    "aliases": [],
+    "wiki": "Gelato"
+   },
+   {
+    "name": "Spaghetti",
+    "aliases": [],
+    "wiki": "Spaghetti"
+   },
+   {
+    "name": "Lasagna",
+    "aliases": [
+     "Lasagne"
+    ],
+    "wiki": "Lasagna"
+   },
+   {
+    "name": "Macaroni",
+    "aliases": [],
+    "wiki": "Macaroni"
+   },
+   {
+    "name": "Broccoli",
+    "aliases": [],
+    "wiki": "Broccoli"
+   },
+   {
+    "name": "Cartel",
+    "aliases": [],
+    "wiki": "Cartel"
+   },
+   {
+    "name": "Canyon",
+    "aliases": [],
+    "wiki": "Canyon"
+   },
+   {
+    "name": "Rodeo",
+    "aliases": [],
+    "wiki": "Rodeo"
+   },
+   {
+    "name": "Lasso",
+    "aliases": [],
+    "wiki": "Lasso"
+   },
+   {
+    "name": "Patio",
+    "aliases": [],
+    "wiki": "Patio"
+   },
+   {
+    "name": "Plaza",
+    "aliases": [],
+    "wiki": "Town square"
+   },
+   {
+    "name": "Siesta",
+    "aliases": [],
+    "wiki": "Siesta"
+   },
+   {
+    "name": "Fiesta",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Salsa",
+    "aliases": [],
+    "wiki": "Salsa (food)"
+   },
+   {
+    "name": "Guacamole",
+    "aliases": [],
+    "wiki": "Guacamole"
+   },
+   {
+    "name": "Chocolate",
+    "aliases": [],
+    "wiki": "Chocolate"
+   },
+   {
+    "name": "Tomato",
+    "aliases": [],
+    "wiki": "Tomato"
+   },
+   {
+    "name": "Avocado",
+    "aliases": [],
+    "wiki": "Avocado"
+   },
+   {
+    "name": "Hurricane",
+    "aliases": [],
+    "wiki": "Tropical cyclone"
+   },
+   {
+    "name": "Hammock",
+    "aliases": [],
+    "wiki": "Hammock"
+   },
+   {
+    "name": "Barbecue",
+    "aliases": [
+     "BBQ"
+    ],
+    "wiki": "Barbecue"
+   },
+   {
+    "name": "Canoe",
+    "aliases": [],
+    "wiki": "Canoe"
+   },
+   {
+    "name": "Cargo",
+    "aliases": [],
+    "wiki": "Cargo"
+   },
+   {
+    "name": "Armada",
+    "aliases": [],
+    "wiki": "Spanish Armada"
+   },
+   {
+    "name": "Wiener",
+    "aliases": [],
+    "wiki": "Hot dog"
+   },
+   {
+    "name": "Hamburger",
+    "aliases": [],
+    "wiki": "Hamburger"
+   },
+   {
+    "name": "Pretzel",
+    "aliases": [],
+    "wiki": "Pretzel"
+   },
+   {
+    "name": "Sauerkraut",
+    "aliases": [],
+    "wiki": "Sauerkraut"
+   },
+   {
+    "name": "Delicatessen",
+    "aliases": [
+     "Deli"
+    ],
+    "wiki": "Delicatessen"
+   },
+   {
+    "name": "Poltergeist",
+    "aliases": [],
+    "wiki": "Poltergeist"
+   },
+   {
+    "name": "Doppelganger",
+    "aliases": [],
+    "wiki": "Doppelgänger"
+   },
+   {
+    "name": "Wanderlust",
+    "aliases": [],
+    "wiki": "Wanderlust"
+   },
+   {
+    "name": "Zeitgeist",
+    "aliases": [],
+    "wiki": "Zeitgeist"
+   },
+   {
+    "name": "Blitz",
+    "aliases": [
+     "Blitzkrieg"
+    ],
+    "wiki": "Blitzkrieg"
+   },
+   {
+    "name": "Angst",
+    "aliases": [],
+    "wiki": "Angst"
+   },
+   {
+    "name": "Schadenfreude",
+    "aliases": [],
+    "wiki": "Schadenfreude"
+   },
+   {
+    "name": "Rucksack",
+    "aliases": [],
+    "wiki": "Backpack"
+   },
+   {
+    "name": "Vodka",
+    "aliases": [],
+    "wiki": "Vodka"
+   },
+   {
+    "name": "Sputnik",
+    "aliases": [],
+    "wiki": "Sputnik 1"
+   },
+   {
+    "name": "Gulag",
+    "aliases": [],
+    "wiki": "Gulag"
+   },
+   {
+    "name": "Robot",
+    "aliases": [],
+    "wiki": "Robot"
+   },
+   {
+    "name": "Pogrom",
+    "aliases": [],
+    "wiki": "Pogrom"
+   },
+   {
+    "name": "Bagel",
+    "aliases": [],
+    "wiki": "Bagel"
+   },
+   {
+    "name": "Pajama",
+    "aliases": [],
+    "wiki": "Pajamas"
+   },
+   {
+    "name": "Kebab",
+    "aliases": [],
+    "wiki": "Kebab"
+   },
+   {
+    "name": "Hummus",
+    "aliases": [],
+    "wiki": "Hummus"
+   },
+   {
+    "name": "Falafel",
+    "aliases": [],
+    "wiki": "Falafel"
+   },
+   {
+    "name": "Ghoul",
+    "aliases": [],
+    "wiki": "Ghoul"
+   },
+   {
+    "name": "Genie",
+    "aliases": [
+     "Djinn"
+    ],
+    "wiki": "Jinn"
+   },
+   {
+    "name": "Harem",
+    "aliases": [],
+    "wiki": "Harem"
+   },
+   {
+    "name": "Sofa",
+    "aliases": [],
+    "wiki": "Couch"
+   },
+   {
+    "name": "Cotton",
+    "aliases": [],
+    "wiki": "Cotton"
+   },
+   {
+    "name": "Magazine",
+    "aliases": [],
+    "wiki": "Magazine"
+   },
+   {
+    "name": "Admiral",
+    "aliases": [],
+    "wiki": "Admiral"
+   },
+   {
+    "name": "Sherbet",
+    "aliases": [
+     "Sorbet"
+    ],
+    "wiki": "Sorbet"
+   },
+   {
+    "name": "Lemon",
+    "aliases": [],
+    "wiki": "Lemon"
+   },
+   {
+    "name": "Tea",
+    "aliases": [],
+    "wiki": "Tea"
+   },
+   {
+    "name": "Ketchup sauce",
+    "aliases": [],
+    "wiki": "Ketchup"
+   },
+   {
+    "name": "Kung fu",
+    "aliases": [],
+    "wiki": "Chinese martial arts"
+   },
+   {
+    "name": "Tai chi",
+    "aliases": [],
+    "wiki": "Tai chi"
+   },
+   {
+    "name": "Feng shui",
+    "aliases": [],
+    "wiki": "Feng shui"
+   },
+   {
+    "name": "Typhoon storm",
+    "aliases": [],
+    "wiki": "Typhoon"
+   },
+   {
+    "name": "Bonsai",
+    "aliases": [],
+    "wiki": "Bonsai"
+   },
+   {
+    "name": "Tycoon boss",
+    "aliases": [],
+    "wiki": "Business magnate"
+   },
+   {
+    "name": "Futon",
+    "aliases": [],
+    "wiki": "Futon"
+   },
+   {
+    "name": "Honcho",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Ramen",
+    "aliases": [],
+    "wiki": "Ramen"
+   },
+   {
+    "name": "Tempura",
+    "aliases": [],
+    "wiki": "Tempura"
+   },
+   {
+    "name": "Sake",
+    "aliases": [],
+    "wiki": "Sake"
+   },
+   {
+    "name": "Wasabi",
+    "aliases": [],
+    "wiki": "Wasabi"
+   },
+   {
+    "name": "Bento",
+    "aliases": [],
+    "wiki": "Bento"
+   },
+   {
+    "name": "Judo",
+    "aliases": [],
+    "wiki": "Judo"
+   },
+   {
+    "name": "Karate",
+    "aliases": [],
+    "wiki": "Karate"
+   },
+   {
+    "name": "Sensei",
+    "aliases": [],
+    "wiki": "Sensei"
+   },
+   {
+    "name": "Zen",
+    "aliases": [],
+    "wiki": "Zen"
+   },
+   {
+    "name": "Pundit",
+    "aliases": [],
+    "wiki": "Pundit"
+   },
+   {
+    "name": "Pyjama",
+    "aliases": [],
+    "wiki": "Pajamas"
+   },
+   {
+    "name": "Thug",
+    "aliases": [],
+    "wiki": "Thuggee"
+   },
+   {
+    "name": "Loot",
+    "aliases": [],
+    "wiki": "Looting"
+   },
+   {
+    "name": "Cummerbund",
+    "aliases": [],
+    "wiki": "Cummerbund"
+   },
+   {
+    "name": "Chutney",
+    "aliases": [],
+    "wiki": "Chutney"
+   },
+   {
+    "name": "Curry",
+    "aliases": [],
+    "wiki": "Curry"
+   },
+   {
+    "name": "Mantra",
+    "aliases": [],
+    "wiki": "Mantra"
+   },
+   {
+    "name": "Nirvana",
+    "aliases": [],
+    "wiki": "Nirvana"
+   },
+   {
+    "name": "Bandana",
+    "aliases": [],
+    "wiki": "Kerchief"
+   },
+   {
+    "name": "Verandah",
+    "aliases": [
+     "Veranda"
+    ],
+    "wiki": "Veranda"
+   },
+   {
+    "name": "Cashmere",
+    "aliases": [],
+    "wiki": "Cashmere wool"
+   },
+   {
+    "name": "Boondocks",
+    "aliases": [],
+    "wiki": "Boondocks"
+   },
+   {
+    "name": "Ballet dancer",
+    "aliases": [],
+    "wiki": "Ballet"
+   },
+   {
+    "name": "Boutique",
+    "aliases": [],
+    "wiki": "Boutique"
+   },
+   {
+    "name": "Cliche",
+    "aliases": [],
+    "wiki": "Cliché"
+   },
+   {
+    "name": "Deja vu",
+    "aliases": [],
+    "wiki": "Déjà vu"
+   },
+   {
+    "name": "Genre",
+    "aliases": [],
+    "wiki": "Genre"
+   },
+   {
+    "name": "Cuisine",
+    "aliases": [],
+    "wiki": "Cuisine"
+   },
+   {
+    "name": "Souffle",
+    "aliases": [],
+    "wiki": "Soufflé"
+   },
+   {
+    "name": "Baguette",
+    "aliases": [],
+    "wiki": "Baguette"
+   },
+   {
+    "name": "Quiche",
+    "aliases": [],
+    "wiki": "Quiche"
+   },
+   {
+    "name": "Cul-de-sac",
+    "aliases": [],
+    "wiki": "Dead-end street"
+   },
+   {
+    "name": "Fiance",
+    "aliases": [
+     "Fiancee"
+    ],
+    "wiki": "Engagement"
+   },
+   {
+    "name": "Chauffeur",
+    "aliases": [],
+    "wiki": "Chauffeur"
+   },
+   {
+    "name": "Camouflage",
+    "aliases": [],
+    "wiki": "Camouflage"
+   },
+   {
+    "name": "Sabotage",
+    "aliases": [],
+    "wiki": "Sabotage"
+   },
+   {
+    "name": "Rendezvous",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Entrepreneur",
+    "aliases": [],
+    "wiki": "Entrepreneurship"
+   },
+   {
+    "name": "Debut",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Bouquet",
+    "aliases": [],
+    "wiki": "Flower bouquet"
+   },
+   {
+    "name": "Ballerina",
+    "aliases": [],
+    "wiki": "Ballet"
+   },
+   {
+    "name": "Garage",
+    "aliases": [],
+    "wiki": "Garage (residential)"
+   },
+   {
+    "name": "Lingerie",
+    "aliases": [],
+    "wiki": "Lingerie"
+   },
+   {
+    "name": "Mirage",
+    "aliases": [],
+    "wiki": "Mirage"
+   },
+   {
+    "name": "Cinema",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Fjord",
+    "aliases": [],
+    "wiki": "Fjord"
+   },
+   {
+    "name": "Ski",
+    "aliases": [],
+    "wiki": "Ski"
+   },
+   {
+    "name": "Slalom",
+    "aliases": [],
+    "wiki": "Slalom skiing"
+   },
+   {
+    "name": "Saga",
+    "aliases": [],
+    "wiki": "Saga"
+   },
+   {
+    "name": "Smorgasbord",
+    "aliases": [],
+    "wiki": "Smorgasbord"
+   },
+   {
+    "name": "Igloo",
+    "aliases": [],
+    "wiki": "Igloo"
+   },
+   {
+    "name": "Kayak",
+    "aliases": [],
+    "wiki": "Kayak"
+   },
+   {
+    "name": "Parka",
+    "aliases": [],
+    "wiki": "Parka"
+   },
+   {
+    "name": "Moccasin",
+    "aliases": [],
+    "wiki": "Moccasin"
+   },
+   {
+    "name": "Tomahawk",
+    "aliases": [],
+    "wiki": "Tomahawk"
+   },
+   {
+    "name": "Kangaroo",
+    "aliases": [],
+    "wiki": "Kangaroo"
+   },
+   {
+    "name": "Boomerang",
+    "aliases": [],
+    "wiki": "Boomerang"
+   },
+   {
+    "name": "Chimpanzee",
+    "aliases": [],
+    "wiki": "Chimpanzee"
+   },
+   {
+    "name": "Zombie",
+    "aliases": [],
+    "wiki": "Zombie"
+   },
+   {
+    "name": "Voodoo",
+    "aliases": [],
+    "wiki": "Haitian Vodou"
+   },
+   {
+    "name": "Banana",
+    "aliases": [],
+    "wiki": "Banana"
+   },
+   {
+    "name": "Safari hunt",
+    "aliases": [],
+    "wiki": "Safari"
+   },
+   {
+    "name": "Marathon",
+    "aliases": [],
+    "wiki": "Marathon"
+   },
+   {
+    "name": "Democracy",
+    "aliases": [],
+    "wiki": "Democracy"
+   },
+   {
+    "name": "Hippopotamus",
+    "aliases": [
+     "Hippo"
+    ],
+    "wiki": "Hippopotamus"
+   },
+   {
+    "name": "Piazza",
+    "aliases": [],
+    "wiki": "Town square"
+   },
+   {
+    "name": "Ghetto",
+    "aliases": [],
+    "wiki": "Ghetto"
+   },
+   {
+    "name": "Paparazzi",
+    "aliases": [],
+    "wiki": "Paparazzi"
+   },
+   {
+    "name": "Mafia",
+    "aliases": [],
+    "wiki": "Mafia"
+   },
+   {
+    "name": "Finale",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Fresco",
+    "aliases": [],
+    "wiki": "Fresco"
+   },
+   {
+    "name": "Lava",
+    "aliases": [],
+    "wiki": "Lava"
+   },
+   {
+    "name": "Volcano",
+    "aliases": [],
+    "wiki": "Volcano"
+   },
+   {
+    "name": "Umbrella",
+    "aliases": [],
+    "wiki": "Umbrella"
+   },
+   {
+    "name": "Quarantine",
+    "aliases": [],
+    "wiki": "Quarantine"
+   },
+   {
+    "name": "Vendetta",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Bravo",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Ciao",
+    "aliases": [],
+    "wiki": "Ciao"
+   },
+   {
+    "name": "Opus",
+    "aliases": [],
+    "wiki": "Opus number"
+   },
+   {
+    "name": "Caucus",
+    "aliases": [],
+    "wiki": "Caucus"
+   },
+   {
+    "name": "Hoax",
+    "aliases": [],
+    "wiki": "Hoax"
+   },
+   {
+    "name": "Trek",
+    "aliases": [],
+    "wiki": "Trekboers"
+   },
+   {
+    "name": "Apartheid",
+    "aliases": [],
+    "wiki": "Apartheid"
+   },
+   {
+    "name": "Aardvark",
+    "aliases": [],
+    "wiki": "Aardvark"
+   },
+   {
+    "name": "Cookie",
+    "aliases": [],
+    "wiki": "Cookie"
+   },
+   {
+    "name": "Boss",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Yankee",
+    "aliases": [],
+    "wiki": "Yankee"
+   },
+   {
+    "name": "Coleslaw",
+    "aliases": [],
+    "wiki": "Coleslaw"
+   },
+   {
+    "name": "Waffle",
+    "aliases": [],
+    "wiki": "Waffle"
+   },
+   {
+    "name": "Pancake",
+    "aliases": [],
+    "wiki": "Pancake"
+   },
+   {
+    "name": "Easel",
+    "aliases": [],
+    "wiki": "Easel"
+   },
+   {
+    "name": "Landscape",
+    "aliases": [],
+    "wiki": "Landscape painting"
+   },
+   {
+    "name": "Skipper",
+    "aliases": [],
+    "wiki": "Sea captain"
+   },
+   {
+    "name": "Yacht",
+    "aliases": [],
+    "wiki": "Yacht"
+   },
+   {
+    "name": "Cruise",
+    "aliases": [],
+    "wiki": "Cruise ship"
+   },
+   {
+    "name": "Cockroach",
+    "aliases": [],
+    "wiki": "Cockroach"
+   },
+   {
+    "name": "Alligator",
+    "aliases": [],
+    "wiki": "Alligator"
+   },
+   {
+    "name": "Armadillo",
+    "aliases": [],
+    "wiki": "Armadillo"
+   },
+   {
+    "name": "Mosquito",
+    "aliases": [],
+    "wiki": "Mosquito"
+   },
+   {
+    "name": "Albatross",
+    "aliases": [],
+    "wiki": "Albatross"
+   },
+   {
+    "name": "Potato",
+    "aliases": [],
+    "wiki": "Potato"
+   },
+   {
+    "name": "Cannibal",
+    "aliases": [],
+    "wiki": "Cannibalism"
+   },
+   {
+    "name": "Tobacco",
+    "aliases": [],
+    "wiki": "Tobacco"
+   },
+   {
+    "name": "Maize",
+    "aliases": [],
+    "wiki": "Maize"
+   },
+   {
+    "name": "Tornado",
+    "aliases": [],
+    "wiki": "Tornado"
+   },
+   {
+    "name": "Embargo",
+    "aliases": [],
+    "wiki": "Economic sanctions"
+   },
+   {
+    "name": "Guerrilla",
+    "aliases": [],
+    "wiki": "Guerrilla warfare"
+   },
+   {
+    "name": "Macho",
+    "aliases": [],
+    "wiki": "Machismo"
+   },
+   {
+    "name": "Cigar",
+    "aliases": [],
+    "wiki": "Cigar"
+   },
+   {
+    "name": "Tango",
+    "aliases": [],
+    "wiki": "Tango"
+   },
+   {
+    "name": "Bonanza",
+    "aliases": [],
+    "wiki": "Bonanza"
+   },
+   {
+    "name": "Mustang",
+    "aliases": [],
+    "wiki": "Mustang"
+   },
+   {
+    "name": "Stampede",
+    "aliases": [],
+    "wiki": "Stampede"
+   },
+   {
+    "name": "Peccadillo",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Junta",
+    "aliases": [],
+    "wiki": "Military junta"
+   },
+   {
+    "name": "Bonsai tree",
+    "aliases": [],
+    "wiki": "Bonsai"
+   },
+   {
+    "name": "Kiosk",
+    "aliases": [],
+    "wiki": "Kiosk"
+   },
+   {
+    "name": "Yogurt",
+    "aliases": [
+     "Yoghurt"
+    ],
+    "wiki": "Yogurt"
+   },
+   {
+    "name": "Turban",
+    "aliases": [],
+    "wiki": "Turban"
+   },
+   {
+    "name": "Tulip",
+    "aliases": [],
+    "wiki": "Tulip"
+   },
+   {
+    "name": "Horde",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Khaki",
+    "aliases": [],
+    "wiki": "Khaki"
+   },
+   {
+    "name": "Jodhpurs",
+    "aliases": [],
+    "wiki": "Jodhpurs"
+   },
+   {
+    "name": "Shawl",
+    "aliases": [],
+    "wiki": "Shawl"
+   },
+   {
+    "name": "Dungarees",
+    "aliases": [],
+    "wiki": "Overalls"
+   },
+   {
+    "name": "Juggernaut",
+    "aliases": [],
+    "wiki": "Juggernaut"
+   },
+   {
+    "name": "Loot booty",
+    "aliases": [],
+    "wiki": "Looting"
+   },
+   {
+    "name": "Bangle",
+    "aliases": [],
+    "wiki": "Bangle"
+   },
+   {
+    "name": "Tsar",
+    "aliases": [
+     "Czar"
+    ],
+    "wiki": "Tsar"
+   },
+   {
+    "name": "Steppe",
+    "aliases": [],
+    "wiki": "Steppe"
+   },
+   {
+    "name": "Mammoth",
+    "aliases": [],
+    "wiki": "Mammoth"
+   },
+   {
+    "name": "Taiga",
+    "aliases": [],
+    "wiki": "Taiga"
+   },
+   {
+    "name": "Tundra",
+    "aliases": [],
+    "wiki": "Tundra"
+   },
+   {
+    "name": "Troika",
+    "aliases": [],
+    "wiki": "Troika (driving)"
+   },
+   {
+    "name": "Perestroika",
+    "aliases": [],
+    "wiki": "Perestroika"
+   },
+   {
+    "name": "Glasnost",
+    "aliases": [],
+    "wiki": "Glasnost"
+   },
+   {
+    "name": "Babushka",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Borscht",
+    "aliases": [],
+    "wiki": "Borscht"
+   },
+   {
+    "name": "Cossack",
+    "aliases": [],
+    "wiki": "Cossacks"
+   },
+   {
+    "name": "Kowtow bow",
+    "aliases": [],
+    "wiki": "Kowtow"
+   },
+   {
+    "name": "Ketchup condiment",
+    "aliases": [],
+    "wiki": "Ketchup"
+   },
+   {
+    "name": "Chop suey",
+    "aliases": [],
+    "wiki": "Chop suey"
+   },
+   {
+    "name": "Dim sum",
+    "aliases": [],
+    "wiki": "Dim sum"
+   },
+   {
+    "name": "Gung ho",
+    "aliases": [],
+    "wiki": "Gung ho"
+   },
+   {
+    "name": "Wok",
+    "aliases": [],
+    "wiki": "Wok"
+   },
+   {
+    "name": "Ginseng",
+    "aliases": [],
+    "wiki": "Ginseng"
+   },
+   {
+    "name": "Typhoon wind",
+    "aliases": [],
+    "wiki": "Typhoon"
+   },
+   {
+    "name": "Lychee",
+    "aliases": [],
+    "wiki": "Lychee"
+   },
+   {
+    "name": "Kumquat",
+    "aliases": [],
+    "wiki": "Kumquat"
+   },
+   {
+    "name": "Kudzu",
+    "aliases": [],
+    "wiki": "Kudzu"
+   },
+   {
+    "name": "Tycoon magnate",
+    "aliases": [],
+    "wiki": "Business magnate"
+   },
+   {
+    "name": "Satay",
+    "aliases": [],
+    "wiki": "Satay"
+   },
+   {
+    "name": "Orangutan",
+    "aliases": [],
+    "wiki": "Orangutan"
+   },
+   {
+    "name": "Bamboo",
+    "aliases": [],
+    "wiki": "Bamboo"
+   },
+   {
+    "name": "Amok",
+    "aliases": [
+     "Amuck"
+    ],
+    "wiki": "Amok syndrome"
+   },
+   {
+    "name": "Gong",
+    "aliases": [],
+    "wiki": "Gong"
+   },
+   {
+    "name": "Ketchup bottle",
+    "aliases": [],
+    "wiki": "Ketchup"
+   },
+   {
+    "name": "Boondocks area",
+    "aliases": [],
+    "wiki": "Boondocks"
+   }
+  ]
+ },
+ "Name a famous speech": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "I Have a Dream",
+    "aliases": [
+     "I have a dream speech",
+     "MLK speech",
+     "Martin Luther King speech"
+    ],
+    "wiki": "I Have a Dream"
+   },
+   {
+    "name": "Gettysburg Address",
+    "aliases": [
+     "Gettysburg speech"
+    ],
+    "wiki": "Gettysburg Address"
+   },
+   {
+    "name": "We shall fight on the beaches",
+    "aliases": [
+     "Fight on the beaches",
+     "Churchill's beaches speech"
+    ],
+    "wiki": "We shall fight on the beaches"
+   },
+   {
+    "name": "Ich bin ein Berliner",
+    "aliases": [
+     "I am a Berliner",
+     "Berliner speech"
+    ],
+    "wiki": "Ich bin ein Berliner"
+   },
+   {
+    "name": "Ask not what your country can do for you",
+    "aliases": [
+     "JFK inaugural address",
+     "Kennedy inaugural address",
+     "Ask not"
+    ],
+    "wiki": "Inauguration of John F. Kennedy"
+   },
+   {
+    "name": "Blood, toil, tears and sweat",
+    "aliases": [],
+    "wiki": "Blood, toil, tears and sweat"
+   },
+   {
+    "name": "Finest hour",
+    "aliases": [
+     "This was their finest hour",
+     "Their finest hour"
+    ],
+    "wiki": "This was their finest hour"
+   },
+   {
+    "name": "Tear down this wall",
+    "aliases": [
+     "Mr. Gorbachev, tear down this wall",
+     "Reagan Berlin speech"
+    ],
+    "wiki": "Tear down this wall!"
+   },
+   {
+    "name": "Give me liberty or give me death",
+    "aliases": [
+     "Patrick Henry's speech",
+     "Liberty or death"
+    ],
+    "wiki": "Give me liberty or give me death!"
+   },
+   {
+    "name": "The only thing we have to fear is fear itself",
+    "aliases": [
+     "FDR inaugural address",
+     "Fear itself",
+     "First inaugural address of Franklin D. Roosevelt"
+    ],
+    "wiki": "First inauguration of Franklin D. Roosevelt"
+   },
+   {
+    "name": "A Date Which Will Live in Infamy",
+    "aliases": [
+     "Day of infamy",
+     "Infamy speech",
+     "Pearl Harbor speech",
+     "Date which will live in infamy"
+    ],
+    "wiki": "Day of Infamy speech"
+   },
+   {
+    "name": "Tryst with Destiny",
+    "aliases": [
+     "A tryst with destiny",
+     "Nehru's speech"
+    ],
+    "wiki": "Tryst with Destiny"
+   },
+   {
+    "name": "Ain't I a Woman?",
+    "aliases": [
+     "Sojourner Truth speech"
+    ],
+    "wiki": "Ain't I a Woman?"
+   },
+   {
+    "name": "I Am Prepared to Die",
+    "aliases": [
+     "Mandela's Rivonia speech",
+     "I am prepared to die speech"
+    ],
+    "wiki": "I Am Prepared to Die"
+   },
+   {
+    "name": "Farewell Address",
+    "aliases": [
+     "Washington's Farewell Address",
+     "George Washington's farewell address"
+    ],
+    "wiki": "George Washington's Farewell Address"
+   },
+   {
+    "name": "Rivers of Blood",
+    "aliases": [
+     "Rivers of Blood speech",
+     "Enoch Powell speech"
+    ],
+    "wiki": "Rivers of Blood speech"
+   },
+   {
+    "name": "Sinews of Peace",
+    "aliases": [
+     "Iron Curtain speech",
+     "Iron Curtain"
+    ],
+    "wiki": "Fulton Speech"
+   },
+   {
+    "name": "The Man in the Arena",
+    "aliases": [
+     "Citizenship in a Republic",
+     "Man in the arena speech"
+    ],
+    "wiki": "Citizenship in a Republic"
+   },
+   {
+    "name": "I've Been to the Mountaintop",
+    "aliases": [
+     "Mountaintop speech"
+    ],
+    "wiki": "I've Been to the Mountaintop"
+   },
+   {
+    "name": "The Gettysburg Address",
+    "aliases": [],
+    "wiki": "Gettysburg Address"
+   },
+   {
+    "name": "Four Freedoms",
+    "aliases": [
+     "Four Freedoms speech"
+    ],
+    "wiki": "Four Freedoms"
+   },
+   {
+    "name": "Cross of Gold",
+    "aliases": [
+     "Cross of Gold speech"
+    ],
+    "wiki": "Cross of Gold speech"
+   },
+   {
+    "name": "Speech on the Eve of Agincourt",
+    "aliases": [
+     "St Crispin's Day speech",
+     "Saint Crispin's Day speech",
+     "We few, we happy few",
+     "Band of brothers speech"
+    ],
+    "wiki": "St Crispin's Day Speech"
+   },
+   {
+    "name": "Duty, Honor, Country",
+    "aliases": [
+     "MacArthur's farewell address",
+     "Old soldiers never die"
+    ],
+    "wiki": "United States Military Academy"
+   },
+   {
+    "name": "Moon speech",
+    "aliases": [
+     "We choose to go to the Moon",
+     "Rice University speech",
+     "Rice Stadium speech"
+    ],
+    "wiki": "We choose to go to the Moon"
+   },
+   {
+    "name": "Quit India speech",
+    "aliases": [
+     "Do or die",
+     "Quit India"
+    ],
+    "wiki": "Quit India Movement"
+   },
+   {
+    "name": "Second inaugural address",
+    "aliases": [
+     "Lincoln's second inaugural address",
+     "With malice toward none"
+    ],
+    "wiki": "Second inauguration of Abraham Lincoln"
+   },
+   {
+    "name": "Yes We Can",
+    "aliases": [
+     "Obama victory speech",
+     "Obama's Yes We Can speech",
+     "Yes we can speech"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "A More Perfect Union",
+    "aliases": [
+     "Obama race speech",
+     "Obama's race speech"
+    ],
+    "wiki": "A More Perfect Union (speech)"
+   },
+   {
+    "name": "The Audacity of Hope",
+    "aliases": [
+     "Obama DNC speech",
+     "Obama's 2004 Democratic National Convention keynote"
+    ],
+    "wiki": "2004 Democratic National Convention"
+   },
+   {
+    "name": "Gettysburg",
+    "aliases": [],
+    "wiki": "Gettysburg Address"
+   },
+   {
+    "name": "House Divided speech",
+    "aliases": [
+     "A house divided",
+     "House divided"
+    ],
+    "wiki": "Lincoln's House Divided Speech"
+   },
+   {
+    "name": "Never was so much owed by so many to so few",
+    "aliases": [
+     "The Few",
+     "Churchill's The Few speech",
+     "The Few speech"
+    ],
+    "wiki": "The Few"
+   },
+   {
+    "name": "Speech from the Dock",
+    "aliases": [],
+    "wiki": "I Am Prepared to Die"
+   },
+   {
+    "name": "Funeral Oration of Pericles",
+    "aliases": [
+     "Pericles' Funeral Oration",
+     "Pericles's funeral oration"
+    ],
+    "wiki": "Pericles's Funeral Oration"
+   },
+   {
+    "name": "Sermon on the Mount",
+    "aliases": [],
+    "wiki": "Sermon on the Mount"
+   },
+   {
+    "name": "Sermon on the Plain",
+    "aliases": [],
+    "wiki": "Sermon on the Plain"
+   },
+   {
+    "name": "Funeral Oration",
+    "aliases": [],
+    "wiki": "Pericles's Funeral Oration"
+   },
+   {
+    "name": "Friends, Romans, countrymen",
+    "aliases": [
+     "Mark Antony's speech",
+     "Mark Antony's funeral speech",
+     "Lend me your ears"
+    ],
+    "wiki": "Friends, Romans, countrymen, lend me your ears"
+   },
+   {
+    "name": "Gettysburg Address Lincoln",
+    "aliases": [],
+    "wiki": "Gettysburg Address"
+   },
+   {
+    "name": "To be or not to be",
+    "aliases": [
+     "Hamlet's soliloquy"
+    ],
+    "wiki": "To be, or not to be"
+   },
+   {
+    "name": "Speech to the troops at Tilbury",
+    "aliases": [
+     "Tilbury speech",
+     "Elizabeth I's Tilbury speech",
+     "Heart and stomach of a king",
+     "Armada speech",
+     "I have the heart and stomach of a king"
+    ],
+    "wiki": "Speech to the Troops at Tilbury"
+   },
+   {
+    "name": "Golden Heart and Stomach",
+    "aliases": [],
+    "wiki": "Speech to the Troops at Tilbury"
+   },
+   {
+    "name": "Gettysburg Address text",
+    "aliases": [],
+    "wiki": "Gettysburg Address"
+   },
+   {
+    "name": "Kitchen Debate",
+    "aliases": [],
+    "wiki": "Kitchen Debate"
+   },
+   {
+    "name": "Sleeping Giant",
+    "aliases": [],
+    "wiki": "Pearl Harbor"
+   },
+   {
+    "name": "Wind of Change",
+    "aliases": [
+     "Wind of Change speech",
+     "Winds of change"
+    ],
+    "wiki": "Wind of Change (speech)"
+   },
+   {
+    "name": "Crisis of Confidence",
+    "aliases": [
+     "Malaise speech",
+     "Carter malaise speech"
+    ],
+    "wiki": "Presidency of Jimmy Carter"
+   },
+   {
+    "name": "Evil Empire",
+    "aliases": [
+     "Evil Empire speech",
+     "Reagan evil empire speech"
+    ],
+    "wiki": "Evil Empire speech"
+   },
+   {
+    "name": "Challenger address",
+    "aliases": [
+     "Reagan Challenger speech",
+     "Challenger disaster speech",
+     "The Future Doesn't Belong to the Fainthearted"
+    ],
+    "wiki": "Space Shuttle Challenger disaster"
+   },
+   {
+    "name": "Checkers speech",
+    "aliases": [
+     "Nixon's Checkers speech"
+    ],
+    "wiki": "Checkers speech"
+   },
+   {
+    "name": "Farewell Address Eisenhower",
+    "aliases": [
+     "Eisenhower's farewell address",
+     "Military-industrial complex speech",
+     "Military industrial complex"
+    ],
+    "wiki": "Dwight D. Eisenhower's farewell address"
+   },
+   {
+    "name": "Ballot or the Bullet",
+    "aliases": [
+     "The Ballot or the Bullet",
+     "Malcolm X ballot or the bullet"
+    ],
+    "wiki": "The Ballot or the Bullet"
+   },
+   {
+    "name": "I Am Malala",
+    "aliases": [
+     "Malala's UN speech",
+     "Malala UN speech"
+    ],
+    "wiki": "Malala Yousafzai"
+   },
+   {
+    "name": "How Dare You",
+    "aliases": [
+     "Greta Thunberg speech",
+     "Greta Thunberg UN speech"
+    ],
+    "wiki": "Speeches of Greta Thunberg"
+   },
+   {
+    "name": "Our Deepest Fear",
+    "aliases": [
+     "Marianne Williamson speech"
+    ],
+    "wiki": "Marianne Williamson"
+   },
+   {
+    "name": "This Is Water",
+    "aliases": [
+     "David Foster Wallace commencement speech"
+    ],
+    "wiki": "This Is Water"
+   },
+   {
+    "name": "Stay hungry, stay foolish",
+    "aliases": [
+     "Steve Jobs Stanford speech",
+     "Steve Jobs commencement speech",
+     "Stanford commencement address"
+    ],
+    "wiki": "Steve Jobs"
+   },
+   {
+    "name": "Wear Sunscreen",
+    "aliases": [
+     "Everybody's Free (To Wear Sunscreen)",
+     "Wear sunscreen speech"
+    ],
+    "wiki": "Wear Sunscreen"
+   },
+   {
+    "name": "Remember the Alamo",
+    "aliases": [],
+    "wiki": "Battle of the Alamo"
+   },
+   {
+    "name": "Peace for our time",
+    "aliases": [
+     "Peace in our time",
+     "Chamberlain's declaration"
+    ],
+    "wiki": "Peace for our time"
+   },
+   {
+    "name": "Declaration of Independence",
+    "aliases": [
+     "Declaration"
+    ],
+    "wiki": "United States Declaration of Independence"
+   },
+   {
+    "name": "Segregation now, segregation tomorrow, segregation forever",
+    "aliases": [
+     "Wallace inaugural address",
+     "George Wallace inaugural address",
+     "Segregation forever"
+    ],
+    "wiki": "George Wallace's 1963 inaugural address"
+   },
+   {
+    "name": "Voting Rights speech",
+    "aliases": [
+     "We Shall Overcome",
+     "We Shall Overcome speech"
+    ],
+    "wiki": "We Shall Overcome"
+   },
+   {
+    "name": "Mandela's inaugural address",
+    "aliases": [
+     "Mandela inaugural speech",
+     "Nelson Mandela's inaugural address"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Gandhi's Salt March speech",
+    "aliases": [
+     "Salt March"
+    ],
+    "wiki": "Salt March"
+   },
+   {
+    "name": "Hitler's Sportpalast speech",
+    "aliases": [
+     "Total war speech",
+     "Sportpalast speech"
+    ],
+    "wiki": "Sportpalast speech"
+   },
+   {
+    "name": "Gettysburg Address Everett",
+    "aliases": [],
+    "wiki": "Gettysburg Address"
+   },
+   {
+    "name": "Spartacus speech",
+    "aliases": [],
+    "wiki": "Spartacus"
+   },
+   {
+    "name": "Braveheart speech",
+    "aliases": [
+     "They may take our lives, but they'll never take our freedom",
+     "Freedom speech"
+    ],
+    "wiki": "Braveheart"
+   },
+   {
+    "name": "Independence Day speech",
+    "aliases": [
+     "Today we celebrate our Independence Day",
+     "President Whitmore's speech"
+    ],
+    "wiki": "Independence Day (1996 film)"
+   },
+   {
+    "name": "The Great Dictator speech",
+    "aliases": [
+     "Great Dictator speech",
+     "Chaplin's speech"
+    ],
+    "wiki": "The Great Dictator"
+   },
+   {
+    "name": "Hitler's speech",
+    "aliases": [],
+    "wiki": "Adolf Hitler"
+   },
+   {
+    "name": "Gettysburg Address Wills",
+    "aliases": [],
+    "wiki": "Gettysburg Address"
+   },
+   {
+    "name": "Hundred Flowers speech",
+    "aliases": [],
+    "wiki": "Hundred Flowers Campaign"
+   },
+   {
+    "name": "Secret Speech",
+    "aliases": [
+     "Khrushchev's Secret Speech"
+    ],
+    "wiki": "On the Cult of Personality and Its Consequences"
+   },
+   {
+    "name": "Whatever it takes",
+    "aliases": [
+     "Draghi's whatever it takes",
+     "Whatever it takes speech"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "The Lady's Not for Turning",
+    "aliases": [
+     "Thatcher's Lady's not for turning",
+     "Not for turning"
+    ],
+    "wiki": "The lady's not for turning"
+   },
+   {
+    "name": "No, no, no",
+    "aliases": [
+     "Thatcher's no no no speech"
+    ],
+    "wiki": "Margaret Thatcher"
+   },
+   {
+    "name": "Fight them on the beaches",
+    "aliases": [],
+    "wiki": "We shall fight on the beaches"
+   },
+   {
+    "name": "Never surrender",
+    "aliases": [
+     "We shall never surrender",
+     "Never give in"
+    ],
+    "wiki": "We shall fight on the beaches"
+   },
+   {
+    "name": "Gettysburg Address memorial",
+    "aliases": [],
+    "wiki": "Gettysburg Address"
+   },
+   {
+    "name": "Cooper Union address",
+    "aliases": [
+     "Cooper Union speech",
+     "Lincoln's Cooper Union speech"
+    ],
+    "wiki": "Cooper Union speech"
+   },
+   {
+    "name": "What to the Slave Is the Fourth of July?",
+    "aliases": [
+     "Frederick Douglass Fourth of July speech"
+    ],
+    "wiki": "What to the Slave Is the Fourth of July?"
+   },
+   {
+    "name": "Atlanta Compromise",
+    "aliases": [
+     "Atlanta Exposition Address",
+     "Booker T. Washington Atlanta speech"
+    ],
+    "wiki": "Atlanta Compromise"
+   },
+   {
+    "name": "Gettysburg Address Lincoln's",
+    "aliases": [],
+    "wiki": "Gettysburg Address"
+   },
+   {
+    "name": "Speech at Wounded Knee",
+    "aliases": [],
+    "wiki": "Wounded Knee Massacre"
+   },
+   {
+    "name": "I Will Fight No More Forever",
+    "aliases": [
+     "Chief Joseph's surrender speech",
+     "Chief Joseph's speech",
+     "From where the sun now stands"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Gettysburg Address Lincoln speech",
+    "aliases": [],
+    "wiki": "Gettysburg Address"
+   }
+  ]
+ },
+ "Name a punctuation mark or symbol": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Period",
+    "aliases": [
+     "Full stop",
+     "Dot"
+    ],
+    "wiki": "Full stop"
+   },
+   {
+    "name": "Comma",
+    "aliases": [],
+    "wiki": "Comma"
+   },
+   {
+    "name": "Question mark",
+    "aliases": [],
+    "wiki": "Question mark"
+   },
+   {
+    "name": "Exclamation mark",
+    "aliases": [
+     "Exclamation point"
+    ],
+    "wiki": "Exclamation mark"
+   },
+   {
+    "name": "Apostrophe",
+    "aliases": [],
+    "wiki": "Apostrophe"
+   },
+   {
+    "name": "Quotation mark",
+    "aliases": [
+     "Quotation marks",
+     "Quote marks",
+     "Quotes",
+     "Speech marks",
+     "Inverted commas"
+    ],
+    "wiki": "Quotation mark"
+   },
+   {
+    "name": "Colon",
+    "aliases": [],
+    "wiki": "Colon (punctuation)"
+   },
+   {
+    "name": "Semicolon",
+    "aliases": [],
+    "wiki": "Semicolon"
+   },
+   {
+    "name": "Hyphen",
+    "aliases": [],
+    "wiki": "Hyphen"
+   },
+   {
+    "name": "Dash",
+    "aliases": [
+     "Em dash",
+     "En dash"
+    ],
+    "wiki": "Dash"
+   },
+   {
+    "name": "Parentheses",
+    "aliases": [
+     "Parenthesis",
+     "Brackets",
+     "Round brackets"
+    ],
+    "wiki": "Bracket"
+   },
+   {
+    "name": "Square brackets",
+    "aliases": [
+     "Square bracket"
+    ],
+    "wiki": "Bracket"
+   },
+   {
+    "name": "Curly braces",
+    "aliases": [
+     "Braces",
+     "Curly brackets",
+     "Curly bracket"
+    ],
+    "wiki": "Bracket"
+   },
+   {
+    "name": "Angle brackets",
+    "aliases": [
+     "Chevrons"
+    ],
+    "wiki": "Bracket"
+   },
+   {
+    "name": "Ellipsis",
+    "aliases": [
+     "Dot dot dot",
+     "Three dots"
+    ],
+    "wiki": "Ellipsis"
+   },
+   {
+    "name": "Slash",
+    "aliases": [
+     "Forward slash",
+     "Solidus",
+     "Virgule"
+    ],
+    "wiki": "Slash (punctuation)"
+   },
+   {
+    "name": "Backslash",
+    "aliases": [],
+    "wiki": "Backslash"
+   },
+   {
+    "name": "Ampersand",
+    "aliases": [
+     "And sign"
+    ],
+    "wiki": "Ampersand"
+   },
+   {
+    "name": "At sign",
+    "aliases": [
+     "At symbol",
+     "At"
+    ],
+    "wiki": "At sign"
+   },
+   {
+    "name": "Hashtag",
+    "aliases": [
+     "Pound sign",
+     "Hash",
+     "Number sign",
+     "Octothorpe",
+     "Pound symbol"
+    ],
+    "wiki": "Number sign"
+   },
+   {
+    "name": "Asterisk",
+    "aliases": [
+     "Star"
+    ],
+    "wiki": "Asterisk"
+   },
+   {
+    "name": "Dollar sign",
+    "aliases": [],
+    "wiki": "Dollar sign"
+   },
+   {
+    "name": "Percent sign",
+    "aliases": [
+     "Percent",
+     "Percentage sign"
+    ],
+    "wiki": "Percent sign"
+   },
+   {
+    "name": "Caret",
+    "aliases": [
+     "Circumflex"
+    ],
+    "wiki": "Caret"
+   },
+   {
+    "name": "Tilde",
+    "aliases": [],
+    "wiki": "Tilde"
+   },
+   {
+    "name": "Underscore",
+    "aliases": [
+     "Underline"
+    ],
+    "wiki": "Underscore"
+   },
+   {
+    "name": "Vertical bar",
+    "aliases": [
+     "Pipe",
+     "Bar"
+    ],
+    "wiki": "Vertical bar"
+   },
+   {
+    "name": "Plus sign",
+    "aliases": [
+     "Plus"
+    ],
+    "wiki": "Plus and minus signs"
+   },
+   {
+    "name": "Minus sign",
+    "aliases": [
+     "Minus",
+     "Subtraction sign"
+    ],
+    "wiki": "Plus and minus signs"
+   },
+   {
+    "name": "Equals sign",
+    "aliases": [
+     "Equals",
+     "Equal sign"
+    ],
+    "wiki": "Equals sign"
+   },
+   {
+    "name": "Multiplication sign",
+    "aliases": [
+     "Times sign",
+     "Multiplication symbol",
+     "Times"
+    ],
+    "wiki": "Multiplication sign"
+   },
+   {
+    "name": "Division sign",
+    "aliases": [
+     "Obelus",
+     "Division symbol"
+    ],
+    "wiki": "Division sign"
+   },
+   {
+    "name": "Less-than sign",
+    "aliases": [
+     "Less than"
+    ],
+    "wiki": "Less-than sign"
+   },
+   {
+    "name": "Greater-than sign",
+    "aliases": [
+     "Greater than"
+    ],
+    "wiki": "Greater-than sign"
+   },
+   {
+    "name": "Pi symbol",
+    "aliases": [
+     "Pi"
+    ],
+    "wiki": "Pi"
+   },
+   {
+    "name": "Infinity symbol",
+    "aliases": [
+     "Infinity",
+     "Lemniscate"
+    ],
+    "wiki": "Infinity symbol"
+   },
+   {
+    "name": "Degree symbol",
+    "aliases": [
+     "Degree sign",
+     "Degree"
+    ],
+    "wiki": "Degree symbol"
+   },
+   {
+    "name": "Copyright symbol",
+    "aliases": [
+     "Copyright",
+     "Copyright sign"
+    ],
+    "wiki": "Copyright symbol"
+   },
+   {
+    "name": "Trademark symbol",
+    "aliases": [
+     "Trademark",
+     "TM"
+    ],
+    "wiki": "Trademark symbol"
+   },
+   {
+    "name": "Registered trademark symbol",
+    "aliases": [
+     "Registered trademark",
+     "Registered sign"
+    ],
+    "wiki": "Registered trademark symbol"
+   },
+   {
+    "name": "Euro sign",
+    "aliases": [
+     "Euro symbol",
+     "Euro"
+    ],
+    "wiki": "Euro sign"
+   },
+   {
+    "name": "Pound sterling sign",
+    "aliases": [
+     "Pound sterling"
+    ],
+    "wiki": "Pound sign"
+   },
+   {
+    "name": "Yen sign",
+    "aliases": [
+     "Yen symbol",
+     "Yen"
+    ],
+    "wiki": "Yen and yuan sign"
+   },
+   {
+    "name": "Cent sign",
+    "aliases": [
+     "Cent symbol"
+    ],
+    "wiki": "Cent (currency)"
+   },
+   {
+    "name": "Section sign",
+    "aliases": [
+     "Section symbol",
+     "Silcrow"
+    ],
+    "wiki": "Section sign"
+   },
+   {
+    "name": "Pilcrow",
+    "aliases": [
+     "Paragraph sign",
+     "Paragraph mark"
+    ],
+    "wiki": "Pilcrow"
+   },
+   {
+    "name": "Dagger",
+    "aliases": [
+     "Obelisk"
+    ],
+    "wiki": "Dagger (mark)"
+   },
+   {
+    "name": "Bullet",
+    "aliases": [
+     "Bullet point"
+    ],
+    "wiki": "Bullet (typography)"
+   },
+   {
+    "name": "Interrobang",
+    "aliases": [],
+    "wiki": "Interrobang"
+   },
+   {
+    "name": "Peace sign",
+    "aliases": [
+     "Peace symbol"
+    ],
+    "wiki": "Peace symbols"
+   },
+   {
+    "name": "Heart symbol",
+    "aliases": [
+     "Heart"
+    ],
+    "wiki": "Heart symbol"
+   },
+   {
+    "name": "Swastika",
+    "aliases": [],
+    "wiki": "Swastika"
+   },
+   {
+    "name": "Yin and yang",
+    "aliases": [
+     "Yin yang",
+     "Taijitu"
+    ],
+    "wiki": "Yin and yang"
+   },
+   {
+    "name": "Cross",
+    "aliases": [
+     "Christian cross",
+     "Latin cross"
+    ],
+    "wiki": "Christian cross"
+   },
+   {
+    "name": "Star of David",
+    "aliases": [
+     "Hexagram",
+     "Magen David"
+    ],
+    "wiki": "Star of David"
+   },
+   {
+    "name": "Crescent",
+    "aliases": [
+     "Star and crescent",
+     "Crescent moon"
+    ],
+    "wiki": "Star and crescent"
+   },
+   {
+    "name": "Ankh",
+    "aliases": [],
+    "wiki": "Ankh"
+   },
+   {
+    "name": "Om",
+    "aliases": [
+     "Aum"
+    ],
+    "wiki": "Om"
+   },
+   {
+    "name": "Check mark",
+    "aliases": [
+     "Tick",
+     "Tick mark"
+    ],
+    "wiki": "Check mark"
+   },
+   {
+    "name": "Emoticon",
+    "aliases": [
+     "Smiley",
+     "Smiley face",
+     "Emoji"
+    ],
+    "wiki": "Emoticon"
+   },
+   {
+    "name": "Radical sign",
+    "aliases": [
+     "Square root",
+     "Square root symbol",
+     "Root sign",
+     "Radical"
+    ],
+    "wiki": "Square root"
+   },
+   {
+    "name": "Integral sign",
+    "aliases": [
+     "Integral"
+    ],
+    "wiki": "Integral"
+   },
+   {
+    "name": "Summation sign",
+    "aliases": [
+     "Sigma",
+     "Summation",
+     "Capital sigma"
+    ],
+    "wiki": "Summation"
+   },
+   {
+    "name": "Delta",
+    "aliases": [
+     "Triangle"
+    ],
+    "wiki": "Delta (letter)"
+   },
+   {
+    "name": "Omega",
+    "aliases": [
+     "Ohm symbol"
+    ],
+    "wiki": "Omega"
+   },
+   {
+    "name": "Alpha",
+    "aliases": [],
+    "wiki": "Alpha"
+   },
+   {
+    "name": "Beta",
+    "aliases": [],
+    "wiki": "Beta"
+   },
+   {
+    "name": "Mu",
+    "aliases": [
+     "Micro",
+     "Micro sign"
+    ],
+    "wiki": "Mu (letter)"
+   },
+   {
+    "name": "Theta",
+    "aliases": [],
+    "wiki": "Theta"
+   },
+   {
+    "name": "Lambda",
+    "aliases": [],
+    "wiki": "Lambda"
+   },
+   {
+    "name": "Not equal sign",
+    "aliases": [
+     "Not equal to",
+     "Not equals"
+    ],
+    "wiki": "Inequality (mathematics)"
+   },
+   {
+    "name": "Approximately equal sign",
+    "aliases": [
+     "Approximately equal",
+     "Approx",
+     "Tilde equals"
+    ],
+    "wiki": "Approximation"
+   },
+   {
+    "name": "Plus-minus sign",
+    "aliases": [
+     "Plus or minus",
+     "Plus minus"
+    ],
+    "wiki": "Plus–minus sign"
+   },
+   {
+    "name": "Prime",
+    "aliases": [
+     "Prime symbol",
+     "Feet symbol"
+    ],
+    "wiki": "Prime (symbol)"
+   },
+   {
+    "name": "Diaeresis",
+    "aliases": [
+     "Umlaut",
+     "Dieresis"
+    ],
+    "wiki": "Diaeresis (diacritic)"
+   },
+   {
+    "name": "Acute accent",
+    "aliases": [
+     "Acute",
+     "Accent mark"
+    ],
+    "wiki": "Acute accent"
+   },
+   {
+    "name": "Grave accent",
+    "aliases": [
+     "Grave",
+     "Backtick",
+     "Backquote"
+    ],
+    "wiki": "Grave accent"
+   },
+   {
+    "name": "Cedilla",
+    "aliases": [],
+    "wiki": "Cedilla"
+   },
+   {
+    "name": "Circumflex accent",
+    "aliases": [],
+    "wiki": "Circumflex"
+   },
+   {
+    "name": "Macron",
+    "aliases": [],
+    "wiki": "Macron (diacritic)"
+   },
+   {
+    "name": "Breve",
+    "aliases": [],
+    "wiki": "Breve"
+   },
+   {
+    "name": "Caron",
+    "aliases": [
+     "Hacek"
+    ],
+    "wiki": "Caron"
+   },
+   {
+    "name": "Guillemets",
+    "aliases": [
+     "Guillemet",
+     "Angle quotes"
+    ],
+    "wiki": "Guillemet"
+   },
+   {
+    "name": "Ordinal indicator",
+    "aliases": [],
+    "wiki": "Ordinal indicator"
+   },
+   {
+    "name": "Inverted question mark",
+    "aliases": [
+     "Spanish question mark"
+    ],
+    "wiki": "Question mark"
+   },
+   {
+    "name": "Interpunct",
+    "aliases": [
+     "Middle dot"
+    ],
+    "wiki": "Middle dot"
+   },
+   {
+    "name": "Tittle",
+    "aliases": [],
+    "wiki": "Tittle"
+   },
+   {
+    "name": "Asterism",
+    "aliases": [],
+    "wiki": "Asterism (typography)"
+   },
+   {
+    "name": "Swung dash",
+    "aliases": [],
+    "wiki": "Dash"
+   },
+   {
+    "name": "Fraction slash",
+    "aliases": [],
+    "wiki": "Slash (punctuation)"
+   },
+   {
+    "name": "Ditto mark",
+    "aliases": [
+     "Ditto"
+    ],
+    "wiki": "Ditto mark"
+   },
+   {
+    "name": "Hash mark",
+    "aliases": [],
+    "wiki": "Number sign"
+   },
+   {
+    "name": "Bitcoin sign",
+    "aliases": [
+     "Bitcoin symbol"
+    ],
+    "wiki": "Bitcoin"
+   },
+   {
+    "name": "Rupee sign",
+    "aliases": [
+     "Rupee symbol"
+    ],
+    "wiki": "Indian rupee sign"
+   },
+   {
+    "name": "Ruble sign",
+    "aliases": [
+     "Ruble symbol",
+     "Ruble"
+    ],
+    "wiki": "Russian ruble"
+   },
+   {
+    "name": "Won sign",
+    "aliases": [
+     "Won symbol"
+    ],
+    "wiki": "Won sign"
+   },
+   {
+    "name": "Radioactive symbol",
+    "aliases": [
+     "Radiation symbol",
+     "Trefoil",
+     "Radioactivity symbol"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Biohazard symbol",
+    "aliases": [
+     "Biohazard"
+    ],
+    "wiki": "Hazard symbol"
+   },
+   {
+    "name": "Skull and crossbones",
+    "aliases": [
+     "Poison symbol",
+     "Jolly Roger"
+    ],
+    "wiki": "Skull and crossbones"
+   },
+   {
+    "name": "Recycling symbol",
+    "aliases": [
+     "Recycle symbol",
+     "Recycling"
+    ],
+    "wiki": "Recycling symbol"
+   },
+   {
+    "name": "Female symbol",
+    "aliases": [
+     "Venus symbol",
+     "Venus sign"
+    ],
+    "wiki": "Gender symbol"
+   },
+   {
+    "name": "Male symbol",
+    "aliases": [
+     "Mars symbol",
+     "Mars sign"
+    ],
+    "wiki": "Gender symbol"
+   },
+   {
+    "name": "Wi-Fi symbol",
+    "aliases": [
+     "Wi-Fi"
+    ],
+    "wiki": "Wi-Fi"
+   },
+   {
+    "name": "Power symbol",
+    "aliases": [
+     "Power button"
+    ],
+    "wiki": "Power symbol"
+   },
+   {
+    "name": "Musical note",
+    "aliases": [
+     "Eighth note",
+     "Quarter note",
+     "Music note"
+    ],
+    "wiki": "Musical note"
+   },
+   {
+    "name": "Treble clef",
+    "aliases": [
+     "G clef",
+     "Clef"
+    ],
+    "wiki": "Clef"
+   },
+   {
+    "name": "Bass clef",
+    "aliases": [
+     "F clef"
+    ],
+    "wiki": "Clef"
+   },
+   {
+    "name": "Sharp sign",
+    "aliases": [
+     "Sharp"
+    ],
+    "wiki": "Sharp (music)"
+   },
+   {
+    "name": "Flat sign",
+    "aliases": [
+     "Flat"
+    ],
+    "wiki": "Flat (music)"
+   },
+   {
+    "name": "Natural sign",
+    "aliases": [
+     "Natural"
+    ],
+    "wiki": "Natural (music)"
+   },
+   {
+    "name": "Caduceus",
+    "aliases": [],
+    "wiki": "Caduceus"
+   },
+   {
+    "name": "Rod of Asclepius",
+    "aliases": [],
+    "wiki": "Rod of Asclepius"
+   },
+   {
+    "name": "Anarchy symbol",
+    "aliases": [
+     "Anarchy sign",
+     "Circle A"
+    ],
+    "wiki": "Anarchist symbolism"
+   },
+   {
+    "name": "Hammer and sickle",
+    "aliases": [],
+    "wiki": "Hammer and sickle"
+   },
+   {
+    "name": "Pentagram",
+    "aliases": [
+     "Pentacle"
+    ],
+    "wiki": "Pentagram"
+   },
+   {
+    "name": "Fleur-de-lis",
+    "aliases": [],
+    "wiki": "Fleur-de-lis"
+   },
+   {
+    "name": "Numero sign",
+    "aliases": [
+     "Numero"
+    ],
+    "wiki": "Numero sign"
+   },
+   {
+    "name": "Percent mille",
+    "aliases": [
+     "Per mille"
+    ],
+    "wiki": "Per mille"
+   },
+   {
+    "name": "Exclamation",
+    "aliases": [],
+    "wiki": "Exclamation mark"
+   },
+   {
+    "name": "Bracket",
+    "aliases": [],
+    "wiki": "Bracket"
+   },
+   {
+    "name": "Hyphen-minus",
+    "aliases": [],
+    "wiki": "Hyphen-minus"
+   },
+   {
+    "name": "Double dagger",
+    "aliases": [
+     "Diesis"
+    ],
+    "wiki": "Dagger (mark)"
+   },
+   {
+    "name": "Reference mark",
+    "aliases": [],
+    "wiki": "Dagger (mark)"
+   },
+   {
+    "name": "Lozenge",
+    "aliases": [
+     "Diamond"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Eth",
+    "aliases": [],
+    "wiki": "Eth"
+   },
+   {
+    "name": "Thorn",
+    "aliases": [],
+    "wiki": "Thorn (letter)"
+   },
+   {
+    "name": "Eszett",
+    "aliases": [
+     "Sharp S",
+     "Double s"
+    ],
+    "wiki": "ß"
+   },
+   {
+    "name": "Ligature",
+    "aliases": [],
+    "wiki": "Ligature (writing)"
+   },
+   {
+    "name": "Phi",
+    "aliases": [],
+    "wiki": "Phi"
+   },
+   {
+    "name": "Psi",
+    "aliases": [],
+    "wiki": "Psi (Greek)"
+   },
+   {
+    "name": "Epsilon",
+    "aliases": [],
+    "wiki": "Epsilon"
+   },
+   {
+    "name": "Gamma",
+    "aliases": [],
+    "wiki": "Gamma"
+   }
+  ]
+ },
+ "Name a dead or ancient language": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Latin",
+    "aliases": [],
+    "wiki": "Latin"
+   },
+   {
+    "name": "Ancient Greek",
+    "aliases": [
+     "Classical Greek",
+     "Greek"
+    ],
+    "wiki": "Ancient Greek"
+   },
+   {
+    "name": "Sanskrit",
+    "aliases": [],
+    "wiki": "Sanskrit"
+   },
+   {
+    "name": "Ancient Egyptian",
+    "aliases": [
+     "Egyptian",
+     "Egyptian hieroglyphs",
+     "Hieroglyphics",
+     "Middle Egyptian",
+     "Old Egyptian"
+    ],
+    "wiki": "Egyptian language"
+   },
+   {
+    "name": "Aramaic",
+    "aliases": [],
+    "wiki": "Aramaic"
+   },
+   {
+    "name": "Hebrew",
+    "aliases": [
+     "Biblical Hebrew",
+     "Classical Hebrew"
+    ],
+    "wiki": "Biblical Hebrew"
+   },
+   {
+    "name": "Akkadian",
+    "aliases": [],
+    "wiki": "Akkadian language"
+   },
+   {
+    "name": "Sumerian",
+    "aliases": [],
+    "wiki": "Sumerian language"
+   },
+   {
+    "name": "Babylonian",
+    "aliases": [],
+    "wiki": "Akkadian language"
+   },
+   {
+    "name": "Old English",
+    "aliases": [
+     "Anglo-Saxon"
+    ],
+    "wiki": "Old English"
+   },
+   {
+    "name": "Middle English",
+    "aliases": [],
+    "wiki": "Middle English"
+   },
+   {
+    "name": "Old Norse",
+    "aliases": [
+     "Norse"
+    ],
+    "wiki": "Old Norse"
+   },
+   {
+    "name": "Gothic",
+    "aliases": [],
+    "wiki": "Gothic language"
+   },
+   {
+    "name": "Etruscan",
+    "aliases": [],
+    "wiki": "Etruscan language"
+   },
+   {
+    "name": "Hittite",
+    "aliases": [],
+    "wiki": "Hittite language"
+   },
+   {
+    "name": "Phoenician",
+    "aliases": [],
+    "wiki": "Phoenician language"
+   },
+   {
+    "name": "Linear B",
+    "aliases": [
+     "Mycenaean Greek"
+    ],
+    "wiki": "Linear B"
+   },
+   {
+    "name": "Linear A",
+    "aliases": [],
+    "wiki": "Linear A"
+   },
+   {
+    "name": "Coptic",
+    "aliases": [],
+    "wiki": "Coptic language"
+   },
+   {
+    "name": "Old Church Slavonic",
+    "aliases": [
+     "Church Slavonic",
+     "Old Slavonic"
+    ],
+    "wiki": "Old Church Slavonic"
+   },
+   {
+    "name": "Proto-Indo-European",
+    "aliases": [
+     "PIE",
+     "Indo-European"
+    ],
+    "wiki": "Proto-Indo-European language"
+   },
+   {
+    "name": "Cuneiform",
+    "aliases": [],
+    "wiki": "Cuneiform"
+   },
+   {
+    "name": "Pali",
+    "aliases": [],
+    "wiki": "Pali"
+   },
+   {
+    "name": "Avestan",
+    "aliases": [],
+    "wiki": "Avestan"
+   },
+   {
+    "name": "Old Persian",
+    "aliases": [],
+    "wiki": "Old Persian"
+   },
+   {
+    "name": "Classical Chinese",
+    "aliases": [
+     "Old Chinese",
+     "Literary Chinese"
+    ],
+    "wiki": "Classical Chinese"
+   },
+   {
+    "name": "Old French",
+    "aliases": [],
+    "wiki": "Old French"
+   },
+   {
+    "name": "Old High German",
+    "aliases": [],
+    "wiki": "Old High German"
+   },
+   {
+    "name": "Old Irish",
+    "aliases": [],
+    "wiki": "Old Irish"
+   },
+   {
+    "name": "Cornish",
+    "aliases": [],
+    "wiki": "Cornish language"
+   },
+   {
+    "name": "Manx",
+    "aliases": [],
+    "wiki": "Manx language"
+   },
+   {
+    "name": "Tocharian",
+    "aliases": [],
+    "wiki": "Tocharian languages"
+   },
+   {
+    "name": "Ugaritic",
+    "aliases": [],
+    "wiki": "Ugaritic"
+   },
+   {
+    "name": "Elamite",
+    "aliases": [],
+    "wiki": "Elamite language"
+   },
+   {
+    "name": "Sogdian",
+    "aliases": [],
+    "wiki": "Sogdian language"
+   },
+   {
+    "name": "Oscan",
+    "aliases": [],
+    "wiki": "Oscan language"
+   },
+   {
+    "name": "Umbrian",
+    "aliases": [],
+    "wiki": "Umbrian language"
+   },
+   {
+    "name": "Gaulish",
+    "aliases": [
+     "Gaulish language",
+     "Celtic Gaulish"
+    ],
+    "wiki": "Gaulish"
+   },
+   {
+    "name": "Old Prussian",
+    "aliases": [
+     "Prussian"
+    ],
+    "wiki": "Old Prussian language"
+   },
+   {
+    "name": "Dalmatian",
+    "aliases": [],
+    "wiki": "Dalmatian language"
+   },
+   {
+    "name": "Mayan",
+    "aliases": [
+     "Classic Maya",
+     "Maya"
+    ],
+    "wiki": "Classic Maya language"
+   },
+   {
+    "name": "Nahuatl",
+    "aliases": [
+     "Classical Nahuatl",
+     "Aztec"
+    ],
+    "wiki": "Classical Nahuatl"
+   },
+   {
+    "name": "Moabite",
+    "aliases": [],
+    "wiki": "Moabite language"
+   },
+   {
+    "name": "Nabataean",
+    "aliases": [
+     "Nabatean"
+    ],
+    "wiki": "Nabataean Aramaic"
+   },
+   {
+    "name": "Syriac",
+    "aliases": [
+     "Classical Syriac"
+    ],
+    "wiki": "Syriac language"
+   },
+   {
+    "name": "Ge'ez",
+    "aliases": [],
+    "wiki": "Geʽez"
+   },
+   {
+    "name": "Meroitic",
+    "aliases": [],
+    "wiki": "Meroitic language"
+   },
+   {
+    "name": "Old Nubian",
+    "aliases": [
+     "Nubian"
+    ],
+    "wiki": "Old Nubian"
+   },
+   {
+    "name": "Carthaginian",
+    "aliases": [
+     "Punic"
+    ],
+    "wiki": "Punic language"
+   },
+   {
+    "name": "Lycian",
+    "aliases": [],
+    "wiki": "Lycian language"
+   },
+   {
+    "name": "Phrygian",
+    "aliases": [],
+    "wiki": "Phrygian language"
+   },
+   {
+    "name": "Thracian",
+    "aliases": [],
+    "wiki": "Thracian language"
+   },
+   {
+    "name": "Illyrian",
+    "aliases": [],
+    "wiki": "Illyrian language"
+   },
+   {
+    "name": "Pictish",
+    "aliases": [],
+    "wiki": "Pictish language"
+   },
+   {
+    "name": "Cumbric",
+    "aliases": [],
+    "wiki": "Cumbric"
+   },
+   {
+    "name": "Old Frisian",
+    "aliases": [],
+    "wiki": "Old Frisian"
+   },
+   {
+    "name": "Old Saxon",
+    "aliases": [],
+    "wiki": "Old Saxon"
+   },
+   {
+    "name": "Vulgar Latin",
+    "aliases": [],
+    "wiki": "Vulgar Latin"
+   },
+   {
+    "name": "Medieval Latin",
+    "aliases": [
+     "Ecclesiastical Latin",
+     "Church Latin"
+    ],
+    "wiki": "Medieval Latin"
+   },
+   {
+    "name": "Byzantine Greek",
+    "aliases": [
+     "Medieval Greek",
+     "Koine Greek",
+     "Koine"
+    ],
+    "wiki": "Koine Greek"
+   },
+   {
+    "name": "Hieratic",
+    "aliases": [],
+    "wiki": "Hieratic"
+   },
+   {
+    "name": "Demotic",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Hurrian",
+    "aliases": [],
+    "wiki": "Hurrian language"
+   },
+   {
+    "name": "Urartian",
+    "aliases": [],
+    "wiki": "Urartian language"
+   },
+   {
+    "name": "Eblaite",
+    "aliases": [],
+    "wiki": "Eblaite language"
+   },
+   {
+    "name": "Minoan",
+    "aliases": [
+     "Eteocretan"
+    ],
+    "wiki": "Minoan language"
+   },
+   {
+    "name": "Iberian",
+    "aliases": [],
+    "wiki": "Iberian language"
+   },
+   {
+    "name": "Tartessian",
+    "aliases": [],
+    "wiki": "Tartessian language"
+   },
+   {
+    "name": "Gandhari",
+    "aliases": [],
+    "wiki": "Gandhari language"
+   },
+   {
+    "name": "Prakrit",
+    "aliases": [],
+    "wiki": "Prakrit"
+   },
+   {
+    "name": "Vedic Sanskrit",
+    "aliases": [
+     "Vedic"
+    ],
+    "wiki": "Vedic Sanskrit"
+   },
+   {
+    "name": "Middle Persian",
+    "aliases": [
+     "Pahlavi"
+    ],
+    "wiki": "Middle Persian"
+   },
+   {
+    "name": "Parthian",
+    "aliases": [],
+    "wiki": "Parthian language"
+   },
+   {
+    "name": "Scythian",
+    "aliases": [],
+    "wiki": "Scythian languages"
+   },
+   {
+    "name": "Khazar",
+    "aliases": [],
+    "wiki": "Khazar language"
+   },
+   {
+    "name": "Old Turkic",
+    "aliases": [
+     "Orkhon"
+    ],
+    "wiki": "Old Turkic"
+   },
+   {
+    "name": "Tangut",
+    "aliases": [
+     "Western Xia"
+    ],
+    "wiki": "Tangut language"
+   },
+   {
+    "name": "Old Japanese",
+    "aliases": [],
+    "wiki": "Old Japanese"
+   },
+   {
+    "name": "Sanskritic",
+    "aliases": [],
+    "wiki": "Sanskrit"
+   },
+   {
+    "name": "Esperanto",
+    "aliases": [],
+    "wiki": "Esperanto"
+   },
+   {
+    "name": "Tasmanian",
+    "aliases": [],
+    "wiki": "Tasmanian languages"
+   },
+   {
+    "name": "Rongorongo",
+    "aliases": [],
+    "wiki": "Rongorongo"
+   },
+   {
+    "name": "Old Latin",
+    "aliases": [],
+    "wiki": "Old Latin"
+   },
+   {
+    "name": "Faliscan",
+    "aliases": [],
+    "wiki": "Faliscan language"
+   },
+   {
+    "name": "Sabine",
+    "aliases": [],
+    "wiki": "Sabine language"
+   },
+   {
+    "name": "Lusitanian",
+    "aliases": [],
+    "wiki": "Lusitanian language"
+   },
+   {
+    "name": "Celtiberian",
+    "aliases": [],
+    "wiki": "Celtiberian language"
+   },
+   {
+    "name": "Visigothic",
+    "aliases": [],
+    "wiki": "Gothic language"
+   },
+   {
+    "name": "Vandalic",
+    "aliases": [],
+    "wiki": "Vandalic language"
+   },
+   {
+    "name": "Burgundian",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Lombardic",
+    "aliases": [],
+    "wiki": "Lombardic language"
+   },
+   {
+    "name": "Crimean Gothic",
+    "aliases": [],
+    "wiki": "Crimean Gothic"
+   },
+   {
+    "name": "Norn",
+    "aliases": [],
+    "wiki": "Norn language"
+   },
+   {
+    "name": "Old Welsh",
+    "aliases": [],
+    "wiki": "Old Welsh"
+   },
+   {
+    "name": "Old Breton",
+    "aliases": [],
+    "wiki": "Breton language"
+   },
+   {
+    "name": "Pictish language",
+    "aliases": [],
+    "wiki": "Pictish language"
+   },
+   {
+    "name": "Biblical Aramaic",
+    "aliases": [],
+    "wiki": "Biblical Aramaic"
+   },
+   {
+    "name": "Samaritan Hebrew",
+    "aliases": [],
+    "wiki": "Samaritan Hebrew"
+   },
+   {
+    "name": "Nabatean script",
+    "aliases": [],
+    "wiki": "Nabataean script"
+   },
+   {
+    "name": "Old Hungarian",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Runic",
+    "aliases": [
+     "Runes",
+     "Old Futhark",
+     "Elder Futhark"
+    ],
+    "wiki": "Runes"
+   },
+   {
+    "name": "Ogham",
+    "aliases": [],
+    "wiki": "Ogham"
+   },
+   {
+    "name": "Mesopotamian",
+    "aliases": [],
+    "wiki": "Akkadian language"
+   },
+   {
+    "name": "Assyrian",
+    "aliases": [
+     "Old Assyrian"
+    ],
+    "wiki": "Akkadian language"
+   },
+   {
+    "name": "Chaldean",
+    "aliases": [],
+    "wiki": "Suret language"
+   },
+   {
+    "name": "Mozarabic",
+    "aliases": [],
+    "wiki": "Andalusi Romance"
+   },
+   {
+    "name": "Judaeo-Aramaic",
+    "aliases": [],
+    "wiki": "Jewish Babylonian Aramaic"
+   },
+   {
+    "name": "Ancient Macedonian",
+    "aliases": [
+     "Macedonian"
+    ],
+    "wiki": "Ancient Macedonian language"
+   },
+   {
+    "name": "Doric Greek",
+    "aliases": [
+     "Doric"
+    ],
+    "wiki": "Doric Greek"
+   },
+   {
+    "name": "Attic Greek",
+    "aliases": [
+     "Attic"
+    ],
+    "wiki": "Attic Greek"
+   },
+   {
+    "name": "Homeric Greek",
+    "aliases": [],
+    "wiki": "Homeric Greek"
+   },
+   {
+    "name": "Linear Elamite",
+    "aliases": [],
+    "wiki": "Linear Elamite"
+   },
+   {
+    "name": "Indus script",
+    "aliases": [
+     "Indus Valley script",
+     "Harappan"
+    ],
+    "wiki": "Indus script"
+   },
+   {
+    "name": "Proto-Germanic",
+    "aliases": [],
+    "wiki": "Proto-Germanic language"
+   },
+   {
+    "name": "Proto-Norse",
+    "aliases": [],
+    "wiki": "Proto-Norse language"
+   },
+   {
+    "name": "Proto-Celtic",
+    "aliases": [],
+    "wiki": "Proto-Celtic language"
+   },
+   {
+    "name": "Proto-Slavic",
+    "aliases": [],
+    "wiki": "Proto-Slavic language"
+   },
+   {
+    "name": "Proto-Semitic",
+    "aliases": [],
+    "wiki": "Proto-Semitic language"
+   },
+   {
+    "name": "Proto-Italic",
+    "aliases": [],
+    "wiki": "Proto-Italic language"
+   },
+   {
+    "name": "Proto-Greek",
+    "aliases": [],
+    "wiki": "Proto-Greek language"
+   },
+   {
+    "name": "Proto-Sino-Tibetan",
+    "aliases": [],
+    "wiki": "Proto-Sino-Tibetan language"
+   },
+   {
+    "name": "Gaulish Celtic",
+    "aliases": [],
+    "wiki": "Gaulish"
+   },
+   {
+    "name": "Hattic",
+    "aliases": [],
+    "wiki": "Hattic language"
+   },
+   {
+    "name": "Luwian",
+    "aliases": [],
+    "wiki": "Luwian language"
+   },
+   {
+    "name": "Palaic",
+    "aliases": [],
+    "wiki": "Palaic language"
+   },
+   {
+    "name": "Lydian",
+    "aliases": [],
+    "wiki": "Lydian language"
+   },
+   {
+    "name": "Carian",
+    "aliases": [],
+    "wiki": "Carian language"
+   },
+   {
+    "name": "Sidetic",
+    "aliases": [],
+    "wiki": "Sidetic language"
+   },
+   {
+    "name": "Edomite",
+    "aliases": [],
+    "wiki": "Edomite language"
+   },
+   {
+    "name": "Ammonite",
+    "aliases": [],
+    "wiki": "Ammonite language"
+   },
+   {
+    "name": "Himyaritic",
+    "aliases": [
+     "Old South Arabian"
+    ],
+    "wiki": "Ancient South Arabian"
+   },
+   {
+    "name": "Sabaean",
+    "aliases": [],
+    "wiki": "Sabaic"
+   },
+   {
+    "name": "Old Georgian",
+    "aliases": [],
+    "wiki": "Old Georgian"
+   },
+   {
+    "name": "Classical Armenian",
+    "aliases": [
+     "Old Armenian",
+     "Grabar"
+    ],
+    "wiki": "Classical Armenian"
+   },
+   {
+    "name": "Classical Tibetan",
+    "aliases": [
+     "Old Tibetan"
+    ],
+    "wiki": "Classical Tibetan"
+   },
+   {
+    "name": "Old Javanese",
+    "aliases": [
+     "Kawi"
+    ],
+    "wiki": "Old Javanese"
+   },
+   {
+    "name": "Old Khmer",
+    "aliases": [],
+    "wiki": "Old Khmer"
+   },
+   {
+    "name": "Old Tamil",
+    "aliases": [],
+    "wiki": "Old Tamil"
+   },
+   {
+    "name": "Taíno",
+    "aliases": [],
+    "wiki": "Taíno language"
+   },
+   {
+    "name": "Quechua",
+    "aliases": [],
+    "wiki": "Quechuan languages"
+   },
+   {
+    "name": "Olmec",
+    "aliases": [],
+    "wiki": "Olmecs"
+   },
+   {
+    "name": "Zapotec",
+    "aliases": [],
+    "wiki": "Zapotec languages"
+   },
+   {
+    "name": "Isthmian",
+    "aliases": [
+     "Epi-Olmec"
+    ],
+    "wiki": "Isthmian script"
+   },
+   {
+    "name": "Calusa",
+    "aliases": [],
+    "wiki": "Calusa"
+   },
+   {
+    "name": "Ainu",
+    "aliases": [],
+    "wiki": "Ainu language"
+   },
+   {
+    "name": "Lemko",
+    "aliases": [],
+    "wiki": "Lemkos"
+   }
+  ]
+ },
+ "Name a paradox or logical fallacy": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Ad hominem",
+    "aliases": [
+     "Personal attack",
+     "Attacking the person"
+    ],
+    "wiki": "Ad hominem"
+   },
+   {
+    "name": "Straw man",
+    "aliases": [
+     "Straw man argument",
+     "Strawman fallacy"
+    ],
+    "wiki": "Straw man"
+   },
+   {
+    "name": "Slippery slope",
+    "aliases": [
+     "Slippery slope fallacy"
+    ],
+    "wiki": "Slippery slope"
+   },
+   {
+    "name": "Red herring",
+    "aliases": [],
+    "wiki": "Red herring"
+   },
+   {
+    "name": "False dilemma",
+    "aliases": [
+     "False dichotomy",
+     "Either-or fallacy",
+     "Black-and-white fallacy",
+     "Black and white thinking",
+     "False binary"
+    ],
+    "wiki": "False dilemma"
+   },
+   {
+    "name": "Appeal to authority",
+    "aliases": [
+     "Argument from authority",
+     "Appeal to false authority"
+    ],
+    "wiki": "Argument from authority"
+   },
+   {
+    "name": "Circular reasoning",
+    "aliases": [
+     "Begging the question",
+     "Circular argument",
+     "Petitio principii"
+    ],
+    "wiki": "Circular reasoning"
+   },
+   {
+    "name": "Bandwagon fallacy",
+    "aliases": [
+     "Appeal to popularity",
+     "Bandwagon",
+     "Ad populum",
+     "Argument from popularity",
+     "Appeal to the people"
+    ],
+    "wiki": "Argumentum ad populum"
+   },
+   {
+    "name": "Hasty generalization",
+    "aliases": [
+     "Overgeneralization",
+     "Sweeping generalization",
+     "Faulty generalization",
+     "Hasty generalisation"
+    ],
+    "wiki": "Faulty generalization"
+   },
+   {
+    "name": "Post hoc ergo propter hoc",
+    "aliases": [
+     "Post hoc",
+     "Correlation implies causation",
+     "Post hoc fallacy"
+    ],
+    "wiki": "Post hoc ergo propter hoc"
+   },
+   {
+    "name": "Correlation does not imply causation",
+    "aliases": [
+     "Correlation vs causation",
+     "Correlation is not causation",
+     "Correlation causation"
+    ],
+    "wiki": "Correlation does not imply causation"
+   },
+   {
+    "name": "Appeal to emotion",
+    "aliases": [
+     "Argument from emotion"
+    ],
+    "wiki": "Appeal to emotion"
+   },
+   {
+    "name": "Tu quoque",
+    "aliases": [
+     "Whataboutism",
+     "You too fallacy",
+     "You too"
+    ],
+    "wiki": "Tu quoque"
+   },
+   {
+    "name": "No true Scotsman",
+    "aliases": [
+     "No true Scotsman fallacy"
+    ],
+    "wiki": "No true Scotsman"
+   },
+   {
+    "name": "Gambler's fallacy",
+    "aliases": [
+     "Monte Carlo fallacy"
+    ],
+    "wiki": "Gambler's fallacy"
+   },
+   {
+    "name": "Sunk cost fallacy",
+    "aliases": [
+     "Sunk cost",
+     "Concorde fallacy"
+    ],
+    "wiki": "Sunk cost"
+   },
+   {
+    "name": "Appeal to nature",
+    "aliases": [
+     "Naturalistic fallacy",
+     "Argument from nature"
+    ],
+    "wiki": "Appeal to nature"
+   },
+   {
+    "name": "Genetic fallacy",
+    "aliases": [],
+    "wiki": "Genetic fallacy"
+   },
+   {
+    "name": "Equivocation",
+    "aliases": [
+     "Equivocation fallacy"
+    ],
+    "wiki": "Equivocation"
+   },
+   {
+    "name": "False cause",
+    "aliases": [
+     "Non causa pro causa",
+     "Questionable cause",
+     "Causal fallacy"
+    ],
+    "wiki": "Questionable cause"
+   },
+   {
+    "name": "Cherry picking",
+    "aliases": [
+     "Suppressed evidence"
+    ],
+    "wiki": "Cherry picking"
+   },
+   {
+    "name": "Moving the goalposts",
+    "aliases": [
+     "Shifting the goalposts",
+     "Moving goalposts"
+    ],
+    "wiki": "Moving the goalposts"
+   },
+   {
+    "name": "Burden of proof",
+    "aliases": [
+     "Shifting the burden of proof"
+    ],
+    "wiki": "Burden of proof (philosophy)"
+   },
+   {
+    "name": "Appeal to ignorance",
+    "aliases": [
+     "Argument from ignorance",
+     "Ad ignorantiam"
+    ],
+    "wiki": "Argument from ignorance"
+   },
+   {
+    "name": "Appeal to tradition",
+    "aliases": [
+     "Argument from tradition",
+     "Appeal to antiquity"
+    ],
+    "wiki": "Appeal to tradition"
+   },
+   {
+    "name": "Appeal to novelty",
+    "aliases": [
+     "Argument from novelty"
+    ],
+    "wiki": "Appeal to novelty"
+   },
+   {
+    "name": "Appeal to pity",
+    "aliases": [
+     "Argumentum ad misericordiam"
+    ],
+    "wiki": "Appeal to pity"
+   },
+   {
+    "name": "Appeal to fear",
+    "aliases": [
+     "Scare tactics",
+     "Argumentum ad metum"
+    ],
+    "wiki": "Appeal to fear"
+   },
+   {
+    "name": "Loaded question",
+    "aliases": [
+     "Complex question",
+     "Plurium interrogationum"
+    ],
+    "wiki": "Loaded question"
+   },
+   {
+    "name": "Composition fallacy",
+    "aliases": [
+     "Fallacy of composition"
+    ],
+    "wiki": "Fallacy of composition"
+   },
+   {
+    "name": "Division fallacy",
+    "aliases": [
+     "Fallacy of division"
+    ],
+    "wiki": "Fallacy of division"
+   },
+   {
+    "name": "Texas sharpshooter fallacy",
+    "aliases": [
+     "Texas sharpshooter"
+    ],
+    "wiki": "Texas sharpshooter fallacy"
+   },
+   {
+    "name": "Anecdotal fallacy",
+    "aliases": [
+     "Anecdotal evidence",
+     "Anecdotal"
+    ],
+    "wiki": "Anecdotal evidence"
+   },
+   {
+    "name": "Middle ground fallacy",
+    "aliases": [
+     "Argument to moderation",
+     "Golden mean fallacy",
+     "Appeal to moderation"
+    ],
+    "wiki": "Argument to moderation"
+   },
+   {
+    "name": "Guilt by association",
+    "aliases": [
+     "Association fallacy"
+    ],
+    "wiki": "Association fallacy"
+   },
+   {
+    "name": "Poisoning the well",
+    "aliases": [
+     "Poisoning the well fallacy"
+    ],
+    "wiki": "Poisoning the well"
+   },
+   {
+    "name": "Special pleading",
+    "aliases": [],
+    "wiki": "Special pleading"
+   },
+   {
+    "name": "Affirming the consequent",
+    "aliases": [],
+    "wiki": "Affirming the consequent"
+   },
+   {
+    "name": "Denying the antecedent",
+    "aliases": [],
+    "wiki": "Denying the antecedent"
+   },
+   {
+    "name": "Non sequitur",
+    "aliases": [],
+    "wiki": "Formal fallacy"
+   },
+   {
+    "name": "Argument from incredulity",
+    "aliases": [
+     "Appeal to incredulity",
+     "Personal incredulity"
+    ],
+    "wiki": "Argument from incredulity"
+   },
+   {
+    "name": "Ecological fallacy",
+    "aliases": [],
+    "wiki": "Ecological fallacy"
+   },
+   {
+    "name": "Survivorship bias",
+    "aliases": [
+     "Survivor bias"
+    ],
+    "wiki": "Survivorship bias"
+   },
+   {
+    "name": "Confirmation bias",
+    "aliases": [],
+    "wiki": "Confirmation bias"
+   },
+   {
+    "name": "Hasty conclusion",
+    "aliases": [
+     "Jumping to conclusions"
+    ],
+    "wiki": "Jumping to conclusions"
+   },
+   {
+    "name": "Fallacy fallacy",
+    "aliases": [
+     "Argument from fallacy"
+    ],
+    "wiki": "Argument from fallacy"
+   },
+   {
+    "name": "Appeal to consequences",
+    "aliases": [
+     "Argumentum ad consequentiam"
+    ],
+    "wiki": "Appeal to consequences"
+   },
+   {
+    "name": "Appeal to wealth",
+    "aliases": [],
+    "wiki": "Argumentum ad crumenam"
+   },
+   {
+    "name": "Appeal to flattery",
+    "aliases": [],
+    "wiki": "Appeal to flattery"
+   },
+   {
+    "name": "Appeal to force",
+    "aliases": [
+     "Argumentum ad baculum"
+    ],
+    "wiki": "Argumentum ad baculum"
+   },
+   {
+    "name": "Continuum fallacy",
+    "aliases": [
+     "Sorites fallacy",
+     "Fallacy of the beard",
+     "Line-drawing fallacy",
+     "Bald man fallacy"
+    ],
+    "wiki": "Sorites paradox"
+   },
+   {
+    "name": "Quoting out of context",
+    "aliases": [
+     "Contextomy",
+     "Out of context",
+     "Quote mining"
+    ],
+    "wiki": "Quoting out of context"
+   },
+   {
+    "name": "Reductio ad Hitlerum",
+    "aliases": [
+     "Godwin's law",
+     "Playing the Nazi card",
+     "Reductio ad Hitlerum fallacy"
+    ],
+    "wiki": "Reductio ad Hitlerum"
+   },
+   {
+    "name": "Tone policing",
+    "aliases": [],
+    "wiki": "Tone policing"
+   },
+   {
+    "name": "Gish gallop",
+    "aliases": [],
+    "wiki": "Gish gallop"
+   },
+   {
+    "name": "Ipse dixit",
+    "aliases": [],
+    "wiki": "Ipse dixit"
+   },
+   {
+    "name": "Argument from silence",
+    "aliases": [
+     "Argumentum ex silentio"
+    ],
+    "wiki": "Argument from silence"
+   },
+   {
+    "name": "Appeal to the stone",
+    "aliases": [],
+    "wiki": "Appeal to the stone"
+   },
+   {
+    "name": "Proof by assertion",
+    "aliases": [
+     "Argument by repetition",
+     "Ad nauseam"
+    ],
+    "wiki": "Proof by assertion"
+   },
+   {
+    "name": "Fallacy of the single cause",
+    "aliases": [
+     "Causal oversimplification",
+     "Oversimplification",
+     "Single cause fallacy"
+    ],
+    "wiki": "Fallacy of the single cause"
+   },
+   {
+    "name": "Base rate fallacy",
+    "aliases": [
+     "Base rate neglect"
+    ],
+    "wiki": "Base rate fallacy"
+   },
+   {
+    "name": "Conjunction fallacy",
+    "aliases": [
+     "Linda problem"
+    ],
+    "wiki": "Conjunction fallacy"
+   },
+   {
+    "name": "Prosecutor's fallacy",
+    "aliases": [],
+    "wiki": "Base rate fallacy"
+   },
+   {
+    "name": "Simpson's paradox",
+    "aliases": [
+     "Yule-Simpson effect"
+    ],
+    "wiki": "Simpson's paradox"
+   },
+   {
+    "name": "Liar paradox",
+    "aliases": [
+     "The liar paradox",
+     "This statement is false",
+     "Liar's paradox"
+    ],
+    "wiki": "Liar paradox"
+   },
+   {
+    "name": "Grandfather paradox",
+    "aliases": [
+     "Time travel paradox",
+     "Temporal paradox"
+    ],
+    "wiki": "Temporal paradox"
+   },
+   {
+    "name": "Zeno's paradox",
+    "aliases": [
+     "Zeno's paradoxes",
+     "Achilles and the tortoise",
+     "Zeno"
+    ],
+    "wiki": "Zeno's paradoxes"
+   },
+   {
+    "name": "Ship of Theseus",
+    "aliases": [
+     "Theseus's paradox",
+     "Theseus' ship",
+     "Ship of Theseus paradox"
+    ],
+    "wiki": "Ship of Theseus"
+   },
+   {
+    "name": "Russell's paradox",
+    "aliases": [
+     "Barber paradox",
+     "Barber's paradox",
+     "The barber paradox"
+    ],
+    "wiki": "Russell's paradox"
+   },
+   {
+    "name": "Fermi paradox",
+    "aliases": [
+     "Where is everybody",
+     "Fermi's paradox"
+    ],
+    "wiki": "Fermi paradox"
+   },
+   {
+    "name": "Monty Hall problem",
+    "aliases": [
+     "Monty Hall paradox",
+     "Monty Hall"
+    ],
+    "wiki": "Monty Hall problem"
+   },
+   {
+    "name": "Birthday paradox",
+    "aliases": [
+     "Birthday problem"
+    ],
+    "wiki": "Birthday problem"
+   },
+   {
+    "name": "Twin paradox",
+    "aliases": [
+     "Twins paradox"
+    ],
+    "wiki": "Twin paradox"
+   },
+   {
+    "name": "Schrodinger's cat",
+    "aliases": [],
+    "wiki": "Schrödinger's cat"
+   },
+   {
+    "name": "Sorites paradox",
+    "aliases": [
+     "Paradox of the heap",
+     "Heap paradox",
+     "Sorites"
+    ],
+    "wiki": "Sorites paradox"
+   },
+   {
+    "name": "Epimenides paradox",
+    "aliases": [
+     "Cretan liar",
+     "All Cretans are liars"
+    ],
+    "wiki": "Epimenides paradox"
+   },
+   {
+    "name": "Omnipotence paradox",
+    "aliases": [
+     "Stone paradox",
+     "Can God make a rock so heavy"
+    ],
+    "wiki": "Omnipotence paradox"
+   },
+   {
+    "name": "Paradox of tolerance",
+    "aliases": [
+     "Tolerance paradox"
+    ],
+    "wiki": "Paradox of tolerance"
+   },
+   {
+    "name": "Bootstrap paradox",
+    "aliases": [
+     "Ontological paradox",
+     "Causal loop"
+    ],
+    "wiki": "Temporal paradox"
+   },
+   {
+    "name": "Chicken or the egg",
+    "aliases": [
+     "Chicken and egg",
+     "Chicken and egg problem",
+     "Chicken or egg",
+     "Which came first the chicken or the egg"
+    ],
+    "wiki": "Chicken or the egg"
+   },
+   {
+    "name": "Newcomb's paradox",
+    "aliases": [
+     "Newcomb's problem"
+    ],
+    "wiki": "Newcomb's problem"
+   },
+   {
+    "name": "Prisoner's dilemma",
+    "aliases": [],
+    "wiki": "Prisoner's dilemma"
+   },
+   {
+    "name": "Hilbert's hotel",
+    "aliases": [
+     "Hilbert's paradox of the Grand Hotel",
+     "Infinite hotel",
+     "Hilbert's Hotel paradox",
+     "Grand Hotel paradox"
+    ],
+    "wiki": "Hilbert's paradox of the Grand Hotel"
+   },
+   {
+    "name": "Banach-Tarski paradox",
+    "aliases": [
+     "Banach-Tarski"
+    ],
+    "wiki": "Banach–Tarski paradox"
+   },
+   {
+    "name": "Olbers' paradox",
+    "aliases": [
+     "Dark night sky paradox"
+    ],
+    "wiki": "Olbers' paradox"
+   },
+   {
+    "name": "Buridan's ass",
+    "aliases": [
+     "Buridan's donkey",
+     "Buridan's paradox"
+    ],
+    "wiki": "Buridan's ass"
+   },
+   {
+    "name": "Paradox of choice",
+    "aliases": [
+     "Choice paradox"
+    ],
+    "wiki": "The Paradox of Choice"
+   },
+   {
+    "name": "Catch-22",
+    "aliases": [],
+    "wiki": "Catch-22 (logic)"
+   },
+   {
+    "name": "EPR paradox",
+    "aliases": [
+     "Einstein-Podolsky-Rosen paradox",
+     "EPR"
+    ],
+    "wiki": "Einstein–Podolsky–Rosen paradox"
+   },
+   {
+    "name": "Braess's paradox",
+    "aliases": [
+     "Braess paradox"
+    ],
+    "wiki": "Braess's paradox"
+   },
+   {
+    "name": "Allais paradox",
+    "aliases": [],
+    "wiki": "Allais paradox"
+   },
+   {
+    "name": "Ellsberg paradox",
+    "aliases": [],
+    "wiki": "Ellsberg paradox"
+   },
+   {
+    "name": "St. Petersburg paradox",
+    "aliases": [
+     "Saint Petersburg paradox"
+    ],
+    "wiki": "St. Petersburg paradox"
+   },
+   {
+    "name": "Raven paradox",
+    "aliases": [
+     "Hempel's paradox",
+     "Paradox of the ravens"
+    ],
+    "wiki": "Raven paradox"
+   },
+   {
+    "name": "Unexpected hanging paradox",
+    "aliases": [
+     "Surprise exam paradox",
+     "Hangman paradox",
+     "Surprise test paradox"
+    ],
+    "wiki": "Unexpected hanging paradox"
+   },
+   {
+    "name": "Paradox of the court",
+    "aliases": [
+     "Protagoras paradox",
+     "Court paradox"
+    ],
+    "wiki": "Paradox of the Court"
+   },
+   {
+    "name": "Epicurean paradox",
+    "aliases": [
+     "Problem of evil",
+     "Epicurus' trilemma",
+     "Epicurus paradox"
+    ],
+    "wiki": "Problem of evil"
+   },
+   {
+    "name": "Moravec's paradox",
+    "aliases": [],
+    "wiki": "Moravec's paradox"
+   },
+   {
+    "name": "Jevons paradox",
+    "aliases": [],
+    "wiki": "Jevons paradox"
+   },
+   {
+    "name": "Paradox of thrift",
+    "aliases": [],
+    "wiki": "Paradox of thrift"
+   },
+   {
+    "name": "Easterlin paradox",
+    "aliases": [],
+    "wiki": "Easterlin paradox"
+   },
+   {
+    "name": "Abilene paradox",
+    "aliases": [],
+    "wiki": "Abilene paradox"
+   },
+   {
+    "name": "Parrondo's paradox",
+    "aliases": [
+     "Parrondo paradox"
+    ],
+    "wiki": "Parrondo's paradox"
+   },
+   {
+    "name": "Bertrand's paradox",
+    "aliases": [
+     "Bertrand paradox"
+    ],
+    "wiki": "Bertrand paradox (probability)"
+   },
+   {
+    "name": "Two envelopes problem",
+    "aliases": [
+     "Two envelope paradox",
+     "Two envelopes paradox"
+    ],
+    "wiki": "Two envelopes problem"
+   },
+   {
+    "name": "Sleeping Beauty problem",
+    "aliases": [
+     "Sleeping Beauty paradox"
+    ],
+    "wiki": "Sleeping Beauty problem"
+   },
+   {
+    "name": "Boy or Girl paradox",
+    "aliases": [
+     "Boy or girl problem"
+    ],
+    "wiki": "Boy or girl paradox"
+   },
+   {
+    "name": "Three prisoners problem",
+    "aliases": [],
+    "wiki": "Three prisoners problem"
+   },
+   {
+    "name": "Gettier problem",
+    "aliases": [
+     "Gettier paradox"
+    ],
+    "wiki": "Gettier problem"
+   },
+   {
+    "name": "Curry's paradox",
+    "aliases": [],
+    "wiki": "Curry's paradox"
+   },
+   {
+    "name": "Berry paradox",
+    "aliases": [],
+    "wiki": "Berry paradox"
+   },
+   {
+    "name": "Grelling-Nelson paradox",
+    "aliases": [
+     "Grelling paradox"
+    ],
+    "wiki": "Grelling–Nelson paradox"
+   },
+   {
+    "name": "Cantor's paradox",
+    "aliases": [],
+    "wiki": "Cantor's paradox"
+   },
+   {
+    "name": "Galileo's paradox",
+    "aliases": [],
+    "wiki": "Galileo's paradox"
+   },
+   {
+    "name": "Dichotomy paradox",
+    "aliases": [
+     "Zeno's dichotomy"
+    ],
+    "wiki": "Zeno's paradoxes"
+   },
+   {
+    "name": "Arrow paradox",
+    "aliases": [
+     "Zeno's arrow"
+    ],
+    "wiki": "Zeno's paradoxes"
+   },
+   {
+    "name": "Paradox of the stone",
+    "aliases": [],
+    "wiki": "Omnipotence paradox"
+   },
+   {
+    "name": "Predestination paradox",
+    "aliases": [],
+    "wiki": "Temporal paradox"
+   },
+   {
+    "name": "Hedgehog's dilemma",
+    "aliases": [
+     "Porcupine's dilemma"
+    ],
+    "wiki": "Hedgehog's dilemma"
+   },
+   {
+    "name": "Plato's beard",
+    "aliases": [
+     "Nonexistence paradox"
+    ],
+    "wiki": "Plato's beard"
+   },
+   {
+    "name": "Moore's paradox",
+    "aliases": [],
+    "wiki": "Moore's paradox"
+   },
+   {
+    "name": "Paradox of hedonism",
+    "aliases": [
+     "Hedonic paradox"
+    ],
+    "wiki": "Paradox of hedonism"
+   },
+   {
+    "name": "Lottery paradox",
+    "aliases": [],
+    "wiki": "Lottery paradox"
+   },
+   {
+    "name": "Preface paradox",
+    "aliases": [],
+    "wiki": "Preface paradox"
+   },
+   {
+    "name": "Fitch's paradox",
+    "aliases": [
+     "Paradox of knowability"
+    ],
+    "wiki": "Fitch's paradox of knowability"
+   },
+   {
+    "name": "Quine's paradox",
+    "aliases": [],
+    "wiki": "Quine's paradox"
+   },
+   {
+    "name": "Richard's paradox",
+    "aliases": [],
+    "wiki": "Richard's paradox"
+   },
+   {
+    "name": "Skolem's paradox",
+    "aliases": [],
+    "wiki": "Löwenheim–Skolem theorem"
+   },
+   {
+    "name": "Paradox of the unexpected examination",
+    "aliases": [],
+    "wiki": "Unexpected hanging paradox"
+   },
+   {
+    "name": "Ladder paradox",
+    "aliases": [
+     "Barn-pole paradox",
+     "Pole in the barn paradox"
+    ],
+    "wiki": "Ladder paradox"
+   },
+   {
+    "name": "Ehrenfest paradox",
+    "aliases": [],
+    "wiki": "Ehrenfest paradox"
+   },
+   {
+    "name": "Bell's spaceship paradox",
+    "aliases": [
+     "Bell spaceship paradox"
+    ],
+    "wiki": "Bell's spaceship paradox"
+   },
+   {
+    "name": "Black hole information paradox",
+    "aliases": [
+     "Information paradox"
+    ],
+    "wiki": "Black hole information paradox"
+   },
+   {
+    "name": "Gibbs paradox",
+    "aliases": [],
+    "wiki": "Gibbs paradox"
+   },
+   {
+    "name": "Maxwell's demon",
+    "aliases": [],
+    "wiki": "Maxwell's demon"
+   },
+   {
+    "name": "d'Alembert's paradox",
+    "aliases": [
+     "D'Alembert paradox"
+    ],
+    "wiki": "D'Alembert's paradox"
+   },
+   {
+    "name": "Faint young Sun paradox",
+    "aliases": [
+     "Faint young Sun"
+    ],
+    "wiki": "Faint young Sun paradox"
+   },
+   {
+    "name": "Peto's paradox",
+    "aliases": [],
+    "wiki": "Peto's paradox"
+   },
+   {
+    "name": "French paradox",
+    "aliases": [],
+    "wiki": "French paradox"
+   },
+   {
+    "name": "Obesity paradox",
+    "aliases": [],
+    "wiki": "Obesity paradox"
+   },
+   {
+    "name": "Paradox of value",
+    "aliases": [
+     "Diamond-water paradox",
+     "Water-diamond paradox"
+    ],
+    "wiki": "Paradox of value"
+   },
+   {
+    "name": "Productivity paradox",
+    "aliases": [
+     "Solow paradox"
+    ],
+    "wiki": "Productivity paradox"
+   },
+   {
+    "name": "Hamlet's paradox",
+    "aliases": [],
+    "wiki": "Hamlet"
+   },
+   {
+    "name": "Fredkin's paradox",
+    "aliases": [],
+    "wiki": "Fredkin's paradox"
+   },
+   {
+    "name": "Procrustean paradox",
+    "aliases": [],
+    "wiki": "Procrustes"
+   },
+   {
+    "name": "Trolley problem",
+    "aliases": [
+     "Trolley dilemma"
+    ],
+    "wiki": "Trolley problem"
+   },
+   {
+    "name": "Paradox of free will",
+    "aliases": [],
+    "wiki": "Free will"
+   },
+   {
+    "name": "Euthyphro dilemma",
+    "aliases": [
+     "Euthyphro problem"
+    ],
+    "wiki": "Euthyphro dilemma"
+   },
+   {
+    "name": "Pascal's wager",
+    "aliases": [
+     "Pascal's mugging"
+    ],
+    "wiki": "Pascal's wager"
+   },
+   {
+    "name": "Dunning-Kruger effect",
+    "aliases": [
+     "Dunning Kruger"
+    ],
+    "wiki": "Dunning–Kruger effect"
+   },
+   {
+    "name": "Wishful thinking",
+    "aliases": [],
+    "wiki": "Wishful thinking"
+   },
+   {
+    "name": "Hasty analogy",
+    "aliases": [
+     "False analogy",
+     "Faulty analogy",
+     "Weak analogy"
+    ],
+    "wiki": "False equivalence"
+   },
+   {
+    "name": "False equivalence",
+    "aliases": [
+     "False equivalency"
+    ],
+    "wiki": "False equivalence"
+   },
+   {
+    "name": "Cum hoc ergo propter hoc",
+    "aliases": [
+     "Cum hoc"
+    ],
+    "wiki": "Correlation does not imply causation"
+   },
+   {
+    "name": "Hindsight bias",
+    "aliases": [],
+    "wiki": "Hindsight bias"
+   },
+   {
+    "name": "Slothful induction",
+    "aliases": [],
+    "wiki": "Slothful induction"
+   },
+   {
+    "name": "Is-ought problem",
+    "aliases": [
+     "Hume's guillotine"
+    ],
+    "wiki": "Is–ought problem"
+   },
+   {
+    "name": "Fallacy of accident",
+    "aliases": [
+     "Dicto simpliciter"
+    ],
+    "wiki": "Accident (fallacy)"
+   },
+   {
+    "name": "Undistributed middle",
+    "aliases": [
+     "Fallacy of the undistributed middle"
+    ],
+    "wiki": "Fallacy of the undistributed middle"
+   },
+   {
+    "name": "Illicit major",
+    "aliases": [],
+    "wiki": "Illicit major"
+   },
+   {
+    "name": "Reification",
+    "aliases": [
+     "Reification fallacy"
+    ],
+    "wiki": "Reification (fallacy)"
+   },
+   {
+    "name": "Genetic argument",
+    "aliases": [],
+    "wiki": "Genetic fallacy"
+   },
+   {
+    "name": "Appeal to hypocrisy",
+    "aliases": [],
+    "wiki": "Tu quoque"
+   },
+   {
+    "name": "False authority",
+    "aliases": [],
+    "wiki": "Argument from authority"
+   },
+   {
+    "name": "Hasty induction",
+    "aliases": [],
+    "wiki": "Faulty generalization"
+   }
+  ]
+ }
+}

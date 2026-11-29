@@ -34,9 +34,19 @@ Settings live in `worker/wrangler.toml`:
 - `DAILY_NEW_PAIRS`: most new pairs judged per day.
 - `JUDGE_DEBUG`: set to `"1"` to see why a judge call failed.
 
+## The answer bank
+
+A question is only dealt when it has an answer list. The lists come from three places:
+
+- **Kept by hand in `src/game.html`** (`ANSWER_BANK`): the original lists, including all of easy mode.
+- **Written by hand in `bank/hand/batch-N.json`**: everyday and loosely defined questions ("Name something found in a toolbox", "Name a movie villain"). `node bank/hand/validate.mjs N` checks a batch; `node bank/titles.mjs` checks every answer's Wikipedia title.
+- **Generated from Wikidata** (`bank/wikidata/`): questions with a clear class of answers ("Name a river", "Name a physicist"). `specs.mjs` holds one query per question; answers are ranked by how many Wikipedias have an article about them, as a stand-in for fame. `node bank/wikidata/fetch.mjs` runs the queries, `node bank/wikidata/clean.mjs` turns them into lists and prints a review, and `extra.json` adds or removes answers by hand.
+
+`node bank/merge.mjs` writes the last two into the GENERATED block of `src/game.html`. When one name means different things in different lists (Mercury the planet, Mercury the element), the main meaning keeps the name and the others are renamed after their Wikipedia article ("Mercury (element)"), with the plain name still accepted in their own question. Then rebuild the link data (below).
+
 ## Wikipedia link filter
 
-Most pairs in a game have nothing to do with each other, and judging them still costs model calls. So before calling the model, the proxy checks a table built offline from Wikipedia. Each answer is mapped to its article, and a pair is sent to the model only if one article links to the other, or the two link to enough of the same less common articles. Every other pair gets a score of 3 with the reason "No real connection" straight away, without using the cache or the daily allowance.
+Most pairs in a game have nothing to do with each other, and judging them still costs model calls. So before calling the model, the proxy compares the two answers' Wikipedia articles. A pair is sent to the model only if one article links to the other, or the two link to enough of the same less common articles. Every other pair is scored straight away, without using the cache or the daily allowance: from 0 (their articles share no links) up to 14 for near misses, in proportion to how much they share, with a reason naming the rarest articles both link to ("Barely connected: both Wikipedia articles mention Oktoberfest.").
 
 "Enough" is a threshold on how much of their links two articles share, weighted toward rarer links and adjusted for article size. Pairs of two easy-mode answers use 0.004, because big everyday articles (countries, cities) share many links by chance; all other pairs use 0.002. On the calibration pairs in `wiki/calibration/` (scores are one person's judgment):
 
@@ -47,22 +57,22 @@ Most pairs in a game have nothing to do with each other, and judging them still 
 
 Loose connections (scored 15 to 39) fare worse: 13 of the 22 reach the model, and the rest score 3.
 
-The table is `worker/src/linkdata.js`: one bit per pair of answers, about 440 KB. Answers added to the bank after the table was built are always sent to the model. To turn the filter off, set `LINK_FILTER = "0"` in `worker/wrangler.toml` and redeploy.
+The data lives in `worker/linkdata/`, which the proxy serves to itself as static files (the `ASSETS` binding): for each article, a compact "fingerprint" of the links it shares with other answer articles, plus which article each answer maps to. It is built from downloads and is not committed, so build it before deploying (below). Answers with no article, or added after the data was built, are always sent to the model. To turn the filter off, set `LINK_FILTER = "0"` in `worker/wrangler.toml` and redeploy.
 
-To rebuild the table after changing the answer bank (run from the repository root):
+To rebuild the link data after changing the answer bank (run from the repository root):
 
 ```bash
 node wiki/1-resolve.mjs
 node wiki/2-links.mjs
-node wiki/3-calibrate.mjs
-node wiki/4-table.mjs 0.004 0.002
+node --max-old-space-size=8192 wiki/3-calibrate.mjs
+node --max-old-space-size=8192 wiki/4-assets.mjs 0.004 0.002
 node worker/test.mjs
 ```
 
-1. Maps answers to articles, skipping answers already mapped. Fix wrong matches in `wiki/overrides.json`; the ones worth checking are listed in `wiki/data/resolve-review.txt`.
-2. Downloads each article's links into `wiki/data/`, which is not committed. It takes about 15 minutes for the whole bank. Wikipedia allows 200 requests a minute to clients whose User-Agent gives contact details (the scripts send this repository's URL), and only 10 a minute otherwise.
-3. Shows, for a range of thresholds, how many pairs still reach the model and which known connections would be wrongly ruled out. The reference scores it compares against were written before the link data was looked at.
-4. Writes the table for the chosen easy and hard thresholds.
+1. Maps hand-kept answers to articles, skipping answers already mapped (generated answers bring their own). Fix wrong matches in `wiki/overrides.json`; the ones worth checking are listed in `wiki/data/resolve-review.txt`.
+2. Downloads each article's links into `wiki/data/links.ndjson`, which is not committed. It saves as it goes, so it can be stopped and rerun. Wikipedia allows 200 requests a minute to clients whose User-Agent gives contact details (the scripts send this repository's URL), and only 10 a minute otherwise, so the whole bank takes a few hours.
+3. Shows, for a range of thresholds, how many pairs still reach the model, which known connections would be wrongly ruled out, and the scores ruled-out pairs would get. The reference scores it compares against were written before the link data was looked at.
+4. Writes `worker/linkdata/` for the chosen easy and hard thresholds.
 
 Then redeploy the proxy.
 

@@ -1,37 +1,143 @@
-// The Wikipedia link filter: answer pairs whose articles neither link to each other nor share
-// much are scored as unrelated without asking the LLM. The table comes from linkdata.js, built
-// offline by wiki/4-table.mjs; it holds one bit per pair of answers, in the order of `keys`.
+// The Wikipedia link filter. Before a pair of answers goes to the LLM judge, the proxy compares
+// the Wikipedia articles the two answers map to:
+//   related  one article links to the other, or they link to enough of the same less common
+//            articles (a weighted, size-adjusted overlap at or above a threshold)
+//   distant  anything less: scored at once, 0 to 14 by how much they share, with a reason naming
+//            the rarest articles both link to. These pairs never reach the cache or the judge.
+// The data is built offline by wiki/4-assets.mjs and served to the Worker as static files
+// (worker/linkdata/, the ASSETS binding), so it can cover tens of thousands of answers without
+// growing the Worker bundle:
+//   meta.json          thresholds and layout
+//   ans/<n>.json       answer key -> [article number, 1 if it only answers easy-mode questions]
+//   fp/<n>.bin         link fingerprints of articles n*perShard .. n*perShard+perShard-1
+//   dict/<n>.json      titles of shared-link ids n*dictSize .. n*dictSize+dictSize-1
+// This file is also imported by the build script, so both sides share the encoding.
 
-// What a filtered pair gets. "None" band; the score sits where the judge puts unrelated pairs.
-export const FILTERED_SCORE = 3;
-export const FILTERED_REASON = "No real connection: their Wikipedia articles don't link to each other or overlap much.";
+export const NO_LINK_REASON = "No real connection: their Wikipedia articles don't link to each other or share any links.";
 
-// Base64 to bytes. Buffer (nodejs_compat) takes well under a millisecond for the whole table;
-// the atob loop is the fallback (about 2 ms). Avoid Uint8Array.from(atob(...), fn): about 13 ms,
-// more than a free-plan request's CPU budget.
-function decode(b64) {
-  if (typeof Buffer !== "undefined") return new Uint8Array(Buffer.from(b64, "base64"));
-  const s = atob(b64), out = new Uint8Array(s.length);
-  for (let i = 0; i < s.length; i++) out[i] = s.charCodeAt(i);
-  return out;
+// Score for a pair below the threshold. `ratio` is overlap / threshold, from 0 up to (not
+// including) 1. A pair sharing nothing scores 0; the closest misses score 14, just under the
+// judge's "loose connection" band. Linear, because below the threshold overlap only weakly tells
+// loose connections from none (calibration pairs: median ratio 0.27 against 0.17), so most
+// unrelated pairs should stay near the 3 the judge gives them.
+export function partialScore(ratio, shared) {
+  if (!shared || !(ratio > 0)) return 0;
+  return Math.max(1, Math.min(14, Math.round(14 * Math.min(ratio, 1))));
+}
+export function partialReason(score, titles) {
+  if (!titles.length) return NO_LINK_REASON;
+  const via = titles.length > 1 ? titles[0] + " and " + titles[1] : titles[0];
+  return (score >= 8 ? "Only a distant link, through " : "Barely connected: both Wikipedia articles mention ") + via + ".";
 }
 
-// Built once when the Worker starts (handler.js calls this at module load), not per request.
-export function makeLinkFilter(data) {
-  if (!data || !Array.isArray(data.keys) || data.keys.length < 2 || typeof data.bits !== "string") return null;
-  const index = new Map(data.keys.map((k, i) => [k, i]));
-  const n = data.keys.length;
-  const bytes = decode(data.bits);
+// Which ans/<n>.json holds a key (FNV-1a over UTF-16 code units).
+export function shardOfKey(key, shards) {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < key.length; i++) { h ^= key.charCodeAt(i); h = Math.imul(h, 0x01000193); }
+  return (h >>> 0) % shards;
+}
+
+// Fingerprint encoding. Varints (7 bits a byte) for counts and sorted id gaps.
+// record: mass (float32, little-endian) | nDirect | nShared | direct ids as gaps | shared ids as gaps | nShared weight bytes
+// A weight byte is round(weight * 2); weights are (ln(articles / how many articles link there))^2.
+function putVarint(out, n) { while (n > 127) { out.push((n & 127) | 128); n >>>= 7; } out.push(n); }
+export function encodeFingerprint({ mass, direct, shared, weights }) {
+  const out = [];
+  const f = new Uint8Array(new Float32Array([mass]).buffer);
+  out.push(...f);
+  putVarint(out, direct.length);
+  putVarint(out, shared.length);
+  let prev = 0;
+  for (const d of direct) { putVarint(out, d - prev); prev = d; }
+  prev = 0;
+  for (const s of shared) { putVarint(out, s - prev); prev = s; }
+  for (const w of weights) out.push(w);
+  return out;
+}
+// A shard file is each article's record, prefixed by its length as a varint.
+export function encodeShard(records) {
+  const out = [];
+  for (const r of records) { putVarint(out, r.length); out.push(...r); }
+  return Uint8Array.from(out);
+}
+export function decodeFingerprint(bytes, slot) {
+  let p = 0;
+  const varint = () => { let n = 0, shift = 0, b; do { b = bytes[p++]; n += (b & 127) * 2 ** shift; shift += 7; } while (b & 128); return n; };
+  for (let i = 0; i < slot; i++) { const len = varint(); p += len; }
+  const len = varint();
+  if (!len) return null;
+  const mass = new DataView(bytes.buffer, bytes.byteOffset + p, 4).getFloat32(0, true);
+  p += 4;
+  const nDirect = varint(), nShared = varint();
+  const direct = new Uint32Array(nDirect), shared = new Uint32Array(nShared);
+  let v = 0;
+  for (let i = 0; i < nDirect; i++) direct[i] = v += varint();
+  v = 0;
+  for (let i = 0; i < nShared; i++) shared[i] = v += varint();
+  const weights = bytes.subarray(p, p + nShared);
+  return { mass, direct, shared, weights };
+}
+
+function has(sorted, x) {
+  let lo = 0, hi = sorted.length - 1;
+  while (lo <= hi) { const mid = (lo + hi) >> 1; if (sorted[mid] === x) return true; if (sorted[mid] < x) lo = mid + 1; else hi = mid - 1; }
+  return false;
+}
+
+// Overlap of two fingerprints: the weighted cosine, and the shared ids by weight, largest first.
+export function compare(fa, fb, ia, ib) {
+  if (has(fa.direct, ib) || has(fb.direct, ia)) return { direct: true, cos: 1, top: [] };
+  let i = 0, j = 0, dot = 0;
+  const hits = [];
+  while (i < fa.shared.length && j < fb.shared.length) {
+    if (fa.shared[i] === fb.shared[j]) { const w = fa.weights[i] / 2; dot += w; hits.push([w, fa.shared[i]]); i++; j++; }
+    else if (fa.shared[i] < fb.shared[j]) i++;
+    else j++;
+  }
+  hits.sort((x, y) => y[0] - x[0]);
+  return { direct: false, cos: fa.mass && fb.mass ? dot / (fa.mass * fb.mass) : 0, top: hits.slice(0, 2).map(h => h[1]) };
+}
+
+// `read(path)` returns a file from the link data as a Uint8Array, or null when it is missing.
+// Returns null when there is no link data at all.
+export async function makeLinkFilter(read, cacheSize = 400) {
+  const metaBytes = await read("meta.json");
+  if (!metaBytes) return null;
+  const meta = JSON.parse(new TextDecoder().decode(metaBytes));
+  const cache = new Map(); // path -> Promise of contents; files are small and rarely change
+  const get = path => {
+    let v = cache.get(path);
+    if (!v) {
+      v = read(path).catch(() => null);
+      cache.set(path, v);
+      if (cache.size > cacheSize) cache.delete(cache.keys().next().value);
+    }
+    return v;
+  };
+  const json = async path => { const b = await get(path); return b ? JSON.parse(new TextDecoder().decode(b)) : null; };
+  const answer = async key => ((await json("ans/" + shardOfKey(key, meta.ansShards) + ".json")) || {})[key];
+  const fingerprint = async i => {
+    const b = await get("fp/" + Math.floor(i / meta.perShard) + ".bin");
+    return b ? decodeFingerprint(b, i % meta.perShard) : null;
+  };
+  const title = async id => ((await json("dict/" + Math.floor(id / meta.dictSize) + ".json")) || [])[id % meta.dictSize];
+
   return {
-    info: data.info || {},
-    // false only when both answers are in the table and their pair's bit is off. Answers added to
-    // the bank after the table was built are always judged.
-    plausible(keyA, keyB) {
-      let i = index.get(keyA), j = index.get(keyB);
-      if (i === undefined || j === undefined || i === j) return true;
-      if (i > j) [i, j] = [j, i];
-      const bit = (i * (2 * n - i - 1)) / 2 + (j - i - 1);
-      return ((bytes[bit >> 3] >> (bit & 7)) & 1) === 1;
+    info: meta.info || {},
+    // null: no link data for one of them, so the judge decides. Otherwise { related, cos, threshold }
+    // and, when not related, the score and reason to give the pair.
+    async check(keyA, keyB) {
+      const [a, b] = await Promise.all([answer(keyA), answer(keyB)]);
+      if (!a || !b) return null;
+      if (a[0] === b[0]) return { related: true, cos: 1, threshold: 0 };
+      const [fa, fb] = await Promise.all([fingerprint(a[0]), fingerprint(b[0])]);
+      if (!fa || !fb) return null;
+      const threshold = a[1] && b[1] ? meta.easyThreshold : meta.hardThreshold;
+      const c = compare(fa, fb, a[0], b[0]);
+      if (c.direct || c.cos >= threshold) return { related: true, cos: c.cos, threshold };
+      const score = partialScore(c.cos / threshold, c.top.length);
+      const titles = (await Promise.all(c.top.map(title))).filter(Boolean);
+      return { related: false, cos: c.cos, threshold, score, reason: partialReason(score, titles) };
     },
   };
 }

@@ -32,3 +32,11 @@ LINK_FILTER = "1"
 # The judge runs on Cloudflare Workers AI: no API key, free daily allowance.
 [ai]
 binding = "AI"
+
+# The Wikipedia link data (built by wiki/4-assets.mjs, not committed), read by the Worker
+# itself through env.ASSETS. run_worker_first keeps every request going to the Worker, so the
+# files are not served to the public as a side effect.
+[assets]
+directory = "./linkdata"
+binding = "ASSETS"
+run_worker_first = true

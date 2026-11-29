@@ -1,0 +1,6573 @@
+{
+ "Name a Norse god": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Odin",
+    "aliases": [
+     "Woden",
+     "Wotan",
+     "Wodan"
+    ],
+    "wiki": "Odin"
+   },
+   {
+    "name": "Thor",
+    "aliases": [
+     "Donar"
+    ],
+    "wiki": "Thor"
+   },
+   {
+    "name": "Loki",
+    "aliases": [],
+    "wiki": "Loki"
+   },
+   {
+    "name": "Freya",
+    "aliases": [
+     "Freyja"
+    ],
+    "wiki": "Freyja"
+   },
+   {
+    "name": "Freyr",
+    "aliases": [
+     "Frey"
+    ],
+    "wiki": "Freyr"
+   },
+   {
+    "name": "Baldur",
+    "aliases": [
+     "Balder",
+     "Baldr"
+    ],
+    "wiki": "Baldr"
+   },
+   {
+    "name": "Frigg",
+    "aliases": [
+     "Frigga"
+    ],
+    "wiki": "Frigg"
+   },
+   {
+    "name": "Tyr",
+    "aliases": [
+     "Tiw",
+     "Ziu"
+    ],
+    "wiki": "Týr"
+   },
+   {
+    "name": "Heimdall",
+    "aliases": [
+     "Heimdallr"
+    ],
+    "wiki": "Heimdall"
+   },
+   {
+    "name": "Njord",
+    "aliases": [
+     "Njordr"
+    ],
+    "wiki": "Njörðr"
+   },
+   {
+    "name": "Sif",
+    "aliases": [],
+    "wiki": "Sif"
+   },
+   {
+    "name": "Idun",
+    "aliases": [
+     "Iduna",
+     "Idunn"
+    ],
+    "wiki": "Iðunn"
+   },
+   {
+    "name": "Hel",
+    "aliases": [
+     "Hela"
+    ],
+    "wiki": "Hel (mythological being)"
+   },
+   {
+    "name": "Vidar",
+    "aliases": [
+     "Vithar"
+    ],
+    "wiki": "Víðarr"
+   },
+   {
+    "name": "Vali",
+    "aliases": [
+     "Váli"
+    ],
+    "wiki": "Váli"
+   },
+   {
+    "name": "Bragi",
+    "aliases": [],
+    "wiki": "Bragi"
+   },
+   {
+    "name": "Hod",
+    "aliases": [
+     "Hodr",
+     "Hoder",
+     "Höðr"
+    ],
+    "wiki": "Höðr"
+   },
+   {
+    "name": "Forseti",
+    "aliases": [],
+    "wiki": "Forseti"
+   },
+   {
+    "name": "Ullr",
+    "aliases": [
+     "Ull"
+    ],
+    "wiki": "Ullr"
+   },
+   {
+    "name": "Aegir",
+    "aliases": [
+     "Ægir"
+    ],
+    "wiki": "Ægir"
+   },
+   {
+    "name": "Ran",
+    "aliases": [
+     "Rán"
+    ],
+    "wiki": "Rán"
+   },
+   {
+    "name": "Skadi",
+    "aliases": [
+     "Skaði"
+    ],
+    "wiki": "Skaði"
+   },
+   {
+    "name": "Mimir",
+    "aliases": [
+     "Mímir"
+    ],
+    "wiki": "Mímir"
+   },
+   {
+    "name": "Eir",
+    "aliases": [],
+    "wiki": "Eir"
+   },
+   {
+    "name": "Sol",
+    "aliases": [
+     "Sól"
+    ],
+    "wiki": "Sól (Germanic mythology)"
+   },
+   {
+    "name": "Mani",
+    "aliases": [
+     "Máni"
+    ],
+    "wiki": "Máni"
+   },
+   {
+    "name": "Fenrir",
+    "aliases": [
+     "Fenris",
+     "Fenrisulfr"
+    ],
+    "wiki": "Fenrir"
+   },
+   {
+    "name": "Jormungandr",
+    "aliases": [
+     "Midgard Serpent",
+     "Jörmungandr"
+    ],
+    "wiki": "Jörmungandr"
+   },
+   {
+    "name": "Hermod",
+    "aliases": [
+     "Hermóðr"
+    ],
+    "wiki": "Hermóðr"
+   },
+   {
+    "name": "Sigyn",
+    "aliases": [],
+    "wiki": "Sigyn"
+   },
+   {
+    "name": "Nanna",
+    "aliases": [
+     "Nanna Nepsdottir"
+    ],
+    "wiki": "Nanna (Norse deity)"
+   },
+   {
+    "name": "Gefjon",
+    "aliases": [
+     "Gefion"
+    ],
+    "wiki": "Gefjon"
+   },
+   {
+    "name": "Fulla",
+    "aliases": [],
+    "wiki": "Fulla"
+   },
+   {
+    "name": "Magni",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Modi",
+    "aliases": [
+     "Móði"
+    ],
+    "wiki": "Narendra Modi"
+   },
+   {
+    "name": "Hoenir",
+    "aliases": [
+     "Hœnir"
+    ],
+    "wiki": "Hœnir"
+   },
+   {
+    "name": "Kvasir",
+    "aliases": [],
+    "wiki": "Kvasir"
+   },
+   {
+    "name": "Vili",
+    "aliases": [],
+    "wiki": "Vili and Vé"
+   },
+   {
+    "name": "Ve",
+    "aliases": [],
+    "wiki": "Vili and Vé"
+   },
+   {
+    "name": "Buri",
+    "aliases": [
+     "Búri"
+    ],
+    "wiki": "Búri"
+   },
+   {
+    "name": "Borr",
+    "aliases": [
+     "Bor"
+    ],
+    "wiki": "Borr"
+   },
+   {
+    "name": "Ymir",
+    "aliases": [],
+    "wiki": "Ymir"
+   },
+   {
+    "name": "Surtr",
+    "aliases": [
+     "Surt"
+    ],
+    "wiki": "Surtr"
+   },
+   {
+    "name": "Nott",
+    "aliases": [
+     "Nótt"
+    ],
+    "wiki": "Nótt"
+   },
+   {
+    "name": "Dagr",
+    "aliases": [
+     "Dag"
+    ],
+    "wiki": "Dagr"
+   },
+   {
+    "name": "Jord",
+    "aliases": [
+     "Jörð"
+    ],
+    "wiki": "Jörð"
+   },
+   {
+    "name": "Rindr",
+    "aliases": [
+     "Rinda"
+    ],
+    "wiki": "Rindr"
+   },
+   {
+    "name": "Thrud",
+    "aliases": [
+     "Þrúðr"
+    ],
+    "wiki": "Þrúðr"
+   },
+   {
+    "name": "Angrboda",
+    "aliases": [
+     "Angrboða"
+    ],
+    "wiki": "Angrboða"
+   },
+   {
+    "name": "Nerthus",
+    "aliases": [],
+    "wiki": "Nerthus"
+   },
+   {
+    "name": "Skirnir",
+    "aliases": [
+     "Skírnir"
+    ],
+    "wiki": "Skírnir"
+   },
+   {
+    "name": "Bestla",
+    "aliases": [],
+    "wiki": "Bestla"
+   },
+   {
+    "name": "Lofn",
+    "aliases": [],
+    "wiki": "Lofn"
+   },
+   {
+    "name": "Sjofn",
+    "aliases": [
+     "Sjöfn"
+    ],
+    "wiki": "Sjöfn"
+   },
+   {
+    "name": "Syn",
+    "aliases": [
+     "Syn (goddess)"
+    ],
+    "wiki": "Syn (goddess)"
+   },
+   {
+    "name": "Var",
+    "aliases": [
+     "Vár"
+    ],
+    "wiki": "Vár"
+   },
+   {
+    "name": "Vor",
+    "aliases": [
+     "Vör"
+    ],
+    "wiki": "Vör"
+   },
+   {
+    "name": "Hlin",
+    "aliases": [
+     "Hlín"
+    ],
+    "wiki": "Hlín"
+   },
+   {
+    "name": "Snotra",
+    "aliases": [],
+    "wiki": "Snotra"
+   },
+   {
+    "name": "Gna",
+    "aliases": [],
+    "wiki": "Gná and Hófvarpnir"
+   },
+   {
+    "name": "Saga",
+    "aliases": [
+     "Sága"
+    ],
+    "wiki": "Sága and Sökkvabekkr"
+   },
+   {
+    "name": "Gerd",
+    "aliases": [
+     "Gerðr"
+    ],
+    "wiki": "Gerðr"
+   },
+   {
+    "name": "Bil",
+    "aliases": [
+     "Bil and Hjuki"
+    ],
+    "wiki": "Hjúki and Bil"
+   },
+   {
+    "name": "Hyrrokkin",
+    "aliases": [
+     "Hyrrokin"
+    ],
+    "wiki": "Hyrrokkin"
+   },
+   {
+    "name": "Hymir",
+    "aliases": [
+     "Hýmir"
+    ],
+    "wiki": "Hymir"
+   },
+   {
+    "name": "Thjazi",
+    "aliases": [
+     "Þjazi"
+    ],
+    "wiki": "Þjazi"
+   },
+   {
+    "name": "Utgard-Loki",
+    "aliases": [
+     "Útgarða-Loki"
+    ],
+    "wiki": "Útgarða-Loki"
+   },
+   {
+    "name": "Sleipnir",
+    "aliases": [],
+    "wiki": "Sleipnir"
+   },
+   {
+    "name": "Gullveig",
+    "aliases": [],
+    "wiki": "Gullveig"
+   },
+   {
+    "name": "Eostre",
+    "aliases": [
+     "Ostara"
+    ],
+    "wiki": "Ēostre"
+   },
+   {
+    "name": "Hodur",
+    "aliases": [],
+    "wiki": "Höðr"
+   }
+  ]
+ },
+ "Name a legendary hero": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Hercules",
+    "aliases": [
+     "Heracles"
+    ],
+    "wiki": "Heracles"
+   },
+   {
+    "name": "Achilles",
+    "aliases": [],
+    "wiki": "Achilles"
+   },
+   {
+    "name": "Odysseus",
+    "aliases": [
+     "Ulysses"
+    ],
+    "wiki": "Odysseus"
+   },
+   {
+    "name": "Perseus",
+    "aliases": [],
+    "wiki": "Perseus"
+   },
+   {
+    "name": "Theseus",
+    "aliases": [],
+    "wiki": "Theseus"
+   },
+   {
+    "name": "Jason",
+    "aliases": [
+     "Jason of the Argonauts"
+    ],
+    "wiki": "Jason"
+   },
+   {
+    "name": "Beowulf",
+    "aliases": [],
+    "wiki": "Beowulf"
+   },
+   {
+    "name": "King Arthur",
+    "aliases": [
+     "Arthur"
+    ],
+    "wiki": "King Arthur"
+   },
+   {
+    "name": "Robin Hood",
+    "aliases": [],
+    "wiki": "Robin Hood"
+   },
+   {
+    "name": "Gilgamesh",
+    "aliases": [],
+    "wiki": "Gilgamesh"
+   },
+   {
+    "name": "Aeneas",
+    "aliases": [],
+    "wiki": "Aeneas"
+   },
+   {
+    "name": "Hector",
+    "aliases": [],
+    "wiki": "Hector"
+   },
+   {
+    "name": "Ajax",
+    "aliases": [
+     "Ajax the Great"
+    ],
+    "wiki": "Ajax the Great"
+   },
+   {
+    "name": "Bellerophon",
+    "aliases": [],
+    "wiki": "Bellerophon"
+   },
+   {
+    "name": "Cu Chulainn",
+    "aliases": [
+     "Cuchulainn",
+     "Cúchulainn",
+     "Setanta"
+    ],
+    "wiki": "Cú Chulainn"
+   },
+   {
+    "name": "Finn McCool",
+    "aliases": [
+     "Fionn mac Cumhaill",
+     "Finn MacCool"
+    ],
+    "wiki": "Fionn mac Cumhaill"
+   },
+   {
+    "name": "Siegfried",
+    "aliases": [
+     "Sigurd"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Roland",
+    "aliases": [
+     "Orlando"
+    ],
+    "wiki": "Roland"
+   },
+   {
+    "name": "El Cid",
+    "aliases": [
+     "Rodrigo Díaz de Vivar"
+    ],
+    "wiki": "El Cid"
+   },
+   {
+    "name": "Sinbad",
+    "aliases": [
+     "Sinbad the Sailor"
+    ],
+    "wiki": "Sinbad the Sailor"
+   },
+   {
+    "name": "Aladdin",
+    "aliases": [],
+    "wiki": "Aladdin"
+   },
+   {
+    "name": "Paul Bunyan",
+    "aliases": [],
+    "wiki": "Paul Bunyan"
+   },
+   {
+    "name": "John Henry",
+    "aliases": [
+     "John Henry (folklore)"
+    ],
+    "wiki": "John Henry (folklore)"
+   },
+   {
+    "name": "Davy Crockett",
+    "aliases": [
+     "Crockett"
+    ],
+    "wiki": "Davy Crockett"
+   },
+   {
+    "name": "William Tell",
+    "aliases": [
+     "Tell"
+    ],
+    "wiki": "William Tell"
+   },
+   {
+    "name": "Rama",
+    "aliases": [
+     "Lord Rama",
+     "Ram"
+    ],
+    "wiki": "Rama"
+   },
+   {
+    "name": "Arjuna",
+    "aliases": [],
+    "wiki": "Arjuna"
+   },
+   {
+    "name": "Hanuman",
+    "aliases": [],
+    "wiki": "Hanuman"
+   },
+   {
+    "name": "Sun Wukong",
+    "aliases": [
+     "Monkey King",
+     "Wukong"
+    ],
+    "wiki": "Sun Wukong"
+   },
+   {
+    "name": "Mulan",
+    "aliases": [
+     "Hua Mulan"
+    ],
+    "wiki": "Hua Mulan"
+   },
+   {
+    "name": "Hiawatha",
+    "aliases": [],
+    "wiki": "Hiawatha"
+   },
+   {
+    "name": "Atalanta",
+    "aliases": [],
+    "wiki": "Atalanta"
+   },
+   {
+    "name": "Orpheus",
+    "aliases": [],
+    "wiki": "Orpheus"
+   },
+   {
+    "name": "Cadmus",
+    "aliases": [],
+    "wiki": "Cadmus"
+   },
+   {
+    "name": "Diomedes",
+    "aliases": [],
+    "wiki": "Diomedes"
+   },
+   {
+    "name": "Patroclus",
+    "aliases": [],
+    "wiki": "Patroclus"
+   },
+   {
+    "name": "Samson",
+    "aliases": [],
+    "wiki": "Samson"
+   },
+   {
+    "name": "Maui",
+    "aliases": [
+     "Māui"
+    ],
+    "wiki": "Māui"
+   },
+   {
+    "name": "Momotaro",
+    "aliases": [
+     "Momotarō"
+    ],
+    "wiki": "Momotarō"
+   },
+   {
+    "name": "Kintaro",
+    "aliases": [
+     "Kintarō",
+     "Sakata no Kintoki"
+    ],
+    "wiki": "Kintarō"
+   },
+   {
+    "name": "Benkei",
+    "aliases": [
+     "Musashibo Benkei"
+    ],
+    "wiki": "Benkei"
+   },
+   {
+    "name": "Minamoto no Yoshitsune",
+    "aliases": [
+     "Yoshitsune"
+    ],
+    "wiki": "Minamoto no Yoshitsune"
+   },
+   {
+    "name": "Rostam",
+    "aliases": [
+     "Rustam"
+    ],
+    "wiki": "Rostam"
+   },
+   {
+    "name": "Antar",
+    "aliases": [
+     "Antarah ibn Shaddad"
+    ],
+    "wiki": "Antarah ibn Shaddad"
+   },
+   {
+    "name": "Ilya Muromets",
+    "aliases": [
+     "Ilya of Murom"
+    ],
+    "wiki": "Ilya Muromets"
+   },
+   {
+    "name": "Vainamoinen",
+    "aliases": [
+     "Väinämöinen"
+    ],
+    "wiki": "Väinämöinen"
+   },
+   {
+    "name": "Lemminkainen",
+    "aliases": [
+     "Lemminkäinen"
+    ],
+    "wiki": "Lemminkäinen"
+   },
+   {
+    "name": "Pecos Bill",
+    "aliases": [],
+    "wiki": "Pecos Bill"
+   },
+   {
+    "name": "Johnny Appleseed",
+    "aliases": [
+     "Appleseed"
+    ],
+    "wiki": "Johnny Appleseed"
+   },
+   {
+    "name": "Horatius",
+    "aliases": [
+     "Horatius Cocles"
+    ],
+    "wiki": "Horatius Cocles"
+   },
+   {
+    "name": "Hereward the Wake",
+    "aliases": [
+     "Hereward"
+    ],
+    "wiki": "Hereward the Wake"
+   },
+   {
+    "name": "Oisin",
+    "aliases": [
+     "Oisín"
+    ],
+    "wiki": "Oisín"
+   },
+   {
+    "name": "Diarmuid",
+    "aliases": [
+     "Diarmuid Ua Duibhne"
+    ],
+    "wiki": "Diarmuid Ua Duibhne"
+   },
+   {
+    "name": "Enkidu",
+    "aliases": [],
+    "wiki": "Enkidu"
+   },
+   {
+    "name": "Dietrich von Bern",
+    "aliases": [
+     "Theodoric the Great"
+    ],
+    "wiki": "Dietrich von Bern"
+   },
+   {
+    "name": "Havelok the Dane",
+    "aliases": [
+     "Havelok"
+    ],
+    "wiki": "Havelok the Dane"
+   },
+   {
+    "name": "Manas",
+    "aliases": [
+     "Manas (epic)"
+    ],
+    "wiki": "Epic of Manas"
+   },
+   {
+    "name": "Yu the Great",
+    "aliases": [
+     "Yu"
+    ],
+    "wiki": "Yu the Great"
+   },
+   {
+    "name": "Houyi",
+    "aliases": [
+     "Hou Yi"
+    ],
+    "wiki": "Hou Yi"
+   },
+   {
+    "name": "Nezha",
+    "aliases": [
+     "Ne Zha"
+    ],
+    "wiki": "Nezha"
+   },
+   {
+    "name": "Guan Yu",
+    "aliases": [
+     "Lord Guan"
+    ],
+    "wiki": "Guan Yu"
+   },
+   {
+    "name": "Gawain",
+    "aliases": [
+     "Sir Gawain"
+    ],
+    "wiki": "Gawain"
+   },
+   {
+    "name": "Lancelot",
+    "aliases": [
+     "Sir Lancelot"
+    ],
+    "wiki": "Lancelot"
+   },
+   {
+    "name": "Galahad",
+    "aliases": [
+     "Sir Galahad"
+    ],
+    "wiki": "Galahad"
+   },
+   {
+    "name": "Saint George",
+    "aliases": [
+     "St George",
+     "George"
+    ],
+    "wiki": "Saint George"
+   },
+   {
+    "name": "Dick Whittington",
+    "aliases": [
+     "Richard Whittington"
+    ],
+    "wiki": "Richard Whittington"
+   },
+   {
+    "name": "Jack the Giant Killer",
+    "aliases": [
+     "Jack the Giant-Killer"
+    ],
+    "wiki": "Jack the Giant Killer"
+   },
+   {
+    "name": "Jack",
+    "aliases": [
+     "Jack and the Beanstalk"
+    ],
+    "wiki": "Jack and the Beanstalk"
+   }
+  ]
+ },
+ "Name a sacred site": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Mecca",
+    "aliases": [
+     "Makkah"
+    ],
+    "wiki": "Mecca"
+   },
+   {
+    "name": "Jerusalem",
+    "aliases": [],
+    "wiki": "Jerusalem"
+   },
+   {
+    "name": "Vatican City",
+    "aliases": [
+     "Vatican",
+     "The Vatican"
+    ],
+    "wiki": "Vatican City"
+   },
+   {
+    "name": "Medina",
+    "aliases": [
+     "Madinah"
+    ],
+    "wiki": "Medina"
+   },
+   {
+    "name": "Kaaba",
+    "aliases": [
+     "Ka'aba",
+     "Kaabah"
+    ],
+    "wiki": "Kaaba"
+   },
+   {
+    "name": "Western Wall",
+    "aliases": [
+     "Wailing Wall",
+     "Kotel"
+    ],
+    "wiki": "Western Wall"
+   },
+   {
+    "name": "Temple Mount",
+    "aliases": [
+     "Haram al-Sharif"
+    ],
+    "wiki": "Temple Mount"
+   },
+   {
+    "name": "Dome of the Rock",
+    "aliases": [],
+    "wiki": "Dome of the Rock"
+   },
+   {
+    "name": "Al-Aqsa Mosque",
+    "aliases": [
+     "Al-Aqsa",
+     "Aqsa Mosque"
+    ],
+    "wiki": "Al-Aqsa Mosque"
+   },
+   {
+    "name": "Church of the Holy Sepulchre",
+    "aliases": [
+     "Holy Sepulchre"
+    ],
+    "wiki": "Church of the Holy Sepulchre"
+   },
+   {
+    "name": "Stonehenge",
+    "aliases": [],
+    "wiki": "Stonehenge"
+   },
+   {
+    "name": "Varanasi",
+    "aliases": [
+     "Benares",
+     "Kashi",
+     "Banaras"
+    ],
+    "wiki": "Varanasi"
+   },
+   {
+    "name": "Bodh Gaya",
+    "aliases": [
+     "Bodhgaya"
+    ],
+    "wiki": "Bodh Gaya"
+   },
+   {
+    "name": "Lourdes",
+    "aliases": [],
+    "wiki": "Lourdes"
+   },
+   {
+    "name": "Fatima",
+    "aliases": [
+     "Fátima"
+    ],
+    "wiki": "Fátima, Portugal"
+   },
+   {
+    "name": "Santiago de Compostela",
+    "aliases": [
+     "Camino de Santiago"
+    ],
+    "wiki": "Santiago de Compostela"
+   },
+   {
+    "name": "Mount Sinai",
+    "aliases": [
+     "Sinai"
+    ],
+    "wiki": "Mount Sinai"
+   },
+   {
+    "name": "Mount Fuji",
+    "aliases": [
+     "Fuji"
+    ],
+    "wiki": "Mount Fuji"
+   },
+   {
+    "name": "Uluru",
+    "aliases": [
+     "Ayers Rock"
+    ],
+    "wiki": "Uluru"
+   },
+   {
+    "name": "Machu Picchu",
+    "aliases": [],
+    "wiki": "Machu Picchu"
+   },
+   {
+    "name": "Angkor Wat",
+    "aliases": [],
+    "wiki": "Angkor Wat"
+   },
+   {
+    "name": "Golden Temple",
+    "aliases": [
+     "Harmandir Sahib",
+     "Darbar Sahib"
+    ],
+    "wiki": "Golden Temple"
+   },
+   {
+    "name": "Lumbini",
+    "aliases": [],
+    "wiki": "Lumbini"
+   },
+   {
+    "name": "Ganges",
+    "aliases": [
+     "Ganga",
+     "Ganges River"
+    ],
+    "wiki": "Ganges"
+   },
+   {
+    "name": "Hagia Sophia",
+    "aliases": [],
+    "wiki": "Hagia Sophia"
+   },
+   {
+    "name": "Potala Palace",
+    "aliases": [
+     "Potala"
+    ],
+    "wiki": "Potala Palace"
+   },
+   {
+    "name": "Mount Kailash",
+    "aliases": [
+     "Kailash"
+    ],
+    "wiki": "Mount Kailash"
+   },
+   {
+    "name": "Mount Athos",
+    "aliases": [
+     "Athos"
+    ],
+    "wiki": "Mount Athos"
+   },
+   {
+    "name": "Delphi",
+    "aliases": [],
+    "wiki": "Delphi"
+   },
+   {
+    "name": "Mount Olympus",
+    "aliases": [
+     "Olympus"
+    ],
+    "wiki": "Mount Olympus"
+   },
+   {
+    "name": "Bethlehem",
+    "aliases": [],
+    "wiki": "Bethlehem"
+   },
+   {
+    "name": "Nazareth",
+    "aliases": [],
+    "wiki": "Nazareth"
+   },
+   {
+    "name": "Church of the Nativity",
+    "aliases": [
+     "Nativity Church"
+    ],
+    "wiki": "Church of the Nativity"
+   },
+   {
+    "name": "Sarnath",
+    "aliases": [],
+    "wiki": "Sarnath"
+   },
+   {
+    "name": "Kushinagar",
+    "aliases": [
+     "Kushinagara"
+    ],
+    "wiki": "Kushinagar"
+   },
+   {
+    "name": "Borobudur",
+    "aliases": [],
+    "wiki": "Borobudur"
+   },
+   {
+    "name": "Ise Grand Shrine",
+    "aliases": [
+     "Ise Jingu",
+     "Ise Shrine"
+    ],
+    "wiki": "Ise Shrine"
+   },
+   {
+    "name": "Fushimi Inari",
+    "aliases": [
+     "Fushimi Inari Shrine",
+     "Fushimi Inari-taisha"
+    ],
+    "wiki": "Fushimi Inari-taisha"
+   },
+   {
+    "name": "Meiji Shrine",
+    "aliases": [
+     "Meiji Jingu"
+    ],
+    "wiki": "Meiji Shrine"
+   },
+   {
+    "name": "Karbala",
+    "aliases": [],
+    "wiki": "Karbala"
+   },
+   {
+    "name": "Najaf",
+    "aliases": [],
+    "wiki": "Najaf"
+   },
+   {
+    "name": "Mashhad",
+    "aliases": [],
+    "wiki": "Mashhad"
+   },
+   {
+    "name": "Lalibela",
+    "aliases": [],
+    "wiki": "Lalibela"
+   },
+   {
+    "name": "Tirupati",
+    "aliases": [
+     "Tirumala Venkateswara Temple",
+     "Tirumala"
+    ],
+    "wiki": "Venkateswara Temple, Tirumala"
+   },
+   {
+    "name": "Amritsar",
+    "aliases": [],
+    "wiki": "Amritsar"
+   },
+   {
+    "name": "Rishikesh",
+    "aliases": [],
+    "wiki": "Rishikesh"
+   },
+   {
+    "name": "Haridwar",
+    "aliases": [],
+    "wiki": "Haridwar"
+   },
+   {
+    "name": "Pushkar",
+    "aliases": [],
+    "wiki": "Pushkar"
+   },
+   {
+    "name": "Vrindavan",
+    "aliases": [],
+    "wiki": "Vrindavan"
+   },
+   {
+    "name": "Ayodhya",
+    "aliases": [],
+    "wiki": "Ayodhya"
+   },
+   {
+    "name": "Puri",
+    "aliases": [
+     "Jagannath Temple"
+    ],
+    "wiki": "Jagannath Temple, Puri"
+   },
+   {
+    "name": "Somnath Temple",
+    "aliases": [
+     "Somnath"
+    ],
+    "wiki": "Somnath Temple"
+   },
+   {
+    "name": "Kedarnath",
+    "aliases": [
+     "Kedarnath Temple"
+    ],
+    "wiki": "Kedarnath Temple"
+   },
+   {
+    "name": "Badrinath",
+    "aliases": [
+     "Badrinath Temple"
+    ],
+    "wiki": "Badrinath Temple"
+   },
+   {
+    "name": "Shwedagon Pagoda",
+    "aliases": [
+     "Shwedagon"
+    ],
+    "wiki": "Shwedagon Pagoda"
+   },
+   {
+    "name": "Temple of Heaven",
+    "aliases": [],
+    "wiki": "Temple of Heaven"
+   },
+   {
+    "name": "Shaolin Temple",
+    "aliases": [
+     "Shaolin Monastery"
+    ],
+    "wiki": "Shaolin Monastery"
+   },
+   {
+    "name": "Mount Tai",
+    "aliases": [
+     "Taishan"
+    ],
+    "wiki": "Mount Tai"
+   },
+   {
+    "name": "Newgrange",
+    "aliases": [],
+    "wiki": "Newgrange"
+   },
+   {
+    "name": "Chichen Itza",
+    "aliases": [
+     "Chichén Itzá"
+    ],
+    "wiki": "Chichen Itza"
+   },
+   {
+    "name": "Teotihuacan",
+    "aliases": [
+     "Teotihuacán"
+    ],
+    "wiki": "Teotihuacan"
+   },
+   {
+    "name": "Tikal",
+    "aliases": [],
+    "wiki": "Tikal"
+   },
+   {
+    "name": "Cahokia",
+    "aliases": [
+     "Cahokia Mounds"
+    ],
+    "wiki": "Cahokia"
+   },
+   {
+    "name": "Black Hills",
+    "aliases": [
+     "Paha Sapa"
+    ],
+    "wiki": "Black Hills"
+   },
+   {
+    "name": "Devils Tower",
+    "aliases": [
+     "Devil's Tower"
+    ],
+    "wiki": "Devils Tower"
+   },
+   {
+    "name": "Glastonbury Tor",
+    "aliases": [
+     "Glastonbury"
+    ],
+    "wiki": "Glastonbury Tor"
+   },
+   {
+    "name": "Iona",
+    "aliases": [
+     "Iona Abbey"
+    ],
+    "wiki": "Iona"
+   },
+   {
+    "name": "Canterbury Cathedral",
+    "aliases": [
+     "Canterbury"
+    ],
+    "wiki": "Canterbury Cathedral"
+   },
+   {
+    "name": "Lindisfarne",
+    "aliases": [
+     "Holy Island"
+    ],
+    "wiki": "Lindisfarne"
+   },
+   {
+    "name": "Westminster Abbey",
+    "aliases": [],
+    "wiki": "Westminster Abbey"
+   },
+   {
+    "name": "Notre-Dame de Paris",
+    "aliases": [
+     "Notre Dame",
+     "Notre-Dame"
+    ],
+    "wiki": "Notre-Dame de Paris"
+   },
+   {
+    "name": "Mont Saint-Michel",
+    "aliases": [
+     "Mont-Saint-Michel",
+     "Mont St Michel"
+    ],
+    "wiki": "Mont-Saint-Michel"
+   },
+   {
+    "name": "Chartres Cathedral",
+    "aliases": [
+     "Chartres"
+    ],
+    "wiki": "Chartres Cathedral"
+   },
+   {
+    "name": "Sagrada Familia",
+    "aliases": [
+     "La Sagrada Familia"
+    ],
+    "wiki": "Sagrada Família"
+   },
+   {
+    "name": "Salt Lake Temple",
+    "aliases": [
+     "Salt Lake City Temple"
+    ],
+    "wiki": "Salt Lake Temple"
+   },
+   {
+    "name": "Mount Ararat",
+    "aliases": [
+     "Ararat"
+    ],
+    "wiki": "Mount Ararat"
+   },
+   {
+    "name": "Mount Zion",
+    "aliases": [
+     "Zion"
+    ],
+    "wiki": "Mount Zion"
+   },
+   {
+    "name": "Garden of Gethsemane",
+    "aliases": [
+     "Gethsemane"
+    ],
+    "wiki": "Gethsemane"
+   },
+   {
+    "name": "Mount of Olives",
+    "aliases": [],
+    "wiki": "Mount of Olives"
+   },
+   {
+    "name": "Sea of Galilee",
+    "aliases": [
+     "Galilee"
+    ],
+    "wiki": "Sea of Galilee"
+   },
+   {
+    "name": "River Jordan",
+    "aliases": [
+     "Jordan River"
+    ],
+    "wiki": "Jordan River"
+   },
+   {
+    "name": "Cave of the Patriarchs",
+    "aliases": [
+     "Hebron"
+    ],
+    "wiki": "Cave of the Patriarchs"
+   },
+   {
+    "name": "Karnak",
+    "aliases": [
+     "Karnak Temple"
+    ],
+    "wiki": "Karnak"
+   },
+   {
+    "name": "Luxor Temple",
+    "aliases": [
+     "Luxor"
+    ],
+    "wiki": "Luxor Temple"
+   },
+   {
+    "name": "Delos",
+    "aliases": [],
+    "wiki": "Delos"
+   },
+   {
+    "name": "Eleusis",
+    "aliases": [
+     "Eleusinian Mysteries"
+    ],
+    "wiki": "Elefsina"
+   },
+   {
+    "name": "Olympia",
+    "aliases": [
+     "Olympia, Greece"
+    ],
+    "wiki": "Olympia, Greece"
+   },
+   {
+    "name": "Gobekli Tepe",
+    "aliases": [
+     "Göbekli Tepe"
+    ],
+    "wiki": "Göbekli Tepe"
+   },
+   {
+    "name": "Konark Sun Temple",
+    "aliases": [
+     "Konark"
+    ],
+    "wiki": "Konark Sun Temple"
+   },
+   {
+    "name": "Meenakshi Temple",
+    "aliases": [
+     "Madurai Meenakshi"
+    ],
+    "wiki": "Meenakshi Temple"
+   },
+   {
+    "name": "Sabarimala",
+    "aliases": [
+     "Sabarimala Temple"
+    ],
+    "wiki": "Sabarimala (place)"
+   },
+   {
+    "name": "Vaishno Devi",
+    "aliases": [
+     "Vaishno Devi Temple"
+    ],
+    "wiki": "Vaishno Devi"
+   },
+   {
+    "name": "Great Pyramid of Giza",
+    "aliases": [
+     "Giza",
+     "Pyramids of Giza",
+     "Pyramids"
+    ],
+    "wiki": "Great Pyramid of Giza"
+   },
+   {
+    "name": "Abu Simbel",
+    "aliases": [],
+    "wiki": "Abu Simbel"
+   },
+   {
+    "name": "Ephesus",
+    "aliases": [],
+    "wiki": "Ephesus"
+   },
+   {
+    "name": "Petra",
+    "aliases": [],
+    "wiki": "Petra"
+   },
+   {
+    "name": "Mount Moriah",
+    "aliases": [
+     "Moriah"
+    ],
+    "wiki": "Moriah"
+   },
+   {
+    "name": "Mount Nebo",
+    "aliases": [
+     "Nebo"
+    ],
+    "wiki": "Mount Nebo"
+   },
+   {
+    "name": "Mount Hira",
+    "aliases": [
+     "Cave of Hira"
+    ],
+    "wiki": "Jabal al-Nour"
+   },
+   {
+    "name": "Mount Arafat",
+    "aliases": [
+     "Arafat"
+    ],
+    "wiki": "Mount Arafat"
+   },
+   {
+    "name": "Masjid al-Haram",
+    "aliases": [
+     "Grand Mosque of Mecca",
+     "Great Mosque of Mecca"
+    ],
+    "wiki": "Masjid al-Haram"
+   },
+   {
+    "name": "Prophet's Mosque",
+    "aliases": [
+     "Al-Masjid an-Nabawi"
+    ],
+    "wiki": "Prophet's Mosque"
+   },
+   {
+    "name": "Imam Reza Shrine",
+    "aliases": [],
+    "wiki": "Imam Reza Shrine"
+   },
+   {
+    "name": "Wudang Mountains",
+    "aliases": [
+     "Wudang"
+    ],
+    "wiki": "Wudang Mountains"
+   },
+   {
+    "name": "Mount Emei",
+    "aliases": [
+     "Emei Shan"
+    ],
+    "wiki": "Mount Emei"
+   },
+   {
+    "name": "Mount Hiei",
+    "aliases": [
+     "Enryaku-ji"
+    ],
+    "wiki": "Mount Hiei"
+   },
+   {
+    "name": "Koyasan",
+    "aliases": [
+     "Mount Koya",
+     "Kōyasan"
+    ],
+    "wiki": "Mount Kōya"
+   },
+   {
+    "name": "Itsukushima Shrine",
+    "aliases": [
+     "Itsukushima"
+    ],
+    "wiki": "Itsukushima Shrine"
+   },
+   {
+    "name": "Todai-ji",
+    "aliases": [
+     "Tōdai-ji"
+    ],
+    "wiki": "Tōdai-ji"
+   },
+   {
+    "name": "Kinkaku-ji",
+    "aliases": [
+     "Golden Pavilion"
+    ],
+    "wiki": "Kinkaku-ji"
+   },
+   {
+    "name": "Senso-ji",
+    "aliases": [
+     "Sensō-ji"
+    ],
+    "wiki": "Sensō-ji"
+   },
+   {
+    "name": "Mahabodhi Temple",
+    "aliases": [
+     "Mahabodhi"
+    ],
+    "wiki": "Mahabodhi Temple"
+   },
+   {
+    "name": "Dambulla",
+    "aliases": [
+     "Dambulla Cave Temple"
+    ],
+    "wiki": "Dambulla cave temple"
+   },
+   {
+    "name": "Temple of the Tooth",
+    "aliases": [
+     "Sri Dalada Maligawa"
+    ],
+    "wiki": "Temple of the Tooth"
+   },
+   {
+    "name": "Sri Pada",
+    "aliases": [
+     "Adam's Peak"
+    ],
+    "wiki": "Adam's Peak"
+   },
+   {
+    "name": "Mount Kenya",
+    "aliases": [
+     "Kirinyaga"
+    ],
+    "wiki": "Mount Kenya"
+   },
+   {
+    "name": "Cuzco",
+    "aliases": [
+     "Cusco"
+    ],
+    "wiki": "Cusco"
+   },
+   {
+    "name": "Lake Titicaca",
+    "aliases": [
+     "Titicaca"
+    ],
+    "wiki": "Lake Titicaca"
+   },
+   {
+    "name": "Sedona",
+    "aliases": [],
+    "wiki": "Sedona, Arizona"
+   },
+   {
+    "name": "Mount Shasta",
+    "aliases": [
+     "Shasta"
+    ],
+    "wiki": "Mount Shasta"
+   },
+   {
+    "name": "Serpent Mound",
+    "aliases": [
+     "Great Serpent Mound"
+    ],
+    "wiki": "Serpent Mound"
+   },
+   {
+    "name": "Carnac stones",
+    "aliases": [
+     "Carnac"
+    ],
+    "wiki": "Carnac stones"
+   },
+   {
+    "name": "Avebury",
+    "aliases": [],
+    "wiki": "Avebury"
+   },
+   {
+    "name": "Skellig Michael",
+    "aliases": [
+     "Skellig"
+    ],
+    "wiki": "Skellig Michael"
+   },
+   {
+    "name": "Croagh Patrick",
+    "aliases": [],
+    "wiki": "Croagh Patrick"
+   },
+   {
+    "name": "Knock Shrine",
+    "aliases": [
+     "Knock"
+    ],
+    "wiki": "Knock Shrine"
+   },
+   {
+    "name": "Guadalupe",
+    "aliases": [
+     "Basilica of Our Lady of Guadalupe",
+     "Our Lady of Guadalupe"
+    ],
+    "wiki": "Basilica of Our Lady of Guadalupe"
+   },
+   {
+    "name": "Montserrat",
+    "aliases": [
+     "Montserrat Abbey"
+    ],
+    "wiki": "Santa Maria de Montserrat Abbey"
+   },
+   {
+    "name": "Assisi",
+    "aliases": [],
+    "wiki": "Assisi"
+   },
+   {
+    "name": "Monte Cassino",
+    "aliases": [
+     "Montecassino"
+    ],
+    "wiki": "Monte Cassino"
+   },
+   {
+    "name": "St. Peter's Basilica",
+    "aliases": [
+     "Saint Peter's Basilica",
+     "St Peter's"
+    ],
+    "wiki": "St. Peter's Basilica"
+   },
+   {
+    "name": "Sistine Chapel",
+    "aliases": [],
+    "wiki": "Sistine Chapel"
+   },
+   {
+    "name": "Lateran Basilica",
+    "aliases": [
+     "St. John Lateran"
+    ],
+    "wiki": "Archbasilica of Saint John Lateran"
+   },
+   {
+    "name": "Pantheon",
+    "aliases": [
+     "Pantheon, Rome"
+    ],
+    "wiki": "Pantheon, Rome"
+   },
+   {
+    "name": "Parthenon",
+    "aliases": [],
+    "wiki": "Parthenon"
+   },
+   {
+    "name": "Acropolis",
+    "aliases": [
+     "Acropolis of Athens"
+    ],
+    "wiki": "Acropolis of Athens"
+   },
+   {
+    "name": "Meteora",
+    "aliases": [],
+    "wiki": "Meteora"
+   },
+   {
+    "name": "Mount Sinai Monastery",
+    "aliases": [
+     "Saint Catherine's Monastery",
+     "St Catherine's"
+    ],
+    "wiki": "Saint Catherine's Monastery"
+   },
+   {
+    "name": "Hill of Tara",
+    "aliases": [
+     "Tara"
+    ],
+    "wiki": "Hill of Tara"
+   },
+   {
+    "name": "Great Mosque of Kairouan",
+    "aliases": [
+     "Kairouan"
+    ],
+    "wiki": "Great Mosque of Kairouan"
+   },
+   {
+    "name": "Blue Mosque",
+    "aliases": [
+     "Sultan Ahmed Mosque"
+    ],
+    "wiki": "Blue Mosque, Istanbul"
+   },
+   {
+    "name": "Taj Mahal",
+    "aliases": [],
+    "wiki": "Taj Mahal"
+   },
+   {
+    "name": "Ajanta Caves",
+    "aliases": [
+     "Ajanta"
+    ],
+    "wiki": "Ajanta Caves"
+   },
+   {
+    "name": "Ellora Caves",
+    "aliases": [
+     "Ellora"
+    ],
+    "wiki": "Ellora Caves"
+   },
+   {
+    "name": "Elephanta Caves",
+    "aliases": [
+     "Elephanta"
+    ],
+    "wiki": "Elephanta Caves"
+   },
+   {
+    "name": "Mount Abu",
+    "aliases": [
+     "Dilwara Temples"
+    ],
+    "wiki": "Dilwara Temples"
+   },
+   {
+    "name": "Palitana",
+    "aliases": [
+     "Shatrunjaya"
+    ],
+    "wiki": "Palitana temples"
+   },
+   {
+    "name": "Shravanabelagola",
+    "aliases": [],
+    "wiki": "Shravanabelagola"
+   },
+   {
+    "name": "Hampi",
+    "aliases": [
+     "Virupaksha Temple"
+    ],
+    "wiki": "Hampi"
+   },
+   {
+    "name": "Chidambaram",
+    "aliases": [
+     "Chidambaram Temple"
+    ],
+    "wiki": "Nataraja Temple, Chidambaram"
+   },
+   {
+    "name": "Rameswaram",
+    "aliases": [
+     "Ramanathaswamy Temple"
+    ],
+    "wiki": "Ramanathaswamy Temple"
+   },
+   {
+    "name": "Dwarka",
+    "aliases": [
+     "Dwarkadhish Temple"
+    ],
+    "wiki": "Dwarka"
+   },
+   {
+    "name": "Mathura",
+    "aliases": [],
+    "wiki": "Mathura"
+   },
+   {
+    "name": "Prayagraj",
+    "aliases": [
+     "Allahabad",
+     "Sangam",
+     "Triveni Sangam"
+    ],
+    "wiki": "Prayagraj"
+   },
+   {
+    "name": "Nashik",
+    "aliases": [
+     "Trimbakeshwar"
+    ],
+    "wiki": "Nashik"
+   },
+   {
+    "name": "Ujjain",
+    "aliases": [],
+    "wiki": "Ujjain"
+   },
+   {
+    "name": "Gaya",
+    "aliases": [
+     "Vishnupad Temple"
+    ],
+    "wiki": "Gaya, India"
+   }
+  ]
+ },
+ "Name a religious festival or holiday": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Christmas",
+    "aliases": [
+     "Xmas",
+     "Christmas Day"
+    ],
+    "wiki": "Christmas"
+   },
+   {
+    "name": "Easter",
+    "aliases": [
+     "Easter Sunday"
+    ],
+    "wiki": "Easter"
+   },
+   {
+    "name": "Hanukkah",
+    "aliases": [
+     "Chanukah",
+     "Channukah"
+    ],
+    "wiki": "Hanukkah"
+   },
+   {
+    "name": "Passover",
+    "aliases": [
+     "Pesach"
+    ],
+    "wiki": "Passover"
+   },
+   {
+    "name": "Yom Kippur",
+    "aliases": [
+     "Day of Atonement"
+    ],
+    "wiki": "Yom Kippur"
+   },
+   {
+    "name": "Rosh Hashanah",
+    "aliases": [
+     "Rosh Hashana",
+     "Jewish New Year"
+    ],
+    "wiki": "Rosh Hashanah"
+   },
+   {
+    "name": "Ramadan",
+    "aliases": [
+     "Ramazan"
+    ],
+    "wiki": "Ramadan"
+   },
+   {
+    "name": "Eid al-Fitr",
+    "aliases": [
+     "Eid",
+     "Eid ul-Fitr",
+     "Eid al Fitr"
+    ],
+    "wiki": "Eid al-Fitr"
+   },
+   {
+    "name": "Eid al-Adha",
+    "aliases": [
+     "Eid ul-Adha",
+     "Bakrid",
+     "Eid al Adha"
+    ],
+    "wiki": "Eid al-Adha"
+   },
+   {
+    "name": "Diwali",
+    "aliases": [
+     "Deepavali",
+     "Divali"
+    ],
+    "wiki": "Diwali"
+   },
+   {
+    "name": "Holi",
+    "aliases": [],
+    "wiki": "Holi"
+   },
+   {
+    "name": "Navratri",
+    "aliases": [
+     "Navaratri"
+    ],
+    "wiki": "Navaratri"
+   },
+   {
+    "name": "Dussehra",
+    "aliases": [
+     "Vijayadashami",
+     "Dasara",
+     "Dashain"
+    ],
+    "wiki": "Vijayadashami"
+   },
+   {
+    "name": "Raksha Bandhan",
+    "aliases": [
+     "Rakhi"
+    ],
+    "wiki": "Raksha Bandhan"
+   },
+   {
+    "name": "Janmashtami",
+    "aliases": [
+     "Krishna Janmashtami"
+    ],
+    "wiki": "Krishna Janmashtami"
+   },
+   {
+    "name": "Ganesh Chaturthi",
+    "aliases": [
+     "Vinayaka Chaturthi"
+    ],
+    "wiki": "Ganesh Chaturthi"
+   },
+   {
+    "name": "Maha Shivaratri",
+    "aliases": [
+     "Mahashivratri",
+     "Shivaratri"
+    ],
+    "wiki": "Maha Shivaratri"
+   },
+   {
+    "name": "Pongal",
+    "aliases": [
+     "Thai Pongal"
+    ],
+    "wiki": "Pongal (festival)"
+   },
+   {
+    "name": "Onam",
+    "aliases": [],
+    "wiki": "Onam"
+   },
+   {
+    "name": "Vesak",
+    "aliases": [
+     "Buddha Day",
+     "Wesak",
+     "Buddha Purnima"
+    ],
+    "wiki": "Vesak"
+   },
+   {
+    "name": "Obon",
+    "aliases": [
+     "Bon Festival"
+    ],
+    "wiki": "Obon"
+   },
+   {
+    "name": "Lent",
+    "aliases": [],
+    "wiki": "Lent"
+   },
+   {
+    "name": "Ash Wednesday",
+    "aliases": [],
+    "wiki": "Ash Wednesday"
+   },
+   {
+    "name": "Good Friday",
+    "aliases": [],
+    "wiki": "Good Friday"
+   },
+   {
+    "name": "Palm Sunday",
+    "aliases": [],
+    "wiki": "Palm Sunday"
+   },
+   {
+    "name": "Pentecost",
+    "aliases": [
+     "Whitsun",
+     "Whit Sunday"
+    ],
+    "wiki": "Pentecost"
+   },
+   {
+    "name": "Epiphany",
+    "aliases": [
+     "Three Kings Day",
+     "Twelfth Night",
+     "Feast of the Epiphany"
+    ],
+    "wiki": "Epiphany (holiday)"
+   },
+   {
+    "name": "Advent",
+    "aliases": [],
+    "wiki": "Advent"
+   },
+   {
+    "name": "All Saints' Day",
+    "aliases": [
+     "All Hallows",
+     "All Saints Day"
+    ],
+    "wiki": "All Saints' Day"
+   },
+   {
+    "name": "All Souls' Day",
+    "aliases": [
+     "All Souls Day"
+    ],
+    "wiki": "All Souls' Day"
+   },
+   {
+    "name": "Ascension Day",
+    "aliases": [
+     "Ascension",
+     "Ascension Thursday"
+    ],
+    "wiki": "Feast of the Ascension"
+   },
+   {
+    "name": "Corpus Christi",
+    "aliases": [
+     "Corpus Christi (feast)"
+    ],
+    "wiki": "Feast of Corpus Christi"
+   },
+   {
+    "name": "Candlemas",
+    "aliases": [
+     "Presentation of Jesus"
+    ],
+    "wiki": "Candlemas"
+   },
+   {
+    "name": "Assumption",
+    "aliases": [
+     "Feast of the Assumption",
+     "Assumption of Mary"
+    ],
+    "wiki": "Assumption of Mary"
+   },
+   {
+    "name": "Annunciation",
+    "aliases": [
+     "Feast of the Annunciation"
+    ],
+    "wiki": "Annunciation"
+   },
+   {
+    "name": "Shrove Tuesday",
+    "aliases": [
+     "Pancake Day"
+    ],
+    "wiki": "Shrove Tuesday"
+   },
+   {
+    "name": "Mardi Gras",
+    "aliases": [
+     "Fat Tuesday"
+    ],
+    "wiki": "Mardi Gras"
+   },
+   {
+    "name": "Michaelmas",
+    "aliases": [],
+    "wiki": "Michaelmas"
+   },
+   {
+    "name": "Martinmas",
+    "aliases": [
+     "St Martin's Day"
+    ],
+    "wiki": "St. Martin's Day"
+   },
+   {
+    "name": "Saint Patrick's Day",
+    "aliases": [
+     "St. Patrick's Day",
+     "St Patrick's Day",
+     "Saint Patricks Day"
+    ],
+    "wiki": "Saint Patrick's Day"
+   },
+   {
+    "name": "Halloween",
+    "aliases": [
+     "Hallowe'en"
+    ],
+    "wiki": "Halloween"
+   },
+   {
+    "name": "Day of the Dead",
+    "aliases": [
+     "Dia de los Muertos",
+     "Día de Muertos"
+    ],
+    "wiki": "Day of the Dead"
+   },
+   {
+    "name": "Purim",
+    "aliases": [],
+    "wiki": "Purim"
+   },
+   {
+    "name": "Sukkot",
+    "aliases": [
+     "Feast of Tabernacles",
+     "Succot"
+    ],
+    "wiki": "Sukkot"
+   },
+   {
+    "name": "Shavuot",
+    "aliases": [
+     "Shavuos",
+     "Feast of Weeks"
+    ],
+    "wiki": "Shavuot"
+   },
+   {
+    "name": "Simchat Torah",
+    "aliases": [
+     "Simchas Torah"
+    ],
+    "wiki": "Simchat Torah"
+   },
+   {
+    "name": "Tisha B'Av",
+    "aliases": [],
+    "wiki": "Tisha B'Av"
+   },
+   {
+    "name": "Tu BiShvat",
+    "aliases": [
+     "Tu B'Shevat"
+    ],
+    "wiki": "Tu BiShvat"
+   },
+   {
+    "name": "Lag BaOmer",
+    "aliases": [
+     "Lag B'Omer"
+    ],
+    "wiki": "Lag BaOmer"
+   },
+   {
+    "name": "Shabbat",
+    "aliases": [
+     "Sabbath",
+     "Shabbos"
+    ],
+    "wiki": "Shabbat"
+   },
+   {
+    "name": "Ashura",
+    "aliases": [
+     "Day of Ashura"
+    ],
+    "wiki": "Ashura"
+   },
+   {
+    "name": "Mawlid",
+    "aliases": [
+     "Mawlid al-Nabi",
+     "Milad un Nabi"
+    ],
+    "wiki": "Mawlid"
+   },
+   {
+    "name": "Laylat al-Qadr",
+    "aliases": [
+     "Night of Power",
+     "Lailat al-Qadr"
+    ],
+    "wiki": "Night of Power"
+   },
+   {
+    "name": "Isra and Mi'raj",
+    "aliases": [
+     "Isra and Miraj",
+     "Isra Mi'raj"
+    ],
+    "wiki": "Isra' and Mi'raj"
+   },
+   {
+    "name": "Hajj",
+    "aliases": [
+     "Pilgrimage"
+    ],
+    "wiki": "Hajj"
+   },
+   {
+    "name": "Islamic New Year",
+    "aliases": [
+     "Hijri New Year",
+     "Muharram"
+    ],
+    "wiki": "Islamic New Year"
+   },
+   {
+    "name": "Nowruz",
+    "aliases": [
+     "Norooz",
+     "Persian New Year"
+    ],
+    "wiki": "Nowruz"
+   },
+   {
+    "name": "Vaisakhi",
+    "aliases": [
+     "Baisakhi",
+     "Vasakhi"
+    ],
+    "wiki": "Vaisakhi"
+   },
+   {
+    "name": "Guru Nanak Jayanti",
+    "aliases": [
+     "Gurpurab",
+     "Guru Nanak Gurpurab"
+    ],
+    "wiki": "Guru Nanak Gurpurab"
+   },
+   {
+    "name": "Bandi Chhor Divas",
+    "aliases": [
+     "Bandi Chhor"
+    ],
+    "wiki": "Bandi Chhor Divas"
+   },
+   {
+    "name": "Hola Mohalla",
+    "aliases": [],
+    "wiki": "Hola Mohalla"
+   },
+   {
+    "name": "Lohri",
+    "aliases": [],
+    "wiki": "Lohri"
+   },
+   {
+    "name": "Makar Sankranti",
+    "aliases": [
+     "Sankranti",
+     "Uttarayan"
+    ],
+    "wiki": "Makar Sankranti"
+   },
+   {
+    "name": "Rath Yatra",
+    "aliases": [
+     "Ratha Yatra"
+    ],
+    "wiki": "Ratha Yatra"
+   },
+   {
+    "name": "Kumbh Mela",
+    "aliases": [
+     "Maha Kumbh",
+     "Kumbh"
+    ],
+    "wiki": "Kumbh Mela"
+   },
+   {
+    "name": "Durga Puja",
+    "aliases": [
+     "Durgotsav"
+    ],
+    "wiki": "Durga Puja"
+   },
+   {
+    "name": "Karva Chauth",
+    "aliases": [
+     "Karwa Chauth"
+    ],
+    "wiki": "Karva Chauth"
+   },
+   {
+    "name": "Chhath",
+    "aliases": [
+     "Chhath Puja"
+    ],
+    "wiki": "Chhath"
+   },
+   {
+    "name": "Thaipusam",
+    "aliases": [
+     "Thaipoosam"
+    ],
+    "wiki": "Thaipusam"
+   },
+   {
+    "name": "Vasant Panchami",
+    "aliases": [
+     "Saraswati Puja",
+     "Basant Panchami"
+    ],
+    "wiki": "Vasant Panchami"
+   },
+   {
+    "name": "Ugadi",
+    "aliases": [],
+    "wiki": "Ugadi"
+   },
+   {
+    "name": "Gudi Padwa",
+    "aliases": [],
+    "wiki": "Gudi Padwa"
+   },
+   {
+    "name": "Chinese New Year",
+    "aliases": [
+     "Lunar New Year",
+     "Spring Festival",
+     "Tet"
+    ],
+    "wiki": "Chinese New Year"
+   },
+   {
+    "name": "Lantern Festival",
+    "aliases": [
+     "Yuanxiao Festival"
+    ],
+    "wiki": "Lantern Festival"
+   },
+   {
+    "name": "Qingming",
+    "aliases": [
+     "Tomb Sweeping Day",
+     "Qingming Festival"
+    ],
+    "wiki": "Qingming Festival"
+   },
+   {
+    "name": "Dragon Boat Festival",
+    "aliases": [
+     "Duanwu"
+    ],
+    "wiki": "Dragon Boat Festival"
+   },
+   {
+    "name": "Mid-Autumn Festival",
+    "aliases": [
+     "Moon Festival",
+     "Mooncake Festival"
+    ],
+    "wiki": "Mid-Autumn Festival"
+   },
+   {
+    "name": "Hungry Ghost Festival",
+    "aliases": [
+     "Ghost Festival"
+    ],
+    "wiki": "Ghost Festival"
+   },
+   {
+    "name": "Setsubun",
+    "aliases": [],
+    "wiki": "Setsubun"
+   },
+   {
+    "name": "Gion Matsuri",
+    "aliases": [
+     "Gion Festival"
+    ],
+    "wiki": "Gion Matsuri"
+   },
+   {
+    "name": "Tanabata",
+    "aliases": [],
+    "wiki": "Tanabata"
+   },
+   {
+    "name": "Songkran",
+    "aliases": [
+     "Thai New Year"
+    ],
+    "wiki": "Songkran (Thailand)"
+   },
+   {
+    "name": "Loy Krathong",
+    "aliases": [],
+    "wiki": "Loy Krathong"
+   },
+   {
+    "name": "Magha Puja",
+    "aliases": [
+     "Makha Bucha"
+    ],
+    "wiki": "Māgha Pūjā"
+   },
+   {
+    "name": "Asalha Puja",
+    "aliases": [
+     "Asanha Bucha",
+     "Dhamma Day"
+    ],
+    "wiki": "Asalha Puja"
+   },
+   {
+    "name": "Kwanzaa",
+    "aliases": [],
+    "wiki": "Kwanzaa"
+   },
+   {
+    "name": "Yule",
+    "aliases": [
+     "Winter Solstice"
+    ],
+    "wiki": "Yule"
+   },
+   {
+    "name": "Samhain",
+    "aliases": [],
+    "wiki": "Samhain"
+   },
+   {
+    "name": "Beltane",
+    "aliases": [],
+    "wiki": "Beltane"
+   },
+   {
+    "name": "Imbolc",
+    "aliases": [],
+    "wiki": "Imbolc"
+   },
+   {
+    "name": "Lughnasadh",
+    "aliases": [
+     "Lughnasa",
+     "Lammas"
+    ],
+    "wiki": "Lughnasadh"
+   },
+   {
+    "name": "Ostara",
+    "aliases": [
+     "Spring Equinox"
+    ],
+    "wiki": "Ēostre"
+   },
+   {
+    "name": "Litha",
+    "aliases": [
+     "Midsummer"
+    ],
+    "wiki": "Midsummer"
+   },
+   {
+    "name": "Mabon",
+    "aliases": [
+     "Autumn Equinox"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Saturnalia",
+    "aliases": [],
+    "wiki": "Saturnalia"
+   },
+   {
+    "name": "Lupercalia",
+    "aliases": [],
+    "wiki": "Lupercalia"
+   },
+   {
+    "name": "Carnival",
+    "aliases": [
+     "Carnaval"
+    ],
+    "wiki": "Carnival"
+   },
+   {
+    "name": "Saint Stephen's Day",
+    "aliases": [
+     "St. Stephen's Day",
+     "Boxing Day",
+     "St Stephen's Day"
+    ],
+    "wiki": "Saint Stephen's Day"
+   },
+   {
+    "name": "Saint Nicholas Day",
+    "aliases": [
+     "St Nicholas Day",
+     "Sinterklaas"
+    ],
+    "wiki": "Saint Nicholas Day"
+   },
+   {
+    "name": "Saint Lucy's Day",
+    "aliases": [
+     "St. Lucia Day",
+     "Santa Lucia",
+     "Lucia Day"
+    ],
+    "wiki": "Saint Lucy's Day"
+   },
+   {
+    "name": "Saint Valentine's Day",
+    "aliases": [
+     "Valentine's Day"
+    ],
+    "wiki": "Valentine's Day"
+   },
+   {
+    "name": "Orthodox Christmas",
+    "aliases": [
+     "Russian Christmas"
+    ],
+    "wiki": "Christmas in Russia"
+   },
+   {
+    "name": "Theophany",
+    "aliases": [
+     "Feast of Theophany"
+    ],
+    "wiki": "Theophany"
+   },
+   {
+    "name": "Maundy Thursday",
+    "aliases": [
+     "Holy Thursday"
+    ],
+    "wiki": "Maundy Thursday"
+   },
+   {
+    "name": "Holy Saturday",
+    "aliases": [
+     "Easter Eve",
+     "Black Saturday"
+    ],
+    "wiki": "Holy Saturday"
+   },
+   {
+    "name": "Easter Monday",
+    "aliases": [],
+    "wiki": "Easter Monday"
+   },
+   {
+    "name": "Trinity Sunday",
+    "aliases": [],
+    "wiki": "Trinity Sunday"
+   },
+   {
+    "name": "Walpurgis Night",
+    "aliases": [
+     "Walpurgisnacht"
+    ],
+    "wiki": "Walpurgis Night"
+   },
+   {
+    "name": "Bodhi Day",
+    "aliases": [
+     "Rohatsu"
+    ],
+    "wiki": "Bodhi Day"
+   },
+   {
+    "name": "Parinirvana Day",
+    "aliases": [
+     "Nirvana Day"
+    ],
+    "wiki": "Parinirvana Day"
+   },
+   {
+    "name": "Higan",
+    "aliases": [
+     "Ohigan"
+    ],
+    "wiki": "Higan"
+   },
+   {
+    "name": "Shichi-Go-San",
+    "aliases": [],
+    "wiki": "Shichi-Go-San"
+   },
+   {
+    "name": "Shogatsu",
+    "aliases": [
+     "Japanese New Year",
+     "Oshogatsu"
+    ],
+    "wiki": "Japanese New Year"
+   },
+   {
+    "name": "Hatsumode",
+    "aliases": [],
+    "wiki": "Hatsumōde"
+   },
+   {
+    "name": "Ridvan",
+    "aliases": [
+     "Ridván"
+    ],
+    "wiki": "Ridván"
+   },
+   {
+    "name": "Naw-Ruz",
+    "aliases": [
+     "Baha'i New Year"
+    ],
+    "wiki": "Nowruz"
+   },
+   {
+    "name": "Eid al-Ghadir",
+    "aliases": [
+     "Ghadir"
+    ],
+    "wiki": "Eid al-Ghadir"
+   },
+   {
+    "name": "Feast of Saint Joseph",
+    "aliases": [
+     "St Joseph's Day",
+     "Saint Joseph's Day"
+    ],
+    "wiki": "Saint Joseph's Day"
+   },
+   {
+    "name": "Feast of Christ the King",
+    "aliases": [
+     "Christ the King"
+    ],
+    "wiki": "Christ the King"
+   },
+   {
+    "name": "Transfiguration",
+    "aliases": [
+     "Feast of the Transfiguration"
+    ],
+    "wiki": "Transfiguration of Jesus"
+   },
+   {
+    "name": "Rogation Days",
+    "aliases": [
+     "Rogationtide"
+    ],
+    "wiki": "Rogation days"
+   },
+   {
+    "name": "Pesach Sheni",
+    "aliases": [
+     "Second Passover"
+    ],
+    "wiki": "Pesach Sheni"
+   },
+   {
+    "name": "Mahavir Jayanti",
+    "aliases": [
+     "Mahavira Jayanti"
+    ],
+    "wiki": "Mahavira Janma Kalyanaka"
+   },
+   {
+    "name": "Paryushana",
+    "aliases": [
+     "Paryushan"
+    ],
+    "wiki": "Paryushana"
+   },
+   {
+    "name": "Guru Purnima",
+    "aliases": [
+     "Vyasa Purnima"
+    ],
+    "wiki": "Guru Purnima"
+   },
+   {
+    "name": "Ram Navami",
+    "aliases": [
+     "Rama Navami"
+    ],
+    "wiki": "Rama Navami"
+   },
+   {
+    "name": "Hanuman Jayanti",
+    "aliases": [],
+    "wiki": "Hanuman Jayanti"
+   },
+   {
+    "name": "Teej",
+    "aliases": [
+     "Hartalika Teej"
+    ],
+    "wiki": "Teej"
+   },
+   {
+    "name": "Bihu",
+    "aliases": [
+     "Rongali Bihu"
+    ],
+    "wiki": "Bihu"
+   },
+   {
+    "name": "Vishu",
+    "aliases": [],
+    "wiki": "Vishu"
+   }
+  ]
+ },
+ "Name an Egyptian god or pharaoh": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Ra",
+    "aliases": [
+     "Re",
+     "Amun-Ra"
+    ],
+    "wiki": "Ra"
+   },
+   {
+    "name": "Osiris",
+    "aliases": [],
+    "wiki": "Osiris"
+   },
+   {
+    "name": "Isis",
+    "aliases": [],
+    "wiki": "Isis"
+   },
+   {
+    "name": "Horus",
+    "aliases": [],
+    "wiki": "Horus"
+   },
+   {
+    "name": "Anubis",
+    "aliases": [],
+    "wiki": "Anubis"
+   },
+   {
+    "name": "Set",
+    "aliases": [
+     "Seth",
+     "Sutekh"
+    ],
+    "wiki": "Set (deity)"
+   },
+   {
+    "name": "Thoth",
+    "aliases": [
+     "Djehuty"
+    ],
+    "wiki": "Thoth"
+   },
+   {
+    "name": "Hathor",
+    "aliases": [],
+    "wiki": "Hathor"
+   },
+   {
+    "name": "Bastet",
+    "aliases": [
+     "Bast"
+    ],
+    "wiki": "Bastet"
+   },
+   {
+    "name": "Sekhmet",
+    "aliases": [],
+    "wiki": "Sekhmet"
+   },
+   {
+    "name": "Ptah",
+    "aliases": [],
+    "wiki": "Ptah"
+   },
+   {
+    "name": "Amun",
+    "aliases": [
+     "Amon",
+     "Amen"
+    ],
+    "wiki": "Amun"
+   },
+   {
+    "name": "Tutankhamun",
+    "aliases": [
+     "King Tut",
+     "Tutankhamen",
+     "Tut"
+    ],
+    "wiki": "Tutankhamun"
+   },
+   {
+    "name": "Ramesses II",
+    "aliases": [
+     "Ramses II",
+     "Ramses the Great",
+     "Rameses II",
+     "Ramses",
+     "Rameses"
+    ],
+    "wiki": "Ramesses II"
+   },
+   {
+    "name": "Cleopatra",
+    "aliases": [
+     "Cleopatra VII"
+    ],
+    "wiki": "Cleopatra"
+   },
+   {
+    "name": "Khufu",
+    "aliases": [
+     "Cheops"
+    ],
+    "wiki": "Khufu"
+   },
+   {
+    "name": "Khafre",
+    "aliases": [
+     "Chephren"
+    ],
+    "wiki": "Khafre"
+   },
+   {
+    "name": "Menkaure",
+    "aliases": [
+     "Mycerinus"
+    ],
+    "wiki": "Menkaure"
+   },
+   {
+    "name": "Hatshepsut",
+    "aliases": [],
+    "wiki": "Hatshepsut"
+   },
+   {
+    "name": "Akhenaten",
+    "aliases": [
+     "Akhenaton",
+     "Amenhotep IV",
+     "Echnaton"
+    ],
+    "wiki": "Akhenaten"
+   },
+   {
+    "name": "Nefertiti",
+    "aliases": [],
+    "wiki": "Nefertiti"
+   },
+   {
+    "name": "Thutmose III",
+    "aliases": [
+     "Tuthmosis III",
+     "Thutmosis III"
+    ],
+    "wiki": "Thutmose III"
+   },
+   {
+    "name": "Thutmose I",
+    "aliases": [
+     "Tuthmosis I"
+    ],
+    "wiki": "Thutmose I"
+   },
+   {
+    "name": "Amenhotep III",
+    "aliases": [
+     "Amenophis III"
+    ],
+    "wiki": "Amenhotep III"
+   },
+   {
+    "name": "Narmer",
+    "aliases": [
+     "Menes"
+    ],
+    "wiki": "Narmer"
+   },
+   {
+    "name": "Djoser",
+    "aliases": [
+     "Zoser",
+     "Netjerikhet"
+    ],
+    "wiki": "Djoser"
+   },
+   {
+    "name": "Sneferu",
+    "aliases": [
+     "Snefru",
+     "Snofru"
+    ],
+    "wiki": "Sneferu"
+   },
+   {
+    "name": "Seti I",
+    "aliases": [
+     "Sethos I"
+    ],
+    "wiki": "Seti I"
+   },
+   {
+    "name": "Ramesses III",
+    "aliases": [
+     "Ramses III"
+    ],
+    "wiki": "Ramesses III"
+   },
+   {
+    "name": "Nut",
+    "aliases": [],
+    "wiki": "Nut (goddess)"
+   },
+   {
+    "name": "Geb",
+    "aliases": [],
+    "wiki": "Geb"
+   },
+   {
+    "name": "Shu",
+    "aliases": [],
+    "wiki": "Shu (god)"
+   },
+   {
+    "name": "Tefnut",
+    "aliases": [],
+    "wiki": "Tefnut"
+   },
+   {
+    "name": "Nephthys",
+    "aliases": [],
+    "wiki": "Nephthys"
+   },
+   {
+    "name": "Khnum",
+    "aliases": [],
+    "wiki": "Khnum"
+   },
+   {
+    "name": "Khonsu",
+    "aliases": [],
+    "wiki": "Khonsu"
+   },
+   {
+    "name": "Maat",
+    "aliases": [
+     "Ma'at",
+     "Mayet"
+    ],
+    "wiki": "Maat"
+   },
+   {
+    "name": "Sobek",
+    "aliases": [
+     "Sebek"
+    ],
+    "wiki": "Sobek"
+   },
+   {
+    "name": "Apis",
+    "aliases": [
+     "Apis bull"
+    ],
+    "wiki": "Apis (deity)"
+   },
+   {
+    "name": "Apep",
+    "aliases": [
+     "Apophis",
+     "Apopis"
+    ],
+    "wiki": "Apophis"
+   },
+   {
+    "name": "Bes",
+    "aliases": [],
+    "wiki": "Bes"
+   },
+   {
+    "name": "Taweret",
+    "aliases": [
+     "Tawaret",
+     "Thoeris"
+    ],
+    "wiki": "Taweret"
+   },
+   {
+    "name": "Neith",
+    "aliases": [],
+    "wiki": "Neith"
+   },
+   {
+    "name": "Min",
+    "aliases": [
+     "Min (god)"
+    ],
+    "wiki": "Min (god)"
+   },
+   {
+    "name": "Montu",
+    "aliases": [
+     "Month",
+     "Mentu"
+    ],
+    "wiki": "Montu"
+   },
+   {
+    "name": "Mut",
+    "aliases": [],
+    "wiki": "Mut"
+   },
+   {
+    "name": "Wadjet",
+    "aliases": [
+     "Wadjyt",
+     "Uto"
+    ],
+    "wiki": "Wadjet"
+   },
+   {
+    "name": "Nekhbet",
+    "aliases": [],
+    "wiki": "Nekhbet"
+   },
+   {
+    "name": "Serqet",
+    "aliases": [
+     "Selket",
+     "Serket"
+    ],
+    "wiki": "Serket"
+   },
+   {
+    "name": "Seshat",
+    "aliases": [],
+    "wiki": "Seshat"
+   },
+   {
+    "name": "Heka",
+    "aliases": [
+     "Heka (god)"
+    ],
+    "wiki": "Heka (god)"
+   },
+   {
+    "name": "Hapi",
+    "aliases": [
+     "Hapy"
+    ],
+    "wiki": "Hapi (Nile god)"
+   },
+   {
+    "name": "Anuket",
+    "aliases": [
+     "Anukis"
+    ],
+    "wiki": "Anuket"
+   },
+   {
+    "name": "Satet",
+    "aliases": [
+     "Satis"
+    ],
+    "wiki": "Satis (goddess)"
+   },
+   {
+    "name": "Khepri",
+    "aliases": [
+     "Khepera"
+    ],
+    "wiki": "Khepri"
+   },
+   {
+    "name": "Atum",
+    "aliases": [
+     "Aten",
+     "Tem",
+     "Atem"
+    ],
+    "wiki": "Atum"
+   },
+   {
+    "name": "Nefertem",
+    "aliases": [
+     "Nefertum"
+    ],
+    "wiki": "Nefertem"
+   },
+   {
+    "name": "Wepwawet",
+    "aliases": [
+     "Upuaut"
+    ],
+    "wiki": "Wepwawet"
+   },
+   {
+    "name": "Ammit",
+    "aliases": [
+     "Ammut"
+    ],
+    "wiki": "Ammit"
+   },
+   {
+    "name": "Pakhet",
+    "aliases": [],
+    "wiki": "Pakhet"
+   },
+   {
+    "name": "Meretseger",
+    "aliases": [
+     "Mertseger"
+    ],
+    "wiki": "Meretseger"
+   },
+   {
+    "name": "Renenutet",
+    "aliases": [],
+    "wiki": "Renenutet"
+   },
+   {
+    "name": "Imhotep",
+    "aliases": [],
+    "wiki": "Imhotep"
+   },
+   {
+    "name": "Imsety",
+    "aliases": [
+     "Imseti"
+    ],
+    "wiki": "Four sons of Horus"
+   },
+   {
+    "name": "Duamutef",
+    "aliases": [],
+    "wiki": "Four sons of Horus"
+   },
+   {
+    "name": "Qebehsenuef",
+    "aliases": [],
+    "wiki": "Four sons of Horus"
+   },
+   {
+    "name": "Harpocrates",
+    "aliases": [
+     "Horus the Child",
+     "Har-pa-khered"
+    ],
+    "wiki": "Harpocrates"
+   },
+   {
+    "name": "Heqet",
+    "aliases": [
+     "Heket"
+    ],
+    "wiki": "Heqet"
+   },
+   {
+    "name": "Mehen",
+    "aliases": [],
+    "wiki": "Mehen"
+   },
+   {
+    "name": "Sopdu",
+    "aliases": [
+     "Sopedu"
+    ],
+    "wiki": "Sopdu"
+   },
+   {
+    "name": "Neper",
+    "aliases": [
+     "Nepri"
+    ],
+    "wiki": "Neper (mythology)"
+   },
+   {
+    "name": "Aker",
+    "aliases": [],
+    "wiki": "Aker (deity)"
+   },
+   {
+    "name": "Ihy",
+    "aliases": [],
+    "wiki": "Ihy"
+   },
+   {
+    "name": "Menhit",
+    "aliases": [
+     "Mehit"
+    ],
+    "wiki": "Menhit"
+   },
+   {
+    "name": "Mafdet",
+    "aliases": [],
+    "wiki": "Mafdet"
+   },
+   {
+    "name": "Hu",
+    "aliases": [],
+    "wiki": "Hu (mythology)"
+   },
+   {
+    "name": "Sia",
+    "aliases": [],
+    "wiki": "Sia (god)"
+   },
+   {
+    "name": "Ptah-Sokar",
+    "aliases": [
+     "Sokar",
+     "Seker"
+    ],
+    "wiki": "Sokar"
+   },
+   {
+    "name": "Tatenen",
+    "aliases": [
+     "Tatjenen"
+    ],
+    "wiki": "Tatenen"
+   },
+   {
+    "name": "Amunet",
+    "aliases": [
+     "Amaunet"
+    ],
+    "wiki": "Amunet"
+   },
+   {
+    "name": "Hauhet",
+    "aliases": [],
+    "wiki": "Heh (god)"
+   },
+   {
+    "name": "Kek",
+    "aliases": [
+     "Kuk"
+    ],
+    "wiki": "Kek (mythology)"
+   },
+   {
+    "name": "Nun",
+    "aliases": [
+     "Nu"
+    ],
+    "wiki": "Nun (mythology)"
+   },
+   {
+    "name": "Serapis",
+    "aliases": [
+     "Sarapis"
+    ],
+    "wiki": "Serapis"
+   },
+   {
+    "name": "Thutmose II",
+    "aliases": [
+     "Tuthmosis II"
+    ],
+    "wiki": "Thutmose II"
+   },
+   {
+    "name": "Thutmose IV",
+    "aliases": [
+     "Tuthmosis IV"
+    ],
+    "wiki": "Thutmose IV"
+   },
+   {
+    "name": "Amenhotep I",
+    "aliases": [
+     "Amenophis I"
+    ],
+    "wiki": "Amenhotep I"
+   },
+   {
+    "name": "Amenhotep II",
+    "aliases": [
+     "Amenophis II"
+    ],
+    "wiki": "Amenhotep II"
+   },
+   {
+    "name": "Ahmose I",
+    "aliases": [
+     "Amosis"
+    ],
+    "wiki": "Ahmose I"
+   },
+   {
+    "name": "Horemheb",
+    "aliases": [
+     "Haremhab"
+    ],
+    "wiki": "Horemheb"
+   },
+   {
+    "name": "Ay",
+    "aliases": [],
+    "wiki": "Ay (pharaoh)"
+   },
+   {
+    "name": "Smenkhkare",
+    "aliases": [],
+    "wiki": "Smenkhkare"
+   },
+   {
+    "name": "Merneptah",
+    "aliases": [
+     "Merenptah"
+    ],
+    "wiki": "Merneptah"
+   },
+   {
+    "name": "Ramesses I",
+    "aliases": [
+     "Ramses I"
+    ],
+    "wiki": "Ramesses I"
+   },
+   {
+    "name": "Ramesses IV",
+    "aliases": [
+     "Ramses IV"
+    ],
+    "wiki": "Ramesses IV"
+   },
+   {
+    "name": "Ramesses IX",
+    "aliases": [
+     "Ramses IX"
+    ],
+    "wiki": "Ramesses IX"
+   },
+   {
+    "name": "Ramesses XI",
+    "aliases": [
+     "Ramses XI"
+    ],
+    "wiki": "Ramesses XI"
+   },
+   {
+    "name": "Psusennes I",
+    "aliases": [
+     "Pasebakhaenniut I"
+    ],
+    "wiki": "Psusennes I"
+   },
+   {
+    "name": "Shoshenq I",
+    "aliases": [
+     "Shishak",
+     "Sheshonk I"
+    ],
+    "wiki": "Shoshenq I"
+   },
+   {
+    "name": "Taharqa",
+    "aliases": [
+     "Taharka"
+    ],
+    "wiki": "Taharqa"
+   },
+   {
+    "name": "Piye",
+    "aliases": [
+     "Piankhi",
+     "Piankhy"
+    ],
+    "wiki": "Piye"
+   },
+   {
+    "name": "Necho II",
+    "aliases": [
+     "Necho",
+     "Neco II"
+    ],
+    "wiki": "Necho II"
+   },
+   {
+    "name": "Psamtik I",
+    "aliases": [
+     "Psammetichus I"
+    ],
+    "wiki": "Psamtik I"
+   },
+   {
+    "name": "Apries",
+    "aliases": [
+     "Hophra"
+    ],
+    "wiki": "Apries"
+   },
+   {
+    "name": "Amasis II",
+    "aliases": [
+     "Ahmose II",
+     "Amasis"
+    ],
+    "wiki": "Amasis II"
+   },
+   {
+    "name": "Nectanebo II",
+    "aliases": [
+     "Nectanebo"
+    ],
+    "wiki": "Nectanebo II"
+   },
+   {
+    "name": "Ptolemy I",
+    "aliases": [
+     "Ptolemy I Soter",
+     "Ptolemy Soter"
+    ],
+    "wiki": "Ptolemy I Soter"
+   },
+   {
+    "name": "Ptolemy II",
+    "aliases": [
+     "Ptolemy II Philadelphus"
+    ],
+    "wiki": "Ptolemy II Philadelphus"
+   },
+   {
+    "name": "Ptolemy XIII",
+    "aliases": [
+     "Ptolemy XIII Theos Philopator"
+    ],
+    "wiki": "Ptolemy XIII Theos Philopator"
+   },
+   {
+    "name": "Ptolemy XII",
+    "aliases": [
+     "Ptolemy Auletes"
+    ],
+    "wiki": "Ptolemy XII Auletes"
+   },
+   {
+    "name": "Senusret III",
+    "aliases": [
+     "Sesostris III"
+    ],
+    "wiki": "Senusret III"
+   },
+   {
+    "name": "Senusret I",
+    "aliases": [
+     "Sesostris I"
+    ],
+    "wiki": "Senusret I"
+   },
+   {
+    "name": "Amenemhat III",
+    "aliases": [],
+    "wiki": "Amenemhat III"
+   },
+   {
+    "name": "Amenemhat I",
+    "aliases": [],
+    "wiki": "Amenemhat I"
+   },
+   {
+    "name": "Mentuhotep II",
+    "aliases": [
+     "Nebhepetre Mentuhotep"
+    ],
+    "wiki": "Mentuhotep II"
+   },
+   {
+    "name": "Pepi II",
+    "aliases": [
+     "Neferkare"
+    ],
+    "wiki": "Pepi II Neferkare"
+   },
+   {
+    "name": "Pepi I",
+    "aliases": [],
+    "wiki": "Pepi I Meryre"
+   },
+   {
+    "name": "Unas",
+    "aliases": [
+     "Wenis"
+    ],
+    "wiki": "Unas"
+   },
+   {
+    "name": "Teti",
+    "aliases": [],
+    "wiki": "Teti"
+   },
+   {
+    "name": "Userkaf",
+    "aliases": [],
+    "wiki": "Userkaf"
+   },
+   {
+    "name": "Sahure",
+    "aliases": [],
+    "wiki": "Sahure"
+   },
+   {
+    "name": "Huni",
+    "aliases": [],
+    "wiki": "Huni"
+   },
+   {
+    "name": "Khasekhemwy",
+    "aliases": [],
+    "wiki": "Khasekhemwy"
+   },
+   {
+    "name": "Hor-Aha",
+    "aliases": [
+     "Aha"
+    ],
+    "wiki": "Hor-Aha"
+   },
+   {
+    "name": "Den",
+    "aliases": [],
+    "wiki": "Den (pharaoh)"
+   },
+   {
+    "name": "Qaa",
+    "aliases": [
+     "Qa'a"
+    ],
+    "wiki": "Qa'a"
+   },
+   {
+    "name": "Djedefre",
+    "aliases": [
+     "Radjedef"
+    ],
+    "wiki": "Djedefre"
+   },
+   {
+    "name": "Shepseskaf",
+    "aliases": [],
+    "wiki": "Shepseskaf"
+   },
+   {
+    "name": "Neferirkare",
+    "aliases": [
+     "Neferirkare Kakai"
+    ],
+    "wiki": "Neferirkare Kakai"
+   },
+   {
+    "name": "Nitocris",
+    "aliases": [],
+    "wiki": "Nitocris"
+   },
+   {
+    "name": "Sobekneferu",
+    "aliases": [
+     "Neferusobek"
+    ],
+    "wiki": "Sobekneferu"
+   },
+   {
+    "name": "Tausret",
+    "aliases": [
+     "Twosret"
+    ],
+    "wiki": "Tausret"
+   },
+   {
+    "name": "Nefertari",
+    "aliases": [],
+    "wiki": "Nefertari"
+   },
+   {
+    "name": "Ankhesenamun",
+    "aliases": [],
+    "wiki": "Ankhesenamun"
+   },
+   {
+    "name": "Tiye",
+    "aliases": [
+     "Queen Tiye"
+    ],
+    "wiki": "Tiye"
+   },
+   {
+    "name": "Seqenenre Tao",
+    "aliases": [
+     "Tao II"
+    ],
+    "wiki": "Seqenenre Tao"
+   },
+   {
+    "name": "Kamose",
+    "aliases": [],
+    "wiki": "Kamose"
+   }
+  ]
+ },
+ "Name a legendary sword or artifact": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Excalibur",
+    "aliases": [
+     "Caliburn",
+     "Caledfwlch"
+    ],
+    "wiki": "Excalibur"
+   },
+   {
+    "name": "Holy Grail",
+    "aliases": [
+     "Grail",
+     "The Holy Grail"
+    ],
+    "wiki": "Holy Grail"
+   },
+   {
+    "name": "Mjolnir",
+    "aliases": [
+     "Mjölnir",
+     "Thor's Hammer"
+    ],
+    "wiki": "Mjölnir"
+   },
+   {
+    "name": "Gungnir",
+    "aliases": [
+     "Odin's Spear"
+    ],
+    "wiki": "Gungnir"
+   },
+   {
+    "name": "Ark of the Covenant",
+    "aliases": [
+     "The Ark",
+     "Ark"
+    ],
+    "wiki": "Ark of the Covenant"
+   },
+   {
+    "name": "Spear of Destiny",
+    "aliases": [
+     "Holy Lance",
+     "Spear of Longinus",
+     "Lance of Longinus"
+    ],
+    "wiki": "Holy Lance"
+   },
+   {
+    "name": "Durandal",
+    "aliases": [
+     "Durendal"
+    ],
+    "wiki": "Durendal"
+   },
+   {
+    "name": "Joyeuse",
+    "aliases": [],
+    "wiki": "Joyeuse"
+   },
+   {
+    "name": "Kusanagi",
+    "aliases": [
+     "Kusanagi-no-Tsurugi",
+     "Grass-Cutting Sword"
+    ],
+    "wiki": "Kusanagi no Tsurugi"
+   },
+   {
+    "name": "Zulfiqar",
+    "aliases": [
+     "Dhu al-Fiqar",
+     "Zulfikar"
+    ],
+    "wiki": "Zulfiqar"
+   },
+   {
+    "name": "Tyrfing",
+    "aliases": [],
+    "wiki": "Tyrfing"
+   },
+   {
+    "name": "Gram",
+    "aliases": [
+     "Balmung",
+     "Nothung"
+    ],
+    "wiki": "Gram (mythology)"
+   },
+   {
+    "name": "Hrunting",
+    "aliases": [],
+    "wiki": "Hrunting"
+   },
+   {
+    "name": "Naegling",
+    "aliases": [
+     "Nægling"
+    ],
+    "wiki": "Nægling"
+   },
+   {
+    "name": "Fragarach",
+    "aliases": [
+     "Answerer"
+    ],
+    "wiki": "Fragarach"
+   },
+   {
+    "name": "Caladbolg",
+    "aliases": [
+     "Caladfwlch"
+    ],
+    "wiki": "Caladbolg"
+   },
+   {
+    "name": "Clarent",
+    "aliases": [],
+    "wiki": "Excalibur"
+   },
+   {
+    "name": "Arondight",
+    "aliases": [],
+    "wiki": "Beves of Hamtoun (poem)"
+   },
+   {
+    "name": "Carnwennan",
+    "aliases": [],
+    "wiki": "Carnwennan"
+   },
+   {
+    "name": "Rhongomyniad",
+    "aliases": [
+     "Ron",
+     "Rhongomiant"
+    ],
+    "wiki": "Rhongomyniad"
+   },
+   {
+    "name": "Galatine",
+    "aliases": [],
+    "wiki": "Gawain"
+   },
+   {
+    "name": "Sword in the Stone",
+    "aliases": [
+     "The Sword in the Stone"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Philosopher's Stone",
+    "aliases": [
+     "Sorcerer's Stone"
+    ],
+    "wiki": "Philosopher's stone"
+   },
+   {
+    "name": "Pandora's Box",
+    "aliases": [
+     "Pandora's Jar"
+    ],
+    "wiki": "Pandora's box"
+   },
+   {
+    "name": "Golden Fleece",
+    "aliases": [],
+    "wiki": "Golden Fleece"
+   },
+   {
+    "name": "Aegis",
+    "aliases": [
+     "Aegis of Zeus"
+    ],
+    "wiki": "Aegis"
+   },
+   {
+    "name": "Trident of Poseidon",
+    "aliases": [
+     "Poseidon's Trident"
+    ],
+    "wiki": "Trident"
+   },
+   {
+    "name": "Caduceus",
+    "aliases": [
+     "Caduceus of Hermes"
+    ],
+    "wiki": "Caduceus"
+   },
+   {
+    "name": "Rod of Asclepius",
+    "aliases": [
+     "Staff of Asclepius"
+    ],
+    "wiki": "Rod of Asclepius"
+   },
+   {
+    "name": "Golden Apple",
+    "aliases": [
+     "Apple of Discord"
+    ],
+    "wiki": "Apple of Discord"
+   },
+   {
+    "name": "Gjallarhorn",
+    "aliases": [],
+    "wiki": "Gjallarhorn"
+   },
+   {
+    "name": "Brisingamen",
+    "aliases": [],
+    "wiki": "Brísingamen"
+   },
+   {
+    "name": "Draupnir",
+    "aliases": [],
+    "wiki": "Draupnir"
+   },
+   {
+    "name": "Megingjord",
+    "aliases": [
+     "Megingjörð"
+    ],
+    "wiki": "Megingjörð"
+   },
+   {
+    "name": "Gleipnir",
+    "aliases": [],
+    "wiki": "Gleipnir"
+   },
+   {
+    "name": "Tarnhelm",
+    "aliases": [
+     "Tarnkappe"
+    ],
+    "wiki": "Tarnhelm"
+   },
+   {
+    "name": "Rhinegold",
+    "aliases": [
+     "Rheingold",
+     "Nibelung Hoard"
+    ],
+    "wiki": "Nibelungenlied"
+   },
+   {
+    "name": "Seal of Solomon",
+    "aliases": [
+     "Ring of Solomon",
+     "Solomon's Ring"
+    ],
+    "wiki": "Seal of Solomon"
+   },
+   {
+    "name": "Staff of Moses",
+    "aliases": [
+     "Rod of Moses"
+    ],
+    "wiki": "Staff of Moses"
+   },
+   {
+    "name": "Aladdin's Lamp",
+    "aliases": [
+     "Magic Lamp",
+     "Genie Lamp"
+    ],
+    "wiki": "Aladdin"
+   },
+   {
+    "name": "Shroud of Turin",
+    "aliases": [
+     "Turin Shroud"
+    ],
+    "wiki": "Shroud of Turin"
+   },
+   {
+    "name": "Crown of Thorns",
+    "aliases": [
+     "Holy Crown of Thorns"
+    ],
+    "wiki": "Crown of thorns"
+   },
+   {
+    "name": "True Cross",
+    "aliases": [
+     "Holy Cross"
+    ],
+    "wiki": "True Cross"
+   },
+   {
+    "name": "Holy Chalice",
+    "aliases": [
+     "Chalice"
+    ],
+    "wiki": "Holy Chalice"
+   },
+   {
+    "name": "Stone of Scone",
+    "aliases": [
+     "Stone of Destiny"
+    ],
+    "wiki": "Stone of Scone"
+   },
+   {
+    "name": "Lia Fail",
+    "aliases": [
+     "Lia Fáil",
+     "Stone of Tara"
+    ],
+    "wiki": "Lia Fáil"
+   },
+   {
+    "name": "Blarney Stone",
+    "aliases": [
+     "Stone of Eloquence"
+    ],
+    "wiki": "Blarney Stone"
+   },
+   {
+    "name": "Cauldron of Dagda",
+    "aliases": [
+     "Dagda's Cauldron"
+    ],
+    "wiki": "The Dagda"
+   },
+   {
+    "name": "Spear of Lugh",
+    "aliases": [
+     "Gae Assail",
+     "Areadbhar"
+    ],
+    "wiki": "Lugh"
+   },
+   {
+    "name": "Claiomh Solais",
+    "aliases": [
+     "Sword of Light"
+    ],
+    "wiki": "Claíomh Solais"
+   },
+   {
+    "name": "Gae Bulg",
+    "aliases": [
+     "Gáe Bulg",
+     "Gáe Bolg"
+    ],
+    "wiki": "Gáe Bulg"
+   },
+   {
+    "name": "Dainsleif",
+    "aliases": [
+     "Dáinsleif"
+    ],
+    "wiki": "Weapons of Norse mythology"
+   },
+   {
+    "name": "Skofnung",
+    "aliases": [
+     "Sköfnung"
+    ],
+    "wiki": "Skofnung"
+   },
+   {
+    "name": "Hauteclere",
+    "aliases": [
+     "Hauteclaire"
+    ],
+    "wiki": "Oliver (paladin)"
+   },
+   {
+    "name": "Almace",
+    "aliases": [],
+    "wiki": "Song of Roland"
+   },
+   {
+    "name": "Tizona",
+    "aliases": [],
+    "wiki": "Tizona"
+   },
+   {
+    "name": "Colada",
+    "aliases": [],
+    "wiki": "Colada"
+   },
+   {
+    "name": "Curtana",
+    "aliases": [
+     "Sword of Mercy"
+    ],
+    "wiki": "Curtana"
+   },
+   {
+    "name": "Sword of Damocles",
+    "aliases": [
+     "Damocles"
+    ],
+    "wiki": "Sword of Damocles"
+   },
+   {
+    "name": "Sword of Goujian",
+    "aliases": [
+     "Goujian Sword"
+    ],
+    "wiki": "Sword of Goujian"
+   },
+   {
+    "name": "Sword of Attila",
+    "aliases": [
+     "Sword of Mars"
+    ],
+    "wiki": "Sword of Attila"
+   },
+   {
+    "name": "Seven-Branched Sword",
+    "aliases": [
+     "Shichishito"
+    ],
+    "wiki": "Seven-Branched Sword"
+   },
+   {
+    "name": "Sanshu no Jingi",
+    "aliases": [
+     "Imperial Regalia of Japan",
+     "Three Sacred Treasures"
+    ],
+    "wiki": "Imperial Regalia of Japan"
+   },
+   {
+    "name": "Yata no Kagami",
+    "aliases": [
+     "Sacred Mirror"
+    ],
+    "wiki": "Yata no Kagami"
+   },
+   {
+    "name": "Yasakani no Magatama",
+    "aliases": [
+     "Sacred Jewel"
+    ],
+    "wiki": "Magatama"
+   },
+   {
+    "name": "Masamune",
+    "aliases": [
+     "Honjo Masamune"
+    ],
+    "wiki": "Masamune"
+   },
+   {
+    "name": "Muramasa",
+    "aliases": [
+     "Muramasa blade"
+    ],
+    "wiki": "Muramasa"
+   },
+   {
+    "name": "Kris",
+    "aliases": [
+     "Keris"
+    ],
+    "wiki": "Kris"
+   },
+   {
+    "name": "Heart of the Ocean",
+    "aliases": [],
+    "wiki": "Titanic (1997 film)"
+   },
+   {
+    "name": "Hope Diamond",
+    "aliases": [],
+    "wiki": "Hope Diamond"
+   },
+   {
+    "name": "Eye of Horus",
+    "aliases": [
+     "Wadjet Eye",
+     "Udjat"
+    ],
+    "wiki": "Eye of Horus"
+   },
+   {
+    "name": "Ankh",
+    "aliases": [
+     "Key of Life"
+    ],
+    "wiki": "Ankh"
+   },
+   {
+    "name": "Fountain of Youth",
+    "aliases": [],
+    "wiki": "Fountain of Youth"
+   },
+   {
+    "name": "Staff of Ra",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Cup of Jamshid",
+    "aliases": [
+     "Jam-e Jam",
+     "Jamshid's Cup"
+    ],
+    "wiki": "Cup of Jamshid"
+   },
+   {
+    "name": "Sampo",
+    "aliases": [],
+    "wiki": "Sampo"
+   },
+   {
+    "name": "Seven-league boots",
+    "aliases": [
+     "Seven League Boots"
+    ],
+    "wiki": "Seven-league boots"
+   },
+   {
+    "name": "Ring of Gyges",
+    "aliases": [
+     "Gyges' Ring"
+    ],
+    "wiki": "Ring of Gyges"
+   },
+   {
+    "name": "One Ring",
+    "aliases": [
+     "The One Ring"
+    ],
+    "wiki": "One Ring"
+   },
+   {
+    "name": "Master Sword",
+    "aliases": [
+     "Blade of Evil's Bane"
+    ],
+    "wiki": "Master Sword"
+   },
+   {
+    "name": "Narsil",
+    "aliases": [
+     "Anduril",
+     "Andúril"
+    ],
+    "wiki": "List of weapons and armour in Middle-earth"
+   },
+   {
+    "name": "Sting",
+    "aliases": [],
+    "wiki": "List of weapons and armour in Middle-earth"
+   },
+   {
+    "name": "Glamdring",
+    "aliases": [
+     "Foe-hammer"
+    ],
+    "wiki": "List of weapons and armour in Middle-earth"
+   },
+   {
+    "name": "Palantir",
+    "aliases": [
+     "Palantír"
+    ],
+    "wiki": "Palantír"
+   },
+   {
+    "name": "Triforce",
+    "aliases": [],
+    "wiki": "Triforce"
+   },
+   {
+    "name": "Lightsaber",
+    "aliases": [
+     "Light Saber"
+    ],
+    "wiki": "Lightsaber"
+   },
+   {
+    "name": "Infinity Gauntlet",
+    "aliases": [],
+    "wiki": "The Infinity Gauntlet"
+   },
+   {
+    "name": "Mjolnir Hammer",
+    "aliases": [],
+    "wiki": "Mjölnir"
+   },
+   {
+    "name": "Sword of Truth",
+    "aliases": [],
+    "wiki": "The Sword of Truth"
+   },
+   {
+    "name": "Ice",
+    "aliases": [
+     "Ice (sword)"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Longclaw",
+    "aliases": [],
+    "wiki": "Longclaw"
+   },
+   {
+    "name": "Needle",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Sword of Gryffindor",
+    "aliases": [
+     "Gryffindor's Sword"
+    ],
+    "wiki": "List of Harry Potter characters"
+   },
+   {
+    "name": "Elder Wand",
+    "aliases": [
+     "Deathly Hallows"
+    ],
+    "wiki": "Magical objects in Harry Potter"
+   },
+   {
+    "name": "Staff of Hermes",
+    "aliases": [],
+    "wiki": "Caduceus"
+   },
+   {
+    "name": "Helm of Awe",
+    "aliases": [
+     "Aegishjalmur",
+     "Ægishjálmr"
+    ],
+    "wiki": "Helm of Awe"
+   },
+   {
+    "name": "Vegvisir",
+    "aliases": [
+     "Vegvísir"
+    ],
+    "wiki": "Vegvísir"
+   },
+   {
+    "name": "Thunderbolt of Zeus",
+    "aliases": [
+     "Zeus's Thunderbolt",
+     "Master Bolt"
+    ],
+    "wiki": "Thunderbolt"
+   },
+   {
+    "name": "Cornucopia",
+    "aliases": [
+     "Horn of Plenty"
+    ],
+    "wiki": "Cornucopia"
+   },
+   {
+    "name": "Bow of Odysseus",
+    "aliases": [
+     "Odysseus' Bow"
+    ],
+    "wiki": "Odyssey"
+   },
+   {
+    "name": "Shield of Achilles",
+    "aliases": [
+     "Achilles' Shield"
+    ],
+    "wiki": "Shield of Achilles"
+   },
+   {
+    "name": "Apple of Eden",
+    "aliases": [],
+    "wiki": "Forbidden fruit"
+   },
+   {
+    "name": "Black Stone",
+    "aliases": [
+     "Hajar al-Aswad"
+    ],
+    "wiki": "Black Stone"
+   },
+   {
+    "name": "Staff of Aaron",
+    "aliases": [
+     "Aaron's Rod"
+    ],
+    "wiki": "Aaron's rod"
+   },
+   {
+    "name": "Tablets of Stone",
+    "aliases": [
+     "Ten Commandments Tablets",
+     "Tablets of the Law"
+    ],
+    "wiki": "Tablets of Stone"
+   },
+   {
+    "name": "Menorah",
+    "aliases": [
+     "Temple Menorah"
+    ],
+    "wiki": "Temple menorah"
+   },
+   {
+    "name": "Spear of Athena",
+    "aliases": [
+     "Athena's Spear"
+    ],
+    "wiki": "Athena"
+   },
+   {
+    "name": "Gáe Dearg",
+    "aliases": [
+     "Gae Dearg"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Cintamani",
+    "aliases": [
+     "Chintamani",
+     "Wish-fulfilling Jewel"
+    ],
+    "wiki": "Cintamani"
+   },
+   {
+    "name": "Vajra",
+    "aliases": [
+     "Dorje"
+    ],
+    "wiki": "Vajra"
+   },
+   {
+    "name": "Sudarshana Chakra",
+    "aliases": [
+     "Sudarshana"
+    ],
+    "wiki": "Sudarshana Chakra"
+   },
+   {
+    "name": "Pashupatastra",
+    "aliases": [],
+    "wiki": "Pashupatastra"
+   },
+   {
+    "name": "Brahmastra",
+    "aliases": [],
+    "wiki": "Brahmastra"
+   },
+   {
+    "name": "Gandiva",
+    "aliases": [],
+    "wiki": "Gandiva"
+   },
+   {
+    "name": "Pinaka",
+    "aliases": [],
+    "wiki": "Pinaka (Hinduism)"
+   },
+   {
+    "name": "Kaumodaki",
+    "aliases": [],
+    "wiki": "Kaumodaki"
+   },
+   {
+    "name": "Trishula",
+    "aliases": [
+     "Trident of Shiva"
+    ],
+    "wiki": "Trishula"
+   },
+   {
+    "name": "Ruyi Jingu Bang",
+    "aliases": [
+     "Golden Cudgel",
+     "Ruyi Bang"
+    ],
+    "wiki": "Ruyi Jingu Bang"
+   },
+   {
+    "name": "Green Dragon Crescent Blade",
+    "aliases": [
+     "Guan Dao",
+     "Guandao"
+    ],
+    "wiki": "Green Dragon Crescent Blade"
+   }
+  ]
+ },
+ "Name a figure from Arthurian legend": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "King Arthur",
+    "aliases": [
+     "Arthur"
+    ],
+    "wiki": "King Arthur"
+   },
+   {
+    "name": "Merlin",
+    "aliases": [],
+    "wiki": "Merlin"
+   },
+   {
+    "name": "Lancelot",
+    "aliases": [
+     "Sir Lancelot",
+     "Launcelot",
+     "Lancelot du Lac"
+    ],
+    "wiki": "Lancelot"
+   },
+   {
+    "name": "Guinevere",
+    "aliases": [
+     "Guenevere",
+     "Gwenhwyfar",
+     "Queen Guinevere"
+    ],
+    "wiki": "Guinevere"
+   },
+   {
+    "name": "Gawain",
+    "aliases": [
+     "Sir Gawain",
+     "Gwalchmai"
+    ],
+    "wiki": "Gawain"
+   },
+   {
+    "name": "Galahad",
+    "aliases": [
+     "Sir Galahad"
+    ],
+    "wiki": "Galahad"
+   },
+   {
+    "name": "Percival",
+    "aliases": [
+     "Perceval",
+     "Parzival",
+     "Parsifal",
+     "Peredur"
+    ],
+    "wiki": "Perceval"
+   },
+   {
+    "name": "Mordred",
+    "aliases": [
+     "Modred",
+     "Medraut"
+    ],
+    "wiki": "Mordred"
+   },
+   {
+    "name": "Morgan le Fay",
+    "aliases": [
+     "Morgana",
+     "Morgan",
+     "Morgaine"
+    ],
+    "wiki": "Morgan le Fay"
+   },
+   {
+    "name": "Tristan",
+    "aliases": [
+     "Tristram",
+     "Sir Tristan"
+    ],
+    "wiki": "Tristan and Iseult"
+   },
+   {
+    "name": "Isolde",
+    "aliases": [
+     "Iseult",
+     "Isolt",
+     "Yseult"
+    ],
+    "wiki": "Iseult"
+   },
+   {
+    "name": "Lady of the Lake",
+    "aliases": [
+     "Nimue",
+     "Vivien",
+     "Viviane",
+     "Nimueh"
+    ],
+    "wiki": "Lady of the Lake"
+   },
+   {
+    "name": "Bedivere",
+    "aliases": [
+     "Sir Bedivere",
+     "Bedwyr"
+    ],
+    "wiki": "Bedivere"
+   },
+   {
+    "name": "Kay",
+    "aliases": [
+     "Sir Kay",
+     "Cai"
+    ],
+    "wiki": "Kay (Arthurian legend)"
+   },
+   {
+    "name": "Gareth",
+    "aliases": [
+     "Sir Gareth"
+    ],
+    "wiki": "Gareth"
+   },
+   {
+    "name": "Gaheris",
+    "aliases": [],
+    "wiki": "Gaheris"
+   },
+   {
+    "name": "Agravain",
+    "aliases": [
+     "Agravaine",
+     "Sir Agravain"
+    ],
+    "wiki": "Agravain"
+   },
+   {
+    "name": "Ector",
+    "aliases": [
+     "Sir Ector",
+     "Antor"
+    ],
+    "wiki": "Ector (Arthurian legend)"
+   },
+   {
+    "name": "Uther Pendragon",
+    "aliases": [
+     "Uther"
+    ],
+    "wiki": "Uther Pendragon"
+   },
+   {
+    "name": "Igraine",
+    "aliases": [
+     "Igerna",
+     "Ygerna"
+    ],
+    "wiki": "Igraine"
+   },
+   {
+    "name": "Morgause",
+    "aliases": [],
+    "wiki": "Morgause"
+   },
+   {
+    "name": "Elaine of Astolat",
+    "aliases": [
+     "Lady of Shalott",
+     "Elaine"
+    ],
+    "wiki": "Elaine of Astolat"
+   },
+   {
+    "name": "Elaine of Corbenic",
+    "aliases": [
+     "Elaine of Carbonek"
+    ],
+    "wiki": "Elaine of Corbenic"
+   },
+   {
+    "name": "Lamorak",
+    "aliases": [
+     "Sir Lamorak"
+    ],
+    "wiki": "Lamorak"
+   },
+   {
+    "name": "Bors",
+    "aliases": [
+     "Sir Bors",
+     "Bors the Younger"
+    ],
+    "wiki": "Bors"
+   },
+   {
+    "name": "Lionel",
+    "aliases": [
+     "Sir Lionel"
+    ],
+    "wiki": "Lionel (Arthurian legend)"
+   },
+   {
+    "name": "Palamedes",
+    "aliases": [
+     "Sir Palamedes"
+    ],
+    "wiki": "Palamedes (Arthurian legend)"
+   },
+   {
+    "name": "Pellinore",
+    "aliases": [
+     "King Pellinore"
+    ],
+    "wiki": "King Pellinore"
+   },
+   {
+    "name": "Tor",
+    "aliases": [
+     "Sir Tor"
+    ],
+    "wiki": "Knights of the Round Table"
+   },
+   {
+    "name": "Dagonet",
+    "aliases": [
+     "Sir Dagonet"
+    ],
+    "wiki": "Dagonet"
+   },
+   {
+    "name": "Lucan",
+    "aliases": [
+     "Sir Lucan"
+    ],
+    "wiki": "Lucan (Arthurian legend)"
+   },
+   {
+    "name": "Ywain",
+    "aliases": [
+     "Yvain",
+     "Owain",
+     "Sir Ywain"
+    ],
+    "wiki": "Yvain, the Knight of the Lion"
+   },
+   {
+    "name": "Geraint",
+    "aliases": [],
+    "wiki": "Geraint"
+   },
+   {
+    "name": "Erec",
+    "aliases": [],
+    "wiki": "Erec and Enide"
+   },
+   {
+    "name": "Enide",
+    "aliases": [
+     "Enid"
+    ],
+    "wiki": "Erec and Enide"
+   },
+   {
+    "name": "Balin",
+    "aliases": [
+     "Sir Balin"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Balan",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Accolon",
+    "aliases": [],
+    "wiki": "Accolon"
+   },
+   {
+    "name": "King Mark",
+    "aliases": [
+     "Mark of Cornwall",
+     "Mark"
+    ],
+    "wiki": "Mark of Cornwall"
+   },
+   {
+    "name": "Fisher King",
+    "aliases": [
+     "Maimed King",
+     "Wounded King"
+    ],
+    "wiki": "Fisher King"
+   },
+   {
+    "name": "Green Knight",
+    "aliases": [
+     "The Green Knight"
+    ],
+    "wiki": "Green Knight"
+   },
+   {
+    "name": "King Lot",
+    "aliases": [
+     "Lot of Orkney",
+     "Lot"
+    ],
+    "wiki": "King Lot"
+   },
+   {
+    "name": "Urien",
+    "aliases": [
+     "Urien of Gorre",
+     "Urien Rheged"
+    ],
+    "wiki": "Urien Rheged"
+   },
+   {
+    "name": "Leodegrance",
+    "aliases": [],
+    "wiki": "King Leodegrance"
+   },
+   {
+    "name": "King Ban",
+    "aliases": [
+     "Ban of Benwick",
+     "Ban"
+    ],
+    "wiki": "King Ban"
+   },
+   {
+    "name": "Pelles",
+    "aliases": [
+     "King Pelles"
+    ],
+    "wiki": "Fisher King"
+   },
+   {
+    "name": "Meleagant",
+    "aliases": [
+     "Maleagant",
+     "Meliagant"
+    ],
+    "wiki": "Maleagant"
+   },
+   {
+    "name": "Sagramore",
+    "aliases": [
+     "Sir Sagramore"
+    ],
+    "wiki": "Sagramore"
+   },
+   {
+    "name": "Dinadan",
+    "aliases": [
+     "Sir Dinadan"
+    ],
+    "wiki": "Dinadan"
+   },
+   {
+    "name": "Griflet",
+    "aliases": [
+     "Girflet"
+    ],
+    "wiki": "Griflet"
+   },
+   {
+    "name": "Lynette",
+    "aliases": [
+     "Linet",
+     "Lunete"
+    ],
+    "wiki": "Lynnette"
+   },
+   {
+    "name": "Dame Ragnelle",
+    "aliases": [
+     "Ragnelle"
+    ],
+    "wiki": "The Marriage of Sir Gawain"
+   },
+   {
+    "name": "Culhwch",
+    "aliases": [],
+    "wiki": "Culhwch and Olwen"
+   },
+   {
+    "name": "Olwen",
+    "aliases": [],
+    "wiki": "Culhwch and Olwen"
+   },
+   {
+    "name": "Taliesin",
+    "aliases": [],
+    "wiki": "Taliesin"
+   },
+   {
+    "name": "Brangaene",
+    "aliases": [
+     "Brangwen",
+     "Brangien"
+    ],
+    "wiki": "Brangaine"
+   },
+   {
+    "name": "Galehaut",
+    "aliases": [],
+    "wiki": "Galehaut"
+   },
+   {
+    "name": "Gorlois",
+    "aliases": [
+     "Duke of Cornwall"
+    ],
+    "wiki": "Gorlois"
+   },
+   {
+    "name": "Vortigern",
+    "aliases": [],
+    "wiki": "Vortigern"
+   },
+   {
+    "name": "Ambrosius Aurelianus",
+    "aliases": [
+     "Aurelius Ambrosius",
+     "Ambrosius"
+    ],
+    "wiki": "Ambrosius Aurelianus"
+   },
+   {
+    "name": "Hengist",
+    "aliases": [
+     "Hengist and Horsa"
+    ],
+    "wiki": "Hengist and Horsa"
+   },
+   {
+    "name": "Bohort",
+    "aliases": [],
+    "wiki": "Bors"
+   },
+   {
+    "name": "Lady Ettard",
+    "aliases": [
+     "Ettarde"
+    ],
+    "wiki": "Pelleas"
+   },
+   {
+    "name": "Blanchefleur",
+    "aliases": [
+     "Blancheflor"
+    ],
+    "wiki": "Blanchefleur"
+   },
+   {
+    "name": "Dindrane",
+    "aliases": [],
+    "wiki": "Perceval's sister"
+   },
+   {
+    "name": "Lohengrin",
+    "aliases": [],
+    "wiki": "Lohengrin"
+   },
+   {
+    "name": "Joseph of Arimathea",
+    "aliases": [],
+    "wiki": "Joseph of Arimathea"
+   },
+   {
+    "name": "Caradoc",
+    "aliases": [
+     "Caradoc Briefbras"
+    ],
+    "wiki": "Caradoc"
+   },
+   {
+    "name": "Alisander",
+    "aliases": [
+     "Alexander the Orphan"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Safir",
+    "aliases": [
+     "Sir Safir"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Segwarides",
+    "aliases": [],
+    "wiki": "Knights of the Round Table"
+   }
+  ]
+ },
+ "Name a zodiac sign": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Aries",
+    "aliases": [],
+    "wiki": "Aries (astrology)"
+   },
+   {
+    "name": "Taurus",
+    "aliases": [
+     "Bull"
+    ],
+    "wiki": "Taurus (astrology)"
+   },
+   {
+    "name": "Gemini",
+    "aliases": [
+     "Twins"
+    ],
+    "wiki": "Gemini (astrology)"
+   },
+   {
+    "name": "Cancer",
+    "aliases": [
+     "Crab"
+    ],
+    "wiki": "Cancer (astrology)"
+   },
+   {
+    "name": "Leo",
+    "aliases": [
+     "Lion"
+    ],
+    "wiki": "Leo (astrology)"
+   },
+   {
+    "name": "Virgo",
+    "aliases": [
+     "Maiden"
+    ],
+    "wiki": "Virgo (astrology)"
+   },
+   {
+    "name": "Libra",
+    "aliases": [
+     "Scales"
+    ],
+    "wiki": "Libra (astrology)"
+   },
+   {
+    "name": "Scorpio",
+    "aliases": [
+     "Scorpion"
+    ],
+    "wiki": "Scorpio (astrology)"
+   },
+   {
+    "name": "Sagittarius",
+    "aliases": [
+     "Archer"
+    ],
+    "wiki": "Sagittarius (astrology)"
+   },
+   {
+    "name": "Capricorn",
+    "aliases": [
+     "Sea-Goat"
+    ],
+    "wiki": "Capricorn (astrology)"
+   },
+   {
+    "name": "Aquarius",
+    "aliases": [
+     "Water Bearer",
+     "Water Carrier"
+    ],
+    "wiki": "Aquarius (astrology)"
+   },
+   {
+    "name": "Pisces",
+    "aliases": [
+     "Fish",
+     "Fishes"
+    ],
+    "wiki": "Pisces (astrology)"
+   },
+   {
+    "name": "Rat",
+    "aliases": [],
+    "wiki": "Rat (zodiac)"
+   },
+   {
+    "name": "Ox",
+    "aliases": [
+     "Oxen",
+     "Cow",
+     "Buffalo"
+    ],
+    "wiki": "Ox (zodiac)"
+   },
+   {
+    "name": "Tiger",
+    "aliases": [],
+    "wiki": "Tiger (zodiac)"
+   },
+   {
+    "name": "Rabbit",
+    "aliases": [
+     "Hare"
+    ],
+    "wiki": "Rabbit (zodiac)"
+   },
+   {
+    "name": "Dragon",
+    "aliases": [],
+    "wiki": "Dragon (zodiac)"
+   },
+   {
+    "name": "Snake",
+    "aliases": [
+     "Serpent"
+    ],
+    "wiki": "Snake (zodiac)"
+   },
+   {
+    "name": "Horse",
+    "aliases": [],
+    "wiki": "Horse (zodiac)"
+   },
+   {
+    "name": "Goat",
+    "aliases": [
+     "Sheep"
+    ],
+    "wiki": "Goat (zodiac)"
+   },
+   {
+    "name": "Monkey",
+    "aliases": [],
+    "wiki": "Monkey (zodiac)"
+   },
+   {
+    "name": "Rooster",
+    "aliases": [
+     "Chicken",
+     "Cock"
+    ],
+    "wiki": "Rooster (zodiac)"
+   },
+   {
+    "name": "Dog",
+    "aliases": [],
+    "wiki": "Dog (zodiac)"
+   },
+   {
+    "name": "Pig",
+    "aliases": [
+     "Boar"
+    ],
+    "wiki": "Pig (zodiac)"
+   },
+   {
+    "name": "Ophiuchus",
+    "aliases": [
+     "Serpent Bearer"
+    ],
+    "wiki": "Ophiuchus"
+   }
+  ]
+ },
+ "Name a monster from a role-playing game": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Beholder",
+    "aliases": [
+     "Eye Tyrant",
+     "Evil Eye"
+    ],
+    "wiki": "Beholder (Dungeons & Dragons)"
+   },
+   {
+    "name": "Mind Flayer",
+    "aliases": [
+     "Illithid"
+    ],
+    "wiki": "Illithid"
+   },
+   {
+    "name": "Dragon",
+    "aliases": [],
+    "wiki": "Dragon (Dungeons & Dragons)"
+   },
+   {
+    "name": "Lich",
+    "aliases": [],
+    "wiki": "Lich"
+   },
+   {
+    "name": "Owlbear",
+    "aliases": [],
+    "wiki": "Owlbear"
+   },
+   {
+    "name": "Gelatinous Cube",
+    "aliases": [],
+    "wiki": "Gelatinous cube"
+   },
+   {
+    "name": "Rust Monster",
+    "aliases": [],
+    "wiki": "Rust monster"
+   },
+   {
+    "name": "Displacer Beast",
+    "aliases": [],
+    "wiki": "Displacer beast"
+   },
+   {
+    "name": "Tarrasque",
+    "aliases": [],
+    "wiki": "Monsters in Dungeons & Dragons"
+   },
+   {
+    "name": "Kobold",
+    "aliases": [],
+    "wiki": "Kobold"
+   },
+   {
+    "name": "Goblin",
+    "aliases": [],
+    "wiki": "Goblin"
+   },
+   {
+    "name": "Orc",
+    "aliases": [],
+    "wiki": "Orc"
+   },
+   {
+    "name": "Troll",
+    "aliases": [],
+    "wiki": "Troll"
+   },
+   {
+    "name": "Ogre",
+    "aliases": [],
+    "wiki": "Ogre"
+   },
+   {
+    "name": "Gnoll",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Bugbear",
+    "aliases": [],
+    "wiki": "Bugbear"
+   },
+   {
+    "name": "Hobgoblin",
+    "aliases": [],
+    "wiki": "Hobgoblin"
+   },
+   {
+    "name": "Zombie",
+    "aliases": [],
+    "wiki": "Zombie"
+   },
+   {
+    "name": "Skeleton",
+    "aliases": [],
+    "wiki": "Skeleton"
+   },
+   {
+    "name": "Ghoul",
+    "aliases": [],
+    "wiki": "Ghoul"
+   },
+   {
+    "name": "Ghast",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Wight",
+    "aliases": [],
+    "wiki": "Wight"
+   },
+   {
+    "name": "Wraith",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Vampire",
+    "aliases": [],
+    "wiki": "Vampire"
+   },
+   {
+    "name": "Werewolf",
+    "aliases": [],
+    "wiki": "Werewolf"
+   },
+   {
+    "name": "Mimic",
+    "aliases": [],
+    "wiki": "Mimic (Dungeons & Dragons)"
+   },
+   {
+    "name": "Basilisk",
+    "aliases": [],
+    "wiki": "Basilisk"
+   },
+   {
+    "name": "Cockatrice",
+    "aliases": [],
+    "wiki": "Cockatrice"
+   },
+   {
+    "name": "Chimera",
+    "aliases": [],
+    "wiki": "Chimera (mythology)"
+   },
+   {
+    "name": "Manticore",
+    "aliases": [],
+    "wiki": "Manticore"
+   },
+   {
+    "name": "Hydra",
+    "aliases": [],
+    "wiki": "Lernaean Hydra"
+   },
+   {
+    "name": "Minotaur",
+    "aliases": [],
+    "wiki": "Minotaur"
+   },
+   {
+    "name": "Medusa",
+    "aliases": [],
+    "wiki": "Medusa"
+   },
+   {
+    "name": "Gorgon",
+    "aliases": [],
+    "wiki": "Gorgons"
+   },
+   {
+    "name": "Harpy",
+    "aliases": [],
+    "wiki": "Harpy"
+   },
+   {
+    "name": "Griffon",
+    "aliases": [
+     "Gryphon",
+     "Griffin"
+    ],
+    "wiki": "Griffin"
+   },
+   {
+    "name": "Hippogriff",
+    "aliases": [],
+    "wiki": "Hippogriff"
+   },
+   {
+    "name": "Unicorn",
+    "aliases": [],
+    "wiki": "Unicorn"
+   },
+   {
+    "name": "Centaur",
+    "aliases": [],
+    "wiki": "Centaur"
+   },
+   {
+    "name": "Satyr",
+    "aliases": [],
+    "wiki": "Satyr"
+   },
+   {
+    "name": "Dryad",
+    "aliases": [],
+    "wiki": "Dryad"
+   },
+   {
+    "name": "Treant",
+    "aliases": [
+     "Ent"
+    ],
+    "wiki": "Ent"
+   },
+   {
+    "name": "Giant",
+    "aliases": [
+     "Hill Giant",
+     "Frost Giant",
+     "Fire Giant"
+    ],
+    "wiki": "Giant (Dungeons & Dragons)"
+   },
+   {
+    "name": "Cyclops",
+    "aliases": [],
+    "wiki": "Cyclopes"
+   },
+   {
+    "name": "Ettin",
+    "aliases": [],
+    "wiki": "Jötunn"
+   },
+   {
+    "name": "Golem",
+    "aliases": [
+     "Flesh Golem",
+     "Stone Golem",
+     "Iron Golem"
+    ],
+    "wiki": "Golem"
+   },
+   {
+    "name": "Gargoyle",
+    "aliases": [],
+    "wiki": "Gargoyle"
+   },
+   {
+    "name": "Imp",
+    "aliases": [],
+    "wiki": "Imp"
+   },
+   {
+    "name": "Quasit",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Succubus",
+    "aliases": [
+     "Incubus"
+    ],
+    "wiki": "Succubus"
+   },
+   {
+    "name": "Balor",
+    "aliases": [],
+    "wiki": "Balor"
+   },
+   {
+    "name": "Pit Fiend",
+    "aliases": [],
+    "wiki": "Devil (Dungeons & Dragons)"
+   },
+   {
+    "name": "Demon",
+    "aliases": [],
+    "wiki": "Demon"
+   },
+   {
+    "name": "Devil",
+    "aliases": [],
+    "wiki": "Devil"
+   },
+   {
+    "name": "Drow",
+    "aliases": [
+     "Dark Elf"
+    ],
+    "wiki": "Drow"
+   },
+   {
+    "name": "Duergar",
+    "aliases": [
+     "Gray Dwarf"
+    ],
+    "wiki": "Simonside Dwarfs"
+   },
+   {
+    "name": "Githyanki",
+    "aliases": [],
+    "wiki": "Githyanki"
+   },
+   {
+    "name": "Githzerai",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Umber Hulk",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Roper",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Carrion Crawler",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Otyugh",
+    "aliases": [],
+    "wiki": "Monsters in Dungeons & Dragons"
+   },
+   {
+    "name": "Purple Worm",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Giant Spider",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Dire Wolf",
+    "aliases": [],
+    "wiki": "Dire wolf"
+   },
+   {
+    "name": "Ankheg",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Stirge",
+    "aliases": [],
+    "wiki": "Dungeons & Dragons"
+   },
+   {
+    "name": "Lizardfolk",
+    "aliases": [
+     "Lizard Man"
+    ],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Kuo-toa",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Yuan-ti",
+    "aliases": [],
+    "wiki": "Yuan-ti"
+   },
+   {
+    "name": "Naga",
+    "aliases": [],
+    "wiki": "Nāga"
+   },
+   {
+    "name": "Genie",
+    "aliases": [
+     "Djinn",
+     "Jinn"
+    ],
+    "wiki": "Jinn"
+   },
+   {
+    "name": "Efreet",
+    "aliases": [
+     "Efreeti"
+    ],
+    "wiki": "Ifrit"
+   },
+   {
+    "name": "Elemental",
+    "aliases": [],
+    "wiki": "Elemental"
+   },
+   {
+    "name": "Salamander",
+    "aliases": [],
+    "wiki": "Salamander"
+   },
+   {
+    "name": "Will-o'-the-Wisp",
+    "aliases": [
+     "Will o' the Wisp",
+     "Wisp"
+    ],
+    "wiki": "Will-o'-the-wisp"
+   },
+   {
+    "name": "Banshee",
+    "aliases": [],
+    "wiki": "Banshee"
+   },
+   {
+    "name": "Ghost",
+    "aliases": [],
+    "wiki": "Ghost"
+   },
+   {
+    "name": "Specter",
+    "aliases": [
+     "Spectre"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Shadow",
+    "aliases": [],
+    "wiki": "Shadow"
+   },
+   {
+    "name": "Mummy",
+    "aliases": [],
+    "wiki": "Mummy"
+   },
+   {
+    "name": "Death Knight",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Dracolich",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Bulette",
+    "aliases": [
+     "Land Shark"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Green Slime",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Ooze",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Black Pudding",
+    "aliases": [],
+    "wiki": "Black pudding"
+   },
+   {
+    "name": "Ochre Jelly",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Slaad",
+    "aliases": [],
+    "wiki": "Slaad"
+   },
+   {
+    "name": "Modron",
+    "aliases": [],
+    "wiki": "Modron"
+   },
+   {
+    "name": "Aboleth",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Kraken",
+    "aliases": [],
+    "wiki": "Kraken"
+   },
+   {
+    "name": "Sahuagin",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Hag",
+    "aliases": [
+     "Green Hag",
+     "Night Hag"
+    ],
+    "wiki": "Hag"
+   },
+   {
+    "name": "Rakshasa",
+    "aliases": [],
+    "wiki": "Rakshasa"
+   },
+   {
+    "name": "Oni",
+    "aliases": [],
+    "wiki": "Oni"
+   },
+   {
+    "name": "Kenku",
+    "aliases": [],
+    "wiki": "Kenku"
+   },
+   {
+    "name": "Aarakocra",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Pixie",
+    "aliases": [],
+    "wiki": "Pixie"
+   },
+   {
+    "name": "Sprite",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Leprechaun",
+    "aliases": [],
+    "wiki": "Leprechaun"
+   },
+   {
+    "name": "Wyvern",
+    "aliases": [],
+    "wiki": "Wyvern"
+   },
+   {
+    "name": "Drake",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Roc",
+    "aliases": [],
+    "wiki": "Roc (mythology)"
+   },
+   {
+    "name": "Phase Spider",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Gibbering Mouther",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Flumph",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Intellect Devourer",
+    "aliases": [],
+    "wiki": "Intellect devourer"
+   },
+   {
+    "name": "Neogi",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Xorn",
+    "aliases": [],
+    "wiki": "Xorn"
+   },
+   {
+    "name": "Behir",
+    "aliases": [],
+    "wiki": "Beithir"
+   },
+   {
+    "name": "Remorhaz",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Tiamat",
+    "aliases": [],
+    "wiki": "Tiamat"
+   },
+   {
+    "name": "Bahamut",
+    "aliases": [],
+    "wiki": "Bahamut"
+   },
+   {
+    "name": "Orcus",
+    "aliases": [],
+    "wiki": "Orcus"
+   },
+   {
+    "name": "Demogorgon",
+    "aliases": [],
+    "wiki": "Demogorgon"
+   },
+   {
+    "name": "Asmodeus",
+    "aliases": [],
+    "wiki": "Asmodeus"
+   },
+   {
+    "name": "Lolth",
+    "aliases": [],
+    "wiki": "Drow"
+   },
+   {
+    "name": "Spectator",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Xvart",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Grick",
+    "aliases": [],
+    "wiki": "List of Dungeons & Dragons 3rd edition monsters"
+   },
+   {
+    "name": "Darkmantle",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Piercer",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Shambling Mound",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Violet Fungus",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Yeti",
+    "aliases": [],
+    "wiki": "Yeti"
+   },
+   {
+    "name": "Wendigo",
+    "aliases": [],
+    "wiki": "Wendigo"
+   },
+   {
+    "name": "Sphinx",
+    "aliases": [],
+    "wiki": "Sphinx"
+   },
+   {
+    "name": "Lamia",
+    "aliases": [],
+    "wiki": "Lamia"
+   },
+   {
+    "name": "Doppelganger",
+    "aliases": [],
+    "wiki": "Doppelgänger"
+   },
+   {
+    "name": "Phoenix",
+    "aliases": [],
+    "wiki": "Phoenix (mythology)"
+   },
+   {
+    "name": "Hellhound",
+    "aliases": [
+     "Hell Hound"
+    ],
+    "wiki": "Hellhound"
+   },
+   {
+    "name": "Nightmare",
+    "aliases": [],
+    "wiki": "Nightmare"
+   },
+   {
+    "name": "Slime",
+    "aliases": [],
+    "wiki": "Slime (Dragon Quest)"
+   },
+   {
+    "name": "Bomb",
+    "aliases": [],
+    "wiki": "Recurring elements in the Final Fantasy series"
+   },
+   {
+    "name": "Malboro",
+    "aliases": [
+     "Morbol"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Behemoth",
+    "aliases": [],
+    "wiki": "Recurring elements in the Final Fantasy series"
+   },
+   {
+    "name": "Cactuar",
+    "aliases": [],
+    "wiki": "Cactuar"
+   },
+   {
+    "name": "Tonberry",
+    "aliases": [],
+    "wiki": "Tonberry"
+   },
+   {
+    "name": "Chocobo",
+    "aliases": [],
+    "wiki": "Chocobo"
+   },
+   {
+    "name": "Nalfeshnee",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Marilith",
+    "aliases": [],
+    "wiki": "Monsters in Dungeons & Dragons"
+   },
+   {
+    "name": "Glabrezu",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Vrock",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Hezrou",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Dretch",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Erinyes",
+    "aliases": [],
+    "wiki": "Devil (Dungeons & Dragons)"
+   },
+   {
+    "name": "Bone Devil",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Ice Devil",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Cloaker",
+    "aliases": [],
+    "wiki": "List of Advanced Dungeons & Dragons 2nd edition monsters"
+   },
+   {
+    "name": "Sea Hag",
+    "aliases": [],
+    "wiki": "Sea Hag"
+   },
+   {
+    "name": "Pegasus",
+    "aliases": [],
+    "wiki": "Pegasus"
+   }
+  ]
+ },
+ "Name a kind of puzzle": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Jigsaw Puzzle",
+    "aliases": [
+     "Jigsaw"
+    ],
+    "wiki": "Jigsaw puzzle"
+   },
+   {
+    "name": "Crossword",
+    "aliases": [
+     "Crossword Puzzle"
+    ],
+    "wiki": "Crossword"
+   },
+   {
+    "name": "Sudoku",
+    "aliases": [],
+    "wiki": "Sudoku"
+   },
+   {
+    "name": "Rubik's Cube",
+    "aliases": [
+     "Rubiks Cube",
+     "Cube",
+     "Magic Cube"
+    ],
+    "wiki": "Rubik's Cube"
+   },
+   {
+    "name": "Word Search",
+    "aliases": [
+     "Word Find",
+     "Wordsearch"
+    ],
+    "wiki": "Word search"
+   },
+   {
+    "name": "Maze",
+    "aliases": [
+     "Labyrinth"
+    ],
+    "wiki": "Maze"
+   },
+   {
+    "name": "Riddle",
+    "aliases": [],
+    "wiki": "Riddle"
+   },
+   {
+    "name": "Rebus",
+    "aliases": [
+     "Rebus Puzzle"
+    ],
+    "wiki": "Rebus"
+   },
+   {
+    "name": "Tangram",
+    "aliases": [],
+    "wiki": "Tangram"
+   },
+   {
+    "name": "Logic Puzzle",
+    "aliases": [
+     "Logic Grid",
+     "Logic Grid Puzzle"
+    ],
+    "wiki": "Logic puzzle"
+   },
+   {
+    "name": "Anagram",
+    "aliases": [],
+    "wiki": "Anagram"
+   },
+   {
+    "name": "Cryptogram",
+    "aliases": [
+     "Cryptoquote"
+    ],
+    "wiki": "Cryptogram"
+   },
+   {
+    "name": "Acrostic",
+    "aliases": [
+     "Acrostic Puzzle"
+    ],
+    "wiki": "Acrostic"
+   },
+   {
+    "name": "Brain Teaser",
+    "aliases": [
+     "Brainteaser"
+    ],
+    "wiki": "Brain teaser"
+   },
+   {
+    "name": "Tower of Hanoi",
+    "aliases": [
+     "Towers of Hanoi"
+    ],
+    "wiki": "Tower of Hanoi"
+   },
+   {
+    "name": "Sliding Puzzle",
+    "aliases": [
+     "Slide Puzzle",
+     "15 Puzzle",
+     "Fifteen Puzzle",
+     "Sliding Tile Puzzle"
+    ],
+    "wiki": "Sliding puzzle"
+   },
+   {
+    "name": "Kakuro",
+    "aliases": [
+     "Cross Sums"
+    ],
+    "wiki": "Kakuro"
+   },
+   {
+    "name": "Nonogram",
+    "aliases": [
+     "Picross",
+     "Griddlers",
+     "Hanjie",
+     "Paint by Numbers"
+    ],
+    "wiki": "Nonogram"
+   },
+   {
+    "name": "KenKen",
+    "aliases": [
+     "Calcudoku"
+    ],
+    "wiki": "KenKen"
+   },
+   {
+    "name": "Hitori",
+    "aliases": [],
+    "wiki": "Hitori"
+   },
+   {
+    "name": "Futoshiki",
+    "aliases": [],
+    "wiki": "Futoshiki"
+   },
+   {
+    "name": "Wordle",
+    "aliases": [],
+    "wiki": "Wordle"
+   },
+   {
+    "name": "Cryptic Crossword",
+    "aliases": [
+     "Cryptic"
+    ],
+    "wiki": "Cryptic crossword"
+   },
+   {
+    "name": "Word Ladder",
+    "aliases": [
+     "Doublets"
+    ],
+    "wiki": "Word ladder"
+   },
+   {
+    "name": "Lateral Thinking Puzzle",
+    "aliases": [
+     "Lateral Thinking"
+    ],
+    "wiki": "Lateral thinking"
+   },
+   {
+    "name": "Spot the Difference",
+    "aliases": [
+     "Find the Difference"
+    ],
+    "wiki": "Spot the difference"
+   },
+   {
+    "name": "Hidden Object",
+    "aliases": [
+     "Hidden Picture",
+     "Hidden Object Game"
+    ],
+    "wiki": "Hidden object game"
+   },
+   {
+    "name": "Dot to Dot",
+    "aliases": [
+     "Connect the Dots",
+     "Join the Dots"
+    ],
+    "wiki": "Connect the dots"
+   },
+   {
+    "name": "Mechanical Puzzle",
+    "aliases": [],
+    "wiki": "Mechanical puzzle"
+   },
+   {
+    "name": "Puzzle Box",
+    "aliases": [
+     "Japanese Puzzle Box",
+     "Himitsu-Bako"
+    ],
+    "wiki": "Puzzle box"
+   },
+   {
+    "name": "Burr Puzzle",
+    "aliases": [],
+    "wiki": "Burr puzzle"
+   },
+   {
+    "name": "Soma Cube",
+    "aliases": [],
+    "wiki": "Soma cube"
+   },
+   {
+    "name": "Pentomino",
+    "aliases": [
+     "Pentominoes"
+    ],
+    "wiki": "Pentomino"
+   },
+   {
+    "name": "Rush Hour",
+    "aliases": [
+     "Traffic Jam"
+    ],
+    "wiki": "Rush Hour (puzzle)"
+   },
+   {
+    "name": "Matchstick Puzzle",
+    "aliases": [
+     "Match Puzzle",
+     "Matchstick Riddle"
+    ],
+    "wiki": "Matchstick puzzle"
+   },
+   {
+    "name": "Lights Out",
+    "aliases": [],
+    "wiki": "Lights Out (game)"
+   },
+   {
+    "name": "Peg Solitaire",
+    "aliases": [
+     "Solitaire",
+     "Peg Game"
+    ],
+    "wiki": "Peg solitaire"
+   },
+   {
+    "name": "Chinese Rings",
+    "aliases": [
+     "Baguenaudier",
+     "Cardan's Rings"
+    ],
+    "wiki": "Baguenaudier"
+   },
+   {
+    "name": "Missing Vowels",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Cryptarithm",
+    "aliases": [
+     "Alphametic",
+     "Verbal Arithmetic"
+    ],
+    "wiki": "Verbal arithmetic"
+   },
+   {
+    "name": "Magic Square",
+    "aliases": [],
+    "wiki": "Magic square"
+   },
+   {
+    "name": "Latin Square",
+    "aliases": [],
+    "wiki": "Latin square"
+   },
+   {
+    "name": "Slitherlink",
+    "aliases": [
+     "Fences",
+     "Loop the Loop"
+    ],
+    "wiki": "Slitherlink"
+   },
+   {
+    "name": "Masyu",
+    "aliases": [
+     "Pearls"
+    ],
+    "wiki": "Masyu"
+   },
+   {
+    "name": "Nurikabe",
+    "aliases": [],
+    "wiki": "Nurikabe"
+   },
+   {
+    "name": "Battleships",
+    "aliases": [
+     "Battleship Puzzle",
+     "Bimaru"
+    ],
+    "wiki": "Battleship (puzzle)"
+   },
+   {
+    "name": "Sokoban",
+    "aliases": [],
+    "wiki": "Sokoban"
+   },
+   {
+    "name": "Escape Room",
+    "aliases": [
+     "Escape Game"
+    ],
+    "wiki": "Escape room"
+   },
+   {
+    "name": "Scavenger Hunt",
+    "aliases": [
+     "Treasure Hunt"
+    ],
+    "wiki": "Scavenger hunt"
+   },
+   {
+    "name": "Number Puzzle",
+    "aliases": [],
+    "wiki": "Mathematical puzzle"
+   },
+   {
+    "name": "Math Puzzle",
+    "aliases": [
+     "Maths Puzzle",
+     "Mathematical Puzzle"
+    ],
+    "wiki": "Mathematical puzzle"
+   },
+   {
+    "name": "Word Jumble",
+    "aliases": [
+     "Jumble",
+     "Scrambled Words",
+     "Word Scramble"
+    ],
+    "wiki": "Jumble"
+   },
+   {
+    "name": "Bridges",
+    "aliases": [
+     "Hashiwokakero",
+     "Hashi"
+    ],
+    "wiki": "Hashiwokakero"
+   },
+   {
+    "name": "Killer Sudoku",
+    "aliases": [
+     "Sum Sudoku"
+    ],
+    "wiki": "Killer sudoku"
+   },
+   {
+    "name": "Samurai Sudoku",
+    "aliases": [],
+    "wiki": "Sudoku"
+   },
+   {
+    "name": "Fillomino",
+    "aliases": [],
+    "wiki": "Fillomino"
+   },
+   {
+    "name": "Skyscrapers",
+    "aliases": [
+     "Skyscraper Puzzle"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Tents",
+    "aliases": [
+     "Camping"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Dissection Puzzle",
+    "aliases": [],
+    "wiki": "Dissection puzzle"
+   },
+   {
+    "name": "Rubik's Snake",
+    "aliases": [],
+    "wiki": "Rubik's Snake"
+   },
+   {
+    "name": "Megaminx",
+    "aliases": [],
+    "wiki": "Megaminx"
+   },
+   {
+    "name": "Pyraminx",
+    "aliases": [],
+    "wiki": "Pyraminx"
+   },
+   {
+    "name": "Skewb",
+    "aliases": [],
+    "wiki": "Skewb"
+   },
+   {
+    "name": "Square-1",
+    "aliases": [
+     "Square One"
+    ],
+    "wiki": "Square-1 (puzzle)"
+   },
+   {
+    "name": "Rubik's Revenge",
+    "aliases": [
+     "4x4 Cube"
+    ],
+    "wiki": "Rubik's Revenge"
+   },
+   {
+    "name": "Knight's Tour",
+    "aliases": [],
+    "wiki": "Knight's tour"
+   },
+   {
+    "name": "Eight Queens",
+    "aliases": [
+     "Eight Queens Puzzle"
+    ],
+    "wiki": "Eight queens puzzle"
+   },
+   {
+    "name": "Seven Bridges of Konigsberg",
+    "aliases": [
+     "Königsberg Bridges"
+    ],
+    "wiki": "Seven Bridges of Königsberg"
+   },
+   {
+    "name": "River Crossing",
+    "aliases": [
+     "Wolf Goat Cabbage",
+     "Fox Goose Bag of Beans"
+    ],
+    "wiki": "River crossing puzzle"
+   },
+   {
+    "name": "Water Pouring",
+    "aliases": [
+     "Water Jug Problem",
+     "Jug Puzzle"
+    ],
+    "wiki": "Water pouring puzzle"
+   },
+   {
+    "name": "Chess Problem",
+    "aliases": [
+     "Chess Puzzle"
+    ],
+    "wiki": "Chess problem"
+   },
+   {
+    "name": "Codeword",
+    "aliases": [
+     "Code Cracker",
+     "Codebreaker"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Diagramless",
+    "aliases": [
+     "Diagramless Crossword"
+    ],
+    "wiki": "Crossword"
+   },
+   {
+    "name": "Mastermind",
+    "aliases": [],
+    "wiki": "Mastermind (board game)"
+   },
+   {
+    "name": "Disentanglement Puzzle",
+    "aliases": [
+     "Wire Puzzle",
+     "Ring Puzzle"
+    ],
+    "wiki": "Disentanglement puzzle"
+   },
+   {
+    "name": "Sliding Block Puzzle",
+    "aliases": [
+     "Sliding Block"
+    ],
+    "wiki": "Sliding puzzle"
+   },
+   {
+    "name": "Spot the Ball",
+    "aliases": [],
+    "wiki": "Spot the ball"
+   },
+   {
+    "name": "Word Wheel",
+    "aliases": [],
+    "wiki": "Word Wheel"
+   },
+   {
+    "name": "Hangman",
+    "aliases": [],
+    "wiki": "Hangman (game)"
+   },
+   {
+    "name": "Pencil Puzzle",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Optical Illusion",
+    "aliases": [
+     "Optical Illusions"
+    ],
+    "wiki": "Optical illusion"
+   }
+  ]
+ }
+}

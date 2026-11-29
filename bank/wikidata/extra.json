@@ -1,0 +1,785 @@
+{
+ "Name a comet, asteroid or star": {
+  "add": [
+   {
+    "name": "Sun",
+    "aliases": [
+     "The Sun"
+    ],
+    "wiki": "Sun",
+    "at": 0
+   },
+   {
+    "name": "Sirius",
+    "aliases": [
+     "Dog Star"
+    ],
+    "wiki": "Sirius",
+    "at": 2
+   },
+   {
+    "name": "Polaris",
+    "aliases": [
+     "North Star",
+     "Pole Star"
+    ],
+    "wiki": "Polaris",
+    "at": 4
+   },
+   {
+    "name": "Betelgeuse",
+    "aliases": [],
+    "wiki": "Betelgeuse",
+    "at": 6
+   },
+   {
+    "name": "Proxima Centauri",
+    "aliases": [],
+    "wiki": "Proxima Centauri",
+    "at": 8
+   },
+   {
+    "name": "Alpha Centauri",
+    "aliases": [
+     "Rigil Kentaurus"
+    ],
+    "wiki": "Alpha Centauri",
+    "at": 10
+   },
+   {
+    "name": "Vega",
+    "aliases": [],
+    "wiki": "Vega",
+    "at": 12
+   },
+   {
+    "name": "Rigel",
+    "aliases": [],
+    "wiki": "Rigel",
+    "at": 14
+   },
+   {
+    "name": "Arcturus",
+    "aliases": [],
+    "wiki": "Arcturus",
+    "at": 16
+   },
+   {
+    "name": "Aldebaran",
+    "aliases": [],
+    "wiki": "Aldebaran",
+    "at": 18
+   },
+   {
+    "name": "Antares",
+    "aliases": [],
+    "wiki": "Antares",
+    "at": 20
+   },
+   {
+    "name": "Canopus",
+    "aliases": [],
+    "wiki": "Canopus",
+    "at": 22
+   },
+   {
+    "name": "Capella",
+    "aliases": [],
+    "wiki": "Capella",
+    "at": 24
+   },
+   {
+    "name": "Deneb",
+    "aliases": [],
+    "wiki": "Deneb",
+    "at": 26
+   },
+   {
+    "name": "Altair",
+    "aliases": [],
+    "wiki": "Altair",
+    "at": 28
+   },
+   {
+    "name": "Spica",
+    "aliases": [],
+    "wiki": "Spica",
+    "at": 30
+   },
+   {
+    "name": "Pollux",
+    "aliases": [],
+    "wiki": "Pollux (star)",
+    "at": 32
+   },
+   {
+    "name": "Castor",
+    "aliases": [],
+    "wiki": "Castor (star)",
+    "at": 34
+   },
+   {
+    "name": "Regulus",
+    "aliases": [],
+    "wiki": "Regulus",
+    "at": 36
+   },
+   {
+    "name": "Fomalhaut",
+    "aliases": [],
+    "wiki": "Fomalhaut",
+    "at": 38
+   },
+   {
+    "name": "Procyon",
+    "aliases": [],
+    "wiki": "Procyon",
+    "at": 40
+   },
+   {
+    "name": "Achernar",
+    "aliases": [],
+    "wiki": "Achernar",
+    "at": 42
+   },
+   {
+    "name": "Bellatrix",
+    "aliases": [],
+    "wiki": "Bellatrix",
+    "at": 44
+   },
+   {
+    "name": "Mira",
+    "aliases": [],
+    "wiki": "Mira",
+    "at": 46
+   },
+   {
+    "name": "Algol",
+    "aliases": [
+     "Demon Star"
+    ],
+    "wiki": "Algol",
+    "at": 48
+   },
+   {
+    "name": "Eta Carinae",
+    "aliases": [],
+    "wiki": "Eta Carinae",
+    "at": 50
+   },
+   {
+    "name": "VY Canis Majoris",
+    "aliases": [],
+    "wiki": "VY Canis Majoris",
+    "at": 52
+   },
+   {
+    "name": "UY Scuti",
+    "aliases": [],
+    "wiki": "UY Scuti",
+    "at": 54
+   },
+   {
+    "name": "Tabby's Star",
+    "aliases": [
+     "KIC 8462852"
+    ],
+    "wiki": "Tabby's Star",
+    "at": 56
+   },
+   {
+    "name": "Barnard's Star",
+    "aliases": [],
+    "wiki": "Barnard's Star",
+    "at": 58
+   },
+   {
+    "name": "Alnitak",
+    "aliases": [],
+    "wiki": "Alnitak",
+    "at": 60
+   },
+   {
+    "name": "Alnilam",
+    "aliases": [],
+    "wiki": "Alnilam",
+    "at": 62
+   },
+   {
+    "name": "Mintaka",
+    "aliases": [],
+    "wiki": "Mintaka",
+    "at": 64
+   },
+   {
+    "name": "Saiph",
+    "aliases": [],
+    "wiki": "Saiph",
+    "at": 66
+   },
+   {
+    "name": "Mizar",
+    "aliases": [],
+    "wiki": "Mizar",
+    "at": 68
+   },
+   {
+    "name": "Alcor",
+    "aliases": [],
+    "wiki": "Alcor (star)",
+    "at": 70
+   },
+   {
+    "name": "Dubhe",
+    "aliases": [],
+    "wiki": "Dubhe",
+    "at": 72
+   },
+   {
+    "name": "Thuban",
+    "aliases": [],
+    "wiki": "Thuban",
+    "at": 74
+   },
+   {
+    "name": "Albireo",
+    "aliases": [],
+    "wiki": "Albireo",
+    "at": 76
+   },
+   {
+    "name": "TRAPPIST-1",
+    "aliases": [],
+    "wiki": "TRAPPIST-1",
+    "at": 78
+   },
+   {
+    "name": "Wolf 359",
+    "aliases": [],
+    "wiki": "Wolf 359",
+    "at": 80
+   },
+   {
+    "name": "Tau Ceti",
+    "aliases": [],
+    "wiki": "Tau Ceti",
+    "at": 82
+   },
+   {
+    "name": "Epsilon Eridani",
+    "aliases": [],
+    "wiki": "Epsilon Eridani",
+    "at": 84
+   },
+   {
+    "name": "R136a1",
+    "aliases": [],
+    "wiki": "R136a1",
+    "at": 86
+   },
+   {
+    "name": "Stephenson 2-18",
+    "aliases": [],
+    "wiki": "Stephenson 2-18",
+    "at": 88
+   },
+   {
+    "name": "Rho Cassiopeiae",
+    "aliases": [],
+    "wiki": "Rho Cassiopeiae",
+    "at": 90
+   },
+   {
+    "name": "Pistol Star",
+    "aliases": [],
+    "wiki": "Pistol Star",
+    "at": 92
+   },
+   {
+    "name": "Sagittarius A*",
+    "aliases": [
+     "Sgr A*"
+    ],
+    "wiki": "Sagittarius A*",
+    "at": 94
+   },
+   {
+    "name": "Cygnus X-1",
+    "aliases": [],
+    "wiki": "Cygnus X-1",
+    "at": 96
+   },
+   {
+    "name": "Kepler-452",
+    "aliases": [],
+    "wiki": "Kepler-452",
+    "at": 98
+   },
+   {
+    "name": "Hadar",
+    "aliases": [
+     "Beta Centauri"
+    ],
+    "wiki": "Beta Centauri",
+    "at": 100
+   },
+   {
+    "name": "Acrux",
+    "aliases": [],
+    "wiki": "Acrux",
+    "at": 102
+   },
+   {
+    "name": "Mimosa",
+    "aliases": [
+     "Becrux"
+    ],
+    "wiki": "Mimosa (star)",
+    "at": 104
+   },
+   {
+    "name": "Shaula",
+    "aliases": [],
+    "wiki": "Shaula",
+    "at": 106
+   },
+   {
+    "name": "Alhena",
+    "aliases": [],
+    "wiki": "Alhena",
+    "at": 108
+   },
+   {
+    "name": "Mirfak",
+    "aliases": [],
+    "wiki": "Mirfak",
+    "at": 110
+   },
+   {
+    "name": "Alpheratz",
+    "aliases": [],
+    "wiki": "Alpheratz",
+    "at": 112
+   },
+   {
+    "name": "Hamal",
+    "aliases": [],
+    "wiki": "Hamal",
+    "at": 114
+   },
+   {
+    "name": "Menkar",
+    "aliases": [],
+    "wiki": "Menkar",
+    "at": 116
+   },
+   {
+    "name": "Markab",
+    "aliases": [],
+    "wiki": "Markab",
+    "at": 118
+   },
+   {
+    "name": "Denebola",
+    "aliases": [],
+    "wiki": "Denebola",
+    "at": 120
+   },
+   {
+    "name": "Zubenelgenubi",
+    "aliases": [],
+    "wiki": "Zubenelgenubi",
+    "at": 122
+   },
+   {
+    "name": "Rasalhague",
+    "aliases": [],
+    "wiki": "Rasalhague",
+    "at": 124
+   },
+   {
+    "name": "Kochab",
+    "aliases": [],
+    "wiki": "Kochab",
+    "at": 126
+   },
+   {
+    "name": "Alioth",
+    "aliases": [],
+    "wiki": "Alioth",
+    "at": 128
+   },
+   {
+    "name": "Alkaid",
+    "aliases": [],
+    "wiki": "Alkaid",
+    "at": 130
+   },
+   {
+    "name": "Gacrux",
+    "aliases": [],
+    "wiki": "Gacrux",
+    "at": 132
+   },
+   {
+    "name": "Sadr",
+    "aliases": [],
+    "wiki": "Sadr",
+    "at": 134
+   },
+   {
+    "name": "Enif",
+    "aliases": [],
+    "wiki": "Enif",
+    "at": 136
+   },
+   {
+    "name": "Scheat",
+    "aliases": [],
+    "wiki": "Scheat",
+    "at": 138
+   },
+   {
+    "name": "Alphard",
+    "aliases": [],
+    "wiki": "Alphard",
+    "at": 140
+   },
+   {
+    "name": "Diphda",
+    "aliases": [],
+    "wiki": "Diphda",
+    "at": 142
+   },
+   {
+    "name": "Nunki",
+    "aliases": [],
+    "wiki": "Nunki",
+    "at": 144
+   },
+   {
+    "name": "Halley's Comet",
+    "aliases": [
+     "Halley",
+     "Comet Halley"
+    ],
+    "wiki": "Halley's Comet",
+    "at": 1
+   },
+   {
+    "name": "Hale–Bopp",
+    "aliases": [
+     "Comet Hale-Bopp",
+     "Hale-Bopp"
+    ],
+    "wiki": "Comet Hale–Bopp",
+    "at": 3
+   },
+   {
+    "name": "Shoemaker–Levy 9",
+    "aliases": [
+     "Shoemaker-Levy 9",
+     "Comet Shoemaker-Levy"
+    ],
+    "wiki": "Comet Shoemaker–Levy 9",
+    "at": 5
+   },
+   {
+    "name": "Hyakutake",
+    "aliases": [
+     "Comet Hyakutake"
+    ],
+    "wiki": "Comet Hyakutake",
+    "at": 7
+   },
+   {
+    "name": "NEOWISE",
+    "aliases": [
+     "Comet NEOWISE"
+    ],
+    "wiki": "C/2020 F3 (NEOWISE)",
+    "at": 9
+   },
+   {
+    "name": "67P/Churyumov–Gerasimenko",
+    "aliases": [
+     "67P",
+     "Churyumov-Gerasimenko"
+    ],
+    "wiki": "67P/Churyumov–Gerasimenko",
+    "at": 11
+   },
+   {
+    "name": "ʻOumuamua",
+    "aliases": [
+     "Oumuamua"
+    ],
+    "wiki": "ʻOumuamua",
+    "at": 13
+   },
+   {
+    "name": "Apophis",
+    "aliases": [
+     "99942 Apophis"
+    ],
+    "wiki": "99942 Apophis",
+    "at": 15
+   },
+   {
+    "name": "Bennu",
+    "aliases": [
+     "101955 Bennu"
+    ],
+    "wiki": "101955 Bennu",
+    "at": 17
+   },
+   {
+    "name": "Ryugu",
+    "aliases": [
+     "162173 Ryugu"
+    ],
+    "wiki": "162173 Ryugu",
+    "at": 19
+   },
+   {
+    "name": "Vesta",
+    "aliases": [
+     "4 Vesta"
+    ],
+    "wiki": "4 Vesta",
+    "at": 21
+   },
+   {
+    "name": "Ceres",
+    "aliases": [
+     "1 Ceres"
+    ],
+    "wiki": "Ceres (dwarf planet)",
+    "at": 23
+   },
+   {
+    "name": "Pallas",
+    "aliases": [
+     "2 Pallas"
+    ],
+    "wiki": "2 Pallas",
+    "at": 25
+   },
+   {
+    "name": "Eros",
+    "aliases": [
+     "433 Eros"
+    ],
+    "wiki": "433 Eros",
+    "at": 27
+   },
+   {
+    "name": "Itokawa",
+    "aliases": [
+     "25143 Itokawa"
+    ],
+    "wiki": "25143 Itokawa",
+    "at": 29
+   },
+   {
+    "name": "Psyche",
+    "aliases": [
+     "16 Psyche"
+    ],
+    "wiki": "16 Psyche",
+    "at": 31
+   },
+   {
+    "name": "Didymos",
+    "aliases": [
+     "65803 Didymos"
+    ],
+    "wiki": "65803 Didymos",
+    "at": 33
+   },
+   {
+    "name": "Dimorphos",
+    "aliases": [],
+    "wiki": "Dimorphos",
+    "at": 35
+   },
+   {
+    "name": "Arrokoth",
+    "aliases": [
+     "Ultima Thule"
+    ],
+    "wiki": "486958 Arrokoth",
+    "at": 37
+   },
+   {
+    "name": "Encke",
+    "aliases": [
+     "Comet Encke",
+     "2P/Encke"
+    ],
+    "wiki": "Comet Encke",
+    "at": 39
+   },
+   {
+    "name": "Swift–Tuttle",
+    "aliases": [
+     "Comet Swift-Tuttle",
+     "Swift-Tuttle"
+    ],
+    "wiki": "109P/Swift–Tuttle",
+    "at": 41
+   },
+   {
+    "name": "Tempel 1",
+    "aliases": [
+     "9P/Tempel"
+    ],
+    "wiki": "Tempel 1",
+    "at": 43
+   },
+   {
+    "name": "Borisov",
+    "aliases": [
+     "2I/Borisov"
+    ],
+    "wiki": "2I/Borisov",
+    "at": 45
+   },
+   {
+    "name": "Comet McNaught",
+    "aliases": [
+     "McNaught"
+    ],
+    "wiki": "C/2006 P1",
+    "at": 47
+   },
+   {
+    "name": "Comet ISON",
+    "aliases": [
+     "ISON"
+    ],
+    "wiki": "C/2012 S1",
+    "at": 49
+   },
+   {
+    "name": "Comet Lovejoy",
+    "aliases": [
+     "Lovejoy"
+    ],
+    "wiki": "C/2011 W3",
+    "at": 51
+   },
+   {
+    "name": "Comet West",
+    "aliases": [],
+    "wiki": "Comet West",
+    "at": 53
+   },
+   {
+    "name": "Wild 2",
+    "aliases": [
+     "81P/Wild"
+    ],
+    "wiki": "81P/Wild",
+    "at": 55
+   },
+   {
+    "name": "Tempel–Tuttle",
+    "aliases": [
+     "55P/Tempel-Tuttle"
+    ],
+    "wiki": "55P/Tempel–Tuttle",
+    "at": 57
+   },
+   {
+    "name": "Chiron",
+    "aliases": [
+     "2060 Chiron"
+    ],
+    "wiki": "2060 Chiron",
+    "at": 59
+   },
+   {
+    "name": "Juno",
+    "aliases": [
+     "3 Juno"
+    ],
+    "wiki": "3 Juno",
+    "at": 61
+   },
+   {
+    "name": "Hygiea",
+    "aliases": [
+     "10 Hygiea"
+    ],
+    "wiki": "10 Hygiea",
+    "at": 63
+   },
+   {
+    "name": "Ida",
+    "aliases": [
+     "243 Ida"
+    ],
+    "wiki": "243 Ida",
+    "at": 65
+   },
+   {
+    "name": "Gaspra",
+    "aliases": [
+     "951 Gaspra"
+    ],
+    "wiki": "951 Gaspra",
+    "at": 67
+   },
+   {
+    "name": "Mathilde",
+    "aliases": [
+     "253 Mathilde"
+    ],
+    "wiki": "253 Mathilde",
+    "at": 69
+   },
+   {
+    "name": "Toutatis",
+    "aliases": [
+     "4179 Toutatis"
+    ],
+    "wiki": "4179 Toutatis",
+    "at": 71
+   },
+   {
+    "name": "Phaethon",
+    "aliases": [
+     "3200 Phaethon"
+    ],
+    "wiki": "3200 Phaethon",
+    "at": 73
+   },
+   {
+    "name": "Lutetia",
+    "aliases": [
+     "21 Lutetia"
+    ],
+    "wiki": "21 Lutetia",
+    "at": 75
+   }
+  ]
+ },
+ "Name an art movement": {
+  "drop": [
+   "Humor",
+   "Satire",
+   "Epic poem",
+   "Rapping",
+   "Drama",
+   "Ancient Greece"
+  ]
+ },
+ "Name a famous entrepreneur": {
+  "drop": [
+   "Osama bin Laden",
+   "Jesus Christ"
+  ]
+ }
+}

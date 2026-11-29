@@ -1,0 +1,4646 @@
+{
+ "Name a tech company that started in a garage or a dorm": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Apple",
+    "aliases": [
+     "Apple Computer"
+    ],
+    "wiki": "Apple Inc."
+   },
+   {
+    "name": "Google",
+    "aliases": [
+     "Backrub"
+    ],
+    "wiki": "Google"
+   },
+   {
+    "name": "Amazon",
+    "aliases": [],
+    "wiki": "Amazon (company)"
+   },
+   {
+    "name": "Facebook",
+    "aliases": [
+     "TheFacebook",
+     "Meta"
+    ],
+    "wiki": "Meta Platforms"
+   },
+   {
+    "name": "Hewlett-Packard",
+    "aliases": [
+     "HP",
+     "Hewlett Packard"
+    ],
+    "wiki": "Hewlett-Packard"
+   },
+   {
+    "name": "Dell",
+    "aliases": [
+     "PC's Limited"
+    ],
+    "wiki": "Dell"
+   },
+   {
+    "name": "Disney",
+    "aliases": [
+     "Walt Disney Company",
+     "Disney Brothers Studio"
+    ],
+    "wiki": "The Walt Disney Company"
+   },
+   {
+    "name": "Mattel",
+    "aliases": [],
+    "wiki": "Mattel"
+   },
+   {
+    "name": "Napster",
+    "aliases": [],
+    "wiki": "Napster"
+   },
+   {
+    "name": "Snapchat",
+    "aliases": [
+     "Snap",
+     "Snap Inc"
+    ],
+    "wiki": "Snap Inc."
+   },
+   {
+    "name": "Harley-Davidson",
+    "aliases": [
+     "Harley"
+    ],
+    "wiki": "Harley-Davidson"
+   },
+   {
+    "name": "Yahoo",
+    "aliases": [
+     "Jerry and David's Guide to the World Wide Web"
+    ],
+    "wiki": "Yahoo"
+   },
+   {
+    "name": "Oculus",
+    "aliases": [
+     "Oculus VR"
+    ],
+    "wiki": "Reality Labs"
+   },
+   {
+    "name": "Reddit",
+    "aliases": [],
+    "wiki": "Reddit"
+   },
+   {
+    "name": "Maker Studios",
+    "aliases": [],
+    "wiki": "Disney Digital Network"
+   },
+   {
+    "name": "SparkNotes",
+    "aliases": [],
+    "wiki": "SparkNotes"
+   }
+  ]
+ },
+ "Name an invention from the 19th century": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Telephone",
+    "aliases": [],
+    "wiki": "Telephone"
+   },
+   {
+    "name": "Light bulb",
+    "aliases": [
+     "Incandescent light bulb",
+     "Lightbulb",
+     "Lamp"
+    ],
+    "wiki": "Incandescent light bulb"
+   },
+   {
+    "name": "Telegraph",
+    "aliases": [
+     "Electrical telegraph"
+    ],
+    "wiki": "Electrical telegraph"
+   },
+   {
+    "name": "Photograph",
+    "aliases": [
+     "Photography",
+     "Camera"
+    ],
+    "wiki": "Photography"
+   },
+   {
+    "name": "Dynamite",
+    "aliases": [],
+    "wiki": "Dynamite"
+   },
+   {
+    "name": "Sewing machine",
+    "aliases": [],
+    "wiki": "Sewing machine"
+   },
+   {
+    "name": "Bicycle",
+    "aliases": [
+     "Bike"
+    ],
+    "wiki": "Bicycle"
+   },
+   {
+    "name": "Typewriter",
+    "aliases": [],
+    "wiki": "Typewriter"
+   },
+   {
+    "name": "Phonograph",
+    "aliases": [
+     "Record player",
+     "Gramophone"
+    ],
+    "wiki": "Phonograph"
+   },
+   {
+    "name": "Stethoscope",
+    "aliases": [],
+    "wiki": "Stethoscope"
+   },
+   {
+    "name": "Steam locomotive",
+    "aliases": [
+     "Locomotive",
+     "Train"
+    ],
+    "wiki": "Steam locomotive"
+   },
+   {
+    "name": "Electric motor",
+    "aliases": [
+     "Motor"
+    ],
+    "wiki": "Electric motor"
+   },
+   {
+    "name": "Battery",
+    "aliases": [
+     "Voltaic pile"
+    ],
+    "wiki": "Electric battery"
+   },
+   {
+    "name": "Automobile",
+    "aliases": [
+     "Car",
+     "Benz Patent-Motorwagen"
+    ],
+    "wiki": "Car"
+   },
+   {
+    "name": "Radio",
+    "aliases": [
+     "Wireless telegraphy"
+    ],
+    "wiki": "Radio"
+   },
+   {
+    "name": "Revolver",
+    "aliases": [
+     "Colt revolver"
+    ],
+    "wiki": "Revolver"
+   },
+   {
+    "name": "Motion picture camera",
+    "aliases": [
+     "Movie camera",
+     "Film camera"
+    ],
+    "wiki": "Movie camera"
+   },
+   {
+    "name": "Kinetoscope",
+    "aliases": [],
+    "wiki": "Kinetoscope"
+   },
+   {
+    "name": "X-ray",
+    "aliases": [
+     "X-rays"
+    ],
+    "wiki": "X-ray"
+   },
+   {
+    "name": "Anesthesia",
+    "aliases": [
+     "Anaesthesia"
+    ],
+    "wiki": "Anesthesia"
+   },
+   {
+    "name": "Pasteurization",
+    "aliases": [
+     "Pasteurisation"
+    ],
+    "wiki": "Pasteurization"
+   },
+   {
+    "name": "Safety pin",
+    "aliases": [],
+    "wiki": "Safety pin"
+   },
+   {
+    "name": "Zipper",
+    "aliases": [
+     "Zip"
+    ],
+    "wiki": "Zipper"
+   },
+   {
+    "name": "Pneumatic tire",
+    "aliases": [
+     "Tyre",
+     "Tire"
+    ],
+    "wiki": "Tire"
+   },
+   {
+    "name": "Escalator",
+    "aliases": [],
+    "wiki": "Escalator"
+   },
+   {
+    "name": "Elevator",
+    "aliases": [
+     "Lift"
+    ],
+    "wiki": "Elevator"
+   },
+   {
+    "name": "Vacuum cleaner",
+    "aliases": [
+     "Hoover"
+    ],
+    "wiki": "Vacuum cleaner"
+   },
+   {
+    "name": "Washing machine",
+    "aliases": [],
+    "wiki": "Washing machine"
+   },
+   {
+    "name": "Can opener",
+    "aliases": [
+     "Tin opener"
+    ],
+    "wiki": "Can opener"
+   },
+   {
+    "name": "Tin can",
+    "aliases": [
+     "Canning"
+    ],
+    "wiki": "Canning"
+   },
+   {
+    "name": "Margarine",
+    "aliases": [],
+    "wiki": "Margarine"
+   },
+   {
+    "name": "Match",
+    "aliases": [
+     "Matches",
+     "Friction match"
+    ],
+    "wiki": "Match"
+   },
+   {
+    "name": "Internal combustion engine",
+    "aliases": [],
+    "wiki": "Internal combustion engine"
+   },
+   {
+    "name": "Diesel engine",
+    "aliases": [],
+    "wiki": "Diesel engine"
+   },
+   {
+    "name": "Steam turbine",
+    "aliases": [],
+    "wiki": "Steam turbine"
+   },
+   {
+    "name": "Generator",
+    "aliases": [
+     "Dynamo"
+    ],
+    "wiki": "Electric generator"
+   },
+   {
+    "name": "Transformer",
+    "aliases": [],
+    "wiki": "Transformer"
+   },
+   {
+    "name": "Vulcanized rubber",
+    "aliases": [
+     "Vulcanization"
+    ],
+    "wiki": "Vulcanization"
+   },
+   {
+    "name": "Celluloid",
+    "aliases": [],
+    "wiki": "Celluloid"
+   },
+   {
+    "name": "Portland cement",
+    "aliases": [
+     "Cement"
+    ],
+    "wiki": "Portland cement"
+   },
+   {
+    "name": "Reinforced concrete",
+    "aliases": [],
+    "wiki": "Reinforced concrete"
+   },
+   {
+    "name": "Bessemer process",
+    "aliases": [
+     "Steel"
+    ],
+    "wiki": "Bessemer process"
+   },
+   {
+    "name": "Barbed wire",
+    "aliases": [],
+    "wiki": "Barbed wire"
+   },
+   {
+    "name": "Gatling gun",
+    "aliases": [
+     "Machine gun"
+    ],
+    "wiki": "Gatling gun"
+   },
+   {
+    "name": "Submarine",
+    "aliases": [],
+    "wiki": "Submarine"
+   },
+   {
+    "name": "Torpedo",
+    "aliases": [],
+    "wiki": "Torpedo"
+   },
+   {
+    "name": "Dishwasher",
+    "aliases": [],
+    "wiki": "Dishwasher"
+   },
+   {
+    "name": "Blue jeans",
+    "aliases": [
+     "Jeans"
+    ],
+    "wiki": "Jeans"
+   },
+   {
+    "name": "Cash register",
+    "aliases": [],
+    "wiki": "Cash register"
+   },
+   {
+    "name": "Calculator",
+    "aliases": [
+     "Arithmometer"
+    ],
+    "wiki": "Arithmometer"
+   },
+   {
+    "name": "Difference engine",
+    "aliases": [],
+    "wiki": "Difference engine"
+   },
+   {
+    "name": "Analytical engine",
+    "aliases": [],
+    "wiki": "Analytical engine"
+   },
+   {
+    "name": "Hypodermic syringe",
+    "aliases": [
+     "Syringe"
+    ],
+    "wiki": "Hypodermic needle"
+   },
+   {
+    "name": "Aspirin",
+    "aliases": [],
+    "wiki": "Aspirin"
+   },
+   {
+    "name": "Lawn mower",
+    "aliases": [
+     "Lawnmower"
+    ],
+    "wiki": "Lawn mower"
+   },
+   {
+    "name": "Postage stamp",
+    "aliases": [
+     "Penny Black"
+    ],
+    "wiki": "Postage stamp"
+   },
+   {
+    "name": "Microphone",
+    "aliases": [],
+    "wiki": "Microphone"
+   },
+   {
+    "name": "Loudspeaker",
+    "aliases": [],
+    "wiki": "Loudspeaker"
+   },
+   {
+    "name": "Roll film",
+    "aliases": [
+     "Kodak camera"
+    ],
+    "wiki": "Photographic film"
+   },
+   {
+    "name": "Safety bicycle",
+    "aliases": [],
+    "wiki": "Safety bicycle"
+   },
+   {
+    "name": "Penny-farthing",
+    "aliases": [
+     "High wheel bicycle"
+    ],
+    "wiki": "Penny-farthing"
+   },
+   {
+    "name": "Ballpoint pen",
+    "aliases": [
+     "Biro"
+    ],
+    "wiki": "Ballpoint pen"
+   },
+   {
+    "name": "Fountain pen",
+    "aliases": [],
+    "wiki": "Fountain pen"
+   },
+   {
+    "name": "Ferris wheel",
+    "aliases": [],
+    "wiki": "Ferris wheel"
+   },
+   {
+    "name": "Seismograph",
+    "aliases": [],
+    "wiki": "Seismometer"
+   },
+   {
+    "name": "Spectroscope",
+    "aliases": [],
+    "wiki": "Optical spectrometer"
+   },
+   {
+    "name": "Bunsen burner",
+    "aliases": [],
+    "wiki": "Bunsen burner"
+   },
+   {
+    "name": "Electromagnet",
+    "aliases": [],
+    "wiki": "Electromagnet"
+   },
+   {
+    "name": "Transatlantic cable",
+    "aliases": [
+     "Atlantic cable"
+    ],
+    "wiki": "Transatlantic telegraph cable"
+   },
+   {
+    "name": "Fax machine",
+    "aliases": [
+     "Fax"
+    ],
+    "wiki": "Fax"
+   },
+   {
+    "name": "Stereoscope",
+    "aliases": [],
+    "wiki": "Stereoscope"
+   },
+   {
+    "name": "Daguerreotype",
+    "aliases": [],
+    "wiki": "Daguerreotype"
+   },
+   {
+    "name": "Kaleidoscope",
+    "aliases": [],
+    "wiki": "Kaleidoscope"
+   },
+   {
+    "name": "Cathode ray tube",
+    "aliases": [
+     "CRT"
+    ],
+    "wiki": "Cathode ray tube"
+   },
+   {
+    "name": "Motorcycle",
+    "aliases": [],
+    "wiki": "Motorcycle"
+   },
+   {
+    "name": "Tractor",
+    "aliases": [],
+    "wiki": "Tractor"
+   },
+   {
+    "name": "Combine harvester",
+    "aliases": [
+     "Combine"
+    ],
+    "wiki": "Combine harvester"
+   },
+   {
+    "name": "Mechanical reaper",
+    "aliases": [
+     "Reaper"
+    ],
+    "wiki": "Reaper"
+   },
+   {
+    "name": "Steel plow",
+    "aliases": [
+     "Plow"
+    ],
+    "wiki": "Plough"
+   },
+   {
+    "name": "Safety razor",
+    "aliases": [
+     "Razor"
+    ],
+    "wiki": "Safety razor"
+   },
+   {
+    "name": "Linotype machine",
+    "aliases": [
+     "Linotype"
+    ],
+    "wiki": "Linotype machine"
+   },
+   {
+    "name": "Spark plug",
+    "aliases": [],
+    "wiki": "Spark plug"
+   },
+   {
+    "name": "Carburetor",
+    "aliases": [
+     "Carburettor"
+    ],
+    "wiki": "Carburetor"
+   },
+   {
+    "name": "Contact lens",
+    "aliases": [],
+    "wiki": "Contact lens"
+   },
+   {
+    "name": "Steamboat",
+    "aliases": [
+     "Steamship"
+    ],
+    "wiki": "Steamboat"
+   },
+   {
+    "name": "Railway",
+    "aliases": [
+     "Railroad"
+    ],
+    "wiki": "Rail transport"
+   },
+   {
+    "name": "Braille",
+    "aliases": [],
+    "wiki": "Braille"
+   },
+   {
+    "name": "Morse code",
+    "aliases": [],
+    "wiki": "Morse code"
+   },
+   {
+    "name": "Refrigerator",
+    "aliases": [
+     "Fridge"
+    ],
+    "wiki": "Refrigerator"
+   },
+   {
+    "name": "Air conditioning",
+    "aliases": [
+     "Air conditioner"
+    ],
+    "wiki": "Air conditioning"
+   },
+   {
+    "name": "Cardboard box",
+    "aliases": [],
+    "wiki": "Cardboard box"
+   },
+   {
+    "name": "Paper clip",
+    "aliases": [],
+    "wiki": "Paper clip"
+   },
+   {
+    "name": "Rubber band",
+    "aliases": [],
+    "wiki": "Rubber band"
+   },
+   {
+    "name": "Fuel cell",
+    "aliases": [],
+    "wiki": "Fuel cell"
+   },
+   {
+    "name": "Arc lamp",
+    "aliases": [],
+    "wiki": "Arc lamp"
+   },
+   {
+    "name": "Cinematograph",
+    "aliases": [
+     "Cinématographe"
+    ],
+    "wiki": "Cinematograph"
+   },
+   {
+    "name": "Ophthalmoscope",
+    "aliases": [],
+    "wiki": "Ophthalmoscopy"
+   },
+   {
+    "name": "Clinical thermometer",
+    "aliases": [
+     "Thermometer"
+    ],
+    "wiki": "Thermometer"
+   },
+   {
+    "name": "Baby carriage",
+    "aliases": [
+     "Pram"
+    ],
+    "wiki": "Baby transport"
+   }
+  ]
+ },
+ "Name a website launched before 2005": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Google",
+    "aliases": [],
+    "wiki": "Google Search"
+   },
+   {
+    "name": "Yahoo",
+    "aliases": [
+     "Yahoo!"
+    ],
+    "wiki": "Yahoo"
+   },
+   {
+    "name": "Amazon",
+    "aliases": [
+     "Amazon.com"
+    ],
+    "wiki": "Amazon (company)"
+   },
+   {
+    "name": "eBay",
+    "aliases": [],
+    "wiki": "EBay"
+   },
+   {
+    "name": "Wikipedia",
+    "aliases": [],
+    "wiki": "Wikipedia"
+   },
+   {
+    "name": "Facebook",
+    "aliases": [
+     "TheFacebook"
+    ],
+    "wiki": "Facebook"
+   },
+   {
+    "name": "MySpace",
+    "aliases": [],
+    "wiki": "Myspace"
+   },
+   {
+    "name": "Craigslist",
+    "aliases": [],
+    "wiki": "Craigslist"
+   },
+   {
+    "name": "Netflix",
+    "aliases": [],
+    "wiki": "Netflix"
+   },
+   {
+    "name": "AOL",
+    "aliases": [
+     "America Online"
+    ],
+    "wiki": "AOL"
+   },
+   {
+    "name": "MSN",
+    "aliases": [],
+    "wiki": "MSN"
+   },
+   {
+    "name": "PayPal",
+    "aliases": [],
+    "wiki": "PayPal"
+   },
+   {
+    "name": "Hotmail",
+    "aliases": [],
+    "wiki": "Outlook.com"
+   },
+   {
+    "name": "AltaVista",
+    "aliases": [],
+    "wiki": "AltaVista"
+   },
+   {
+    "name": "Ask Jeeves",
+    "aliases": [
+     "Ask.com"
+    ],
+    "wiki": "Ask.com"
+   },
+   {
+    "name": "Lycos",
+    "aliases": [],
+    "wiki": "Lycos"
+   },
+   {
+    "name": "Excite",
+    "aliases": [],
+    "wiki": "Excite (web portal)"
+   },
+   {
+    "name": "GeoCities",
+    "aliases": [],
+    "wiki": "GeoCities"
+   },
+   {
+    "name": "Napster",
+    "aliases": [],
+    "wiki": "Napster"
+   },
+   {
+    "name": "Friendster",
+    "aliases": [],
+    "wiki": "Friendster"
+   },
+   {
+    "name": "IMDb",
+    "aliases": [
+     "Internet Movie Database"
+    ],
+    "wiki": "IMDb"
+   },
+   {
+    "name": "Match.com",
+    "aliases": [],
+    "wiki": "Match Group"
+   },
+   {
+    "name": "Monster.com",
+    "aliases": [
+     "Monster"
+    ],
+    "wiki": "Monster.com"
+   },
+   {
+    "name": "CNN",
+    "aliases": [],
+    "wiki": "CNN"
+   },
+   {
+    "name": "BBC",
+    "aliases": [
+     "BBC Online"
+    ],
+    "wiki": "BBC Online"
+   },
+   {
+    "name": "LinkedIn",
+    "aliases": [],
+    "wiki": "LinkedIn"
+   },
+   {
+    "name": "Flickr",
+    "aliases": [],
+    "wiki": "Flickr"
+   },
+   {
+    "name": "Slashdot",
+    "aliases": [],
+    "wiki": "Slashdot"
+   },
+   {
+    "name": "Drudge Report",
+    "aliases": [],
+    "wiki": "Drudge Report"
+   },
+   {
+    "name": "WebMD",
+    "aliases": [],
+    "wiki": "WebMD"
+   },
+   {
+    "name": "MapQuest",
+    "aliases": [],
+    "wiki": "MapQuest"
+   },
+   {
+    "name": "Expedia",
+    "aliases": [],
+    "wiki": "Expedia Group"
+   },
+   {
+    "name": "Travelocity",
+    "aliases": [],
+    "wiki": "Travelocity"
+   },
+   {
+    "name": "Orbitz",
+    "aliases": [],
+    "wiki": "Orbitz"
+   },
+   {
+    "name": "Blogger",
+    "aliases": [],
+    "wiki": "Blogger (service)"
+   },
+   {
+    "name": "LiveJournal",
+    "aliases": [],
+    "wiki": "LiveJournal"
+   },
+   {
+    "name": "Photobucket",
+    "aliases": [],
+    "wiki": "Photobucket"
+   },
+   {
+    "name": "Rotten Tomatoes",
+    "aliases": [],
+    "wiki": "Rotten Tomatoes"
+   },
+   {
+    "name": "Metacritic",
+    "aliases": [],
+    "wiki": "Metacritic"
+   },
+   {
+    "name": "Snopes",
+    "aliases": [],
+    "wiki": "Snopes"
+   },
+   {
+    "name": "Gmail",
+    "aliases": [],
+    "wiki": "Gmail"
+   },
+   {
+    "name": "Digg",
+    "aliases": [],
+    "wiki": "Digg"
+   },
+   {
+    "name": "Internet Archive",
+    "aliases": [
+     "Wayback Machine"
+    ],
+    "wiki": "Internet Archive"
+   },
+   {
+    "name": "Skype",
+    "aliases": [],
+    "wiki": "Skype"
+   },
+   {
+    "name": "Kazaa",
+    "aliases": [],
+    "wiki": "Kazaa"
+   },
+   {
+    "name": "LimeWire",
+    "aliases": [],
+    "wiki": "LimeWire"
+   },
+   {
+    "name": "Winamp",
+    "aliases": [],
+    "wiki": "Winamp"
+   },
+   {
+    "name": "Pandora",
+    "aliases": [
+     "Pandora Radio"
+    ],
+    "wiki": "Pandora (service)"
+   },
+   {
+    "name": "Last.fm",
+    "aliases": [
+     "Audioscrobbler"
+    ],
+    "wiki": "Last.fm"
+   },
+   {
+    "name": "Tripod",
+    "aliases": [],
+    "wiki": "Tripod (web hosting)"
+   },
+   {
+    "name": "Angelfire",
+    "aliases": [],
+    "wiki": "Angelfire"
+   },
+   {
+    "name": "Neopets",
+    "aliases": [],
+    "wiki": "Neopets"
+   },
+   {
+    "name": "Miniclip",
+    "aliases": [],
+    "wiki": "Miniclip"
+   },
+   {
+    "name": "Newgrounds",
+    "aliases": [],
+    "wiki": "Newgrounds"
+   },
+   {
+    "name": "Homestar Runner",
+    "aliases": [],
+    "wiki": "Homestar Runner"
+   },
+   {
+    "name": "Something Awful",
+    "aliases": [],
+    "wiki": "Something Awful"
+   },
+   {
+    "name": "4chan",
+    "aliases": [],
+    "wiki": "4chan"
+   },
+   {
+    "name": "Fark",
+    "aliases": [],
+    "wiki": "Fark"
+   },
+   {
+    "name": "Dogpile",
+    "aliases": [],
+    "wiki": "Dogpile"
+   },
+   {
+    "name": "WebCrawler",
+    "aliases": [],
+    "wiki": "WebCrawler"
+   },
+   {
+    "name": "Netscape",
+    "aliases": [],
+    "wiki": "Netscape"
+   },
+   {
+    "name": "SourceForge",
+    "aliases": [],
+    "wiki": "SourceForge"
+   },
+   {
+    "name": "Yahoo Groups",
+    "aliases": [],
+    "wiki": "Yahoo Groups"
+   },
+   {
+    "name": "Xanga",
+    "aliases": [],
+    "wiki": "Xanga"
+   },
+   {
+    "name": "Habbo",
+    "aliases": [
+     "Habbo Hotel"
+    ],
+    "wiki": "Habbo"
+   },
+   {
+    "name": "Second Life",
+    "aliases": [],
+    "wiki": "Second Life"
+   },
+   {
+    "name": "Orkut",
+    "aliases": [],
+    "wiki": "Orkut"
+   },
+   {
+    "name": "Hi5",
+    "aliases": [],
+    "wiki": "Hi5"
+   },
+   {
+    "name": "Meetup",
+    "aliases": [],
+    "wiki": "Meetup"
+   },
+   {
+    "name": "Classmates.com",
+    "aliases": [
+     "Classmates"
+    ],
+    "wiki": "Classmates.com"
+   },
+   {
+    "name": "Ancestry.com",
+    "aliases": [
+     "Ancestry"
+    ],
+    "wiki": "Ancestry.com"
+   },
+   {
+    "name": "Shutterfly",
+    "aliases": [],
+    "wiki": "Shutterfly"
+   },
+   {
+    "name": "Snapfish",
+    "aliases": [],
+    "wiki": "Snapfish"
+   },
+   {
+    "name": "TripAdvisor",
+    "aliases": [],
+    "wiki": "Tripadvisor"
+   },
+   {
+    "name": "About.com",
+    "aliases": [],
+    "wiki": "People Inc."
+   },
+   {
+    "name": "Alibaba",
+    "aliases": [
+     "Alibaba.com"
+    ],
+    "wiki": "Alibaba Group"
+   },
+   {
+    "name": "Baidu",
+    "aliases": [],
+    "wiki": "Baidu"
+   },
+   {
+    "name": "Rakuten",
+    "aliases": [],
+    "wiki": "Rakuten"
+   },
+   {
+    "name": "Sina",
+    "aliases": [
+     "Sina.com"
+    ],
+    "wiki": "Sina Corporation"
+   },
+   {
+    "name": "Naver",
+    "aliases": [],
+    "wiki": "Naver Corporation"
+   },
+   {
+    "name": "Pets.com",
+    "aliases": [],
+    "wiki": "Pets.com"
+   },
+   {
+    "name": "Webvan",
+    "aliases": [],
+    "wiki": "Webvan"
+   },
+   {
+    "name": "Boo.com",
+    "aliases": [],
+    "wiki": "Boo.com"
+   },
+   {
+    "name": "eToys",
+    "aliases": [],
+    "wiki": "EToys.com"
+   },
+   {
+    "name": "Priceline",
+    "aliases": [],
+    "wiki": "Priceline.com"
+   },
+   {
+    "name": "Kayak",
+    "aliases": [],
+    "wiki": "Kayak (company)"
+   },
+   {
+    "name": "Ticketmaster",
+    "aliases": [],
+    "wiki": "Ticketmaster"
+   },
+   {
+    "name": "Fandango",
+    "aliases": [],
+    "wiki": "Fandango Media"
+   },
+   {
+    "name": "E*Trade",
+    "aliases": [
+     "ETrade"
+    ],
+    "wiki": "E-Trade"
+   },
+   {
+    "name": "Salesforce",
+    "aliases": [],
+    "wiki": "Salesforce"
+   },
+   {
+    "name": "Zappos",
+    "aliases": [],
+    "wiki": "Zappos"
+   },
+   {
+    "name": "Overstock.com",
+    "aliases": [
+     "Overstock"
+    ],
+    "wiki": "Bed Bath & Beyond (2023–present)"
+   },
+   {
+    "name": "ESPN",
+    "aliases": [],
+    "wiki": "ESPN"
+   },
+   {
+    "name": "The New York Times",
+    "aliases": [
+     "NYTimes",
+     "New York Times"
+    ],
+    "wiki": "The New York Times"
+   },
+   {
+    "name": "USA Today",
+    "aliases": [],
+    "wiki": "USA Today"
+   },
+   {
+    "name": "Washington Post",
+    "aliases": [
+     "The Washington Post"
+    ],
+    "wiki": "The Washington Post"
+   },
+   {
+    "name": "Weather.com",
+    "aliases": [
+     "The Weather Channel"
+    ],
+    "wiki": "The Weather Channel"
+   },
+   {
+    "name": "Encyclopaedia Britannica",
+    "aliases": [
+     "Britannica"
+    ],
+    "wiki": "Encyclopædia Britannica"
+   },
+   {
+    "name": "Hot or Not",
+    "aliases": [],
+    "wiki": "Hot or Not"
+   },
+   {
+    "name": "The Onion",
+    "aliases": [],
+    "wiki": "The Onion"
+   },
+   {
+    "name": "Ebaums World",
+    "aliases": [
+     "eBaum's World"
+    ],
+    "wiki": "EBaum's World"
+   },
+   {
+    "name": "Gamespot",
+    "aliases": [
+     "GameSpot"
+    ],
+    "wiki": "GameSpot"
+   },
+   {
+    "name": "IGN",
+    "aliases": [],
+    "wiki": "IGN"
+   }
+  ]
+ },
+ "Name a famous computer": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "ENIAC",
+    "aliases": [],
+    "wiki": "ENIAC"
+   },
+   {
+    "name": "Apple II",
+    "aliases": [],
+    "wiki": "Apple II"
+   },
+   {
+    "name": "Macintosh",
+    "aliases": [
+     "Mac",
+     "Macintosh 128K",
+     "Apple Macintosh"
+    ],
+    "wiki": "Macintosh 128K"
+   },
+   {
+    "name": "IBM PC",
+    "aliases": [
+     "IBM Personal Computer",
+     "IBM 5150"
+    ],
+    "wiki": "IBM Personal Computer"
+   },
+   {
+    "name": "Commodore 64",
+    "aliases": [
+     "C64"
+    ],
+    "wiki": "Commodore 64"
+   },
+   {
+    "name": "Deep Blue",
+    "aliases": [],
+    "wiki": "Deep Blue (chess computer)"
+   },
+   {
+    "name": "Watson",
+    "aliases": [
+     "IBM Watson"
+    ],
+    "wiki": "IBM Watson"
+   },
+   {
+    "name": "HAL 9000",
+    "aliases": [
+     "HAL"
+    ],
+    "wiki": "HAL 9000"
+   },
+   {
+    "name": "Altair 8800",
+    "aliases": [
+     "Altair"
+    ],
+    "wiki": "Altair 8800"
+   },
+   {
+    "name": "UNIVAC",
+    "aliases": [
+     "UNIVAC I"
+    ],
+    "wiki": "UNIVAC I"
+   },
+   {
+    "name": "Colossus",
+    "aliases": [],
+    "wiki": "Colossus computer"
+   },
+   {
+    "name": "Apple I",
+    "aliases": [
+     "Apple 1"
+    ],
+    "wiki": "Apple I"
+   },
+   {
+    "name": "Cray-1",
+    "aliases": [
+     "Cray"
+    ],
+    "wiki": "Cray-1"
+   },
+   {
+    "name": "Amiga",
+    "aliases": [
+     "Commodore Amiga",
+     "Amiga 1000"
+    ],
+    "wiki": "Amiga"
+   },
+   {
+    "name": "ZX Spectrum",
+    "aliases": [
+     "Sinclair Spectrum"
+    ],
+    "wiki": "ZX Spectrum"
+   },
+   {
+    "name": "Atari ST",
+    "aliases": [],
+    "wiki": "Atari ST"
+   },
+   {
+    "name": "TRS-80",
+    "aliases": [
+     "Trash-80"
+    ],
+    "wiki": "TRS-80"
+   },
+   {
+    "name": "Difference Engine",
+    "aliases": [],
+    "wiki": "Difference engine"
+   },
+   {
+    "name": "Analytical Engine",
+    "aliases": [],
+    "wiki": "Analytical engine"
+   },
+   {
+    "name": "Zuse Z3",
+    "aliases": [
+     "Z3"
+    ],
+    "wiki": "Z3 (computer)"
+   },
+   {
+    "name": "Harvard Mark I",
+    "aliases": [
+     "Mark I",
+     "IBM Automatic Sequence Controlled Calculator"
+    ],
+    "wiki": "Harvard Mark I"
+   },
+   {
+    "name": "EDSAC",
+    "aliases": [],
+    "wiki": "EDSAC"
+   },
+   {
+    "name": "Manchester Baby",
+    "aliases": [
+     "Small-Scale Experimental Machine"
+    ],
+    "wiki": "Manchester Baby"
+   },
+   {
+    "name": "Xerox Alto",
+    "aliases": [
+     "Alto"
+    ],
+    "wiki": "Xerox Alto"
+   },
+   {
+    "name": "Raspberry Pi",
+    "aliases": [],
+    "wiki": "Raspberry Pi"
+   },
+   {
+    "name": "Deep Thought",
+    "aliases": [
+     "Hitchhiker's Guide to the Galaxy computer"
+    ],
+    "wiki": "List of The Hitchhiker's Guide to the Galaxy characters"
+   },
+   {
+    "name": "WOPR",
+    "aliases": [
+     "Joshua",
+     "War Operation Plan Response"
+    ],
+    "wiki": "WarGames"
+   },
+   {
+    "name": "Skynet",
+    "aliases": [],
+    "wiki": "Skynet (Terminator)"
+   },
+   {
+    "name": "iMac",
+    "aliases": [],
+    "wiki": "IMac"
+   },
+   {
+    "name": "MacBook",
+    "aliases": [],
+    "wiki": "MacBook"
+   },
+   {
+    "name": "Apple Lisa",
+    "aliases": [
+     "Lisa"
+    ],
+    "wiki": "Apple Lisa"
+   },
+   {
+    "name": "Surface",
+    "aliases": [
+     "Microsoft Surface"
+    ],
+    "wiki": "Microsoft Surface"
+   },
+   {
+    "name": "ThinkPad",
+    "aliases": [
+     "IBM ThinkPad"
+    ],
+    "wiki": "ThinkPad"
+   },
+   {
+    "name": "Chromebook",
+    "aliases": [],
+    "wiki": "Chromebook"
+   },
+   {
+    "name": "Osborne 1",
+    "aliases": [],
+    "wiki": "Osborne 1"
+   },
+   {
+    "name": "Kenbak-1",
+    "aliases": [],
+    "wiki": "Kenbak-1"
+   },
+   {
+    "name": "IBM System/360",
+    "aliases": [
+     "System",
+     "360"
+    ],
+    "wiki": "IBM System/360"
+   },
+   {
+    "name": "IBM 7090",
+    "aliases": [],
+    "wiki": "IBM 7090"
+   },
+   {
+    "name": "IBM 5100",
+    "aliases": [],
+    "wiki": "IBM 5100"
+   },
+   {
+    "name": "Blue Gene",
+    "aliases": [],
+    "wiki": "IBM Blue Gene"
+   },
+   {
+    "name": "Summit",
+    "aliases": [
+     "IBM Summit"
+    ],
+    "wiki": "Summit (supercomputer)"
+   },
+   {
+    "name": "Frontier",
+    "aliases": [
+     "Frontier supercomputer"
+    ],
+    "wiki": "Frontier (supercomputer)"
+   },
+   {
+    "name": "Fugaku",
+    "aliases": [],
+    "wiki": "Fugaku (supercomputer)"
+   },
+   {
+    "name": "Tianhe-2",
+    "aliases": [],
+    "wiki": "Tianhe-2"
+   },
+   {
+    "name": "Sunway TaihuLight",
+    "aliases": [],
+    "wiki": "Sunway TaihuLight"
+   },
+   {
+    "name": "Whirlwind",
+    "aliases": [
+     "Whirlwind I"
+    ],
+    "wiki": "Whirlwind I"
+   },
+   {
+    "name": "Zuse Z1",
+    "aliases": [
+     "Z1"
+    ],
+    "wiki": "Z1 (computer)"
+   },
+   {
+    "name": "Atanasoff-Berry Computer",
+    "aliases": [
+     "ABC"
+    ],
+    "wiki": "Atanasoff–Berry computer"
+   },
+   {
+    "name": "PDP-1",
+    "aliases": [],
+    "wiki": "PDP-1"
+   },
+   {
+    "name": "PDP-11",
+    "aliases": [],
+    "wiki": "PDP-11"
+   },
+   {
+    "name": "VAX",
+    "aliases": [
+     "VAX-11"
+    ],
+    "wiki": "VAX"
+   },
+   {
+    "name": "NeXT Computer",
+    "aliases": [
+     "NeXT Cube",
+     "NeXT"
+    ],
+    "wiki": "NeXT Computer"
+   },
+   {
+    "name": "BBC Micro",
+    "aliases": [
+     "Acorn BBC Micro"
+    ],
+    "wiki": "BBC Micro"
+   },
+   {
+    "name": "Sinclair ZX81",
+    "aliases": [
+     "ZX81"
+    ],
+    "wiki": "ZX81"
+   },
+   {
+    "name": "Sinclair ZX80",
+    "aliases": [
+     "ZX80"
+    ],
+    "wiki": "ZX80"
+   },
+   {
+    "name": "VIC-20",
+    "aliases": [
+     "Commodore VIC-20"
+    ],
+    "wiki": "VIC-20"
+   },
+   {
+    "name": "Atari 800",
+    "aliases": [],
+    "wiki": "Atari 8-bit computers"
+   },
+   {
+    "name": "Amstrad CPC",
+    "aliases": [],
+    "wiki": "Amstrad CPC"
+   },
+   {
+    "name": "Apple III",
+    "aliases": [],
+    "wiki": "Apple III"
+   },
+   {
+    "name": "Compaq Portable",
+    "aliases": [],
+    "wiki": "Compaq Portable"
+   },
+   {
+    "name": "Mac mini",
+    "aliases": [],
+    "wiki": "Mac Mini"
+   },
+   {
+    "name": "Mac Pro",
+    "aliases": [],
+    "wiki": "Mac Pro"
+   },
+   {
+    "name": "Mac Studio",
+    "aliases": [],
+    "wiki": "Mac Studio"
+   },
+   {
+    "name": "Apollo Guidance Computer",
+    "aliases": [
+     "AGC"
+    ],
+    "wiki": "Apollo Guidance Computer"
+   },
+   {
+    "name": "Connection Machine",
+    "aliases": [],
+    "wiki": "Connection Machine"
+   },
+   {
+    "name": "ILLIAC IV",
+    "aliases": [],
+    "wiki": "ILLIAC IV"
+   },
+   {
+    "name": "Bombe",
+    "aliases": [
+     "Turing bombe"
+    ],
+    "wiki": "Bombe"
+   },
+   {
+    "name": "Commodore PET",
+    "aliases": [
+     "PET"
+    ],
+    "wiki": "Commodore PET"
+   },
+   {
+    "name": "EDVAC",
+    "aliases": [],
+    "wiki": "EDVAC"
+   },
+   {
+    "name": "LEO I",
+    "aliases": [
+     "LEO"
+    ],
+    "wiki": "LEO (computer)"
+   },
+   {
+    "name": "Ferranti Mark 1",
+    "aliases": [
+     "Manchester Mark 1"
+    ],
+    "wiki": "Ferranti Mark 1"
+   },
+   {
+    "name": "El Capitan",
+    "aliases": [],
+    "wiki": "El Capitan (supercomputer)"
+   }
+  ]
+ },
+ "Name a gadget that is now obsolete": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Floppy disk",
+    "aliases": [
+     "Floppy",
+     "Diskette"
+    ],
+    "wiki": "Floppy disk"
+   },
+   {
+    "name": "VHS",
+    "aliases": [
+     "VHS tape"
+    ],
+    "wiki": "VHS"
+   },
+   {
+    "name": "VCR",
+    "aliases": [
+     "Video cassette recorder",
+     "Videocassette recorder"
+    ],
+    "wiki": "Videocassette recorder"
+   },
+   {
+    "name": "Walkman",
+    "aliases": [
+     "Sony Walkman"
+    ],
+    "wiki": "Walkman"
+   },
+   {
+    "name": "Discman",
+    "aliases": [
+     "Portable CD player"
+    ],
+    "wiki": "Discman"
+   },
+   {
+    "name": "CD player",
+    "aliases": [
+     "Compact disc player"
+    ],
+    "wiki": "CD player"
+   },
+   {
+    "name": "Cassette tape",
+    "aliases": [
+     "Tape",
+     "Compact Cassette"
+    ],
+    "wiki": "Cassette tape"
+   },
+   {
+    "name": "Pager",
+    "aliases": [
+     "Beeper"
+    ],
+    "wiki": "Pager"
+   },
+   {
+    "name": "Payphone",
+    "aliases": [
+     "Pay phone",
+     "Phone booth"
+    ],
+    "wiki": "Payphone"
+   },
+   {
+    "name": "Rotary phone",
+    "aliases": [
+     "Rotary dial",
+     "Rotary telephone"
+    ],
+    "wiki": "Rotary dial"
+   },
+   {
+    "name": "Flip phone",
+    "aliases": [
+     "Clamshell phone"
+    ],
+    "wiki": "Flip phone"
+   },
+   {
+    "name": "BlackBerry",
+    "aliases": [
+     "Blackberry"
+    ],
+    "wiki": "BlackBerry"
+   },
+   {
+    "name": "Palm Pilot",
+    "aliases": [
+     "PalmPilot",
+     "Palm"
+    ],
+    "wiki": "PalmPilot"
+   },
+   {
+    "name": "PDA",
+    "aliases": [
+     "Personal digital assistant"
+    ],
+    "wiki": "Personal digital assistant"
+   },
+   {
+    "name": "iPod",
+    "aliases": [
+     "iPod classic"
+    ],
+    "wiki": "IPod"
+   },
+   {
+    "name": "MP3 player",
+    "aliases": [],
+    "wiki": "Portable media player"
+   },
+   {
+    "name": "Typewriter",
+    "aliases": [],
+    "wiki": "Typewriter"
+   },
+   {
+    "name": "Fax machine",
+    "aliases": [
+     "Fax"
+    ],
+    "wiki": "Fax"
+   },
+   {
+    "name": "Film camera",
+    "aliases": [
+     "35mm camera"
+    ],
+    "wiki": "Movie camera"
+   },
+   {
+    "name": "Polaroid camera",
+    "aliases": [
+     "Polaroid",
+     "Instant camera"
+    ],
+    "wiki": "Instant camera"
+   },
+   {
+    "name": "Camcorder",
+    "aliases": [
+     "Video camera"
+    ],
+    "wiki": "Camcorder"
+   },
+   {
+    "name": "Overhead projector",
+    "aliases": [],
+    "wiki": "Overhead projector"
+   },
+   {
+    "name": "Slide projector",
+    "aliases": [],
+    "wiki": "Slide projector"
+   },
+   {
+    "name": "Betamax",
+    "aliases": [
+     "Beta"
+    ],
+    "wiki": "Betamax"
+   },
+   {
+    "name": "LaserDisc",
+    "aliases": [
+     "Laser disc"
+    ],
+    "wiki": "LaserDisc"
+   },
+   {
+    "name": "DVD player",
+    "aliases": [
+     "DVD"
+    ],
+    "wiki": "DVD player"
+   },
+   {
+    "name": "Blu-ray player",
+    "aliases": [
+     "Blu-ray"
+    ],
+    "wiki": "Blu-ray"
+   },
+   {
+    "name": "HD DVD",
+    "aliases": [],
+    "wiki": "HD DVD"
+   },
+   {
+    "name": "Zip drive",
+    "aliases": [
+     "Zip disk"
+    ],
+    "wiki": "Zip drive"
+   },
+   {
+    "name": "CRT monitor",
+    "aliases": [
+     "CRT"
+    ],
+    "wiki": "Cathode ray tube"
+   },
+   {
+    "name": "CRT television",
+    "aliases": [
+     "Tube TV"
+    ],
+    "wiki": "Television set"
+   },
+   {
+    "name": "Dial-up modem",
+    "aliases": [
+     "Modem",
+     "56k modem"
+    ],
+    "wiki": "Dial-up Internet access"
+   },
+   {
+    "name": "8-track",
+    "aliases": [
+     "8-track tape"
+    ],
+    "wiki": "8-track cartridge"
+   },
+   {
+    "name": "Record player",
+    "aliases": [
+     "Turntable"
+    ],
+    "wiki": "Phonograph"
+   },
+   {
+    "name": "Tamagotchi",
+    "aliases": [],
+    "wiki": "Tamagotchi"
+   },
+   {
+    "name": "Game Boy",
+    "aliases": [
+     "Gameboy"
+    ],
+    "wiki": "Game Boy"
+   },
+   {
+    "name": "Nokia 3310",
+    "aliases": [
+     "Nokia"
+    ],
+    "wiki": "Nokia 3310"
+   },
+   {
+    "name": "Answering machine",
+    "aliases": [
+     "Telephone answering machine"
+    ],
+    "wiki": "Answering machine"
+   },
+   {
+    "name": "Slide rule",
+    "aliases": [],
+    "wiki": "Slide rule"
+   },
+   {
+    "name": "Abacus",
+    "aliases": [],
+    "wiki": "Abacus"
+   },
+   {
+    "name": "Boombox",
+    "aliases": [
+     "Ghetto blaster"
+    ],
+    "wiki": "Boombox"
+   },
+   {
+    "name": "MiniDisc",
+    "aliases": [
+     "Mini disc"
+    ],
+    "wiki": "MiniDisc"
+   },
+   {
+    "name": "Zune",
+    "aliases": [
+     "Microsoft Zune"
+    ],
+    "wiki": "Zune"
+   },
+   {
+    "name": "Flip video camera",
+    "aliases": [
+     "Flip camera"
+    ],
+    "wiki": "Flip Video"
+   },
+   {
+    "name": "Netbook",
+    "aliases": [],
+    "wiki": "Netbook"
+   },
+   {
+    "name": "Sidekick",
+    "aliases": [
+     "T-Mobile Sidekick"
+    ],
+    "wiki": "T-Mobile Sidekick"
+   },
+   {
+    "name": "Calculator watch",
+    "aliases": [],
+    "wiki": "Calculator watch"
+   },
+   {
+    "name": "Cordless phone",
+    "aliases": [],
+    "wiki": "Cordless telephone"
+   },
+   {
+    "name": "Flashcube",
+    "aliases": [
+     "Flash cube"
+    ],
+    "wiki": "Flash (photography)"
+   },
+   {
+    "name": "Rolodex",
+    "aliases": [],
+    "wiki": "Rolodex"
+   },
+   {
+    "name": "Dictaphone",
+    "aliases": [],
+    "wiki": "Dictaphone"
+   },
+   {
+    "name": "CB radio",
+    "aliases": [
+     "Citizens band radio"
+    ],
+    "wiki": "Citizens band radio"
+   },
+   {
+    "name": "Windows Phone",
+    "aliases": [],
+    "wiki": "Windows Phone"
+   },
+   {
+    "name": "Google Glass",
+    "aliases": [],
+    "wiki": "Google Glass"
+   },
+   {
+    "name": "Dot matrix printer",
+    "aliases": [
+     "Dot-matrix printer"
+    ],
+    "wiki": "Dot matrix printing"
+   },
+   {
+    "name": "Game Gear",
+    "aliases": [
+     "Sega Game Gear"
+    ],
+    "wiki": "Game Gear"
+   },
+   {
+    "name": "Virtual Boy",
+    "aliases": [],
+    "wiki": "Virtual Boy"
+   },
+   {
+    "name": "Dreamcast",
+    "aliases": [
+     "Sega Dreamcast"
+    ],
+    "wiki": "Dreamcast"
+   },
+   {
+    "name": "Tape recorder",
+    "aliases": [
+     "Reel-to-reel"
+    ],
+    "wiki": "Tape recorder"
+   },
+   {
+    "name": "View-Master",
+    "aliases": [
+     "Viewmaster"
+    ],
+    "wiki": "View-Master"
+   },
+   {
+    "name": "Kodak Instamatic",
+    "aliases": [
+     "Instamatic"
+    ],
+    "wiki": "Instamatic"
+   },
+   {
+    "name": "Disposable camera",
+    "aliases": [
+     "Single-use camera"
+    ],
+    "wiki": "Disposable camera"
+   },
+   {
+    "name": "iPod shuffle",
+    "aliases": [
+     "Shuffle"
+    ],
+    "wiki": "IPod Shuffle"
+   },
+   {
+    "name": "Palm Treo",
+    "aliases": [
+     "Treo"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Television antenna",
+    "aliases": [
+     "Rabbit ears"
+    ],
+    "wiki": "Television antenna"
+   },
+   {
+    "name": "Cable box",
+    "aliases": [],
+    "wiki": "Set-top box"
+   },
+   {
+    "name": "TiVo",
+    "aliases": [],
+    "wiki": "TiVo"
+   },
+   {
+    "name": "Microfiche reader",
+    "aliases": [
+     "Microfiche"
+    ],
+    "wiki": "Microform"
+   },
+   {
+    "name": "Telegraph",
+    "aliases": [
+     "Telegraph machine"
+    ],
+    "wiki": "Electrical telegraph"
+   },
+   {
+    "name": "Pocket organizer",
+    "aliases": [
+     "Organizer"
+    ],
+    "wiki": "Personal organizer"
+   },
+   {
+    "name": "Garmin",
+    "aliases": [
+     "GPS device"
+    ],
+    "wiki": "Satellite navigation"
+   },
+   {
+    "name": "Landline",
+    "aliases": [
+     "Landline phone"
+    ],
+    "wiki": "Landline"
+   },
+   {
+    "name": "Super Nintendo",
+    "aliases": [
+     "SNES"
+    ],
+    "wiki": "Super Nintendo Entertainment System"
+   },
+   {
+    "name": "Nintendo 64",
+    "aliases": [
+     "N64"
+    ],
+    "wiki": "Nintendo 64"
+   },
+   {
+    "name": "Sega Genesis",
+    "aliases": [
+     "Mega Drive"
+    ],
+    "wiki": "Sega Genesis"
+   },
+   {
+    "name": "Atari 2600",
+    "aliases": [],
+    "wiki": "Atari 2600"
+   },
+   {
+    "name": "PlayStation 2",
+    "aliases": [
+     "PS2"
+    ],
+    "wiki": "PlayStation 2"
+   },
+   {
+    "name": "Etch A Sketch",
+    "aliases": [],
+    "wiki": "Etch A Sketch"
+   },
+   {
+    "name": "Mimeograph",
+    "aliases": [],
+    "wiki": "Mimeograph"
+   },
+   {
+    "name": "Carbon paper",
+    "aliases": [],
+    "wiki": "Carbon paper"
+   }
+  ]
+ },
+ "Name a tech founder": {
+  "surnames": true,
+  "answers": [
+   {
+    "name": "Steve Jobs",
+    "aliases": [],
+    "wiki": "Steve Jobs"
+   },
+   {
+    "name": "Bill Gates",
+    "aliases": [],
+    "wiki": "Bill Gates"
+   },
+   {
+    "name": "Mark Zuckerberg",
+    "aliases": [],
+    "wiki": "Mark Zuckerberg"
+   },
+   {
+    "name": "Elon Musk",
+    "aliases": [],
+    "wiki": "Elon Musk"
+   },
+   {
+    "name": "Jeff Bezos",
+    "aliases": [],
+    "wiki": "Jeff Bezos"
+   },
+   {
+    "name": "Larry Page",
+    "aliases": [],
+    "wiki": "Larry Page"
+   },
+   {
+    "name": "Sergey Brin",
+    "aliases": [],
+    "wiki": "Sergey Brin"
+   },
+   {
+    "name": "Steve Wozniak",
+    "aliases": [
+     "Woz"
+    ],
+    "wiki": "Steve Wozniak"
+   },
+   {
+    "name": "Jack Dorsey",
+    "aliases": [],
+    "wiki": "Jack Dorsey"
+   },
+   {
+    "name": "Larry Ellison",
+    "aliases": [],
+    "wiki": "Larry Ellison"
+   },
+   {
+    "name": "Michael Dell",
+    "aliases": [],
+    "wiki": "Michael Dell"
+   },
+   {
+    "name": "Paul Allen",
+    "aliases": [],
+    "wiki": "Paul Allen"
+   },
+   {
+    "name": "Reed Hastings",
+    "aliases": [],
+    "wiki": "Reed Hastings"
+   },
+   {
+    "name": "Brian Chesky",
+    "aliases": [],
+    "wiki": "Brian Chesky"
+   },
+   {
+    "name": "Travis Kalanick",
+    "aliases": [],
+    "wiki": "Travis Kalanick"
+   },
+   {
+    "name": "Sam Altman",
+    "aliases": [],
+    "wiki": "Sam Altman"
+   },
+   {
+    "name": "Evan Spiegel",
+    "aliases": [],
+    "wiki": "Evan Spiegel"
+   },
+   {
+    "name": "Jack Ma",
+    "aliases": [],
+    "wiki": "Jack Ma"
+   },
+   {
+    "name": "Pony Ma",
+    "aliases": [
+     "Ma Huateng"
+    ],
+    "wiki": "Pony Ma"
+   },
+   {
+    "name": "Jensen Huang",
+    "aliases": [],
+    "wiki": "Jensen Huang"
+   },
+   {
+    "name": "Peter Thiel",
+    "aliases": [],
+    "wiki": "Peter Thiel"
+   },
+   {
+    "name": "Reid Hoffman",
+    "aliases": [],
+    "wiki": "Reid Hoffman"
+   },
+   {
+    "name": "Max Levchin",
+    "aliases": [],
+    "wiki": "Max Levchin"
+   },
+   {
+    "name": "Jimmy Wales",
+    "aliases": [],
+    "wiki": "Jimmy Wales"
+   },
+   {
+    "name": "Larry Sanger",
+    "aliases": [],
+    "wiki": "Larry Sanger"
+   },
+   {
+    "name": "Pierre Omidyar",
+    "aliases": [],
+    "wiki": "Pierre Omidyar"
+   },
+   {
+    "name": "David Packard",
+    "aliases": [],
+    "wiki": "David Packard"
+   },
+   {
+    "name": "Bill Hewlett",
+    "aliases": [
+     "William Hewlett"
+    ],
+    "wiki": "Bill Hewlett"
+   },
+   {
+    "name": "Gordon Moore",
+    "aliases": [],
+    "wiki": "Gordon Moore"
+   },
+   {
+    "name": "Robert Noyce",
+    "aliases": [],
+    "wiki": "Robert Noyce"
+   },
+   {
+    "name": "Andy Grove",
+    "aliases": [],
+    "wiki": "Andrew Grove"
+   },
+   {
+    "name": "Masayoshi Son",
+    "aliases": [],
+    "wiki": "Masayoshi Son"
+   },
+   {
+    "name": "Jan Koum",
+    "aliases": [],
+    "wiki": "Jan Koum"
+   },
+   {
+    "name": "Brian Acton",
+    "aliases": [],
+    "wiki": "Brian Acton"
+   },
+   {
+    "name": "Kevin Systrom",
+    "aliases": [],
+    "wiki": "Kevin Systrom"
+   },
+   {
+    "name": "Mike Krieger",
+    "aliases": [],
+    "wiki": "Mike Krieger"
+   },
+   {
+    "name": "Ben Silbermann",
+    "aliases": [],
+    "wiki": "Ben Silbermann"
+   },
+   {
+    "name": "Daniel Ek",
+    "aliases": [],
+    "wiki": "Daniel Ek"
+   },
+   {
+    "name": "Drew Houston",
+    "aliases": [],
+    "wiki": "Drew Houston"
+   },
+   {
+    "name": "Stewart Butterfield",
+    "aliases": [],
+    "wiki": "Stewart Butterfield"
+   },
+   {
+    "name": "Tony Hsieh",
+    "aliases": [],
+    "wiki": "Tony Hsieh"
+   },
+   {
+    "name": "Jerry Yang",
+    "aliases": [],
+    "wiki": "Jerry Yang"
+   },
+   {
+    "name": "David Filo",
+    "aliases": [],
+    "wiki": "David Filo"
+   },
+   {
+    "name": "Steve Chen",
+    "aliases": [],
+    "wiki": "Steve Chen"
+   },
+   {
+    "name": "Chad Hurley",
+    "aliases": [],
+    "wiki": "Chad Hurley"
+   },
+   {
+    "name": "Jawed Karim",
+    "aliases": [],
+    "wiki": "Jawed Karim"
+   },
+   {
+    "name": "Dustin Moskovitz",
+    "aliases": [],
+    "wiki": "Dustin Moskovitz"
+   },
+   {
+    "name": "Eduardo Saverin",
+    "aliases": [],
+    "wiki": "Eduardo Saverin"
+   },
+   {
+    "name": "Chris Hughes",
+    "aliases": [],
+    "wiki": "Chris Hughes"
+   },
+   {
+    "name": "Sean Parker",
+    "aliases": [],
+    "wiki": "Sean Parker"
+   },
+   {
+    "name": "Shawn Fanning",
+    "aliases": [],
+    "wiki": "Shawn Fanning"
+   },
+   {
+    "name": "Marc Benioff",
+    "aliases": [],
+    "wiki": "Marc Benioff"
+   },
+   {
+    "name": "Evan Williams",
+    "aliases": [
+     "Ev Williams"
+    ],
+    "wiki": "Evan Williams (internet entrepreneur)"
+   },
+   {
+    "name": "Biz Stone",
+    "aliases": [],
+    "wiki": "Biz Stone"
+   },
+   {
+    "name": "Noah Glass",
+    "aliases": [],
+    "wiki": "Noah Glass"
+   },
+   {
+    "name": "Patrick Collison",
+    "aliases": [],
+    "wiki": "Patrick Collison"
+   },
+   {
+    "name": "John Collison",
+    "aliases": [],
+    "wiki": "John Collison"
+   },
+   {
+    "name": "Whitney Wolfe Herd",
+    "aliases": [],
+    "wiki": "Whitney Wolfe Herd"
+   },
+   {
+    "name": "Pavel Durov",
+    "aliases": [],
+    "wiki": "Pavel Durov"
+   },
+   {
+    "name": "Linus Torvalds",
+    "aliases": [],
+    "wiki": "Linus Torvalds"
+   },
+   {
+    "name": "Richard Stallman",
+    "aliases": [],
+    "wiki": "Richard Stallman"
+   },
+   {
+    "name": "Marc Andreessen",
+    "aliases": [],
+    "wiki": "Marc Andreessen"
+   },
+   {
+    "name": "Jim Clark",
+    "aliases": [],
+    "wiki": "James H. Clark"
+   },
+   {
+    "name": "Alexis Ohanian",
+    "aliases": [],
+    "wiki": "Alexis Ohanian"
+   },
+   {
+    "name": "Steve Huffman",
+    "aliases": [],
+    "wiki": "Steve Huffman"
+   },
+   {
+    "name": "Palmer Luckey",
+    "aliases": [],
+    "wiki": "Palmer Luckey"
+   },
+   {
+    "name": "Demis Hassabis",
+    "aliases": [],
+    "wiki": "Demis Hassabis"
+   },
+   {
+    "name": "Dario Amodei",
+    "aliases": [],
+    "wiki": "Dario Amodei"
+   },
+   {
+    "name": "Ilya Sutskever",
+    "aliases": [],
+    "wiki": "Ilya Sutskever"
+   },
+   {
+    "name": "Elizabeth Holmes",
+    "aliases": [],
+    "wiki": "Elizabeth Holmes"
+   },
+   {
+    "name": "Sam Bankman-Fried",
+    "aliases": [
+     "SBF"
+    ],
+    "wiki": "Sam Bankman-Fried"
+   },
+   {
+    "name": "Adam Neumann",
+    "aliases": [],
+    "wiki": "Adam Neumann"
+   },
+   {
+    "name": "Ben Horowitz",
+    "aliases": [],
+    "wiki": "Ben Horowitz"
+   },
+   {
+    "name": "Garrett Camp",
+    "aliases": [],
+    "wiki": "Garrett Camp"
+   },
+   {
+    "name": "Logan Green",
+    "aliases": [],
+    "wiki": "Logan Green"
+   },
+   {
+    "name": "Brian Armstrong",
+    "aliases": [],
+    "wiki": "Brian Armstrong (businessman)"
+   },
+   {
+    "name": "Vitalik Buterin",
+    "aliases": [],
+    "wiki": "Vitalik Buterin"
+   },
+   {
+    "name": "Changpeng Zhao",
+    "aliases": [
+     "CZ"
+    ],
+    "wiki": "Changpeng Zhao"
+   },
+   {
+    "name": "Satoshi Nakamoto",
+    "aliases": [],
+    "wiki": "Satoshi Nakamoto"
+   },
+   {
+    "name": "Nolan Bushnell",
+    "aliases": [],
+    "wiki": "Nolan Bushnell"
+   },
+   {
+    "name": "Trip Hawkins",
+    "aliases": [],
+    "wiki": "Trip Hawkins"
+   },
+   {
+    "name": "Gabe Newell",
+    "aliases": [],
+    "wiki": "Gabe Newell"
+   },
+   {
+    "name": "Jack Tramiel",
+    "aliases": [],
+    "wiki": "Jack Tramiel"
+   },
+   {
+    "name": "Ken Olsen",
+    "aliases": [],
+    "wiki": "Ken Olsen"
+   },
+   {
+    "name": "Seymour Cray",
+    "aliases": [],
+    "wiki": "Seymour Cray"
+   },
+   {
+    "name": "Herman Hollerith",
+    "aliases": [],
+    "wiki": "Herman Hollerith"
+   },
+   {
+    "name": "Thomas Watson",
+    "aliases": [
+     "Thomas J. Watson"
+    ],
+    "wiki": "Thomas J. Watson"
+   },
+   {
+    "name": "Michael Bloomberg",
+    "aliases": [],
+    "wiki": "Michael Bloomberg"
+   },
+   {
+    "name": "Scott McNealy",
+    "aliases": [],
+    "wiki": "Scott McNealy"
+   },
+   {
+    "name": "Andy Bechtolsheim",
+    "aliases": [],
+    "wiki": "Andy Bechtolsheim"
+   },
+   {
+    "name": "Bob Metcalfe",
+    "aliases": [],
+    "wiki": "Robert Metcalfe"
+   },
+   {
+    "name": "Tom Anderson",
+    "aliases": [],
+    "wiki": "Tom Anderson"
+   },
+   {
+    "name": "Chris DeWolfe",
+    "aliases": [],
+    "wiki": "Chris DeWolfe"
+   },
+   {
+    "name": "Mike Cannon-Brookes",
+    "aliases": [],
+    "wiki": "Mike Cannon-Brookes"
+   },
+   {
+    "name": "Scott Farquhar",
+    "aliases": [],
+    "wiki": "Scott Farquhar"
+   },
+   {
+    "name": "Joe Gebbia",
+    "aliases": [],
+    "wiki": "Joe Gebbia"
+   },
+   {
+    "name": "Nathan Blecharczyk",
+    "aliases": [],
+    "wiki": "Nathan Blecharczyk"
+   },
+   {
+    "name": "Zhang Yiming",
+    "aliases": [],
+    "wiki": "Zhang Yiming"
+   },
+   {
+    "name": "Lei Jun",
+    "aliases": [],
+    "wiki": "Lei Jun"
+   },
+   {
+    "name": "Robin Li",
+    "aliases": [
+     "Li Yanhong"
+    ],
+    "wiki": "Robin Li"
+   },
+   {
+    "name": "Ren Zhengfei",
+    "aliases": [],
+    "wiki": "Ren Zhengfei"
+   },
+   {
+    "name": "Colin Huang",
+    "aliases": [],
+    "wiki": "Colin Huang"
+   },
+   {
+    "name": "Richard Liu",
+    "aliases": [
+     "Liu Qiangdong"
+    ],
+    "wiki": "Liu Qiangdong"
+   },
+   {
+    "name": "Bobby Murphy",
+    "aliases": [],
+    "wiki": "Bobby Murphy"
+   },
+   {
+    "name": "Tobi Lütke",
+    "aliases": [
+     "Tobias Lutke"
+    ],
+    "wiki": "Tobias Lütke"
+   },
+   {
+    "name": "Ryan Cohen",
+    "aliases": [],
+    "wiki": "Ryan Cohen"
+   },
+   {
+    "name": "Kevin Rose",
+    "aliases": [],
+    "wiki": "Kevin Rose"
+   },
+   {
+    "name": "Matt Mullenweg",
+    "aliases": [],
+    "wiki": "Matt Mullenweg"
+   },
+   {
+    "name": "Mark Cuban",
+    "aliases": [],
+    "wiki": "Mark Cuban"
+   },
+   {
+    "name": "Steve Case",
+    "aliases": [],
+    "wiki": "Steve Case"
+   },
+   {
+    "name": "Craig Newmark",
+    "aliases": [],
+    "wiki": "Craig Newmark"
+   },
+   {
+    "name": "Gary Kildall",
+    "aliases": [],
+    "wiki": "Gary Kildall"
+   },
+   {
+    "name": "Michael Saylor",
+    "aliases": [],
+    "wiki": "Michael J. Saylor"
+   },
+   {
+    "name": "Bill Joy",
+    "aliases": [],
+    "wiki": "Bill Joy"
+   },
+   {
+    "name": "Vinod Khosla",
+    "aliases": [],
+    "wiki": "Vinod Khosla"
+   },
+   {
+    "name": "Mustafa Suleyman",
+    "aliases": [],
+    "wiki": "Mustafa Suleyman"
+   },
+   {
+    "name": "Mira Murati",
+    "aliases": [],
+    "wiki": "Mira Murati"
+   },
+   {
+    "name": "Greg Brockman",
+    "aliases": [],
+    "wiki": "Greg Brockman"
+   },
+   {
+    "name": "Aravind Srinivas",
+    "aliases": [],
+    "wiki": "Perplexity AI"
+   },
+   {
+    "name": "Arthur Mensch",
+    "aliases": [],
+    "wiki": "Arthur Mensch"
+   },
+   {
+    "name": "Alexandr Wang",
+    "aliases": [],
+    "wiki": "Alexandr Wang"
+   },
+   {
+    "name": "Parker Conrad",
+    "aliases": [],
+    "wiki": "Parker Conrad"
+   },
+   {
+    "name": "Dylan Field",
+    "aliases": [],
+    "wiki": "Dylan Field"
+   },
+   {
+    "name": "Melanie Perkins",
+    "aliases": [],
+    "wiki": "Melanie Perkins"
+   },
+   {
+    "name": "Tom Siebel",
+    "aliases": [],
+    "wiki": "Thomas Siebel"
+   },
+   {
+    "name": "Alex Karp",
+    "aliases": [],
+    "wiki": "Alex Karp"
+   },
+   {
+    "name": "Tim Berners-Lee",
+    "aliases": [
+     "Berners-Lee"
+    ],
+    "wiki": "Tim Berners-Lee"
+   }
+  ]
+ },
+ "Name an aviation pioneer": {
+  "surnames": true,
+  "answers": [
+   {
+    "name": "Wright brothers",
+    "aliases": [
+     "Orville Wright",
+     "Wilbur Wright",
+     "The Wright Brothers"
+    ],
+    "wiki": "Wright brothers"
+   },
+   {
+    "name": "Amelia Earhart",
+    "aliases": [],
+    "wiki": "Amelia Earhart"
+   },
+   {
+    "name": "Charles Lindbergh",
+    "aliases": [],
+    "wiki": "Charles Lindbergh"
+   },
+   {
+    "name": "Louis Blériot",
+    "aliases": [
+     "Louis Bleriot"
+    ],
+    "wiki": "Louis Blériot"
+   },
+   {
+    "name": "Alberto Santos-Dumont",
+    "aliases": [],
+    "wiki": "Alberto Santos-Dumont"
+   },
+   {
+    "name": "Otto Lilienthal",
+    "aliases": [],
+    "wiki": "Otto Lilienthal"
+   },
+   {
+    "name": "George Cayley",
+    "aliases": [
+     "Sir George Cayley"
+    ],
+    "wiki": "George Cayley"
+   },
+   {
+    "name": "Chuck Yeager",
+    "aliases": [],
+    "wiki": "Chuck Yeager"
+   },
+   {
+    "name": "Howard Hughes",
+    "aliases": [],
+    "wiki": "Howard Hughes"
+   },
+   {
+    "name": "Igor Sikorsky",
+    "aliases": [],
+    "wiki": "Igor Sikorsky"
+   },
+   {
+    "name": "Glenn Curtiss",
+    "aliases": [],
+    "wiki": "Glenn Curtiss"
+   },
+   {
+    "name": "Samuel Langley",
+    "aliases": [
+     "Samuel Pierpont Langley"
+    ],
+    "wiki": "Samuel Langley"
+   },
+   {
+    "name": "Octave Chanute",
+    "aliases": [],
+    "wiki": "Octave Chanute"
+   },
+   {
+    "name": "Montgolfier brothers",
+    "aliases": [
+     "Joseph-Michel Montgolfier",
+     "Jacques-Étienne Montgolfier"
+    ],
+    "wiki": "Montgolfier brothers"
+   },
+   {
+    "name": "Jean-Pierre Blanchard",
+    "aliases": [],
+    "wiki": "Jean-Pierre Blanchard"
+   },
+   {
+    "name": "Pilâtre de Rozier",
+    "aliases": [
+     "Jean-François Pilâtre de Rozier"
+    ],
+    "wiki": "Jean-François Pilâtre de Rozier"
+   },
+   {
+    "name": "Ferdinand von Zeppelin",
+    "aliases": [
+     "Count Zeppelin"
+    ],
+    "wiki": "Ferdinand von Zeppelin"
+   },
+   {
+    "name": "Anthony Fokker",
+    "aliases": [],
+    "wiki": "Anthony Fokker"
+   },
+   {
+    "name": "Claude Dornier",
+    "aliases": [],
+    "wiki": "Claude Dornier"
+   },
+   {
+    "name": "Hugo Junkers",
+    "aliases": [],
+    "wiki": "Hugo Junkers"
+   },
+   {
+    "name": "Willy Messerschmitt",
+    "aliases": [],
+    "wiki": "Willy Messerschmitt"
+   },
+   {
+    "name": "Frank Whittle",
+    "aliases": [],
+    "wiki": "Frank Whittle"
+   },
+   {
+    "name": "Hans von Ohain",
+    "aliases": [],
+    "wiki": "Hans von Ohain"
+   },
+   {
+    "name": "Bessie Coleman",
+    "aliases": [],
+    "wiki": "Bessie Coleman"
+   },
+   {
+    "name": "Jacqueline Cochran",
+    "aliases": [],
+    "wiki": "Jacqueline Cochran"
+   },
+   {
+    "name": "Harriet Quimby",
+    "aliases": [],
+    "wiki": "Harriet Quimby"
+   },
+   {
+    "name": "Amy Johnson",
+    "aliases": [],
+    "wiki": "Amy Johnson"
+   },
+   {
+    "name": "Beryl Markham",
+    "aliases": [],
+    "wiki": "Beryl Markham"
+   },
+   {
+    "name": "Jean Batten",
+    "aliases": [],
+    "wiki": "Jean Batten"
+   },
+   {
+    "name": "Wiley Post",
+    "aliases": [],
+    "wiki": "Wiley Post"
+   },
+   {
+    "name": "Jimmy Doolittle",
+    "aliases": [],
+    "wiki": "Jimmy Doolittle"
+   },
+   {
+    "name": "Eddie Rickenbacker",
+    "aliases": [],
+    "wiki": "Eddie Rickenbacker"
+   },
+   {
+    "name": "Red Baron",
+    "aliases": [
+     "Manfred von Richthofen"
+    ],
+    "wiki": "Manfred von Richthofen"
+   },
+   {
+    "name": "Roland Garros",
+    "aliases": [],
+    "wiki": "Roland Garros (aviator)"
+   },
+   {
+    "name": "Henri Farman",
+    "aliases": [],
+    "wiki": "Henri Farman"
+   },
+   {
+    "name": "Gabriel Voisin",
+    "aliases": [],
+    "wiki": "Gabriel Voisin"
+   },
+   {
+    "name": "Charles Rolls",
+    "aliases": [],
+    "wiki": "Charles Rolls"
+   },
+   {
+    "name": "Alliott Verdon Roe",
+    "aliases": [
+     "A. V. Roe"
+    ],
+    "wiki": "Alliott Verdon Roe"
+   },
+   {
+    "name": "Geoffrey de Havilland",
+    "aliases": [],
+    "wiki": "Geoffrey de Havilland"
+   },
+   {
+    "name": "Thomas Sopwith",
+    "aliases": [],
+    "wiki": "Thomas Sopwith"
+   },
+   {
+    "name": "Glenn L. Martin",
+    "aliases": [
+     "Glenn Martin"
+    ],
+    "wiki": "Glenn L. Martin"
+   },
+   {
+    "name": "William Boeing",
+    "aliases": [],
+    "wiki": "William E. Boeing"
+   },
+   {
+    "name": "Donald Douglas",
+    "aliases": [],
+    "wiki": "Donald Wills Douglas Sr."
+   },
+   {
+    "name": "Jack Northrop",
+    "aliases": [],
+    "wiki": "Jack Northrop"
+   },
+   {
+    "name": "Clyde Cessna",
+    "aliases": [],
+    "wiki": "Clyde Cessna"
+   },
+   {
+    "name": "Walter Beech",
+    "aliases": [],
+    "wiki": "Walter Beech"
+   },
+   {
+    "name": "Bill Lear",
+    "aliases": [],
+    "wiki": "Bill Lear"
+   },
+   {
+    "name": "Burt Rutan",
+    "aliases": [],
+    "wiki": "Burt Rutan"
+   },
+   {
+    "name": "Andrei Tupolev",
+    "aliases": [],
+    "wiki": "Andrei Tupolev"
+   },
+   {
+    "name": "Louis Breguet",
+    "aliases": [],
+    "wiki": "Louis Charles Breguet"
+   },
+   {
+    "name": "Henri Giffard",
+    "aliases": [],
+    "wiki": "Henri Giffard"
+   },
+   {
+    "name": "Clément Ader",
+    "aliases": [],
+    "wiki": "Clément Ader"
+   },
+   {
+    "name": "Alexander Mozhaysky",
+    "aliases": [],
+    "wiki": "Alexander Mozhaysky"
+   },
+   {
+    "name": "Karl Jatho",
+    "aliases": [],
+    "wiki": "Karl Jatho"
+   },
+   {
+    "name": "Gustave Whitehead",
+    "aliases": [],
+    "wiki": "Gustave Whitehead"
+   },
+   {
+    "name": "Richard Pearse",
+    "aliases": [],
+    "wiki": "Richard Pearse"
+   },
+   {
+    "name": "Percy Pilcher",
+    "aliases": [],
+    "wiki": "Percy Pilcher"
+   },
+   {
+    "name": "John Stringfellow",
+    "aliases": [],
+    "wiki": "John Stringfellow"
+   },
+   {
+    "name": "William Henson",
+    "aliases": [],
+    "wiki": "William Samuel Henson"
+   },
+   {
+    "name": "Jacob Ellehammer",
+    "aliases": [],
+    "wiki": "Jacob Ellehammer"
+   },
+   {
+    "name": "Traian Vuia",
+    "aliases": [],
+    "wiki": "Traian Vuia"
+   },
+   {
+    "name": "Henri Coandă",
+    "aliases": [
+     "Henri Coanda"
+    ],
+    "wiki": "Henri Coandă"
+   },
+   {
+    "name": "Hubert Latham",
+    "aliases": [],
+    "wiki": "Hubert Latham"
+   },
+   {
+    "name": "Alcock and Brown",
+    "aliases": [
+     "John Alcock",
+     "Arthur Whitten Brown"
+    ],
+    "wiki": "Transatlantic flight of Alcock and Brown"
+   },
+   {
+    "name": "Richard Byrd",
+    "aliases": [
+     "Richard E. Byrd"
+    ],
+    "wiki": "Richard E. Byrd"
+   },
+   {
+    "name": "Charles Kingsford Smith",
+    "aliases": [],
+    "wiki": "Charles Kingsford Smith"
+   },
+   {
+    "name": "Bert Hinkler",
+    "aliases": [],
+    "wiki": "Bert Hinkler"
+   },
+   {
+    "name": "Raymonde de Laroche",
+    "aliases": [],
+    "wiki": "Raymonde de Laroche"
+   },
+   {
+    "name": "Hélène Dutrieu",
+    "aliases": [],
+    "wiki": "Hélène Dutrieu"
+   },
+   {
+    "name": "Sabiha Gökçen",
+    "aliases": [],
+    "wiki": "Sabiha Gökçen"
+   },
+   {
+    "name": "Hanna Reitsch",
+    "aliases": [],
+    "wiki": "Hanna Reitsch"
+   },
+   {
+    "name": "Juan de la Cierva",
+    "aliases": [],
+    "wiki": "Juan de la Cierva"
+   },
+   {
+    "name": "Jorge Chávez",
+    "aliases": [],
+    "wiki": "Jorge Chávez"
+   },
+   {
+    "name": "Lincoln Beachey",
+    "aliases": [],
+    "wiki": "Lincoln Beachey"
+   },
+   {
+    "name": "Calbraith Perry Rodgers",
+    "aliases": [
+     "Cal Rodgers"
+    ],
+    "wiki": "Calbraith Perry Rodgers"
+   },
+   {
+    "name": "Eugene Ely",
+    "aliases": [],
+    "wiki": "Eugene Burton Ely"
+   },
+   {
+    "name": "Billy Mitchell",
+    "aliases": [],
+    "wiki": "Billy Mitchell"
+   },
+   {
+    "name": "Hap Arnold",
+    "aliases": [
+     "Henry H. Arnold"
+    ],
+    "wiki": "Henry H. Arnold"
+   },
+   {
+    "name": "Ruth Law",
+    "aliases": [],
+    "wiki": "Ruth Law Oliver"
+   },
+   {
+    "name": "Katherine Stinson",
+    "aliases": [],
+    "wiki": "Katherine Stinson"
+   },
+   {
+    "name": "Pancho Barnes",
+    "aliases": [],
+    "wiki": "Pancho Barnes"
+   },
+   {
+    "name": "Louise Thaden",
+    "aliases": [],
+    "wiki": "Louise Thaden"
+   },
+   {
+    "name": "Harry Hawker",
+    "aliases": [],
+    "wiki": "Harry Hawker"
+   },
+   {
+    "name": "Frederick Handley Page",
+    "aliases": [],
+    "wiki": "Frederick Handley Page"
+   },
+   {
+    "name": "Robert Esnault-Pelterie",
+    "aliases": [],
+    "wiki": "Robert Esnault-Pelterie"
+   },
+   {
+    "name": "Ernst Heinkel",
+    "aliases": [],
+    "wiki": "Ernst Heinkel"
+   },
+   {
+    "name": "Paul Cornu",
+    "aliases": [],
+    "wiki": "Paul Cornu"
+   },
+   {
+    "name": "Wilhelm Kress",
+    "aliases": [],
+    "wiki": "Wilhelm Kress"
+   },
+   {
+    "name": "Lawrence Hargrave",
+    "aliases": [],
+    "wiki": "Lawrence Hargrave"
+   },
+   {
+    "name": "Leonardo da Vinci",
+    "aliases": [
+     "Da Vinci"
+    ],
+    "wiki": "Leonardo da Vinci"
+   },
+   {
+    "name": "Jean Mermoz",
+    "aliases": [],
+    "wiki": "Jean Mermoz"
+   },
+   {
+    "name": "Antoine de Saint-Exupéry",
+    "aliases": [
+     "Saint-Exupery"
+    ],
+    "wiki": "Antoine de Saint-Exupéry"
+   },
+   {
+    "name": "Ruth Nichols",
+    "aliases": [],
+    "wiki": "Ruth Rowland Nichols"
+   },
+   {
+    "name": "Elinor Smith",
+    "aliases": [],
+    "wiki": "Elinor Smith"
+   },
+   {
+    "name": "Maryse Bastié",
+    "aliases": [],
+    "wiki": "Maryse Bastié"
+   },
+   {
+    "name": "Auguste Piccard",
+    "aliases": [],
+    "wiki": "Auguste Piccard"
+   }
+  ]
+ },
+ "Name a famous aircraft": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Concorde",
+    "aliases": [],
+    "wiki": "Concorde"
+   },
+   {
+    "name": "Boeing 747",
+    "aliases": [
+     "Jumbo Jet",
+     "747",
+     "Jumbo jet"
+    ],
+    "wiki": "Boeing 747"
+   },
+   {
+    "name": "Spirit of St. Louis",
+    "aliases": [
+     "Spirit of Saint Louis"
+    ],
+    "wiki": "Spirit of St. Louis"
+   },
+   {
+    "name": "Wright Flyer",
+    "aliases": [
+     "Wright Flyer I",
+     "Kitty Hawk"
+    ],
+    "wiki": "Wright Flyer"
+   },
+   {
+    "name": "Spitfire",
+    "aliases": [
+     "Supermarine Spitfire"
+    ],
+    "wiki": "Supermarine Spitfire"
+   },
+   {
+    "name": "Enola Gay",
+    "aliases": [],
+    "wiki": "Enola Gay"
+   },
+   {
+    "name": "Air Force One",
+    "aliases": [],
+    "wiki": "Air Force One"
+   },
+   {
+    "name": "SR-71 Blackbird",
+    "aliases": [
+     "Blackbird"
+    ],
+    "wiki": "Lockheed SR-71 Blackbird"
+   },
+   {
+    "name": "F-16",
+    "aliases": [
+     "F-16 Fighting Falcon",
+     "Fighting Falcon"
+    ],
+    "wiki": "General Dynamics F-16 Fighting Falcon"
+   },
+   {
+    "name": "F-22 Raptor",
+    "aliases": [
+     "Raptor"
+    ],
+    "wiki": "Lockheed Martin F-22 Raptor"
+   },
+   {
+    "name": "F-35",
+    "aliases": [
+     "F-35 Lightning II",
+     "Lightning II"
+    ],
+    "wiki": "Lockheed Martin F-35 Lightning II"
+   },
+   {
+    "name": "B-52",
+    "aliases": [
+     "B-52 Stratofortress",
+     "Stratofortress"
+    ],
+    "wiki": "Boeing B-52 Stratofortress"
+   },
+   {
+    "name": "B-2 Spirit",
+    "aliases": [
+     "B-2",
+     "Stealth Bomber"
+    ],
+    "wiki": "Northrop B-2 Spirit"
+   },
+   {
+    "name": "B-17",
+    "aliases": [
+     "B-17 Flying Fortress",
+     "Flying Fortress"
+    ],
+    "wiki": "Boeing B-17 Flying Fortress"
+   },
+   {
+    "name": "Hindenburg",
+    "aliases": [
+     "LZ 129 Hindenburg"
+    ],
+    "wiki": "LZ 129 Hindenburg"
+   },
+   {
+    "name": "Airbus A380",
+    "aliases": [
+     "A380"
+    ],
+    "wiki": "Airbus A380"
+   },
+   {
+    "name": "Boeing 737",
+    "aliases": [
+     "737"
+    ],
+    "wiki": "Boeing 737"
+   },
+   {
+    "name": "Boeing 787",
+    "aliases": [
+     "Dreamliner",
+     "787 Dreamliner"
+    ],
+    "wiki": "Boeing 787 Dreamliner"
+   },
+   {
+    "name": "Boeing 707",
+    "aliases": [
+     "707"
+    ],
+    "wiki": "Boeing 707"
+   },
+   {
+    "name": "Douglas DC-3",
+    "aliases": [
+     "DC-3"
+    ],
+    "wiki": "Douglas DC-3"
+   },
+   {
+    "name": "Cessna 172",
+    "aliases": [
+     "Cessna"
+    ],
+    "wiki": "Cessna 172"
+   },
+   {
+    "name": "Messerschmitt Bf 109",
+    "aliases": [
+     "Bf 109",
+     "Me 109"
+    ],
+    "wiki": "Messerschmitt Bf 109"
+   },
+   {
+    "name": "Mitsubishi Zero",
+    "aliases": [
+     "Zero",
+     "A6M Zero"
+    ],
+    "wiki": "Mitsubishi A6M Zero"
+   },
+   {
+    "name": "P-51 Mustang",
+    "aliases": [
+     "Mustang"
+    ],
+    "wiki": "North American P-51 Mustang"
+   },
+   {
+    "name": "Hawker Hurricane",
+    "aliases": [
+     "Hurricane"
+    ],
+    "wiki": "Hawker Hurricane"
+   },
+   {
+    "name": "Avro Lancaster",
+    "aliases": [
+     "Lancaster"
+    ],
+    "wiki": "Avro Lancaster"
+   },
+   {
+    "name": "F-14 Tomcat",
+    "aliases": [
+     "Tomcat"
+    ],
+    "wiki": "Grumman F-14 Tomcat"
+   },
+   {
+    "name": "F-15 Eagle",
+    "aliases": [
+     "F-15"
+    ],
+    "wiki": "McDonnell Douglas F-15 Eagle"
+   },
+   {
+    "name": "F-4 Phantom",
+    "aliases": [
+     "Phantom"
+    ],
+    "wiki": "McDonnell Douglas F-4 Phantom II"
+   },
+   {
+    "name": "A-10 Thunderbolt II",
+    "aliases": [
+     "Warthog",
+     "A-10"
+    ],
+    "wiki": "Fairchild Republic A-10 Thunderbolt II"
+   },
+   {
+    "name": "Harrier",
+    "aliases": [
+     "Harrier Jump Jet",
+     "AV-8B Harrier"
+    ],
+    "wiki": "Harrier jump jet"
+   },
+   {
+    "name": "Bell X-1",
+    "aliases": [
+     "X-1"
+    ],
+    "wiki": "Bell X-1"
+   },
+   {
+    "name": "X-15",
+    "aliases": [
+     "North American X-15"
+    ],
+    "wiki": "North American X-15"
+   },
+   {
+    "name": "Spruce Goose",
+    "aliases": [
+     "Hughes H-4 Hercules"
+    ],
+    "wiki": "Hughes H-4 Hercules"
+   },
+   {
+    "name": "Graf Zeppelin",
+    "aliases": [
+     "LZ 127 Graf Zeppelin"
+    ],
+    "wiki": "LZ 127 Graf Zeppelin"
+   },
+   {
+    "name": "U-2",
+    "aliases": [
+     "Lockheed U-2"
+    ],
+    "wiki": "Lockheed U-2"
+   },
+   {
+    "name": "MiG-15",
+    "aliases": [
+     "MiG 15"
+    ],
+    "wiki": "Mikoyan-Gurevich MiG-15"
+   },
+   {
+    "name": "MiG-29",
+    "aliases": [
+     "MiG 29"
+    ],
+    "wiki": "Mikoyan MiG-29"
+   },
+   {
+    "name": "Tupolev Tu-144",
+    "aliases": [
+     "Tu-144"
+    ],
+    "wiki": "Tupolev Tu-144"
+   },
+   {
+    "name": "Antonov An-225 Mriya",
+    "aliases": [
+     "An-225",
+     "Mriya"
+    ],
+    "wiki": "Antonov An-225 Mriya"
+   },
+   {
+    "name": "Boeing 777",
+    "aliases": [
+     "777"
+    ],
+    "wiki": "Boeing 777"
+   },
+   {
+    "name": "Airbus A320",
+    "aliases": [
+     "A320"
+    ],
+    "wiki": "Airbus A320 family"
+   },
+   {
+    "name": "Airbus A350",
+    "aliases": [
+     "A350"
+    ],
+    "wiki": "Airbus A350"
+   },
+   {
+    "name": "Fokker Dr.I",
+    "aliases": [
+     "Red Baron's triplane",
+     "Fokker Triplane"
+    ],
+    "wiki": "Fokker Dr.I"
+   },
+   {
+    "name": "Sopwith Camel",
+    "aliases": [
+     "Camel"
+    ],
+    "wiki": "Sopwith Camel"
+   },
+   {
+    "name": "Vickers Vimy",
+    "aliases": [
+     "Vimy"
+    ],
+    "wiki": "Vickers Vimy"
+   },
+   {
+    "name": "Ford Trimotor",
+    "aliases": [
+     "Tin Goose"
+    ],
+    "wiki": "Ford Trimotor"
+   },
+   {
+    "name": "Lockheed Constellation",
+    "aliases": [
+     "Constellation"
+    ],
+    "wiki": "Lockheed Constellation"
+   },
+   {
+    "name": "Blériot XI",
+    "aliases": [
+     "Bleriot XI"
+    ],
+    "wiki": "Blériot XI"
+   },
+   {
+    "name": "Avro Vulcan",
+    "aliases": [
+     "Vulcan"
+    ],
+    "wiki": "Avro Vulcan"
+   },
+   {
+    "name": "Gloster Meteor",
+    "aliases": [
+     "Meteor"
+    ],
+    "wiki": "Gloster Meteor"
+   },
+   {
+    "name": "Messerschmitt Me 262",
+    "aliases": [
+     "Me 262"
+    ],
+    "wiki": "Messerschmitt Me 262"
+   },
+   {
+    "name": "Junkers Ju 87",
+    "aliases": [
+     "Stuka",
+     "Ju 87"
+    ],
+    "wiki": "Junkers Ju 87"
+   },
+   {
+    "name": "Heinkel He 111",
+    "aliases": [
+     "He 111"
+    ],
+    "wiki": "Heinkel He 111"
+   },
+   {
+    "name": "Junkers Ju 52",
+    "aliases": [
+     "Ju 52"
+    ],
+    "wiki": "Junkers Ju 52"
+   },
+   {
+    "name": "B-29 Superfortress",
+    "aliases": [
+     "B-29"
+    ],
+    "wiki": "Boeing B-29 Superfortress"
+   },
+   {
+    "name": "B-24 Liberator",
+    "aliases": [
+     "Liberator"
+    ],
+    "wiki": "Consolidated B-24 Liberator"
+   },
+   {
+    "name": "C-130 Hercules",
+    "aliases": [
+     "Hercules"
+    ],
+    "wiki": "Lockheed C-130 Hercules"
+   },
+   {
+    "name": "C-5 Galaxy",
+    "aliases": [
+     "Galaxy"
+    ],
+    "wiki": "Lockheed C-5 Galaxy"
+   },
+   {
+    "name": "Chinook",
+    "aliases": [
+     "CH-47 Chinook"
+    ],
+    "wiki": "Boeing CH-47 Chinook"
+   },
+   {
+    "name": "Black Hawk",
+    "aliases": [
+     "UH-60 Black Hawk"
+    ],
+    "wiki": "Sikorsky UH-60 Black Hawk"
+   },
+   {
+    "name": "Huey",
+    "aliases": [
+     "Bell UH-1 Iroquois",
+     "UH-1"
+    ],
+    "wiki": "Bell UH-1 Iroquois"
+   },
+   {
+    "name": "Apache",
+    "aliases": [
+     "AH-64 Apache"
+    ],
+    "wiki": "Boeing AH-64 Apache"
+   },
+   {
+    "name": "V-22 Osprey",
+    "aliases": [
+     "Osprey"
+    ],
+    "wiki": "Bell–Boeing V-22 Osprey"
+   },
+   {
+    "name": "de Havilland Comet",
+    "aliases": [
+     "Comet"
+    ],
+    "wiki": "De Havilland Comet"
+   },
+   {
+    "name": "Learjet",
+    "aliases": [],
+    "wiki": "Learjet"
+   },
+   {
+    "name": "Gulfstream",
+    "aliases": [],
+    "wiki": "Gulfstream Aerospace"
+   },
+   {
+    "name": "Marine One",
+    "aliases": [],
+    "wiki": "Marine One"
+   },
+   {
+    "name": "Eurofighter Typhoon",
+    "aliases": [
+     "Typhoon"
+    ],
+    "wiki": "Eurofighter Typhoon"
+   },
+   {
+    "name": "Dassault Rafale",
+    "aliases": [
+     "Rafale"
+    ],
+    "wiki": "Dassault Rafale"
+   },
+   {
+    "name": "Saab Gripen",
+    "aliases": [
+     "Gripen"
+    ],
+    "wiki": "Saab JAS 39 Gripen"
+   },
+   {
+    "name": "Panavia Tornado",
+    "aliases": [
+     "Tornado"
+    ],
+    "wiki": "Panavia Tornado"
+   },
+   {
+    "name": "Dassault Mirage",
+    "aliases": [
+     "Mirage"
+    ],
+    "wiki": "Dassault Mirage III"
+   },
+   {
+    "name": "English Electric Lightning",
+    "aliases": [
+     "Lightning"
+    ],
+    "wiki": "English Electric Lightning"
+   },
+   {
+    "name": "Hawker Hunter",
+    "aliases": [
+     "Hunter"
+    ],
+    "wiki": "Hawker Hunter"
+   },
+   {
+    "name": "Solar Impulse",
+    "aliases": [],
+    "wiki": "Solar Impulse"
+   },
+   {
+    "name": "Voyager",
+    "aliases": [
+     "Rutan Voyager"
+    ],
+    "wiki": "Rutan Voyager"
+   },
+   {
+    "name": "Boeing 727",
+    "aliases": [
+     "727"
+    ],
+    "wiki": "Boeing 727"
+   },
+   {
+    "name": "Boeing 757",
+    "aliases": [
+     "757"
+    ],
+    "wiki": "Boeing 757"
+   },
+   {
+    "name": "Boeing 767",
+    "aliases": [
+     "767"
+    ],
+    "wiki": "Boeing 767"
+   },
+   {
+    "name": "McDonnell Douglas MD-11",
+    "aliases": [
+     "MD-11"
+    ],
+    "wiki": "McDonnell Douglas MD-11"
+   },
+   {
+    "name": "Douglas DC-10",
+    "aliases": [
+     "DC-10"
+    ],
+    "wiki": "McDonnell Douglas DC-10"
+   },
+   {
+    "name": "Lockheed L-1011 TriStar",
+    "aliases": [
+     "L-1011",
+     "TriStar"
+    ],
+    "wiki": "Lockheed L-1011 TriStar"
+   },
+   {
+    "name": "Piper Cub",
+    "aliases": [
+     "Cub"
+    ],
+    "wiki": "Piper J-3 Cub"
+   },
+   {
+    "name": "Beechcraft Bonanza",
+    "aliases": [
+     "Bonanza"
+    ],
+    "wiki": "Beechcraft Bonanza"
+   },
+   {
+    "name": "Southern Cross",
+    "aliases": [
+     "Fokker F.VII Southern Cross"
+    ],
+    "wiki": "Southern Cross (aircraft)"
+   },
+   {
+    "name": "Vin Fiz",
+    "aliases": [
+     "Vin Fiz Flyer"
+    ],
+    "wiki": "Wright Model EX"
+   },
+   {
+    "name": "Boeing 314 Clipper",
+    "aliases": [
+     "China Clipper",
+     "Pan Am Clipper"
+    ],
+    "wiki": "Boeing 314 Clipper"
+   },
+   {
+    "name": "Airbus A330",
+    "aliases": [
+     "A330"
+    ],
+    "wiki": "Airbus A330"
+   },
+   {
+    "name": "Airbus Beluga",
+    "aliases": [
+     "Beluga"
+    ],
+    "wiki": "Airbus Beluga"
+   },
+   {
+    "name": "Sukhoi Su-27",
+    "aliases": [
+     "Su-27"
+    ],
+    "wiki": "Sukhoi Su-27"
+   },
+   {
+    "name": "Sukhoi Su-57",
+    "aliases": [
+     "Su-57"
+    ],
+    "wiki": "Sukhoi Su-57"
+   },
+   {
+    "name": "Tupolev Tu-95",
+    "aliases": [
+     "Bear",
+     "Tu-95"
+    ],
+    "wiki": "Tupolev Tu-95"
+   },
+   {
+    "name": "Lockheed F-117 Nighthawk",
+    "aliases": [
+     "F-117"
+    ],
+    "wiki": "Lockheed F-117 Nighthawk"
+   },
+   {
+    "name": "F/A-18 Hornet",
+    "aliases": [
+     "Hornet"
+    ],
+    "wiki": "McDonnell Douglas F/A-18 Hornet"
+   },
+   {
+    "name": "F-86 Sabre",
+    "aliases": [
+     "Sabre"
+    ],
+    "wiki": "North American F-86 Sabre"
+   },
+   {
+    "name": "F-111 Aardvark",
+    "aliases": [
+     "F-111"
+    ],
+    "wiki": "General Dynamics F-111 Aardvark"
+   },
+   {
+    "name": "Short Sunderland",
+    "aliases": [
+     "Sunderland"
+    ],
+    "wiki": "Short Sunderland"
+   },
+   {
+    "name": "Handley Page Halifax",
+    "aliases": [
+     "Halifax"
+    ],
+    "wiki": "Handley Page Halifax"
+   },
+   {
+    "name": "de Havilland Mosquito",
+    "aliases": [
+     "Mosquito"
+    ],
+    "wiki": "De Havilland Mosquito"
+   },
+   {
+    "name": "Focke-Wulf Fw 190",
+    "aliases": [
+     "Fw 190"
+    ],
+    "wiki": "Focke-Wulf Fw 190"
+   },
+   {
+    "name": "Republic P-47 Thunderbolt",
+    "aliases": [
+     "P-47"
+    ],
+    "wiki": "Republic P-47 Thunderbolt"
+   },
+   {
+    "name": "Grumman F6F Hellcat",
+    "aliases": [
+     "Hellcat"
+    ],
+    "wiki": "Grumman F6F Hellcat"
+   },
+   {
+    "name": "Vought F4U Corsair",
+    "aliases": [
+     "Corsair"
+    ],
+    "wiki": "Vought F4U Corsair"
+   },
+   {
+    "name": "Curtiss JN-4 Jenny",
+    "aliases": [
+     "Jenny"
+    ],
+    "wiki": "Curtiss JN Jenny"
+   },
+   {
+    "name": "Ilyushin Il-2",
+    "aliases": [
+     "Il-2"
+    ],
+    "wiki": "Ilyushin Il-2"
+   }
+  ]
+ },
+ "Name a space agency or space company": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "NASA",
+    "aliases": [
+     "National Aeronautics and Space Administration"
+    ],
+    "wiki": "NASA"
+   },
+   {
+    "name": "SpaceX",
+    "aliases": [
+     "Space Exploration Technologies"
+    ],
+    "wiki": "SpaceX"
+   },
+   {
+    "name": "Blue Origin",
+    "aliases": [],
+    "wiki": "Blue Origin"
+   },
+   {
+    "name": "ESA",
+    "aliases": [
+     "European Space Agency"
+    ],
+    "wiki": "European Space Agency"
+   },
+   {
+    "name": "Roscosmos",
+    "aliases": [
+     "Russian Space Agency"
+    ],
+    "wiki": "Roscosmos"
+   },
+   {
+    "name": "JAXA",
+    "aliases": [
+     "Japan Aerospace Exploration Agency"
+    ],
+    "wiki": "JAXA"
+   },
+   {
+    "name": "ISRO",
+    "aliases": [
+     "Indian Space Research Organisation"
+    ],
+    "wiki": "ISRO"
+   },
+   {
+    "name": "CNSA",
+    "aliases": [
+     "China National Space Administration"
+    ],
+    "wiki": "China National Space Administration"
+   },
+   {
+    "name": "Virgin Galactic",
+    "aliases": [],
+    "wiki": "Virgin Galactic"
+   },
+   {
+    "name": "Boeing",
+    "aliases": [],
+    "wiki": "Boeing"
+   },
+   {
+    "name": "Lockheed Martin",
+    "aliases": [],
+    "wiki": "Lockheed Martin"
+   },
+   {
+    "name": "Northrop Grumman",
+    "aliases": [],
+    "wiki": "Northrop Grumman"
+   },
+   {
+    "name": "Rocket Lab",
+    "aliases": [],
+    "wiki": "Rocket Lab"
+   },
+   {
+    "name": "United Launch Alliance",
+    "aliases": [
+     "ULA"
+    ],
+    "wiki": "United Launch Alliance"
+   },
+   {
+    "name": "Arianespace",
+    "aliases": [],
+    "wiki": "Arianespace"
+   },
+   {
+    "name": "CNES",
+    "aliases": [
+     "Centre National d'Études Spatiales"
+    ],
+    "wiki": "CNES"
+   },
+   {
+    "name": "DLR",
+    "aliases": [
+     "German Aerospace Center"
+    ],
+    "wiki": "German Aerospace Center"
+   },
+   {
+    "name": "UK Space Agency",
+    "aliases": [],
+    "wiki": "UK Space Agency"
+   },
+   {
+    "name": "Canadian Space Agency",
+    "aliases": [
+     "CSA"
+    ],
+    "wiki": "Canadian Space Agency"
+   },
+   {
+    "name": "Australian Space Agency",
+    "aliases": [],
+    "wiki": "Australian Space Agency"
+   },
+   {
+    "name": "KARI",
+    "aliases": [
+     "Korea Aerospace Research Institute"
+    ],
+    "wiki": "Korea Aerospace Research Institute"
+   },
+   {
+    "name": "Soviet space program",
+    "aliases": [],
+    "wiki": "Soviet space program"
+   },
+   {
+    "name": "Sierra Space",
+    "aliases": [],
+    "wiki": "Sierra Space"
+   },
+   {
+    "name": "Axiom Space",
+    "aliases": [],
+    "wiki": "Axiom Space"
+   },
+   {
+    "name": "Relativity Space",
+    "aliases": [],
+    "wiki": "Relativity Space"
+   },
+   {
+    "name": "Firefly Aerospace",
+    "aliases": [],
+    "wiki": "Firefly Aerospace"
+   },
+   {
+    "name": "Astra",
+    "aliases": [
+     "Astra Space"
+    ],
+    "wiki": "Astra Space"
+   },
+   {
+    "name": "Planet Labs",
+    "aliases": [
+     "Planet"
+    ],
+    "wiki": "Planet Labs"
+   },
+   {
+    "name": "Maxar Technologies",
+    "aliases": [
+     "Maxar"
+    ],
+    "wiki": "Maxar Technologies"
+   },
+   {
+    "name": "Intuitive Machines",
+    "aliases": [],
+    "wiki": "Intuitive Machines"
+   },
+   {
+    "name": "ispace",
+    "aliases": [],
+    "wiki": "Ispace Inc."
+   },
+   {
+    "name": "Orbital Sciences Corporation",
+    "aliases": [
+     "Orbital Sciences"
+    ],
+    "wiki": "Orbital Sciences Corporation"
+   },
+   {
+    "name": "Bigelow Aerospace",
+    "aliases": [],
+    "wiki": "Bigelow Aerospace"
+   },
+   {
+    "name": "Airbus Defence and Space",
+    "aliases": [
+     "Airbus"
+    ],
+    "wiki": "Airbus Defence and Space"
+   },
+   {
+    "name": "Thales Alenia Space",
+    "aliases": [],
+    "wiki": "Thales Alenia Space"
+   },
+   {
+    "name": "OHB",
+    "aliases": [
+     "OHB System"
+    ],
+    "wiki": "OHB SE"
+   },
+   {
+    "name": "Avio",
+    "aliases": [],
+    "wiki": "Avio"
+   },
+   {
+    "name": "Eutelsat",
+    "aliases": [],
+    "wiki": "Eutelsat"
+   },
+   {
+    "name": "Iridium",
+    "aliases": [],
+    "wiki": "Iridium Communications"
+   },
+   {
+    "name": "Virgin Orbit",
+    "aliases": [],
+    "wiki": "Virgin Orbit"
+   },
+   {
+    "name": "Stoke Space",
+    "aliases": [],
+    "wiki": "Stoke Space"
+   },
+   {
+    "name": "Vast",
+    "aliases": [
+     "Vast Space"
+    ],
+    "wiki": "Vast (company)"
+   },
+   {
+    "name": "Varda Space Industries",
+    "aliases": [
+     "Varda"
+    ],
+    "wiki": "Varda Space Industries"
+   },
+   {
+    "name": "Aerojet Rocketdyne",
+    "aliases": [],
+    "wiki": "Aerojet Rocketdyne"
+   },
+   {
+    "name": "Sierra Nevada Corporation",
+    "aliases": [
+     "Sierra Nevada"
+    ],
+    "wiki": "Sierra Nevada Corporation"
+   },
+   {
+    "name": "Masten Space Systems",
+    "aliases": [
+     "Masten"
+    ],
+    "wiki": "Masten Space Systems"
+   },
+   {
+    "name": "Space Adventures",
+    "aliases": [],
+    "wiki": "Space Adventures"
+   },
+   {
+    "name": "Orbex",
+    "aliases": [],
+    "wiki": "Orbex"
+   },
+   {
+    "name": "Skyrora",
+    "aliases": [],
+    "wiki": "Skyrora"
+   },
+   {
+    "name": "Isar Aerospace",
+    "aliases": [],
+    "wiki": "Isar Aerospace"
+   },
+   {
+    "name": "LandSpace",
+    "aliases": [],
+    "wiki": "LandSpace"
+   },
+   {
+    "name": "CASC",
+    "aliases": [
+     "China Aerospace Science and Technology Corporation"
+    ],
+    "wiki": "China Aerospace Science and Technology Corporation"
+   },
+   {
+    "name": "CASIC",
+    "aliases": [],
+    "wiki": "China Aerospace Science and Industry Corporation"
+   },
+   {
+    "name": "Iranian Space Agency",
+    "aliases": [],
+    "wiki": "Iranian Space Agency"
+   },
+   {
+    "name": "Italian Space Agency",
+    "aliases": [
+     "ASI"
+    ],
+    "wiki": "Italian Space Agency"
+   },
+   {
+    "name": "Turkish Space Agency",
+    "aliases": [],
+    "wiki": "Turkish Space Agency"
+   },
+   {
+    "name": "UAE Space Agency",
+    "aliases": [],
+    "wiki": "United Arab Emirates Space Agency"
+   },
+   {
+    "name": "Brazilian Space Agency",
+    "aliases": [
+     "AEB"
+    ],
+    "wiki": "Brazilian Space Agency"
+   },
+   {
+    "name": "Mexican Space Agency",
+    "aliases": [],
+    "wiki": "Agencia Espacial Mexicana"
+   },
+   {
+    "name": "NASDA",
+    "aliases": [],
+    "wiki": "National Space Development Agency of Japan"
+   },
+   {
+    "name": "Skyroot Aerospace",
+    "aliases": [
+     "Skyroot"
+    ],
+    "wiki": "Skyroot Aerospace"
+   },
+   {
+    "name": "Agnikul Cosmos",
+    "aliases": [
+     "Agnikul"
+    ],
+    "wiki": "AgniKul Cosmos"
+   },
+   {
+    "name": "Energia",
+    "aliases": [
+     "RSC Energia"
+    ],
+    "wiki": "Energia (corporation)"
+   },
+   {
+    "name": "Khrunichev",
+    "aliases": [],
+    "wiki": "Khrunichev State Research and Production Space Center"
+   },
+   {
+    "name": "OneWeb",
+    "aliases": [],
+    "wiki": "Eutelsat OneWeb"
+   },
+   {
+    "name": "Spire Global",
+    "aliases": [
+     "Spire"
+    ],
+    "wiki": "Spire Global"
+   },
+   {
+    "name": "SES",
+    "aliases": [
+     "SES S.A."
+    ],
+    "wiki": "SES (company)"
+   },
+   {
+    "name": "Intelsat",
+    "aliases": [],
+    "wiki": "Intelsat"
+   },
+   {
+    "name": "Gilmour Space Technologies",
+    "aliases": [
+     "Gilmour Space"
+    ],
+    "wiki": "Gilmour Space Technologies"
+   },
+   {
+    "name": "Interstellar Technologies",
+    "aliases": [],
+    "wiki": "Interstellar Technologies"
+   },
+   {
+    "name": "Space Force",
+    "aliases": [
+     "United States Space Force"
+    ],
+    "wiki": "United States Space Force"
+   },
+   {
+    "name": "Swedish Space Corporation",
+    "aliases": [],
+    "wiki": "SSC Space"
+   },
+   {
+    "name": "Blue Canyon Technologies",
+    "aliases": [],
+    "wiki": "Raytheon Intelligence & Space"
+   },
+   {
+    "name": "Momentus",
+    "aliases": [],
+    "wiki": null
+   }
+  ]
+ }
+}

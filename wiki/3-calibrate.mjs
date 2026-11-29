@@ -6,6 +6,7 @@
 import { join } from "node:path";
 import { here, readJson, loadTiles } from "./lib.mjs";
 import { loadFeatures, passes } from "./features.mjs";
+import { partialScore } from "../worker/src/linkfilter.js";
 
 const { tiles, game } = await loadTiles();
 const F = loadFeatures();
@@ -22,18 +23,25 @@ const rows = [...easy, ...hard].map(p => ({ ...p, f: F.features(key(p.a), key(p.
 const noData = rows.filter(r => !r.f);
 if (noData.length) console.log("no link data (always judged): " + noData.map(r => r.a + "/" + r.b).join(", "));
 
-// Pass rate over every cross-question pair a real game can produce, per mode.
+// Pass rate over pairs a real game can produce, per mode: answers to two different questions,
+// drawn at random (all of them would be billions of pairs once the bank is large).
 const byQ = new Map();
-for (const t of tiles) for (const q of t.questions) { if (!byQ.has(q)) byQ.set(q, []); byQ.get(q).push(t.key); }
-const easyQs = game.EASY_QUESTIONS, hardQs = Object.keys(game.ANSWER_BANK).filter(q => !easyQs.includes(q));
-function crossPairs(qs) {
+for (const t of tiles) if (F.articleOf(t.key) !== undefined) for (const q of t.questions) { if (!byQ.has(q)) byQ.set(q, []); byQ.get(q).push(t.key); }
+const easyQs = game.EASY_QUESTIONS.filter(q => byQ.has(q)), hardQs = [...byQ.keys()].filter(q => !game.EASY_QUESTIONS.includes(q));
+let seed = 12345;
+const rand = n => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed % n; };
+function crossPairs(qs, n = 20000) {
   const out = [];
-  for (let x = 0; x < qs.length; x++) for (let y = x + 1; y < qs.length; y++)
-    for (const a of byQ.get(qs[x])) for (const b of byQ.get(qs[y])) if (a !== b) out.push(F.features(a, b));
+  while (out.length < n) {
+    const x = rand(qs.length), y = rand(qs.length);
+    if (x === y) continue;
+    const A = byQ.get(qs[x]), B = byQ.get(qs[y]), a = A[rand(A.length)], b = B[rand(B.length)];
+    if (a !== b) out.push(F.features(a, b));
+  }
   return out;
 }
 const easyPairs = crossPairs(easyQs), hardPairs = crossPairs(hardQs);
-console.log("cross-question pairs: easy " + easyPairs.length.toLocaleString() + ", hard " + hardPairs.length.toLocaleString());
+console.log("random cross-question pairs: easy " + easyPairs.length.toLocaleString() + " from " + easyQs.length + " questions, hard " + hardPairs.length.toLocaleString() + " from " + hardQs.length + " questions");
 
 const pct = (n, d) => (d ? Math.round((100 * n) / d) : 0) + "%";
 console.log("\nthreshold | LLM sees: easy table, hard table, random sample | misses (ref 40+): easy, hard | loose (15-39) missed");
@@ -46,5 +54,14 @@ for (const C of [0.002, 0.003, 0.004, 0.005, 0.006, 0.008, 0.01, 0.015, 0.02, In
     " | " + missE.length + "/" + real.filter(r => r.set !== "hard").length + ", " + missH.length + "/" + real.filter(r => r.set === "hard").length +
     " | " + loose.filter(r => !p(r.f)).length + "/" + loose.length + (missE.length + missH.length <= 8 ? "   [" + [...missE, ...missH].map(r => r.a + "/" + r.b).join(", ") + "]" : ""));
 }
-const cosOf = (lo, hi) => { const xs = rows.filter(r => r.f && !r.f.ab && !r.f.ba && r.ref >= lo && r.ref <= hi).map(r => r.f.cos); return xs.length ? (xs.reduce((a, b) => a + b) / xs.length).toFixed(4) + " (n=" + xs.length + ")" : "-"; };
+const cosOf = (lo, hi) => { const xs = rows.filter(r => r.f && !r.f.direct && r.ref >= lo && r.ref <= hi).map(r => r.f.cos); return xs.length ? (xs.reduce((a, b) => a + b) / xs.length).toFixed(4) + " (n=" + xs.length + ")" : "-"; };
 console.log("\nmean sharing among pairs with no direct link: none " + cosOf(0, 14) + ", loose " + cosOf(15, 39) + ", 40+ " + cosOf(40, 100));
+
+// Partial credit for pairs the filter scores itself, at the thresholds given on the command line
+// (default 0.004 easy, 0.002 hard): the score each reference band would get.
+const [easyT, hardT] = [Number(process.argv[2]) || 0.004, Number(process.argv[3]) || 0.002];
+const easyKeys = new Set(tiles.filter(t => t.questions.every(q => game.EASY_QUESTIONS.includes(q))).map(t => t.key));
+const tOf = r => (easyKeys.has(key(r.a)) && easyKeys.has(key(r.b)) ? easyT : hardT);
+const scored = rows.filter(r => r.f && !passes(r.f, tOf(r))).map(r => ({ ...r, s: partialScore(r.f.cos / tOf(r), r.f.top.length) }));
+const dist = (lo, hi) => { const xs = scored.filter(r => r.ref >= lo && r.ref <= hi).map(r => r.s).sort((a, b) => a - b); return xs.length ? "n=" + xs.length + " median " + xs[xs.length >> 1] + ", mean " + (xs.reduce((a, b) => a + b) / xs.length).toFixed(1) + ", 10+ " + xs.filter(x => x >= 10).length : "-"; };
+console.log("\npartial scores at " + easyT + " / " + hardT + " for pairs the filter scores: none (ref 0-14) " + dist(0, 14) + "; loose (15-39) " + dist(15, 39) + "; real (40+) " + dist(40, 100));

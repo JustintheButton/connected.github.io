@@ -2,8 +2,8 @@
 // Run `node build.mjs` first, then `node worker/test.mjs`. No API key or network needed.
 import assert from "node:assert/strict";
 import { handle as handleWith, JudgeError } from "./src/handler.js";
-import { makeLinkFilter, FILTERED_SCORE, FILTERED_REASON } from "./src/linkfilter.js";
-import { LINK_DATA } from "./src/linkdata.js";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { makeLinkFilter, encodeFingerprint, encodeShard, decodeFingerprint, compare, partialScore, shardOfKey, NO_LINK_REASON } from "./src/linkfilter.js";
 import { TILES } from "./src/generated.js";
 
 // Most checks judge every pair; the link filter has its own checks at the end.
@@ -91,14 +91,37 @@ body = await res.json();
 assert.equal(body.results.length, 1);
 assert.equal(body.missing.length, 1);
 
-// The link filter. Fixture table over four answers, in key order; only Senna / F40 is plausible.
-// Pair bits run (0,1) (0,2) (0,3) (1,2) (1,3) (2,3), so Senna / F40 is bit 1.
-const fixture = makeLinkFilter({ keys: ["ayrton senna", "dragon", "ferrari f40", "lego"], bits: Buffer.from([0b10]).toString("base64") });
-assert.equal(fixture.plausible("ferrari f40", "ayrton senna"), true);
-assert.equal(fixture.plausible("lego", "dragon"), false);
-assert.equal(fixture.plausible("dragon", "tuscany"), true); // not in the table: always judged
+// The link filter. Fixture data: four answers on four articles. Senna's article links to the F40's;
+// Dragon and Lego share one rare link, "Toy", but not enough to count as related.
+const fps = [
+  { mass: 100, direct: [2], shared: [], weights: [] },     // 0 ayrton senna
+  { mass: 100, direct: [], shared: [0, 5], weights: [20, 3] }, // 1 dragon
+  { mass: 100, direct: [], shared: [7], weights: [9] },    // 2 ferrari f40
+  { mass: 100, direct: [], shared: [0], weights: [20] },   // 3 lego
+];
+for (const f of fps) { const d = decodeFingerprint(encodeShard([encodeFingerprint(f)]), 0); assert.deepEqual([d.mass, [...d.direct], [...d.shared], [...d.weights]], [f.mass, f.direct, f.shared, f.weights]); }
+const meta = { perShard: 2, ansShards: 4, dictSize: 4, easyThreshold: 0.004, hardThreshold: 0.002, info: { answers: 4 } };
+const files = new Map([["meta.json", JSON.stringify(meta)], ["fp/0.bin", encodeShard(fps.slice(0, 2).map(encodeFingerprint))], ["fp/1.bin", encodeShard(fps.slice(2).map(encodeFingerprint))], ["dict/0.json", JSON.stringify(["Toy"])], ["dict/1.json", JSON.stringify(["x", "Racing"])]]);
+const ansShards = Array.from({ length: 4 }, () => ({}));
+["ayrton senna", "dragon", "ferrari f40", "lego"].forEach((k, i) => { ansShards[shardOfKey(k, 4)][k] = [i, 0]; });
+ansShards.forEach((m, n) => files.set("ans/" + n + ".json", JSON.stringify(m)));
+const readFixture = async path => { const v = files.get(path); return v == null ? null : typeof v === "string" ? new TextEncoder().encode(v) : v; };
+const fixture = await makeLinkFilter(readFixture);
+assert.equal((await fixture.check("ferrari f40", "ayrton senna")).related, true);  // a direct link
+const dl = await fixture.check("lego", "dragon");
+assert.equal(dl.related, false);
+assert.equal(dl.score, partialScore(0.001 / 0.002, 1));
+assert.equal(dl.score, 7);
+assert.equal(dl.reason, "Barely connected: both Wikipedia articles mention Toy.");
+const fl = await fixture.check("ferrari f40", "lego");
+assert.deepEqual([fl.related, fl.score, fl.reason], [false, 0, NO_LINK_REASON]);
+assert.equal(await fixture.check("dragon", "tuscany"), null); // no data: always judged
+assert.equal(compare(fps[1], fps[3], 1, 3).cos, 0.001);
+assert.equal(partialScore(0.999, 1), 14);
+assert.equal(partialScore(0.0001, 1), 1);
+assert.equal(await makeLinkFilter(async () => null), null);
 
-// Ruled-out pairs come back at once as unrelated, skip the judge, the cache and the daily ceiling.
+// Pairs that are not related come back at once with their low score, skipping the judge, the cache and the daily ceiling.
 env = makeEnv({ DAILY_NEW_PAIRS: "1" });
 calls = [];
 res = await handle(post([{ a: "Dragon", b: "Lego" }, { a: "Ayrton Senna", b: "Ferrari F40" }, { a: "Lego", b: "Ferrari F40" }]), env, judge, fixture);
@@ -106,8 +129,9 @@ body = await res.json();
 assert.equal(res.status, 200);
 assert.deepEqual(calls, [[{ a: "Ayrton Senna", b: "Ferrari F40" }]]);
 const got = new Map(body.results.map(r => [r.a + "|" + r.b, r]));
-assert.deepEqual(got.get("Dragon|Lego"), { a: "Dragon", b: "Lego", band: "0-14", score: FILTERED_SCORE, reason: FILTERED_REASON, cached: false, filtered: true });
+assert.deepEqual(got.get("Dragon|Lego"), { a: "Dragon", b: "Lego", band: "0-14", score: 7, reason: "Barely connected: both Wikipedia articles mention Toy.", cached: false, filtered: true });
 assert.equal(got.get("Ferrari F40|Lego").filtered, true);
+assert.equal(got.get("Ferrari F40|Lego").score, 0);
 assert.equal(got.get("Ayrton Senna|Ferrari F40").filtered, undefined);
 assert.deepEqual([...env.store.keys()].filter(k => !k.startsWith("spend:")), ["v1.1:ayrton senna|ferrari f40"]);
 
@@ -116,11 +140,17 @@ calls = [];
 await handle(post([{ a: "Dragon", b: "Lego" }]), makeEnv({ LINK_FILTER: "0" }), judge, fixture);
 assert.equal(calls.length, 1);
 
-// The shipped table loads, covers bank answers only, and is the handler's default.
-const shipped = makeLinkFilter(LINK_DATA);
-assert.ok(shipped, "worker/src/linkdata.js is missing or empty: run wiki/4-table.mjs");
-assert.ok(LINK_DATA.keys.every(k => TILES.has(k)), "the link table has answers that are not in the bank");
-res = await handleWith(new Request("https://proxy.test/", { headers: { Origin: ORIGIN } }), makeEnv(), judge);
-assert.equal((await res.json()).linkFilter.answers, LINK_DATA.keys.length);
+// The handler reads the built link data (worker/linkdata, wiki/4-assets.mjs) through env.ASSETS.
+const dataDir = new URL("./linkdata/", import.meta.url);
+if (existsSync(new URL("meta.json", dataDir))) {
+  const ASSETS = { async fetch(req) { const f = new URL(new URL(req.url).pathname.slice(1), dataDir); return existsSync(f) ? new Response(readFileSync(f)) : new Response("", { status: 404 }); } };
+  res = await handleWith(new Request("https://proxy.test/", { headers: { Origin: ORIGIN } }), makeEnv({ ASSETS }), judge);
+  const info = (await res.json()).linkFilter;
+  const shipped = JSON.parse(readFileSync(new URL("meta.json", dataDir), "utf8"));
+  assert.equal(info.answers, shipped.info.answers);
+  const keys = readdirSync(new URL("ans/", dataDir)).flatMap(f => Object.keys(JSON.parse(readFileSync(new URL("ans/" + f, dataDir), "utf8"))));
+  const stray = keys.filter(k => !TILES.has(k));
+  assert.equal(stray.length, 0, "the link data has answers that are not in the bank, e.g. " + stray.slice(0, 5).join(", "));
+} else console.log("note: worker/linkdata is not built (node wiki/4-assets.mjs), so the proxy will judge every pair");
 
 console.log("proxy handler: all checks passed");

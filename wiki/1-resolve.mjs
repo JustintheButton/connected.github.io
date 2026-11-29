@@ -59,7 +59,7 @@ const summary = async title => {
   const s = await rest("page/summary/" + pagePath(title));
   return s && { title: s.titles ? s.titles.canonical.replace(/_/g, " ") : s.title, type: s.type, description: s.description || "" };
 };
-const fits = (s, kind) => s && s.type === "standard" && FITS[kind].test(s.description) && !WRONG.test(s.description);
+const fits = (s, kind) => s && s.type === "standard" && (FITS[kind] || /./).test(s.description) && !WRONG.test(s.description);
 
 // Redo answers not yet mapped or left unmatched, and answers whose override changed.
 const todo = tiles.filter(t => { const r = out[t.key]; return !r || r.how === "none" || (r.override || "") !== (overrides[t.name] || ""); });

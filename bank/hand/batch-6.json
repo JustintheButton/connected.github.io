@@ -1,0 +1,5589 @@
+{
+ "Name a TV drama": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Breaking Bad",
+    "aliases": [],
+    "wiki": "Breaking Bad"
+   },
+   {
+    "name": "Game of Thrones",
+    "aliases": [
+     "GoT"
+    ],
+    "wiki": "Game of Thrones"
+   },
+   {
+    "name": "The Sopranos",
+    "aliases": [
+     "Sopranos"
+    ],
+    "wiki": "The Sopranos"
+   },
+   {
+    "name": "The Wire",
+    "aliases": [
+     "Wire"
+    ],
+    "wiki": "The Wire"
+   },
+   {
+    "name": "Stranger Things",
+    "aliases": [],
+    "wiki": "Stranger Things"
+   },
+   {
+    "name": "Mad Men",
+    "aliases": [],
+    "wiki": "Mad Men"
+   },
+   {
+    "name": "The Crown",
+    "aliases": [
+     "Crown"
+    ],
+    "wiki": "The Crown (TV series)"
+   },
+   {
+    "name": "Succession",
+    "aliases": [],
+    "wiki": "Succession (TV series)"
+   },
+   {
+    "name": "Better Call Saul",
+    "aliases": [],
+    "wiki": "Better Call Saul"
+   },
+   {
+    "name": "Grey's Anatomy",
+    "aliases": [
+     "Greys Anatomy"
+    ],
+    "wiki": "Grey's Anatomy"
+   },
+   {
+    "name": "House",
+    "aliases": [
+     "House M.D.",
+     "Dr. House"
+    ],
+    "wiki": "House (TV series)"
+   },
+   {
+    "name": "Lost",
+    "aliases": [],
+    "wiki": "Lost (TV series)"
+   },
+   {
+    "name": "The West Wing",
+    "aliases": [
+     "West Wing"
+    ],
+    "wiki": "The West Wing"
+   },
+   {
+    "name": "ER",
+    "aliases": [
+     "Emergency Room"
+    ],
+    "wiki": "ER (TV series)"
+   },
+   {
+    "name": "24",
+    "aliases": [
+     "Twenty Four"
+    ],
+    "wiki": "24 (TV series)"
+   },
+   {
+    "name": "The Walking Dead",
+    "aliases": [
+     "Walking Dead",
+     "TWD"
+    ],
+    "wiki": "The Walking Dead (TV series)"
+   },
+   {
+    "name": "Downton Abbey",
+    "aliases": [
+     "Downton"
+    ],
+    "wiki": "Downton Abbey"
+   },
+   {
+    "name": "Peaky Blinders",
+    "aliases": [],
+    "wiki": "Peaky Blinders (TV series)"
+   },
+   {
+    "name": "The Handmaid's Tale",
+    "aliases": [
+     "Handmaids Tale"
+    ],
+    "wiki": "The Handmaid's Tale (TV series)"
+   },
+   {
+    "name": "Ozark",
+    "aliases": [],
+    "wiki": "Ozark (TV series)"
+   },
+   {
+    "name": "House of Cards",
+    "aliases": [],
+    "wiki": "House of Cards (American TV series)"
+   },
+   {
+    "name": "Euphoria",
+    "aliases": [],
+    "wiki": "Euphoria (American TV series)"
+   },
+   {
+    "name": "This Is Us",
+    "aliases": [],
+    "wiki": "This Is Us"
+   },
+   {
+    "name": "Law & Order",
+    "aliases": [
+     "Law and Order"
+    ],
+    "wiki": "Law & Order"
+   },
+   {
+    "name": "CSI",
+    "aliases": [
+     "CSI: Crime Scene Investigation",
+     "Crime Scene Investigation"
+    ],
+    "wiki": "CSI: Crime Scene Investigation"
+   },
+   {
+    "name": "NCIS",
+    "aliases": [],
+    "wiki": "NCIS (TV series)"
+   },
+   {
+    "name": "Criminal Minds",
+    "aliases": [],
+    "wiki": "Criminal Minds"
+   },
+   {
+    "name": "Dexter",
+    "aliases": [],
+    "wiki": "Dexter (TV series)"
+   },
+   {
+    "name": "The Last of Us",
+    "aliases": [
+     "Last of Us"
+    ],
+    "wiki": "The Last of Us (TV series)"
+   },
+   {
+    "name": "Squid Game",
+    "aliases": [],
+    "wiki": "Squid Game"
+   },
+   {
+    "name": "Bridgerton",
+    "aliases": [],
+    "wiki": "Bridgerton"
+   },
+   {
+    "name": "The Boys",
+    "aliases": [],
+    "wiki": "The Boys (TV series)"
+   },
+   {
+    "name": "Westworld",
+    "aliases": [],
+    "wiki": "Westworld (TV series)"
+   },
+   {
+    "name": "Homeland",
+    "aliases": [],
+    "wiki": "Homeland (TV series)"
+   },
+   {
+    "name": "Boardwalk Empire",
+    "aliases": [],
+    "wiki": "Boardwalk Empire"
+   },
+   {
+    "name": "Six Feet Under",
+    "aliases": [],
+    "wiki": "Six Feet Under (TV series)"
+   },
+   {
+    "name": "True Detective",
+    "aliases": [],
+    "wiki": "True Detective"
+   },
+   {
+    "name": "Narcos",
+    "aliases": [],
+    "wiki": "Narcos"
+   },
+   {
+    "name": "Yellowstone",
+    "aliases": [],
+    "wiki": "Yellowstone (TV series)"
+   },
+   {
+    "name": "Sherlock",
+    "aliases": [],
+    "wiki": "Sherlock (TV series)"
+   },
+   {
+    "name": "Line of Duty",
+    "aliases": [],
+    "wiki": "Line of Duty"
+   },
+   {
+    "name": "Broadchurch",
+    "aliases": [],
+    "wiki": "Broadchurch"
+   },
+   {
+    "name": "Doctor Who",
+    "aliases": [
+     "Dr Who"
+    ],
+    "wiki": "Doctor Who"
+   },
+   {
+    "name": "Black Mirror",
+    "aliases": [],
+    "wiki": "Black Mirror"
+   },
+   {
+    "name": "The X-Files",
+    "aliases": [
+     "X-Files",
+     "X Files"
+    ],
+    "wiki": "The X-Files"
+   },
+   {
+    "name": "Twin Peaks",
+    "aliases": [],
+    "wiki": "Twin Peaks"
+   },
+   {
+    "name": "Buffy the Vampire Slayer",
+    "aliases": [
+     "Buffy"
+    ],
+    "wiki": "Buffy the Vampire Slayer"
+   },
+   {
+    "name": "Grimm",
+    "aliases": [],
+    "wiki": "Grimm (TV series)"
+   },
+   {
+    "name": "Supernatural",
+    "aliases": [],
+    "wiki": "Supernatural (American TV series)"
+   },
+   {
+    "name": "Vikings",
+    "aliases": [],
+    "wiki": "Vikings (TV series)"
+   },
+   {
+    "name": "The Witcher",
+    "aliases": [
+     "Witcher"
+    ],
+    "wiki": "The Witcher (TV series)"
+   },
+   {
+    "name": "House of the Dragon",
+    "aliases": [],
+    "wiki": "House of the Dragon"
+   },
+   {
+    "name": "The Mandalorian",
+    "aliases": [
+     "Mandalorian"
+    ],
+    "wiki": "The Mandalorian"
+   },
+   {
+    "name": "The Bear",
+    "aliases": [
+     "Bear"
+    ],
+    "wiki": "The Bear (TV series)"
+   },
+   {
+    "name": "Severance",
+    "aliases": [],
+    "wiki": "Severance (TV series)"
+   },
+   {
+    "name": "Andor",
+    "aliases": [],
+    "wiki": "Andor"
+   },
+   {
+    "name": "Shameless",
+    "aliases": [],
+    "wiki": "Shameless (American TV series)"
+   },
+   {
+    "name": "Gilmore Girls",
+    "aliases": [],
+    "wiki": "Gilmore Girls"
+   },
+   {
+    "name": "Friday Night Lights",
+    "aliases": [],
+    "wiki": "Friday Night Lights (TV series)"
+   },
+   {
+    "name": "The O.C.",
+    "aliases": [
+     "The OC",
+     "OC"
+    ],
+    "wiki": "The O.C."
+   },
+   {
+    "name": "Gossip Girl",
+    "aliases": [],
+    "wiki": "Gossip Girl"
+   },
+   {
+    "name": "Pretty Little Liars",
+    "aliases": [],
+    "wiki": "Pretty Little Liars"
+   },
+   {
+    "name": "Riverdale",
+    "aliases": [],
+    "wiki": "Riverdale (American TV series)"
+   },
+   {
+    "name": "Beverly Hills, 90210",
+    "aliases": [
+     "90210",
+     "Beverly Hills 90210"
+    ],
+    "wiki": "Beverly Hills, 90210"
+   },
+   {
+    "name": "Dawson's Creek",
+    "aliases": [
+     "Dawsons Creek"
+    ],
+    "wiki": "Dawson's Creek"
+   },
+   {
+    "name": "One Tree Hill",
+    "aliases": [],
+    "wiki": "One Tree Hill (TV series)"
+   },
+   {
+    "name": "Desperate Housewives",
+    "aliases": [],
+    "wiki": "Desperate Housewives"
+   },
+   {
+    "name": "Dallas",
+    "aliases": [],
+    "wiki": "Dallas (TV series)"
+   },
+   {
+    "name": "Dynasty",
+    "aliases": [],
+    "wiki": "Dynasty (1981 TV series)"
+   },
+   {
+    "name": "Prison Break",
+    "aliases": [],
+    "wiki": "Prison Break"
+   },
+   {
+    "name": "Fargo",
+    "aliases": [],
+    "wiki": "Fargo (TV series)"
+   },
+   {
+    "name": "Chernobyl",
+    "aliases": [],
+    "wiki": "Chernobyl (miniseries)"
+   },
+   {
+    "name": "Band of Brothers",
+    "aliases": [],
+    "wiki": "Band of Brothers (miniseries)"
+   },
+   {
+    "name": "The Pacific",
+    "aliases": [],
+    "wiki": "The Pacific (miniseries)"
+   },
+   {
+    "name": "Oz",
+    "aliases": [],
+    "wiki": "Oz (TV series)"
+   },
+   {
+    "name": "Deadwood",
+    "aliases": [],
+    "wiki": "Deadwood (TV series)"
+   },
+   {
+    "name": "Rome",
+    "aliases": [],
+    "wiki": "Rome (TV series)"
+   },
+   {
+    "name": "The Tudors",
+    "aliases": [],
+    "wiki": "The Tudors"
+   },
+   {
+    "name": "Outlander",
+    "aliases": [],
+    "wiki": "Outlander (TV series)"
+   },
+   {
+    "name": "Call the Midwife",
+    "aliases": [],
+    "wiki": "Call the Midwife"
+   },
+   {
+    "name": "Happy Valley",
+    "aliases": [],
+    "wiki": "Happy Valley (TV series)"
+   },
+   {
+    "name": "Luther",
+    "aliases": [],
+    "wiki": "Luther (TV series)"
+   },
+   {
+    "name": "Bodyguard",
+    "aliases": [],
+    "wiki": "Bodyguard (British TV series)"
+   },
+   {
+    "name": "Killing Eve",
+    "aliases": [],
+    "wiki": "Killing Eve"
+   },
+   {
+    "name": "Hawaii Five-0",
+    "aliases": [
+     "Hawaii Five-O"
+    ],
+    "wiki": "Hawaii Five-0 (2010 TV series)"
+   },
+   {
+    "name": "Magnum, P.I.",
+    "aliases": [
+     "Magnum PI"
+    ],
+    "wiki": "Magnum, P.I."
+   },
+   {
+    "name": "Miami Vice",
+    "aliases": [],
+    "wiki": "Miami Vice"
+   },
+   {
+    "name": "Hill Street Blues",
+    "aliases": [],
+    "wiki": "Hill Street Blues"
+   },
+   {
+    "name": "NYPD Blue",
+    "aliases": [],
+    "wiki": "NYPD Blue"
+   },
+   {
+    "name": "Chicago Fire",
+    "aliases": [],
+    "wiki": "Chicago Fire (TV series)"
+   },
+   {
+    "name": "Chicago P.D.",
+    "aliases": [
+     "Chicago PD"
+    ],
+    "wiki": "Chicago P.D. (TV series)"
+   },
+   {
+    "name": "The Good Wife",
+    "aliases": [],
+    "wiki": "The Good Wife"
+   },
+   {
+    "name": "Suits",
+    "aliases": [],
+    "wiki": "Suits (American TV series)"
+   },
+   {
+    "name": "Scandal",
+    "aliases": [],
+    "wiki": "Scandal (TV series)"
+   },
+   {
+    "name": "How to Get Away with Murder",
+    "aliases": [],
+    "wiki": "How to Get Away with Murder"
+   },
+   {
+    "name": "Big Little Lies",
+    "aliases": [],
+    "wiki": "Big Little Lies (TV series)"
+   },
+   {
+    "name": "The White Lotus",
+    "aliases": [
+     "White Lotus"
+    ],
+    "wiki": "The White Lotus"
+   },
+   {
+    "name": "Mindhunter",
+    "aliases": [],
+    "wiki": "Mindhunter (TV series)"
+   },
+   {
+    "name": "Money Heist",
+    "aliases": [
+     "La Casa de Papel"
+    ],
+    "wiki": "Money Heist"
+   },
+   {
+    "name": "Dark",
+    "aliases": [],
+    "wiki": "Dark (TV series)"
+   },
+   {
+    "name": "Lupin",
+    "aliases": [],
+    "wiki": "Lupin (French TV series)"
+   },
+   {
+    "name": "Wednesday",
+    "aliases": [],
+    "wiki": "Wednesday (TV series)"
+   },
+   {
+    "name": "Shogun",
+    "aliases": [
+     "Shōgun"
+    ],
+    "wiki": "Shōgun (2024 TV series)"
+   },
+   {
+    "name": "Mr. Robot",
+    "aliases": [
+     "Mr Robot"
+    ],
+    "wiki": "Mr. Robot"
+   },
+   {
+    "name": "Battlestar Galactica",
+    "aliases": [],
+    "wiki": "Battlestar Galactica (2004 TV series)"
+   },
+   {
+    "name": "Fringe",
+    "aliases": [],
+    "wiki": "Fringe (TV series)"
+   },
+   {
+    "name": "Heroes",
+    "aliases": [],
+    "wiki": "Heroes (American TV series)"
+   },
+   {
+    "name": "Alias",
+    "aliases": [],
+    "wiki": "Alias (TV series)"
+   },
+   {
+    "name": "Smallville",
+    "aliases": [],
+    "wiki": "Smallville"
+   },
+   {
+    "name": "Arrow",
+    "aliases": [],
+    "wiki": "Arrow (TV series)"
+   },
+   {
+    "name": "The Flash",
+    "aliases": [],
+    "wiki": "The Flash (2014 TV series)"
+   },
+   {
+    "name": "Daredevil",
+    "aliases": [],
+    "wiki": "Daredevil (TV series)"
+   },
+   {
+    "name": "Jessica Jones",
+    "aliases": [],
+    "wiki": "Jessica Jones (TV series)"
+   },
+   {
+    "name": "Bates Motel",
+    "aliases": [],
+    "wiki": "Bates Motel (TV series)"
+   },
+   {
+    "name": "Hannibal",
+    "aliases": [],
+    "wiki": "Hannibal (TV series)"
+   },
+   {
+    "name": "American Horror Story",
+    "aliases": [
+     "AHS"
+    ],
+    "wiki": "American Horror Story"
+   },
+   {
+    "name": "True Blood",
+    "aliases": [],
+    "wiki": "True Blood"
+   },
+   {
+    "name": "The Vampire Diaries",
+    "aliases": [
+     "Vampire Diaries"
+    ],
+    "wiki": "The Vampire Diaries"
+   },
+   {
+    "name": "Teen Wolf",
+    "aliases": [],
+    "wiki": "Teen Wolf (2011 TV series)"
+   },
+   {
+    "name": "The Americans",
+    "aliases": [],
+    "wiki": "The Americans"
+   },
+   {
+    "name": "Billions",
+    "aliases": [],
+    "wiki": "Billions (TV series)"
+   },
+   {
+    "name": "Justified",
+    "aliases": [],
+    "wiki": "Justified (TV series)"
+   },
+   {
+    "name": "Sons of Anarchy",
+    "aliases": [
+     "SOA"
+    ],
+    "wiki": "Sons of Anarchy"
+   },
+   {
+    "name": "Bosch",
+    "aliases": [],
+    "wiki": "Bosch (TV series)"
+   },
+   {
+    "name": "Cobra Kai",
+    "aliases": [],
+    "wiki": "Cobra Kai"
+   },
+   {
+    "name": "13 Reasons Why",
+    "aliases": [
+     "Thirteen Reasons Why"
+    ],
+    "wiki": "13 Reasons Why"
+   },
+   {
+    "name": "Orange Is the New Black",
+    "aliases": [
+     "OITNB"
+    ],
+    "wiki": "Orange Is the New Black"
+   },
+   {
+    "name": "The Leftovers",
+    "aliases": [],
+    "wiki": "The Leftovers (TV series)"
+   },
+   {
+    "name": "Parenthood",
+    "aliases": [],
+    "wiki": "Parenthood (2010 TV series)"
+   },
+   {
+    "name": "Nashville",
+    "aliases": [],
+    "wiki": "Nashville (TV series)"
+   },
+   {
+    "name": "Empire",
+    "aliases": [],
+    "wiki": "Empire (2015 TV series)"
+   },
+   {
+    "name": "Power",
+    "aliases": [],
+    "wiki": "Power (TV series)"
+   },
+   {
+    "name": "Pose",
+    "aliases": [],
+    "wiki": "Pose (TV series)"
+   },
+   {
+    "name": "Dopesick",
+    "aliases": [],
+    "wiki": "Dopesick (miniseries)"
+   },
+   {
+    "name": "Mare of Easttown",
+    "aliases": [],
+    "wiki": "Mare of Easttown"
+   },
+   {
+    "name": "Reacher",
+    "aliases": [],
+    "wiki": "Reacher (TV series)"
+   },
+   {
+    "name": "Slow Horses",
+    "aliases": [],
+    "wiki": "Slow Horses"
+   },
+   {
+    "name": "Ted Lasso",
+    "aliases": [],
+    "wiki": "Ted Lasso"
+   }
+  ]
+ },
+ "Name a movie villain": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Darth Vader",
+    "aliases": [
+     "Anakin Skywalker",
+     "Vader"
+    ],
+    "wiki": "Darth Vader"
+   },
+   {
+    "name": "The Joker",
+    "aliases": [
+     "Joker"
+    ],
+    "wiki": "Joker (character)"
+   },
+   {
+    "name": "Voldemort",
+    "aliases": [
+     "Lord Voldemort",
+     "Tom Riddle"
+    ],
+    "wiki": "Voldemort"
+   },
+   {
+    "name": "Hannibal Lecter",
+    "aliases": [
+     "Hannibal"
+    ],
+    "wiki": "Hannibal Lecter"
+   },
+   {
+    "name": "Freddy Krueger",
+    "aliases": [
+     "Freddy"
+    ],
+    "wiki": "Freddy Krueger"
+   },
+   {
+    "name": "Jason Voorhees",
+    "aliases": [
+     "Jason"
+    ],
+    "wiki": "Jason Voorhees"
+   },
+   {
+    "name": "Michael Myers",
+    "aliases": [],
+    "wiki": "Michael Myers (Halloween)"
+   },
+   {
+    "name": "Scar",
+    "aliases": [],
+    "wiki": "Scar (The Lion King)"
+   },
+   {
+    "name": "Thanos",
+    "aliases": [],
+    "wiki": "Thanos"
+   },
+   {
+    "name": "Hans Gruber",
+    "aliases": [],
+    "wiki": "Hans Gruber"
+   },
+   {
+    "name": "Sauron",
+    "aliases": [],
+    "wiki": "Sauron"
+   },
+   {
+    "name": "Gollum",
+    "aliases": [
+     "Smeagol"
+    ],
+    "wiki": "Gollum"
+   },
+   {
+    "name": "Emperor Palpatine",
+    "aliases": [
+     "Palpatine",
+     "Darth Sidious",
+     "The Emperor"
+    ],
+    "wiki": "Palpatine"
+   },
+   {
+    "name": "Loki",
+    "aliases": [],
+    "wiki": "Loki (Marvel Cinematic Universe)"
+   },
+   {
+    "name": "Norman Bates",
+    "aliases": [],
+    "wiki": "Norman Bates"
+   },
+   {
+    "name": "Pennywise",
+    "aliases": [
+     "It",
+     "Pennywise the Clown"
+    ],
+    "wiki": "Pennywise"
+   },
+   {
+    "name": "The Terminator",
+    "aliases": [
+     "T-800",
+     "Terminator"
+    ],
+    "wiki": "Terminator (character)"
+   },
+   {
+    "name": "T-1000",
+    "aliases": [],
+    "wiki": "T-1000"
+   },
+   {
+    "name": "Anton Chigurh",
+    "aliases": [
+     "Chigurh"
+    ],
+    "wiki": "Anton Chigurh"
+   },
+   {
+    "name": "Gaston",
+    "aliases": [],
+    "wiki": "Gaston (Beauty and the Beast)"
+   },
+   {
+    "name": "Maleficent",
+    "aliases": [],
+    "wiki": "Maleficent"
+   },
+   {
+    "name": "Cruella de Vil",
+    "aliases": [
+     "Cruella"
+    ],
+    "wiki": "Cruella de Vil"
+   },
+   {
+    "name": "Ursula",
+    "aliases": [],
+    "wiki": "Ursula (The Little Mermaid)"
+   },
+   {
+    "name": "Jafar",
+    "aliases": [],
+    "wiki": "Jaʽfar"
+   },
+   {
+    "name": "Captain Hook",
+    "aliases": [
+     "Hook"
+    ],
+    "wiki": "Captain Hook"
+   },
+   {
+    "name": "Hades",
+    "aliases": [],
+    "wiki": "List of Disney's Hercules characters"
+   },
+   {
+    "name": "Shere Khan",
+    "aliases": [],
+    "wiki": "Shere Khan"
+   },
+   {
+    "name": "Gru",
+    "aliases": [],
+    "wiki": "Gru"
+   },
+   {
+    "name": "The Wicked Witch of the West",
+    "aliases": [
+     "Wicked Witch",
+     "Wicked Witch of the West"
+    ],
+    "wiki": "Wicked Witch of the West"
+   },
+   {
+    "name": "Jaws",
+    "aliases": [
+     "The Shark",
+     "Great White Shark"
+    ],
+    "wiki": "Jaws (film)"
+   },
+   {
+    "name": "Hal 9000",
+    "aliases": [
+     "HAL",
+     "HAL 9000"
+    ],
+    "wiki": "HAL 9000"
+   },
+   {
+    "name": "Agent Smith",
+    "aliases": [
+     "Smith"
+    ],
+    "wiki": "Agent Smith"
+   },
+   {
+    "name": "Bane",
+    "aliases": [],
+    "wiki": "Bane (DC Comics)"
+   },
+   {
+    "name": "Two-Face",
+    "aliases": [
+     "Harvey Dent",
+     "Two Face"
+    ],
+    "wiki": "Two-Face"
+   },
+   {
+    "name": "The Penguin",
+    "aliases": [
+     "Penguin",
+     "Oswald Cobblepot"
+    ],
+    "wiki": "Penguin (character)"
+   },
+   {
+    "name": "Catwoman",
+    "aliases": [],
+    "wiki": "Catwoman"
+   },
+   {
+    "name": "Lex Luthor",
+    "aliases": [
+     "Luthor"
+    ],
+    "wiki": "Lex Luthor"
+   },
+   {
+    "name": "General Zod",
+    "aliases": [
+     "Zod"
+    ],
+    "wiki": "General Zod"
+   },
+   {
+    "name": "Green Goblin",
+    "aliases": [
+     "Norman Osborn"
+    ],
+    "wiki": "Green Goblin"
+   },
+   {
+    "name": "Doctor Octopus",
+    "aliases": [
+     "Doc Ock",
+     "Dr. Octopus"
+    ],
+    "wiki": "Doctor Octopus"
+   },
+   {
+    "name": "Venom",
+    "aliases": [],
+    "wiki": "Venom (character)"
+   },
+   {
+    "name": "Magneto",
+    "aliases": [],
+    "wiki": "Magneto (Marvel Comics)"
+   },
+   {
+    "name": "Killmonger",
+    "aliases": [
+     "Erik Killmonger"
+    ],
+    "wiki": "Erik Killmonger"
+   },
+   {
+    "name": "Ultron",
+    "aliases": [],
+    "wiki": "Ultron"
+   },
+   {
+    "name": "Red Skull",
+    "aliases": [],
+    "wiki": "Red Skull"
+   },
+   {
+    "name": "Hela",
+    "aliases": [],
+    "wiki": "Hela (character)"
+   },
+   {
+    "name": "Ronan the Accuser",
+    "aliases": [
+     "Ronan"
+    ],
+    "wiki": "Ronan the Accuser"
+   },
+   {
+    "name": "Annie Wilkes",
+    "aliases": [],
+    "wiki": "Annie Wilkes"
+   },
+   {
+    "name": "Leatherface",
+    "aliases": [],
+    "wiki": "Leatherface"
+   },
+   {
+    "name": "Ghostface",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Chucky",
+    "aliases": [],
+    "wiki": "Chucky (Child's Play)"
+   },
+   {
+    "name": "Jigsaw",
+    "aliases": [
+     "John Kramer"
+    ],
+    "wiki": "Jigsaw (Saw character)"
+   },
+   {
+    "name": "Pinhead",
+    "aliases": [],
+    "wiki": "Pinhead (Hellraiser)"
+   },
+   {
+    "name": "Xenomorph",
+    "aliases": [
+     "The Alien",
+     "Alien"
+    ],
+    "wiki": "Xenomorph"
+   },
+   {
+    "name": "Predator",
+    "aliases": [
+     "The Predator"
+    ],
+    "wiki": "Predator (fictional species)"
+   },
+   {
+    "name": "Damien Thorn",
+    "aliases": [
+     "Damien"
+    ],
+    "wiki": "Damien Thorn"
+   },
+   {
+    "name": "Count Dracula",
+    "aliases": [
+     "Dracula"
+    ],
+    "wiki": "Count Dracula"
+   },
+   {
+    "name": "Frankenstein's Monster",
+    "aliases": [
+     "Frankenstein",
+     "Frankenstein's monster"
+    ],
+    "wiki": "Frankenstein's monster"
+   },
+   {
+    "name": "King Kong",
+    "aliases": [
+     "Kong"
+    ],
+    "wiki": "King Kong"
+   },
+   {
+    "name": "Godzilla",
+    "aliases": [],
+    "wiki": "Godzilla"
+   },
+   {
+    "name": "Buffalo Bill",
+    "aliases": [],
+    "wiki": "Buffalo Bill (The Silence of the Lambs)"
+   },
+   {
+    "name": "Keyser Soze",
+    "aliases": [],
+    "wiki": "Keyser Söze"
+   },
+   {
+    "name": "Tyler Durden",
+    "aliases": [],
+    "wiki": "The Narrator (Fight Club)"
+   },
+   {
+    "name": "Nurse Ratched",
+    "aliases": [
+     "Ratched"
+    ],
+    "wiki": "Nurse Ratched"
+   },
+   {
+    "name": "Amon Goeth",
+    "aliases": [],
+    "wiki": "Amon Göth"
+   },
+   {
+    "name": "Biff Tannen",
+    "aliases": [
+     "Biff"
+    ],
+    "wiki": "Biff Tannen"
+   },
+   {
+    "name": "Draco Malfoy",
+    "aliases": [
+     "Malfoy"
+    ],
+    "wiki": "Draco Malfoy"
+   },
+   {
+    "name": "Bellatrix Lestrange",
+    "aliases": [
+     "Bellatrix"
+    ],
+    "wiki": "Bellatrix Lestrange"
+   },
+   {
+    "name": "Dolores Umbridge",
+    "aliases": [
+     "Umbridge"
+    ],
+    "wiki": "Dolores Umbridge"
+   },
+   {
+    "name": "Saruman",
+    "aliases": [],
+    "wiki": "Saruman"
+   },
+   {
+    "name": "The White Witch",
+    "aliases": [
+     "Jadis",
+     "White Witch"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Davy Jones",
+    "aliases": [],
+    "wiki": "Davy Jones (Pirates of the Caribbean)"
+   },
+   {
+    "name": "Captain Barbossa",
+    "aliases": [
+     "Barbossa"
+    ],
+    "wiki": "Hector Barbossa"
+   },
+   {
+    "name": "Syndrome",
+    "aliases": [],
+    "wiki": "List of The Incredibles characters"
+   },
+   {
+    "name": "Lotso",
+    "aliases": [],
+    "wiki": "List of Toy Story characters"
+   },
+   {
+    "name": "Sid Phillips",
+    "aliases": [
+     "Sid"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Randall Boggs",
+    "aliases": [
+     "Randall"
+    ],
+    "wiki": "List of Monsters, Inc. characters"
+   },
+   {
+    "name": "Lord Farquaad",
+    "aliases": [
+     "Farquaad"
+    ],
+    "wiki": "List of characters in the Shrek franchise"
+   },
+   {
+    "name": "Evil Queen",
+    "aliases": [
+     "The Evil Queen",
+     "Queen Grimhilde"
+    ],
+    "wiki": "Evil Queen"
+   },
+   {
+    "name": "Lady Tremaine",
+    "aliases": [
+     "Stepmother"
+    ],
+    "wiki": "Lady Tremaine"
+   },
+   {
+    "name": "Queen of Hearts",
+    "aliases": [],
+    "wiki": "Queen of Hearts (Alice's Adventures in Wonderland)"
+   },
+   {
+    "name": "Yzma",
+    "aliases": [],
+    "wiki": "List of The Emperor's New Groove characters"
+   },
+   {
+    "name": "Dr. Facilier",
+    "aliases": [
+     "Doctor Facilier"
+    ],
+    "wiki": "The Princess and the Frog"
+   },
+   {
+    "name": "Mother Gothel",
+    "aliases": [
+     "Gothel"
+    ],
+    "wiki": "Mother Gothel"
+   },
+   {
+    "name": "Ratcliffe",
+    "aliases": [],
+    "wiki": "John Ratcliffe (governor)"
+   },
+   {
+    "name": "Frollo",
+    "aliases": [
+     "Judge Frollo"
+    ],
+    "wiki": "Claude Frollo"
+   },
+   {
+    "name": "Clu",
+    "aliases": [],
+    "wiki": "List of Tron (franchise) characters"
+   },
+   {
+    "name": "Bowser",
+    "aliases": [],
+    "wiki": "Bowser"
+   },
+   {
+    "name": "Dr. Evil",
+    "aliases": [
+     "Doctor Evil"
+    ],
+    "wiki": "Dr. Evil"
+   },
+   {
+    "name": "Blofeld",
+    "aliases": [
+     "Ernst Stavro Blofeld"
+    ],
+    "wiki": "Ernst Stavro Blofeld"
+   },
+   {
+    "name": "Goldfinger",
+    "aliases": [
+     "Auric Goldfinger"
+    ],
+    "wiki": "Auric Goldfinger"
+   },
+   {
+    "name": "Dr. No",
+    "aliases": [
+     "Doctor No"
+    ],
+    "wiki": "Julius No"
+   },
+   {
+    "name": "Le Chiffre",
+    "aliases": [],
+    "wiki": "Le Chiffre"
+   },
+   {
+    "name": "Scaramanga",
+    "aliases": [
+     "Francisco Scaramanga"
+    ],
+    "wiki": "List of James Bond villains"
+   },
+   {
+    "name": "Raoul Silva",
+    "aliases": [
+     "Silva"
+    ],
+    "wiki": "Raoul Silva"
+   },
+   {
+    "name": "Mr. Potter",
+    "aliases": [
+     "Henry F. Potter"
+    ],
+    "wiki": "Mr. Potter"
+   },
+   {
+    "name": "Gordon Gekko",
+    "aliases": [
+     "Gekko"
+    ],
+    "wiki": "Gordon Gekko"
+   },
+   {
+    "name": "Max Cady",
+    "aliases": [],
+    "wiki": "Max Cady"
+   },
+   {
+    "name": "Bill the Butcher",
+    "aliases": [],
+    "wiki": "William Poole"
+   },
+   {
+    "name": "Colonel Kurtz",
+    "aliases": [
+     "Kurtz"
+    ],
+    "wiki": "Colonel Kurtz"
+   },
+   {
+    "name": "Joffrey",
+    "aliases": [],
+    "wiki": "Joffrey Baratheon"
+   },
+   {
+    "name": "Steppenwolf",
+    "aliases": [],
+    "wiki": "Steppenwolf (character)"
+   },
+   {
+    "name": "Darkseid",
+    "aliases": [],
+    "wiki": "Darkseid"
+   },
+   {
+    "name": "Black Manta",
+    "aliases": [],
+    "wiki": "Black Manta"
+   },
+   {
+    "name": "Harley Quinn",
+    "aliases": [
+     "Harley"
+    ],
+    "wiki": "Harley Quinn"
+   },
+   {
+    "name": "Poison Ivy",
+    "aliases": [],
+    "wiki": "Poison Ivy (character)"
+   },
+   {
+    "name": "The Riddler",
+    "aliases": [
+     "Riddler"
+    ],
+    "wiki": "Riddler"
+   },
+   {
+    "name": "Scarecrow",
+    "aliases": [],
+    "wiki": "Scarecrow (DC Comics)"
+   },
+   {
+    "name": "Ra's al Ghul",
+    "aliases": [
+     "Ras al Ghul"
+    ],
+    "wiki": "Ra's al Ghul"
+   },
+   {
+    "name": "Mystique",
+    "aliases": [],
+    "wiki": "Mystique (character)"
+   },
+   {
+    "name": "Apocalypse",
+    "aliases": [
+     "En Sabah Nur"
+    ],
+    "wiki": "Apocalypse (character)"
+   },
+   {
+    "name": "Sabretooth",
+    "aliases": [],
+    "wiki": "Sabretooth (character)"
+   },
+   {
+    "name": "Dormammu",
+    "aliases": [],
+    "wiki": "Dormammu"
+   },
+   {
+    "name": "Vulture",
+    "aliases": [],
+    "wiki": "Vulture (Marvel Comics)"
+   }
+  ]
+ },
+ "Name an actor who has played a superhero": {
+  "surnames": true,
+  "answers": [
+   {
+    "name": "Robert Downey Jr.",
+    "aliases": [
+     "RDJ",
+     "Robert Downey Junior"
+    ],
+    "wiki": "Robert Downey Jr."
+   },
+   {
+    "name": "Chris Hemsworth",
+    "aliases": [],
+    "wiki": "Chris Hemsworth"
+   },
+   {
+    "name": "Chris Evans",
+    "aliases": [],
+    "wiki": "Chris Evans (actor)"
+   },
+   {
+    "name": "Christian Bale",
+    "aliases": [],
+    "wiki": "Christian Bale"
+   },
+   {
+    "name": "Ben Affleck",
+    "aliases": [],
+    "wiki": "Ben Affleck"
+   },
+   {
+    "name": "Robert Pattinson",
+    "aliases": [],
+    "wiki": "Robert Pattinson"
+   },
+   {
+    "name": "Michael Keaton",
+    "aliases": [],
+    "wiki": "Michael Keaton"
+   },
+   {
+    "name": "George Clooney",
+    "aliases": [],
+    "wiki": "George Clooney"
+   },
+   {
+    "name": "Val Kilmer",
+    "aliases": [],
+    "wiki": "Val Kilmer"
+   },
+   {
+    "name": "Adam West",
+    "aliases": [],
+    "wiki": "Adam West"
+   },
+   {
+    "name": "Tobey Maguire",
+    "aliases": [],
+    "wiki": "Tobey Maguire"
+   },
+   {
+    "name": "Andrew Garfield",
+    "aliases": [],
+    "wiki": "Andrew Garfield"
+   },
+   {
+    "name": "Tom Holland",
+    "aliases": [],
+    "wiki": "Tom Holland"
+   },
+   {
+    "name": "Hugh Jackman",
+    "aliases": [],
+    "wiki": "Hugh Jackman"
+   },
+   {
+    "name": "Ryan Reynolds",
+    "aliases": [],
+    "wiki": "Ryan Reynolds"
+   },
+   {
+    "name": "Henry Cavill",
+    "aliases": [],
+    "wiki": "Henry Cavill"
+   },
+   {
+    "name": "Christopher Reeve",
+    "aliases": [
+     "Chris Reeve"
+    ],
+    "wiki": "Christopher Reeve"
+   },
+   {
+    "name": "Brandon Routh",
+    "aliases": [],
+    "wiki": "Brandon Routh"
+   },
+   {
+    "name": "David Corenswet",
+    "aliases": [],
+    "wiki": "David Corenswet"
+   },
+   {
+    "name": "Dean Cain",
+    "aliases": [],
+    "wiki": "Dean Cain"
+   },
+   {
+    "name": "Tom Welling",
+    "aliases": [],
+    "wiki": "Tom Welling"
+   },
+   {
+    "name": "Gal Gadot",
+    "aliases": [],
+    "wiki": "Gal Gadot"
+   },
+   {
+    "name": "Lynda Carter",
+    "aliases": [],
+    "wiki": "Lynda Carter"
+   },
+   {
+    "name": "Jason Momoa",
+    "aliases": [],
+    "wiki": "Jason Momoa"
+   },
+   {
+    "name": "Ezra Miller",
+    "aliases": [],
+    "wiki": "Ezra Miller"
+   },
+   {
+    "name": "Grant Gustin",
+    "aliases": [],
+    "wiki": "Grant Gustin"
+   },
+   {
+    "name": "Ray Fisher",
+    "aliases": [],
+    "wiki": "Ray Fisher (actor)"
+   },
+   {
+    "name": "Scarlett Johansson",
+    "aliases": [],
+    "wiki": "Scarlett Johansson"
+   },
+   {
+    "name": "Mark Ruffalo",
+    "aliases": [],
+    "wiki": "Mark Ruffalo"
+   },
+   {
+    "name": "Edward Norton",
+    "aliases": [],
+    "wiki": "Edward Norton"
+   },
+   {
+    "name": "Eric Bana",
+    "aliases": [],
+    "wiki": "Eric Bana"
+   },
+   {
+    "name": "Jeremy Renner",
+    "aliases": [],
+    "wiki": "Jeremy Renner"
+   },
+   {
+    "name": "Paul Rudd",
+    "aliases": [],
+    "wiki": "Paul Rudd"
+   },
+   {
+    "name": "Evangeline Lilly",
+    "aliases": [],
+    "wiki": "Evangeline Lilly"
+   },
+   {
+    "name": "Chadwick Boseman",
+    "aliases": [],
+    "wiki": "Chadwick Boseman"
+   },
+   {
+    "name": "Brie Larson",
+    "aliases": [],
+    "wiki": "Brie Larson"
+   },
+   {
+    "name": "Benedict Cumberbatch",
+    "aliases": [],
+    "wiki": "Benedict Cumberbatch"
+   },
+   {
+    "name": "Chris Pratt",
+    "aliases": [],
+    "wiki": "Chris Pratt"
+   },
+   {
+    "name": "Zoe Saldana",
+    "aliases": [
+     "Zoe Saldaña"
+    ],
+    "wiki": "Zoe Saldaña"
+   },
+   {
+    "name": "Dave Bautista",
+    "aliases": [],
+    "wiki": "Dave Bautista"
+   },
+   {
+    "name": "Vin Diesel",
+    "aliases": [],
+    "wiki": "Vin Diesel"
+   },
+   {
+    "name": "Bradley Cooper",
+    "aliases": [],
+    "wiki": "Bradley Cooper"
+   },
+   {
+    "name": "Elizabeth Olsen",
+    "aliases": [],
+    "wiki": "Elizabeth Olsen"
+   },
+   {
+    "name": "Paul Bettany",
+    "aliases": [],
+    "wiki": "Paul Bettany"
+   },
+   {
+    "name": "Anthony Mackie",
+    "aliases": [],
+    "wiki": "Anthony Mackie"
+   },
+   {
+    "name": "Sebastian Stan",
+    "aliases": [],
+    "wiki": "Sebastian Stan"
+   },
+   {
+    "name": "Tom Hiddleston",
+    "aliases": [],
+    "wiki": "Tom Hiddleston"
+   },
+   {
+    "name": "Simu Liu",
+    "aliases": [],
+    "wiki": "Simu Liu"
+   },
+   {
+    "name": "Hailee Steinfeld",
+    "aliases": [],
+    "wiki": "Hailee Steinfeld"
+   },
+   {
+    "name": "Florence Pugh",
+    "aliases": [],
+    "wiki": "Florence Pugh"
+   },
+   {
+    "name": "Pedro Pascal",
+    "aliases": [],
+    "wiki": "Pedro Pascal"
+   },
+   {
+    "name": "Vanessa Kirby",
+    "aliases": [],
+    "wiki": "Vanessa Kirby"
+   },
+   {
+    "name": "Joseph Quinn",
+    "aliases": [],
+    "wiki": "Joseph Quinn"
+   },
+   {
+    "name": "Ebon Moss-Bachrach",
+    "aliases": [],
+    "wiki": "Ebon Moss-Bachrach"
+   },
+   {
+    "name": "Jessica Alba",
+    "aliases": [],
+    "wiki": "Jessica Alba"
+   },
+   {
+    "name": "Ioan Gruffudd",
+    "aliases": [],
+    "wiki": "Ioan Gruffudd"
+   },
+   {
+    "name": "Patrick Stewart",
+    "aliases": [],
+    "wiki": "Patrick Stewart"
+   },
+   {
+    "name": "Ian McKellen",
+    "aliases": [],
+    "wiki": "Ian McKellen"
+   },
+   {
+    "name": "James McAvoy",
+    "aliases": [],
+    "wiki": "James McAvoy"
+   },
+   {
+    "name": "Michael Fassbender",
+    "aliases": [],
+    "wiki": "Michael Fassbender"
+   },
+   {
+    "name": "Jennifer Lawrence",
+    "aliases": [],
+    "wiki": "Jennifer Lawrence"
+   },
+   {
+    "name": "Halle Berry",
+    "aliases": [],
+    "wiki": "Halle Berry"
+   },
+   {
+    "name": "Anna Paquin",
+    "aliases": [],
+    "wiki": "Anna Paquin"
+   },
+   {
+    "name": "Famke Janssen",
+    "aliases": [],
+    "wiki": "Famke Janssen"
+   },
+   {
+    "name": "Nicholas Hoult",
+    "aliases": [],
+    "wiki": "Nicholas Hoult"
+   },
+   {
+    "name": "Taron Egerton",
+    "aliases": [],
+    "wiki": "Taron Egerton"
+   },
+   {
+    "name": "Wesley Snipes",
+    "aliases": [],
+    "wiki": "Wesley Snipes"
+   },
+   {
+    "name": "Will Smith",
+    "aliases": [],
+    "wiki": "Will Smith"
+   },
+   {
+    "name": "Nicolas Cage",
+    "aliases": [
+     "Nic Cage"
+    ],
+    "wiki": "Nicolas Cage"
+   },
+   {
+    "name": "Ben Kingsley",
+    "aliases": [],
+    "wiki": "Ben Kingsley"
+   },
+   {
+    "name": "Jim Carrey",
+    "aliases": [],
+    "wiki": "Jim Carrey"
+   },
+   {
+    "name": "Jamie Foxx",
+    "aliases": [],
+    "wiki": "Jamie Foxx"
+   },
+   {
+    "name": "Willem Dafoe",
+    "aliases": [],
+    "wiki": "Willem Dafoe"
+   },
+   {
+    "name": "Jared Leto",
+    "aliases": [],
+    "wiki": "Jared Leto"
+   },
+   {
+    "name": "Margot Robbie",
+    "aliases": [],
+    "wiki": "Margot Robbie"
+   },
+   {
+    "name": "Zachary Levi",
+    "aliases": [],
+    "wiki": "Zachary Levi"
+   },
+   {
+    "name": "Dwayne Johnson",
+    "aliases": [
+     "The Rock"
+    ],
+    "wiki": "Dwayne Johnson"
+   },
+   {
+    "name": "Josh Brolin",
+    "aliases": [],
+    "wiki": "Josh Brolin"
+   },
+   {
+    "name": "Michael B. Jordan",
+    "aliases": [
+     "Michael Jordan"
+    ],
+    "wiki": "Michael B. Jordan"
+   },
+   {
+    "name": "Jon Hamm",
+    "aliases": [],
+    "wiki": "Jon Hamm"
+   },
+   {
+    "name": "Karen Gillan",
+    "aliases": [],
+    "wiki": "Karen Gillan"
+   },
+   {
+    "name": "Don Cheadle",
+    "aliases": [],
+    "wiki": "Don Cheadle"
+   },
+   {
+    "name": "Michelle Pfeiffer",
+    "aliases": [],
+    "wiki": "Michelle Pfeiffer"
+   },
+   {
+    "name": "Zoe Kravitz",
+    "aliases": [],
+    "wiki": "Zoë Kravitz"
+   },
+   {
+    "name": "Kevin Conroy",
+    "aliases": [],
+    "wiki": "Kevin Conroy"
+   },
+   {
+    "name": "Cillian Murphy",
+    "aliases": [],
+    "wiki": "Cillian Murphy"
+   }
+  ]
+ },
+ "Name a nature documentary or its presenter": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Planet Earth",
+    "aliases": [],
+    "wiki": "Planet Earth (2006 TV series)"
+   },
+   {
+    "name": "David Attenborough",
+    "aliases": [
+     "Attenborough",
+     "Sir David Attenborough"
+    ],
+    "wiki": "David Attenborough"
+   },
+   {
+    "name": "Blue Planet",
+    "aliases": [
+     "The Blue Planet"
+    ],
+    "wiki": "The Blue Planet"
+   },
+   {
+    "name": "Blue Planet II",
+    "aliases": [
+     "Blue Planet 2"
+    ],
+    "wiki": "Blue Planet II"
+   },
+   {
+    "name": "Planet Earth II",
+    "aliases": [
+     "Planet Earth 2"
+    ],
+    "wiki": "Planet Earth II"
+   },
+   {
+    "name": "Our Planet",
+    "aliases": [],
+    "wiki": "Our Planet"
+   },
+   {
+    "name": "March of the Penguins",
+    "aliases": [],
+    "wiki": "March of the Penguins"
+   },
+   {
+    "name": "Life",
+    "aliases": [],
+    "wiki": "Life (2009 TV series)"
+   },
+   {
+    "name": "Frozen Planet",
+    "aliases": [],
+    "wiki": "Frozen Planet"
+   },
+   {
+    "name": "The Living Planet",
+    "aliases": [],
+    "wiki": "The Living Planet"
+   },
+   {
+    "name": "Life on Earth",
+    "aliases": [],
+    "wiki": "Life on Earth (TV series)"
+   },
+   {
+    "name": "Steve Irwin",
+    "aliases": [
+     "Crocodile Hunter",
+     "The Crocodile Hunter"
+    ],
+    "wiki": "Steve Irwin"
+   },
+   {
+    "name": "Bear Grylls",
+    "aliases": [],
+    "wiki": "Bear Grylls"
+   },
+   {
+    "name": "Jacques Cousteau",
+    "aliases": [
+     "Jacques-Yves Cousteau",
+     "Cousteau"
+    ],
+    "wiki": "Jacques Cousteau"
+   },
+   {
+    "name": "Jane Goodall",
+    "aliases": [],
+    "wiki": "Jane Goodall"
+   },
+   {
+    "name": "My Octopus Teacher",
+    "aliases": [],
+    "wiki": "My Octopus Teacher"
+   },
+   {
+    "name": "Winged Migration",
+    "aliases": [],
+    "wiki": "Winged Migration"
+   },
+   {
+    "name": "Earthlings",
+    "aliases": [],
+    "wiki": "Earthlings (film)"
+   },
+   {
+    "name": "Blackfish",
+    "aliases": [],
+    "wiki": "Blackfish (film)"
+   },
+   {
+    "name": "Seaspiracy",
+    "aliases": [],
+    "wiki": "Seaspiracy"
+   },
+   {
+    "name": "Chimpanzee",
+    "aliases": [],
+    "wiki": "Chimpanzee (film)"
+   },
+   {
+    "name": "Born in China",
+    "aliases": [],
+    "wiki": "Born in China"
+   },
+   {
+    "name": "Dynasties",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Seven Worlds, One Planet",
+    "aliases": [
+     "Seven Worlds One Planet"
+    ],
+    "wiki": "Seven Worlds, One Planet"
+   },
+   {
+    "name": "Wild Kingdom",
+    "aliases": [
+     "Mutual of Omaha's Wild Kingdom"
+    ],
+    "wiki": "Wild Kingdom"
+   },
+   {
+    "name": "Wild Isles",
+    "aliases": [],
+    "wiki": "Wild Isles"
+   },
+   {
+    "name": "A Life on Our Planet",
+    "aliases": [
+     "David Attenborough: A Life on Our Planet"
+    ],
+    "wiki": "David Attenborough: A Life on Our Planet"
+   },
+   {
+    "name": "Microcosmos",
+    "aliases": [],
+    "wiki": "Microcosmos (film)"
+   },
+   {
+    "name": "Fantastic Fungi",
+    "aliases": [],
+    "wiki": "Fantastic Fungi"
+   },
+   {
+    "name": "Chris Packham",
+    "aliases": [],
+    "wiki": "Chris Packham"
+   },
+   {
+    "name": "Steve Backshall",
+    "aliases": [],
+    "wiki": "Steve Backshall"
+   },
+   {
+    "name": "Gerald Durrell",
+    "aliases": [],
+    "wiki": "Gerald Durrell"
+   },
+   {
+    "name": "Marlin Perkins",
+    "aliases": [],
+    "wiki": "Marlin Perkins"
+   },
+   {
+    "name": "Attenborough's Life in Colour",
+    "aliases": [
+     "Life in Colour"
+    ],
+    "wiki": "Life in Colour (miniseries)"
+   },
+   {
+    "name": "The Trials of Life",
+    "aliases": [],
+    "wiki": "The Trials of Life"
+   },
+   {
+    "name": "The Private Life of Plants",
+    "aliases": [],
+    "wiki": "The Private Life of Plants"
+   },
+   {
+    "name": "Africa",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Planet Earth III",
+    "aliases": [
+     "Planet Earth 3"
+    ],
+    "wiki": "Planet Earth III"
+   },
+   {
+    "name": "Prehistoric Planet",
+    "aliases": [],
+    "wiki": "Prehistoric Planet"
+   },
+   {
+    "name": "Walking with Dinosaurs",
+    "aliases": [],
+    "wiki": "Walking with Dinosaurs"
+   },
+   {
+    "name": "Springwatch",
+    "aliases": [],
+    "wiki": "Springwatch"
+   },
+   {
+    "name": "Deadly 60",
+    "aliases": [],
+    "wiki": "Deadly (franchise)"
+   },
+   {
+    "name": "Man vs. Wild",
+    "aliases": [
+     "Man vs Wild",
+     "Born Survivor"
+    ],
+    "wiki": "Man vs. Wild"
+   },
+   {
+    "name": "Grizzly Man",
+    "aliases": [],
+    "wiki": "Grizzly Man"
+   },
+   {
+    "name": "Meerkat Manor",
+    "aliases": [],
+    "wiki": "Meerkat Manor"
+   },
+   {
+    "name": "Wild America",
+    "aliases": [],
+    "wiki": "Wild America (TV series)"
+   },
+   {
+    "name": "The Secret Life of Plants",
+    "aliases": [],
+    "wiki": "The Secret Life of Plants"
+   }
+  ]
+ },
+ "Name a fictional spaceship": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Millennium Falcon",
+    "aliases": [
+     "The Falcon",
+     "Falcon"
+    ],
+    "wiki": "Millennium Falcon"
+   },
+   {
+    "name": "USS Enterprise",
+    "aliases": [
+     "Enterprise",
+     "Starship Enterprise",
+     "The Enterprise"
+    ],
+    "wiki": "USS Enterprise (NCC-1701)"
+   },
+   {
+    "name": "Serenity",
+    "aliases": [],
+    "wiki": "Serenity (Firefly vessel)"
+   },
+   {
+    "name": "Death Star",
+    "aliases": [],
+    "wiki": "Death Star"
+   },
+   {
+    "name": "Star Destroyer",
+    "aliases": [],
+    "wiki": "Star Destroyer"
+   },
+   {
+    "name": "X-wing",
+    "aliases": [
+     "X-Wing",
+     "X Wing"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "TIE Fighter",
+    "aliases": [
+     "TIE fighter"
+    ],
+    "wiki": "TIE fighter"
+   },
+   {
+    "name": "Nostromo",
+    "aliases": [
+     "USCSS Nostromo"
+    ],
+    "wiki": "Alien (film)"
+   },
+   {
+    "name": "Sulaco",
+    "aliases": [
+     "USS Sulaco"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Discovery One",
+    "aliases": [
+     "Discovery"
+    ],
+    "wiki": "Discovery (Space Odyssey spaceship)"
+   },
+   {
+    "name": "TARDIS",
+    "aliases": [
+     "Tardis"
+    ],
+    "wiki": "TARDIS"
+   },
+   {
+    "name": "Heart of Gold",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Red Dwarf",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Starbug",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Galactica",
+    "aliases": [
+     "Battlestar Galactica"
+    ],
+    "wiki": "Battlestar Galactica (fictional spacecraft)"
+   },
+   {
+    "name": "Voyager",
+    "aliases": [
+     "USS Voyager"
+    ],
+    "wiki": "USS Voyager (Star Trek)"
+   },
+   {
+    "name": "Defiant",
+    "aliases": [
+     "USS Defiant"
+    ],
+    "wiki": "USS Defiant"
+   },
+   {
+    "name": "Planet Express Ship",
+    "aliases": [
+     "Planet Express"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Bebop",
+    "aliases": [
+     "The Bebop"
+    ],
+    "wiki": "Cowboy Bebop"
+   },
+   {
+    "name": "Rocinante",
+    "aliases": [
+     "Roci"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Normandy",
+    "aliases": [
+     "SSV Normandy"
+    ],
+    "wiki": "Normandy (Mass Effect)"
+   },
+   {
+    "name": "Pillar of Autumn",
+    "aliases": [
+     "UNSC Pillar of Autumn"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Event Horizon",
+    "aliases": [],
+    "wiki": "Event Horizon (film)"
+   },
+   {
+    "name": "Jupiter 2",
+    "aliases": [
+     "Jupiter II"
+    ],
+    "wiki": "Lost in Space"
+   },
+   {
+    "name": "Eagle",
+    "aliases": [
+     "Moonbase Alpha Eagle"
+    ],
+    "wiki": "Space: 1999"
+   },
+   {
+    "name": "Liberator",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Moya",
+    "aliases": [],
+    "wiki": "List of Farscape characters"
+   },
+   {
+    "name": "Icarus II",
+    "aliases": [
+     "Icarus"
+    ],
+    "wiki": "Sunshine (2007 film)"
+   },
+   {
+    "name": "Axiom",
+    "aliases": [
+     "BnL Starliner Axiom"
+    ],
+    "wiki": "WALL-E"
+   },
+   {
+    "name": "Nebuchadnezzar",
+    "aliases": [
+     "Nebuchadnezzar hovercraft"
+    ],
+    "wiki": "Nebuchadnezzar (The Matrix)"
+   },
+   {
+    "name": "Executor",
+    "aliases": [
+     "Super Star Destroyer"
+    ],
+    "wiki": "Star Destroyer"
+   },
+   {
+    "name": "Slave I",
+    "aliases": [
+     "Slave 1"
+    ],
+    "wiki": "List of Star Wars spacecraft"
+   },
+   {
+    "name": "Razor Crest",
+    "aliases": [],
+    "wiki": "Mandalorian (character)"
+   },
+   {
+    "name": "Ghost",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Tantive IV",
+    "aliases": [],
+    "wiki": "Tantive IV"
+   },
+   {
+    "name": "Naboo Starfighter",
+    "aliases": [
+     "Naboo N-1 Starfighter"
+    ],
+    "wiki": "List of Star Wars starfighters"
+   },
+   {
+    "name": "Spaceball One",
+    "aliases": [],
+    "wiki": "Spaceballs"
+   },
+   {
+    "name": "Space Battleship Yamato",
+    "aliases": [
+     "Yamato"
+    ],
+    "wiki": "Space Battleship Yamato"
+   },
+   {
+    "name": "Macross",
+    "aliases": [
+     "SDF-1 Macross"
+    ],
+    "wiki": "Super Dimension Fortress Macross"
+   },
+   {
+    "name": "Endurance",
+    "aliases": [],
+    "wiki": "Interstellar (film)"
+   },
+   {
+    "name": "Prometheus",
+    "aliases": [],
+    "wiki": "Prometheus (2012 film)"
+   },
+   {
+    "name": "Orville",
+    "aliases": [
+     "USS Orville"
+    ],
+    "wiki": "The Orville"
+   },
+   {
+    "name": "Andromeda Ascendant",
+    "aliases": [],
+    "wiki": "Andromeda (TV series)"
+   },
+   {
+    "name": "Lexx",
+    "aliases": [
+     "The Lexx"
+    ],
+    "wiki": "Lexx"
+   },
+   {
+    "name": "Odyssey",
+    "aliases": [],
+    "wiki": null
+   }
+  ]
+ },
+ "Name a famous movie car or prop": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "DeLorean",
+    "aliases": [
+     "DeLorean time machine",
+     "Back to the Future car",
+     "DMC DeLorean"
+    ],
+    "wiki": "DeLorean time machine"
+   },
+   {
+    "name": "Batmobile",
+    "aliases": [],
+    "wiki": "Batmobile"
+   },
+   {
+    "name": "Herbie",
+    "aliases": [
+     "The Love Bug",
+     "Love Bug"
+    ],
+    "wiki": "Herbie"
+   },
+   {
+    "name": "General Lee",
+    "aliases": [],
+    "wiki": "General Lee (car)"
+   },
+   {
+    "name": "KITT",
+    "aliases": [
+     "Knight Rider car"
+    ],
+    "wiki": "KITT"
+   },
+   {
+    "name": "Aston Martin DB5",
+    "aliases": [
+     "James Bond car",
+     "Bond car",
+     "DB5"
+    ],
+    "wiki": "Aston Martin DB5"
+   },
+   {
+    "name": "Ecto-1",
+    "aliases": [
+     "Ghostbusters car",
+     "Ecto 1"
+    ],
+    "wiki": "Ectomobile"
+   },
+   {
+    "name": "Lightsaber",
+    "aliases": [
+     "Light saber"
+    ],
+    "wiki": "Lightsaber"
+   },
+   {
+    "name": "Ruby slippers",
+    "aliases": [
+     "Ruby Slippers",
+     "Dorothy's slippers"
+    ],
+    "wiki": "Ruby slippers"
+   },
+   {
+    "name": "Mystery Machine",
+    "aliases": [],
+    "wiki": "Scooby-Doo"
+   },
+   {
+    "name": "Lightning McQueen",
+    "aliases": [
+     "McQueen"
+    ],
+    "wiki": "Lightning McQueen"
+   },
+   {
+    "name": "Bumblebee",
+    "aliases": [],
+    "wiki": "Bumblebee (Transformers)"
+   },
+   {
+    "name": "Optimus Prime",
+    "aliases": [],
+    "wiki": "Optimus Prime"
+   },
+   {
+    "name": "Mach 5",
+    "aliases": [],
+    "wiki": "Mach Five (Speed Racer)"
+   },
+   {
+    "name": "Chitty Chitty Bang Bang",
+    "aliases": [
+     "Chitty"
+    ],
+    "wiki": "Chitty Chitty Bang Bang (car)"
+   },
+   {
+    "name": "Christine",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Eleanor",
+    "aliases": [
+     "Eleanor Mustang",
+     "Gone in 60 Seconds car"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Bullitt Mustang",
+    "aliases": [
+     "Bullitt car",
+     "Steve McQueen Mustang"
+    ],
+    "wiki": "Bullitt"
+   },
+   {
+    "name": "Mad Max Interceptor",
+    "aliases": [
+     "Interceptor",
+     "Pursuit Special",
+     "V8 Interceptor"
+    ],
+    "wiki": "Pursuit Special"
+   },
+   {
+    "name": "Blues Mobile",
+    "aliases": [
+     "Bluesmobile",
+     "Blues Brothers car"
+    ],
+    "wiki": "Bluesmobile"
+   },
+   {
+    "name": "Greased Lightnin'",
+    "aliases": [
+     "Greased Lightning"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Lotus Esprit",
+    "aliases": [
+     "Bond submarine car",
+     "Wet Nellie"
+    ],
+    "wiki": "Lotus Esprit"
+   },
+   {
+    "name": "Gran Torino",
+    "aliases": [],
+    "wiki": "Gran Torino"
+   },
+   {
+    "name": "Mr. Bean's Mini",
+    "aliases": [
+     "Mr Bean's Mini",
+     "Mr Bean car"
+    ],
+    "wiki": "Mr. Bean"
+   },
+   {
+    "name": "Munster Koach",
+    "aliases": [
+     "Munster Koach car"
+    ],
+    "wiki": "The Munsters"
+   },
+   {
+    "name": "Flintmobile",
+    "aliases": [
+     "Flintstones car"
+    ],
+    "wiki": "The Flintstones"
+   },
+   {
+    "name": "One Ring",
+    "aliases": [
+     "The One Ring",
+     "The Ring"
+    ],
+    "wiki": "One Ring"
+   },
+   {
+    "name": "Infinity Gauntlet",
+    "aliases": [
+     "Gauntlet"
+    ],
+    "wiki": "The Infinity Gauntlet"
+   },
+   {
+    "name": "Captain America's shield",
+    "aliases": [
+     "Vibranium shield",
+     "Captain America Shield"
+    ],
+    "wiki": "Captain America's shield"
+   },
+   {
+    "name": "Sting",
+    "aliases": [],
+    "wiki": "List of weapons and armour in Middle-earth"
+   },
+   {
+    "name": "Excalibur",
+    "aliases": [],
+    "wiki": "Excalibur"
+   },
+   {
+    "name": "Elder Wand",
+    "aliases": [],
+    "wiki": "Magical objects in Harry Potter"
+   },
+   {
+    "name": "Golden Snitch",
+    "aliases": [
+     "Snitch"
+    ],
+    "wiki": "Quidditch"
+   },
+   {
+    "name": "Time-Turner",
+    "aliases": [
+     "Time Turner"
+    ],
+    "wiki": "Magical objects in Harry Potter"
+   },
+   {
+    "name": "Sorting Hat",
+    "aliases": [],
+    "wiki": "Magical objects in Harry Potter"
+   },
+   {
+    "name": "Marauder's Map",
+    "aliases": [
+     "Marauders Map"
+    ],
+    "wiki": "Magical objects in Harry Potter"
+   },
+   {
+    "name": "Maltese Falcon",
+    "aliases": [
+     "The Maltese Falcon"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Rosebud",
+    "aliases": [
+     "Rosebud sled"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Golden Ticket",
+    "aliases": [
+     "Wonka's Golden Ticket"
+    ],
+    "wiki": "Charlie and the Chocolate Factory"
+   },
+   {
+    "name": "Ark of the Covenant",
+    "aliases": [
+     "The Ark",
+     "Lost Ark"
+    ],
+    "wiki": "Ark of the Covenant"
+   },
+   {
+    "name": "Holy Grail",
+    "aliases": [
+     "The Holy Grail"
+    ],
+    "wiki": "Holy Grail"
+   },
+   {
+    "name": "Crystal Skull",
+    "aliases": [],
+    "wiki": "Crystal skull"
+   },
+   {
+    "name": "Ferrari 250 GT California",
+    "aliases": [
+     "Ferris Bueller's Ferrari",
+     "Ferris Bueller car"
+    ],
+    "wiki": "Ferrari 250 GT California Spyder"
+   },
+   {
+    "name": "Dodge Charger",
+    "aliases": [
+     "Dominic Toretto's Charger",
+     "Toretto Charger"
+    ],
+    "wiki": "Dodge Charger"
+   },
+   {
+    "name": "Toyota Supra",
+    "aliases": [
+     "Brian's Supra"
+    ],
+    "wiki": "Toyota Supra"
+   },
+   {
+    "name": "Nissan Skyline",
+    "aliases": [
+     "Skyline GT-R",
+     "Nissan Skyline GT-R"
+    ],
+    "wiki": "Nissan Skyline GT-R"
+   },
+   {
+    "name": "Tumbler",
+    "aliases": [
+     "Batmobile Tumbler",
+     "Dark Knight Batmobile"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Batpod",
+    "aliases": [],
+    "wiki": "Batman"
+   },
+   {
+    "name": "Landspeeder",
+    "aliases": [
+     "X-34 Landspeeder"
+    ],
+    "wiki": "Landspeeder"
+   },
+   {
+    "name": "Speeder Bike",
+    "aliases": [],
+    "wiki": "Speeder bike"
+   },
+   {
+    "name": "Light Cycle",
+    "aliases": [
+     "Lightcycle",
+     "Tron Light Cycle"
+    ],
+    "wiki": "Light Cycle"
+   },
+   {
+    "name": "Sword of Gryffindor",
+    "aliases": [],
+    "wiki": "Magical objects in Harry Potter"
+   },
+   {
+    "name": "Nimbus 2000",
+    "aliases": [
+     "Firebolt"
+    ],
+    "wiki": "Quidditch"
+   },
+   {
+    "name": "Flux Capacitor",
+    "aliases": [],
+    "wiki": "DeLorean time machine"
+   },
+   {
+    "name": "Bat-Signal",
+    "aliases": [
+     "Bat Signal"
+    ],
+    "wiki": "Bat-Signal"
+   },
+   {
+    "name": "Wonder Woman's Lasso",
+    "aliases": [
+     "Lasso of Truth",
+     "Lasso"
+    ],
+    "wiki": "Lasso of Truth"
+   },
+   {
+    "name": "Iron Man suit",
+    "aliases": [
+     "Iron Man armor",
+     "Arc reactor"
+    ],
+    "wiki": "Iron Man's armor"
+   },
+   {
+    "name": "Cloak of Invisibility",
+    "aliases": [
+     "Invisibility Cloak"
+    ],
+    "wiki": "Magical objects in Harry Potter"
+   },
+   {
+    "name": "Ghostbusters Proton Pack",
+    "aliases": [
+     "Proton Pack"
+    ],
+    "wiki": "Proton pack"
+   },
+   {
+    "name": "Red Pill",
+    "aliases": [
+     "Blue pill",
+     "Red pill and blue pill"
+    ],
+    "wiki": "Red pill and blue pill"
+   },
+   {
+    "name": "Thor's Hammer",
+    "aliases": [
+     "Mjolnir"
+    ],
+    "wiki": "Thor (Marvel Comics)"
+   },
+   {
+    "name": "Wilson",
+    "aliases": [
+     "Wilson volleyball"
+    ],
+    "wiki": "Cast Away"
+   },
+   {
+    "name": "Volkswagen Beetle",
+    "aliases": [
+     "VW Beetle"
+    ],
+    "wiki": "Volkswagen Beetle"
+   },
+   {
+    "name": "Mini Cooper",
+    "aliases": [
+     "Italian Job Mini"
+    ],
+    "wiki": "Mini"
+   }
+  ]
+ },
+ "Name a song almost everyone knows": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Happy Birthday to You",
+    "aliases": [
+     "Happy Birthday"
+    ],
+    "wiki": "Happy Birthday to You"
+   },
+   {
+    "name": "Twinkle, Twinkle, Little Star",
+    "aliases": [
+     "Twinkle Twinkle Little Star",
+     "Twinkle Twinkle"
+    ],
+    "wiki": "Twinkle, Twinkle, Little Star"
+   },
+   {
+    "name": "Jingle Bells",
+    "aliases": [],
+    "wiki": "Jingle Bells"
+   },
+   {
+    "name": "Silent Night",
+    "aliases": [],
+    "wiki": "Silent Night"
+   },
+   {
+    "name": "Auld Lang Syne",
+    "aliases": [],
+    "wiki": "Auld Lang Syne"
+   },
+   {
+    "name": "Bohemian Rhapsody",
+    "aliases": [],
+    "wiki": "Bohemian Rhapsody"
+   },
+   {
+    "name": "Imagine",
+    "aliases": [],
+    "wiki": "Imagine (song)"
+   },
+   {
+    "name": "Hey Jude",
+    "aliases": [],
+    "wiki": "Hey Jude"
+   },
+   {
+    "name": "Yesterday",
+    "aliases": [],
+    "wiki": "Yesterday (song)"
+   },
+   {
+    "name": "Let It Be",
+    "aliases": [],
+    "wiki": "Let It Be (song)"
+   },
+   {
+    "name": "Billie Jean",
+    "aliases": [],
+    "wiki": "Billie Jean"
+   },
+   {
+    "name": "Thriller",
+    "aliases": [],
+    "wiki": "Thriller (song)"
+   },
+   {
+    "name": "Beat It",
+    "aliases": [],
+    "wiki": "Beat It"
+   },
+   {
+    "name": "Smells Like Teen Spirit",
+    "aliases": [],
+    "wiki": "Smells Like Teen Spirit"
+   },
+   {
+    "name": "Sweet Caroline",
+    "aliases": [],
+    "wiki": "Sweet Caroline"
+   },
+   {
+    "name": "Don't Stop Believin'",
+    "aliases": [
+     "Don't Stop Believing",
+     "Dont Stop Believin"
+    ],
+    "wiki": "Don't Stop Believin'"
+   },
+   {
+    "name": "Livin' on a Prayer",
+    "aliases": [
+     "Livin on a Prayer",
+     "Living on a Prayer"
+    ],
+    "wiki": "Livin' on a Prayer"
+   },
+   {
+    "name": "Wonderwall",
+    "aliases": [],
+    "wiki": "Wonderwall"
+   },
+   {
+    "name": "Stairway to Heaven",
+    "aliases": [],
+    "wiki": "Stairway to Heaven"
+   },
+   {
+    "name": "Hotel California",
+    "aliases": [],
+    "wiki": "Hotel California"
+   },
+   {
+    "name": "Like a Rolling Stone",
+    "aliases": [],
+    "wiki": "Like a Rolling Stone"
+   },
+   {
+    "name": "(I Can't Get No) Satisfaction",
+    "aliases": [
+     "Satisfaction",
+     "I Can't Get No Satisfaction"
+    ],
+    "wiki": "(I Can't Get No) Satisfaction"
+   },
+   {
+    "name": "We Will Rock You",
+    "aliases": [],
+    "wiki": "We Will Rock You"
+   },
+   {
+    "name": "We Are the Champions",
+    "aliases": [],
+    "wiki": "We Are the Champions"
+   },
+   {
+    "name": "Another One Bites the Dust",
+    "aliases": [],
+    "wiki": "Another One Bites the Dust"
+   },
+   {
+    "name": "Don't Stop Me Now",
+    "aliases": [],
+    "wiki": "Don't Stop Me Now"
+   },
+   {
+    "name": "Dancing Queen",
+    "aliases": [],
+    "wiki": "Dancing Queen"
+   },
+   {
+    "name": "Mamma Mia",
+    "aliases": [],
+    "wiki": "Mamma Mia (ABBA song)"
+   },
+   {
+    "name": "I Will Always Love You",
+    "aliases": [],
+    "wiki": "I Will Always Love You"
+   },
+   {
+    "name": "My Heart Will Go On",
+    "aliases": [],
+    "wiki": "My Heart Will Go On"
+   },
+   {
+    "name": "Let It Go",
+    "aliases": [],
+    "wiki": "Let It Go"
+   },
+   {
+    "name": "Baby Shark",
+    "aliases": [],
+    "wiki": "Baby Shark"
+   },
+   {
+    "name": "Row, Row, Row Your Boat",
+    "aliases": [
+     "Row Row Row Your Boat"
+    ],
+    "wiki": "Row, Row, Row Your Boat"
+   },
+   {
+    "name": "Old MacDonald Had a Farm",
+    "aliases": [
+     "Old MacDonald"
+    ],
+    "wiki": "Old MacDonald Had a Farm"
+   },
+   {
+    "name": "The Itsy Bitsy Spider",
+    "aliases": [
+     "Itsy Bitsy Spider",
+     "Incy Wincy Spider"
+    ],
+    "wiki": "Itsy Bitsy Spider"
+   },
+   {
+    "name": "The Wheels on the Bus",
+    "aliases": [
+     "Wheels on the Bus"
+    ],
+    "wiki": "The Wheels on the Bus"
+   },
+   {
+    "name": "Mary Had a Little Lamb",
+    "aliases": [],
+    "wiki": "Mary Had a Little Lamb"
+   },
+   {
+    "name": "London Bridge Is Falling Down",
+    "aliases": [
+     "London Bridge"
+    ],
+    "wiki": "London Bridge Is Falling Down"
+   },
+   {
+    "name": "Take Me Out to the Ball Game",
+    "aliases": [],
+    "wiki": "Take Me Out to the Ball Game"
+   },
+   {
+    "name": "The Star-Spangled Banner",
+    "aliases": [
+     "Star Spangled Banner",
+     "National Anthem"
+    ],
+    "wiki": "The Star-Spangled Banner"
+   },
+   {
+    "name": "God Save the King",
+    "aliases": [
+     "God Save the Queen"
+    ],
+    "wiki": "God Save the King"
+   },
+   {
+    "name": "La Marseillaise",
+    "aliases": [
+     "Marseillaise"
+    ],
+    "wiki": "La Marseillaise"
+   },
+   {
+    "name": "Amazing Grace",
+    "aliases": [],
+    "wiki": "Amazing Grace"
+   },
+   {
+    "name": "Ode to Joy",
+    "aliases": [],
+    "wiki": "Ode to Joy"
+   },
+   {
+    "name": "Over the Rainbow",
+    "aliases": [
+     "Somewhere Over the Rainbow"
+    ],
+    "wiki": "Over the Rainbow"
+   },
+   {
+    "name": "What a Wonderful World",
+    "aliases": [],
+    "wiki": "What a Wonderful World"
+   },
+   {
+    "name": "My Way",
+    "aliases": [],
+    "wiki": "My Way"
+   },
+   {
+    "name": "New York, New York",
+    "aliases": [
+     "New York New York",
+     "Theme from New York, New York"
+    ],
+    "wiki": "Theme from New York, New York"
+   },
+   {
+    "name": "Fly Me to the Moon",
+    "aliases": [],
+    "wiki": "Fly Me to the Moon"
+   },
+   {
+    "name": "White Christmas",
+    "aliases": [],
+    "wiki": "White Christmas (song)"
+   },
+   {
+    "name": "All I Want for Christmas Is You",
+    "aliases": [],
+    "wiki": "All I Want for Christmas Is You"
+   },
+   {
+    "name": "Jingle Bell Rock",
+    "aliases": [],
+    "wiki": "Jingle Bell Rock"
+   },
+   {
+    "name": "Rudolph the Red-Nosed Reindeer",
+    "aliases": [
+     "Rudolph the Red Nosed Reindeer",
+     "Rudolph"
+    ],
+    "wiki": "Rudolph, the Red-Nosed Reindeer (song)"
+   },
+   {
+    "name": "Santa Claus Is Comin' to Town",
+    "aliases": [
+     "Santa Claus Is Coming to Town"
+    ],
+    "wiki": "Santa Claus Is Comin' to Town"
+   },
+   {
+    "name": "Deck the Halls",
+    "aliases": [],
+    "wiki": "Deck the Halls"
+   },
+   {
+    "name": "Joy to the World",
+    "aliases": [],
+    "wiki": "Joy to the World"
+   },
+   {
+    "name": "Hallelujah",
+    "aliases": [],
+    "wiki": "Hallelujah (Leonard Cohen song)"
+   },
+   {
+    "name": "Shake It Off",
+    "aliases": [],
+    "wiki": "Shake It Off"
+   },
+   {
+    "name": "Shape of You",
+    "aliases": [],
+    "wiki": "Shape of You"
+   },
+   {
+    "name": "Uptown Funk",
+    "aliases": [],
+    "wiki": "Uptown Funk"
+   },
+   {
+    "name": "Despacito",
+    "aliases": [],
+    "wiki": "Despacito"
+   },
+   {
+    "name": "Gangnam Style",
+    "aliases": [],
+    "wiki": "Gangnam Style"
+   },
+   {
+    "name": "Macarena",
+    "aliases": [
+     "Macarena (Bayside Boys Mix)"
+    ],
+    "wiki": "Macarena"
+   },
+   {
+    "name": "YMCA",
+    "aliases": [
+     "Y.M.C.A."
+    ],
+    "wiki": "Y.M.C.A. (song)"
+   },
+   {
+    "name": "Barbie Girl",
+    "aliases": [],
+    "wiki": "Barbie Girl"
+   },
+   {
+    "name": "...Baby One More Time",
+    "aliases": [
+     "Baby One More Time"
+    ],
+    "wiki": "...Baby One More Time"
+   },
+   {
+    "name": "Like a Prayer",
+    "aliases": [],
+    "wiki": "Like a Prayer (song)"
+   },
+   {
+    "name": "Like a Virgin",
+    "aliases": [],
+    "wiki": "Like a Virgin (song)"
+   },
+   {
+    "name": "Girls Just Want to Have Fun",
+    "aliases": [],
+    "wiki": "Girls Just Want to Have Fun"
+   },
+   {
+    "name": "Take On Me",
+    "aliases": [],
+    "wiki": "Take On Me"
+   },
+   {
+    "name": "Never Gonna Give You Up",
+    "aliases": [],
+    "wiki": "Never Gonna Give You Up"
+   },
+   {
+    "name": "I Wanna Dance with Somebody",
+    "aliases": [
+     "I Wanna Dance with Somebody (Who Loves Me)"
+    ],
+    "wiki": "I Wanna Dance with Somebody (Who Loves Me)"
+   },
+   {
+    "name": "Respect",
+    "aliases": [],
+    "wiki": "Respect (song)"
+   },
+   {
+    "name": "Stand by Me",
+    "aliases": [],
+    "wiki": "Stand by Me (Ben E. King song)"
+   },
+   {
+    "name": "Johnny B. Goode",
+    "aliases": [
+     "Johnny B Goode"
+    ],
+    "wiki": "Johnny B. Goode"
+   },
+   {
+    "name": "Hound Dog",
+    "aliases": [],
+    "wiki": "Hound Dog (song)"
+   },
+   {
+    "name": "Jailhouse Rock",
+    "aliases": [],
+    "wiki": "Jailhouse Rock (song)"
+   },
+   {
+    "name": "Can't Help Falling in Love",
+    "aliases": [
+     "Cant Help Falling in Love"
+    ],
+    "wiki": "Can't Help Falling in Love"
+   },
+   {
+    "name": "Rock Around the Clock",
+    "aliases": [],
+    "wiki": "Rock Around the Clock"
+   },
+   {
+    "name": "Twist and Shout",
+    "aliases": [],
+    "wiki": "Twist and Shout"
+   },
+   {
+    "name": "Come Together",
+    "aliases": [],
+    "wiki": "Come Together"
+   },
+   {
+    "name": "Here Comes the Sun",
+    "aliases": [],
+    "wiki": "Here Comes the Sun"
+   },
+   {
+    "name": "Sweet Home Alabama",
+    "aliases": [],
+    "wiki": "Sweet Home Alabama"
+   },
+   {
+    "name": "Free Bird",
+    "aliases": [
+     "Freebird"
+    ],
+    "wiki": "Free Bird"
+   },
+   {
+    "name": "Hey Ya!",
+    "aliases": [
+     "Hey Ya"
+    ],
+    "wiki": "Hey Ya!"
+   },
+   {
+    "name": "Mr. Brightside",
+    "aliases": [
+     "Mr Brightside"
+    ],
+    "wiki": "Mr. Brightside"
+   },
+   {
+    "name": "Seven Nation Army",
+    "aliases": [],
+    "wiki": "Seven Nation Army"
+   },
+   {
+    "name": "Africa",
+    "aliases": [],
+    "wiki": "Africa (song)"
+   },
+   {
+    "name": "Total Eclipse of the Heart",
+    "aliases": [],
+    "wiki": "Total Eclipse of the Heart"
+   },
+   {
+    "name": "Summer of '69",
+    "aliases": [
+     "Summer of 69"
+    ],
+    "wiki": "Summer of '69"
+   },
+   {
+    "name": "Born in the U.S.A.",
+    "aliases": [
+     "Born in the USA"
+    ],
+    "wiki": "Born in the U.S.A. (song)"
+   },
+   {
+    "name": "Born to Run",
+    "aliases": [],
+    "wiki": "Born to Run (song)"
+   },
+   {
+    "name": "Purple Rain",
+    "aliases": [],
+    "wiki": "Purple Rain (song)"
+   },
+   {
+    "name": "Sweet Child o' Mine",
+    "aliases": [
+     "Sweet Child of Mine",
+     "Sweet Child O' Mine"
+    ],
+    "wiki": "Sweet Child o' Mine"
+   },
+   {
+    "name": "Enter Sandman",
+    "aliases": [],
+    "wiki": "Enter Sandman"
+   },
+   {
+    "name": "Highway to Hell",
+    "aliases": [],
+    "wiki": "Highway to Hell (song)"
+   },
+   {
+    "name": "Back in Black",
+    "aliases": [],
+    "wiki": "Back in Black (song)"
+   },
+   {
+    "name": "Smoke on the Water",
+    "aliases": [],
+    "wiki": "Smoke on the Water"
+   },
+   {
+    "name": "Yellow Submarine",
+    "aliases": [],
+    "wiki": "Yellow Submarine (song)"
+   },
+   {
+    "name": "Lean on Me",
+    "aliases": [],
+    "wiki": "Lean on Me (song)"
+   },
+   {
+    "name": "Ain't No Sunshine",
+    "aliases": [],
+    "wiki": "Ain't No Sunshine"
+   },
+   {
+    "name": "Happy",
+    "aliases": [],
+    "wiki": "Happy (Pharrell Williams song)"
+   },
+   {
+    "name": "Rolling in the Deep",
+    "aliases": [],
+    "wiki": "Rolling in the Deep"
+   },
+   {
+    "name": "Someone Like You",
+    "aliases": [],
+    "wiki": "Someone like You (Adele song)"
+   },
+   {
+    "name": "Hello",
+    "aliases": [],
+    "wiki": "Hello (Adele song)"
+   },
+   {
+    "name": "Bad Romance",
+    "aliases": [],
+    "wiki": "Bad Romance"
+   },
+   {
+    "name": "Single Ladies",
+    "aliases": [
+     "Single Ladies (Put a Ring on It)"
+    ],
+    "wiki": "Single Ladies (Put a Ring on It)"
+   },
+   {
+    "name": "Umbrella",
+    "aliases": [],
+    "wiki": "Umbrella (song)"
+   },
+   {
+    "name": "Firework",
+    "aliases": [],
+    "wiki": "Firework (song)"
+   },
+   {
+    "name": "Blinding Lights",
+    "aliases": [],
+    "wiki": "Blinding Lights"
+   },
+   {
+    "name": "Old Town Road",
+    "aliases": [],
+    "wiki": "Old Town Road"
+   },
+   {
+    "name": "Lose Yourself",
+    "aliases": [],
+    "wiki": "Lose Yourself"
+   },
+   {
+    "name": "Sweet Dreams",
+    "aliases": [
+     "Sweet Dreams (Are Made of This)"
+    ],
+    "wiki": "Sweet Dreams (Are Made of This)"
+   },
+   {
+    "name": "Every Breath You Take",
+    "aliases": [],
+    "wiki": "Every Breath You Take"
+   },
+   {
+    "name": "Careless Whisper",
+    "aliases": [],
+    "wiki": "Careless Whisper"
+   },
+   {
+    "name": "I Will Survive",
+    "aliases": [],
+    "wiki": "I Will Survive"
+   },
+   {
+    "name": "Stayin' Alive",
+    "aliases": [
+     "Stayin Alive",
+     "Staying Alive"
+    ],
+    "wiki": "Stayin' Alive"
+   },
+   {
+    "name": "September",
+    "aliases": [],
+    "wiki": "September (song)"
+   },
+   {
+    "name": "Superstition",
+    "aliases": [],
+    "wiki": "Superstition (song)"
+   },
+   {
+    "name": "Take Me Home, Country Roads",
+    "aliases": [
+     "Country Roads",
+     "Take Me Home Country Roads"
+    ],
+    "wiki": "Take Me Home, Country Roads"
+   },
+   {
+    "name": "American Pie",
+    "aliases": [],
+    "wiki": "American Pie (song)"
+   },
+   {
+    "name": "Bad Guy",
+    "aliases": [],
+    "wiki": "Bad Guy (Billie Eilish song)"
+   },
+   {
+    "name": "Hakuna Matata",
+    "aliases": [],
+    "wiki": "Hakuna Matata (song)"
+   },
+   {
+    "name": "Circle of Life",
+    "aliases": [],
+    "wiki": "Circle of Life"
+   },
+   {
+    "name": "A Whole New World",
+    "aliases": [],
+    "wiki": "A Whole New World"
+   },
+   {
+    "name": "Do You Want to Build a Snowman?",
+    "aliases": [
+     "Do You Wanna Build a Snowman"
+    ],
+    "wiki": "Do You Want to Build a Snowman?"
+   },
+   {
+    "name": "We Don't Talk About Bruno",
+    "aliases": [],
+    "wiki": "We Don't Talk About Bruno"
+   },
+   {
+    "name": "Wannabe",
+    "aliases": [],
+    "wiki": "Wannabe"
+   },
+   {
+    "name": "I Want It That Way",
+    "aliases": [],
+    "wiki": "I Want It That Way"
+   },
+   {
+    "name": "Everybody (Backstreet's Back)",
+    "aliases": [],
+    "wiki": "Everybody (Backstreet's Back)"
+   },
+   {
+    "name": "Toxic",
+    "aliases": [],
+    "wiki": "Toxic (song)"
+   },
+   {
+    "name": "Oops!... I Did It Again",
+    "aliases": [
+     "Oops I Did It Again"
+    ],
+    "wiki": "Oops!... I Did It Again (song)"
+   },
+   {
+    "name": "Material Girl",
+    "aliases": [],
+    "wiki": "Material Girl"
+   },
+   {
+    "name": "Vogue",
+    "aliases": [],
+    "wiki": "Vogue (song)"
+   },
+   {
+    "name": "Bye Bye Bye",
+    "aliases": [],
+    "wiki": "Bye Bye Bye"
+   },
+   {
+    "name": "It's Raining Men",
+    "aliases": [],
+    "wiki": "It's Raining Men"
+   },
+   {
+    "name": "Creep",
+    "aliases": [],
+    "wiki": "Creep (Radiohead song)"
+   },
+   {
+    "name": "Yellow",
+    "aliases": [],
+    "wiki": "Yellow (Coldplay song)"
+   },
+   {
+    "name": "Viva la Vida",
+    "aliases": [],
+    "wiki": "Viva la Vida"
+   },
+   {
+    "name": "Fix You",
+    "aliases": [],
+    "wiki": "Fix You"
+   },
+   {
+    "name": "Clocks",
+    "aliases": [],
+    "wiki": "Clocks (song)"
+   },
+   {
+    "name": "Boombastic",
+    "aliases": [],
+    "wiki": "Boombastic (song)"
+   },
+   {
+    "name": "Three Little Birds",
+    "aliases": [],
+    "wiki": "Three Little Birds"
+   },
+   {
+    "name": "No Woman, No Cry",
+    "aliases": [
+     "No Woman No Cry"
+    ],
+    "wiki": "No Woman, No Cry"
+   },
+   {
+    "name": "Redemption Song",
+    "aliases": [],
+    "wiki": "Redemption Song"
+   },
+   {
+    "name": "Layla",
+    "aliases": [],
+    "wiki": "Layla"
+   },
+   {
+    "name": "Tears in Heaven",
+    "aliases": [],
+    "wiki": "Tears in Heaven"
+   },
+   {
+    "name": "Bridge over Troubled Water",
+    "aliases": [],
+    "wiki": "Bridge over Troubled Water (song)"
+   },
+   {
+    "name": "The Sound of Silence",
+    "aliases": [
+     "Sound of Silence"
+    ],
+    "wiki": "The Sound of Silence"
+   },
+   {
+    "name": "Mrs. Robinson",
+    "aliases": [
+     "Mrs Robinson"
+    ],
+    "wiki": "Mrs. Robinson"
+   },
+   {
+    "name": "Moon River",
+    "aliases": [],
+    "wiki": "Moon River"
+   },
+   {
+    "name": "The Lion Sleeps Tonight",
+    "aliases": [
+     "Wimoweh"
+    ],
+    "wiki": "The Lion Sleeps Tonight"
+   },
+   {
+    "name": "La Bamba",
+    "aliases": [],
+    "wiki": "La Bamba (song)"
+   },
+   {
+    "name": "Livin' la Vida Loca",
+    "aliases": [
+     "Livin la Vida Loca"
+    ],
+    "wiki": "Livin' la Vida Loca"
+   },
+   {
+    "name": "Hips Don't Lie",
+    "aliases": [],
+    "wiki": "Hips Don't Lie"
+   },
+   {
+    "name": "Waka Waka",
+    "aliases": [
+     "Waka Waka (This Time for Africa)"
+    ],
+    "wiki": "Waka Waka (This Time for Africa)"
+   },
+   {
+    "name": "Sweet Child O' Mine (Guns N' Roses)",
+    "aliases": [],
+    "wiki": "Sweet Child o' Mine"
+   }
+  ]
+ },
+ "Name a music genre born in the 20th century": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Rock and roll",
+    "aliases": [
+     "Rock 'n' roll",
+     "Rock n Roll",
+     "Rock & Roll",
+     "Rock and Roll"
+    ],
+    "wiki": "Rock and roll"
+   },
+   {
+    "name": "Hip hop",
+    "aliases": [
+     "Hip-hop",
+     "Rap"
+    ],
+    "wiki": "Hip-hop"
+   },
+   {
+    "name": "Jazz",
+    "aliases": [],
+    "wiki": "Jazz"
+   },
+   {
+    "name": "Blues",
+    "aliases": [],
+    "wiki": "Blues"
+   },
+   {
+    "name": "Rock",
+    "aliases": [
+     "Rock music"
+    ],
+    "wiki": "Rock music"
+   },
+   {
+    "name": "Pop",
+    "aliases": [
+     "Pop music"
+    ],
+    "wiki": "Pop music"
+   },
+   {
+    "name": "Country",
+    "aliases": [
+     "Country music"
+    ],
+    "wiki": "Country music"
+   },
+   {
+    "name": "Reggae",
+    "aliases": [],
+    "wiki": "Reggae"
+   },
+   {
+    "name": "Punk",
+    "aliases": [
+     "Punk rock"
+    ],
+    "wiki": "Punk rock"
+   },
+   {
+    "name": "Heavy metal",
+    "aliases": [
+     "Metal"
+    ],
+    "wiki": "Heavy metal music"
+   },
+   {
+    "name": "Disco",
+    "aliases": [],
+    "wiki": "Disco"
+   },
+   {
+    "name": "Funk",
+    "aliases": [],
+    "wiki": "Funk"
+   },
+   {
+    "name": "Soul",
+    "aliases": [
+     "Soul music"
+    ],
+    "wiki": "Soul music"
+   },
+   {
+    "name": "R&B",
+    "aliases": [
+     "Rhythm and blues",
+     "RnB",
+     "R and B"
+    ],
+    "wiki": "Rhythm and blues"
+   },
+   {
+    "name": "House",
+    "aliases": [
+     "House music"
+    ],
+    "wiki": "House music"
+   },
+   {
+    "name": "Techno",
+    "aliases": [],
+    "wiki": "Techno"
+   },
+   {
+    "name": "Electronic",
+    "aliases": [
+     "Electronic music",
+     "EDM",
+     "Electronic dance music"
+    ],
+    "wiki": "Electronic dance music"
+   },
+   {
+    "name": "Grunge",
+    "aliases": [],
+    "wiki": "Grunge"
+   },
+   {
+    "name": "Gospel",
+    "aliases": [
+     "Gospel music"
+    ],
+    "wiki": "Gospel music"
+   },
+   {
+    "name": "Ska",
+    "aliases": [],
+    "wiki": "Ska"
+   },
+   {
+    "name": "Dubstep",
+    "aliases": [],
+    "wiki": "Dubstep"
+   },
+   {
+    "name": "Drum and bass",
+    "aliases": [
+     "Drum & bass",
+     "Drum n bass",
+     "DnB"
+    ],
+    "wiki": "Drum and bass"
+   },
+   {
+    "name": "Trance",
+    "aliases": [],
+    "wiki": "Trance music"
+   },
+   {
+    "name": "Garage",
+    "aliases": [
+     "UK garage"
+    ],
+    "wiki": "UK garage"
+   },
+   {
+    "name": "Grime",
+    "aliases": [],
+    "wiki": "Grime music"
+   },
+   {
+    "name": "Trap",
+    "aliases": [
+     "Trap music"
+    ],
+    "wiki": "Trap music"
+   },
+   {
+    "name": "K-pop",
+    "aliases": [
+     "Kpop",
+     "Korean pop"
+    ],
+    "wiki": "K-pop"
+   },
+   {
+    "name": "Bossa nova",
+    "aliases": [],
+    "wiki": "Bossa nova"
+   },
+   {
+    "name": "Salsa",
+    "aliases": [],
+    "wiki": "Salsa music"
+   },
+   {
+    "name": "Reggaeton",
+    "aliases": [],
+    "wiki": "Reggaeton"
+   },
+   {
+    "name": "Dancehall",
+    "aliases": [],
+    "wiki": "Dancehall"
+   },
+   {
+    "name": "Bluegrass",
+    "aliases": [],
+    "wiki": "Bluegrass music"
+   },
+   {
+    "name": "Swing",
+    "aliases": [
+     "Swing music"
+    ],
+    "wiki": "Swing music"
+   },
+   {
+    "name": "Bebop",
+    "aliases": [
+     "Bop"
+    ],
+    "wiki": "Bebop"
+   },
+   {
+    "name": "Ragtime",
+    "aliases": [],
+    "wiki": "Ragtime"
+   },
+   {
+    "name": "New wave",
+    "aliases": [
+     "New Wave"
+    ],
+    "wiki": "New wave music"
+   },
+   {
+    "name": "Synth-pop",
+    "aliases": [
+     "Synthpop",
+     "Synth pop"
+    ],
+    "wiki": "Synth-pop"
+   },
+   {
+    "name": "Alternative rock",
+    "aliases": [
+     "Alternative",
+     "Alt rock",
+     "Indie rock",
+     "Alt-rock"
+    ],
+    "wiki": "Alternative rock"
+   },
+   {
+    "name": "Indie",
+    "aliases": [
+     "Indie music"
+    ],
+    "wiki": "Indie music"
+   },
+   {
+    "name": "Emo",
+    "aliases": [],
+    "wiki": "Emo"
+   },
+   {
+    "name": "Hardcore punk",
+    "aliases": [
+     "Hardcore"
+    ],
+    "wiki": "Hardcore punk"
+   },
+   {
+    "name": "Death metal",
+    "aliases": [],
+    "wiki": "Death metal"
+   },
+   {
+    "name": "Thrash metal",
+    "aliases": [
+     "Thrash"
+    ],
+    "wiki": "Thrash metal"
+   },
+   {
+    "name": "Black metal",
+    "aliases": [],
+    "wiki": "Black metal"
+   },
+   {
+    "name": "Glam rock",
+    "aliases": [
+     "Glam"
+    ],
+    "wiki": "Glam rock"
+   },
+   {
+    "name": "Progressive rock",
+    "aliases": [
+     "Prog rock",
+     "Prog"
+    ],
+    "wiki": "Progressive rock"
+   },
+   {
+    "name": "Psychedelic rock",
+    "aliases": [
+     "Psychedelia",
+     "Psychedelic"
+    ],
+    "wiki": "Psychedelic rock"
+   },
+   {
+    "name": "Folk rock",
+    "aliases": [],
+    "wiki": "Folk rock"
+   },
+   {
+    "name": "Surf rock",
+    "aliases": [
+     "Surf"
+    ],
+    "wiki": "Surf music"
+   },
+   {
+    "name": "Rockabilly",
+    "aliases": [],
+    "wiki": "Rockabilly"
+   },
+   {
+    "name": "Doo-wop",
+    "aliases": [
+     "Doo wop"
+    ],
+    "wiki": "Doo-wop"
+   },
+   {
+    "name": "Motown",
+    "aliases": [],
+    "wiki": "Motown"
+   },
+   {
+    "name": "Ambient",
+    "aliases": [
+     "Ambient music"
+    ],
+    "wiki": "Ambient music"
+   },
+   {
+    "name": "Industrial",
+    "aliases": [
+     "Industrial music"
+    ],
+    "wiki": "Industrial music"
+   },
+   {
+    "name": "Lo-fi",
+    "aliases": [
+     "Lofi",
+     "Lo fi"
+    ],
+    "wiki": "Lo-fi music"
+   },
+   {
+    "name": "Eurodance",
+    "aliases": [],
+    "wiki": "Eurodance"
+   },
+   {
+    "name": "Hyperpop",
+    "aliases": [],
+    "wiki": "Hyperpop"
+   },
+   {
+    "name": "Neo-soul",
+    "aliases": [
+     "Neo soul"
+    ],
+    "wiki": "Neo soul"
+   },
+   {
+    "name": "Afrobeats",
+    "aliases": [
+     "Afrobeat"
+    ],
+    "wiki": "Afrobeats"
+   },
+   {
+    "name": "Dub",
+    "aliases": [
+     "Dub music"
+    ],
+    "wiki": "Dub music"
+   },
+   {
+    "name": "Jungle",
+    "aliases": [],
+    "wiki": "Jungle music"
+   },
+   {
+    "name": "Breakbeat",
+    "aliases": [],
+    "wiki": "Breakbeat"
+   },
+   {
+    "name": "Big band",
+    "aliases": [],
+    "wiki": "Big band"
+   },
+   {
+    "name": "Fusion",
+    "aliases": [
+     "Jazz fusion"
+    ],
+    "wiki": "Jazz fusion"
+   },
+   {
+    "name": "Americana",
+    "aliases": [],
+    "wiki": "Americana music"
+   },
+   {
+    "name": "Nu metal",
+    "aliases": [
+     "Nu-metal"
+    ],
+    "wiki": "Nu metal"
+   },
+   {
+    "name": "Pop punk",
+    "aliases": [
+     "Pop-punk"
+    ],
+    "wiki": "Pop-punk"
+   },
+   {
+    "name": "Post-punk",
+    "aliases": [
+     "Post punk"
+    ],
+    "wiki": "Post-punk"
+   },
+   {
+    "name": "Shoegaze",
+    "aliases": [],
+    "wiki": "Shoegaze"
+   },
+   {
+    "name": "Britpop",
+    "aliases": [],
+    "wiki": "Britpop"
+   },
+   {
+    "name": "Gangsta rap",
+    "aliases": [],
+    "wiki": "Gangsta rap"
+   },
+   {
+    "name": "Mumble rap",
+    "aliases": [],
+    "wiki": "Mumble rap"
+   },
+   {
+    "name": "Drill",
+    "aliases": [
+     "Drill music"
+    ],
+    "wiki": "Drill music"
+   },
+   {
+    "name": "Cumbia",
+    "aliases": [],
+    "wiki": "Cumbia"
+   },
+   {
+    "name": "Tejano",
+    "aliases": [],
+    "wiki": "Tejano music"
+   },
+   {
+    "name": "Zydeco",
+    "aliases": [],
+    "wiki": "Zydeco"
+   },
+   {
+    "name": "Calypso",
+    "aliases": [],
+    "wiki": "Calypso music"
+   },
+   {
+    "name": "Soca",
+    "aliases": [],
+    "wiki": "Soca music"
+   },
+   {
+    "name": "Highlife",
+    "aliases": [],
+    "wiki": "Highlife"
+   },
+   {
+    "name": "Bachata",
+    "aliases": [],
+    "wiki": "Bachata (music)"
+   },
+   {
+    "name": "Merengue",
+    "aliases": [],
+    "wiki": "Merengue music"
+   },
+   {
+    "name": "Latin pop",
+    "aliases": [],
+    "wiki": "Latin pop"
+   },
+   {
+    "name": "Hard rock",
+    "aliases": [],
+    "wiki": "Hard rock"
+   },
+   {
+    "name": "Soft rock",
+    "aliases": [],
+    "wiki": "Soft rock"
+   },
+   {
+    "name": "Yacht rock",
+    "aliases": [],
+    "wiki": "Yacht rock"
+   },
+   {
+    "name": "Southern rock",
+    "aliases": [],
+    "wiki": "Southern rock"
+   },
+   {
+    "name": "Garage rock",
+    "aliases": [],
+    "wiki": "Garage rock"
+   },
+   {
+    "name": "Power pop",
+    "aliases": [],
+    "wiki": "Power pop"
+   },
+   {
+    "name": "Math rock",
+    "aliases": [],
+    "wiki": "Math rock"
+   },
+   {
+    "name": "Post-rock",
+    "aliases": [
+     "Post rock"
+    ],
+    "wiki": "Post-rock"
+   },
+   {
+    "name": "Trip hop",
+    "aliases": [
+     "Trip-hop"
+    ],
+    "wiki": "Trip hop"
+   },
+   {
+    "name": "Chillwave",
+    "aliases": [],
+    "wiki": "Chillwave"
+   },
+   {
+    "name": "Vaporwave",
+    "aliases": [],
+    "wiki": "Vaporwave"
+   },
+   {
+    "name": "Future bass",
+    "aliases": [],
+    "wiki": "Future bass"
+   },
+   {
+    "name": "Electro",
+    "aliases": [
+     "Electro music"
+    ],
+    "wiki": "Electro (music)"
+   },
+   {
+    "name": "Acid house",
+    "aliases": [],
+    "wiki": "Acid house"
+   },
+   {
+    "name": "Hi-NRG",
+    "aliases": [
+     "Hi NRG"
+    ],
+    "wiki": "Hi-NRG"
+   },
+   {
+    "name": "Italo disco",
+    "aliases": [],
+    "wiki": "Italo disco"
+   },
+   {
+    "name": "J-pop",
+    "aliases": [
+     "Jpop"
+    ],
+    "wiki": "J-pop"
+   },
+   {
+    "name": "Bollywood music",
+    "aliases": [],
+    "wiki": "Hindi film music"
+   },
+   {
+    "name": "Contemporary Christian music",
+    "aliases": [
+     "Christian rock",
+     "CCM"
+    ],
+    "wiki": "Contemporary Christian music"
+   },
+   {
+    "name": "Minimalism",
+    "aliases": [
+     "Minimalist music"
+    ],
+    "wiki": "Minimal music"
+   },
+   {
+    "name": "Musical theatre",
+    "aliases": [
+     "Musical theater",
+     "Show tunes"
+    ],
+    "wiki": "Musical theatre"
+   },
+   {
+    "name": "Country rock",
+    "aliases": [],
+    "wiki": "Country rock"
+   },
+   {
+    "name": "Outlaw country",
+    "aliases": [],
+    "wiki": "Outlaw country"
+   },
+   {
+    "name": "Honky-tonk",
+    "aliases": [
+     "Honky tonk"
+    ],
+    "wiki": "Honky-tonk"
+   },
+   {
+    "name": "Western swing",
+    "aliases": [],
+    "wiki": "Western swing"
+   },
+   {
+    "name": "Cool jazz",
+    "aliases": [],
+    "wiki": "Cool jazz"
+   },
+   {
+    "name": "Free jazz",
+    "aliases": [],
+    "wiki": "Free jazz"
+   },
+   {
+    "name": "Smooth jazz",
+    "aliases": [],
+    "wiki": "Smooth jazz"
+   },
+   {
+    "name": "Dixieland",
+    "aliases": [],
+    "wiki": "Dixieland jazz"
+   }
+  ]
+ },
+ "Name a pop star with a one-word stage name": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Madonna",
+    "aliases": [],
+    "wiki": "Madonna"
+   },
+   {
+    "name": "Beyoncé",
+    "aliases": [
+     "Beyonce"
+    ],
+    "wiki": "Beyoncé"
+   },
+   {
+    "name": "Rihanna",
+    "aliases": [],
+    "wiki": "Rihanna"
+   },
+   {
+    "name": "Adele",
+    "aliases": [],
+    "wiki": "Adele"
+   },
+   {
+    "name": "Shakira",
+    "aliases": [],
+    "wiki": "Shakira"
+   },
+   {
+    "name": "Cher",
+    "aliases": [],
+    "wiki": "Cher"
+   },
+   {
+    "name": "Prince",
+    "aliases": [],
+    "wiki": "Prince (musician)"
+   },
+   {
+    "name": "Sting",
+    "aliases": [],
+    "wiki": "Sting (musician)"
+   },
+   {
+    "name": "Bono",
+    "aliases": [],
+    "wiki": "Bono"
+   },
+   {
+    "name": "Drake",
+    "aliases": [],
+    "wiki": "Drake (musician)"
+   },
+   {
+    "name": "Eminem",
+    "aliases": [],
+    "wiki": "Eminem"
+   },
+   {
+    "name": "Usher",
+    "aliases": [],
+    "wiki": "Usher (musician)"
+   },
+   {
+    "name": "Seal",
+    "aliases": [],
+    "wiki": "Seal (musician)"
+   },
+   {
+    "name": "Sia",
+    "aliases": [],
+    "wiki": "Sia"
+   },
+   {
+    "name": "Lorde",
+    "aliases": [],
+    "wiki": "Lorde"
+   },
+   {
+    "name": "Halsey",
+    "aliases": [],
+    "wiki": "Halsey (singer)"
+   },
+   {
+    "name": "Pink",
+    "aliases": [
+     "P!nk"
+    ],
+    "wiki": "Pink (singer)"
+   },
+   {
+    "name": "Lizzo",
+    "aliases": [],
+    "wiki": "Lizzo"
+   },
+   {
+    "name": "Duffy",
+    "aliases": [],
+    "wiki": "Duffy (singer)"
+   },
+   {
+    "name": "Enya",
+    "aliases": [],
+    "wiki": "Enya"
+   },
+   {
+    "name": "Bjork",
+    "aliases": [
+     "Björk"
+    ],
+    "wiki": "Björk"
+   },
+   {
+    "name": "Moby",
+    "aliases": [],
+    "wiki": "Moby"
+   },
+   {
+    "name": "Avicii",
+    "aliases": [],
+    "wiki": "Avicii"
+   },
+   {
+    "name": "Marshmello",
+    "aliases": [],
+    "wiki": "Marshmello"
+   },
+   {
+    "name": "Skrillex",
+    "aliases": [],
+    "wiki": "Skrillex"
+   },
+   {
+    "name": "Zedd",
+    "aliases": [],
+    "wiki": "Zedd"
+   },
+   {
+    "name": "Diplo",
+    "aliases": [],
+    "wiki": "Diplo"
+   },
+   {
+    "name": "Akon",
+    "aliases": [],
+    "wiki": "Akon"
+   },
+   {
+    "name": "Ciara",
+    "aliases": [],
+    "wiki": "Ciara"
+   },
+   {
+    "name": "Ashanti",
+    "aliases": [],
+    "wiki": "Ashanti (singer)"
+   },
+   {
+    "name": "Aaliyah",
+    "aliases": [],
+    "wiki": "Aaliyah"
+   },
+   {
+    "name": "Brandy",
+    "aliases": [],
+    "wiki": "Brandy Norwood"
+   },
+   {
+    "name": "Monica",
+    "aliases": [],
+    "wiki": "Monica (singer)"
+   },
+   {
+    "name": "Fergie",
+    "aliases": [],
+    "wiki": "Fergie (singer)"
+   },
+   {
+    "name": "Nelly",
+    "aliases": [],
+    "wiki": "Nelly"
+   },
+   {
+    "name": "Ludacris",
+    "aliases": [],
+    "wiki": "Ludacris"
+   },
+   {
+    "name": "Jewel",
+    "aliases": [],
+    "wiki": "Jewel (singer)"
+   },
+   {
+    "name": "Selena",
+    "aliases": [],
+    "wiki": "Selena"
+   },
+   {
+    "name": "Kesha",
+    "aliases": [
+     "Ke$ha"
+    ],
+    "wiki": "Kesha"
+   },
+   {
+    "name": "Sade",
+    "aliases": [],
+    "wiki": "Sade (singer)"
+   },
+   {
+    "name": "Lulu",
+    "aliases": [],
+    "wiki": "Lulu (singer)"
+   },
+   {
+    "name": "Donovan",
+    "aliases": [],
+    "wiki": "Donovan"
+   },
+   {
+    "name": "Falco",
+    "aliases": [],
+    "wiki": "Falco (musician)"
+   },
+   {
+    "name": "Nena",
+    "aliases": [],
+    "wiki": "Nena"
+   },
+   {
+    "name": "Yazz",
+    "aliases": [],
+    "wiki": "Yazz"
+   },
+   {
+    "name": "Sinitta",
+    "aliases": [],
+    "wiki": "Sinitta"
+   },
+   {
+    "name": "Ne-Yo",
+    "aliases": [
+     "Neyo"
+    ],
+    "wiki": "Ne-Yo"
+   },
+   {
+    "name": "Mika",
+    "aliases": [],
+    "wiki": "Mika (singer)"
+   },
+   {
+    "name": "Kelis",
+    "aliases": [],
+    "wiki": "Kelis"
+   },
+   {
+    "name": "Estelle",
+    "aliases": [],
+    "wiki": "Estelle (musician)"
+   },
+   {
+    "name": "Dido",
+    "aliases": [],
+    "wiki": "Dido (singer)"
+   },
+   {
+    "name": "Anitta",
+    "aliases": [],
+    "wiki": "Anitta (singer)"
+   },
+   {
+    "name": "Rosalía",
+    "aliases": [
+     "Rosalia"
+    ],
+    "wiki": "Rosalía"
+   },
+   {
+    "name": "Maluma",
+    "aliases": [],
+    "wiki": "Maluma"
+   },
+   {
+    "name": "Ozuna",
+    "aliases": [],
+    "wiki": "Ozuna"
+   },
+   {
+    "name": "Kehlani",
+    "aliases": [],
+    "wiki": "Kehlani"
+   },
+   {
+    "name": "SZA",
+    "aliases": [
+     "Sza"
+    ],
+    "wiki": "SZA"
+   },
+   {
+    "name": "Normani",
+    "aliases": [],
+    "wiki": "Normani"
+   },
+   {
+    "name": "Tinashe",
+    "aliases": [],
+    "wiki": "Tinashe"
+   },
+   {
+    "name": "Jax",
+    "aliases": [],
+    "wiki": "Jax (singer)"
+   },
+   {
+    "name": "Raye",
+    "aliases": [
+     "RAYE"
+    ],
+    "wiki": "Raye"
+   },
+   {
+    "name": "Mabel",
+    "aliases": [],
+    "wiki": "Mabel (singer)"
+   },
+   {
+    "name": "Robyn",
+    "aliases": [],
+    "wiki": "Robyn"
+   },
+   {
+    "name": "Annie",
+    "aliases": [],
+    "wiki": "Annie (singer)"
+   },
+   {
+    "name": "Cheryl",
+    "aliases": [],
+    "wiki": "Cheryl (singer)"
+   },
+   {
+    "name": "Mýa",
+    "aliases": [
+     "Mya"
+    ],
+    "wiki": "Mya (singer)"
+   },
+   {
+    "name": "Jojo",
+    "aliases": [
+     "JoJo"
+    ],
+    "wiki": "JoJo (singer)"
+   },
+   {
+    "name": "Amerie",
+    "aliases": [],
+    "wiki": "Amerie"
+   },
+   {
+    "name": "Omarion",
+    "aliases": [],
+    "wiki": "Omarion"
+   },
+   {
+    "name": "Sisqo",
+    "aliases": [
+     "Sisqó"
+    ],
+    "wiki": "Sisqó"
+   },
+   {
+    "name": "Tiësto",
+    "aliases": [
+     "Tiesto"
+    ],
+    "wiki": "Tiësto"
+   },
+   {
+    "name": "Kygo",
+    "aliases": [],
+    "wiki": "Kygo"
+   },
+   {
+    "name": "Mario",
+    "aliases": [],
+    "wiki": "Mario (American singer)"
+   },
+   {
+    "name": "Pitbull",
+    "aliases": [],
+    "wiki": "Pitbull (rapper)"
+   },
+   {
+    "name": "Shaggy",
+    "aliases": [],
+    "wiki": "Shaggy (musician)"
+   },
+   {
+    "name": "Lauv",
+    "aliases": [],
+    "wiki": "Lauv"
+   },
+   {
+    "name": "Khalid",
+    "aliases": [],
+    "wiki": "Khalid (singer)"
+   }
+  ]
+ },
+ "Name a famous concert venue": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Madison Square Garden",
+    "aliases": [
+     "MSG",
+     "The Garden"
+    ],
+    "wiki": "Madison Square Garden"
+   },
+   {
+    "name": "Carnegie Hall",
+    "aliases": [],
+    "wiki": "Carnegie Hall"
+   },
+   {
+    "name": "Royal Albert Hall",
+    "aliases": [
+     "Albert Hall"
+    ],
+    "wiki": "Royal Albert Hall"
+   },
+   {
+    "name": "Wembley Stadium",
+    "aliases": [
+     "Wembley"
+    ],
+    "wiki": "Wembley Stadium"
+   },
+   {
+    "name": "Hollywood Bowl",
+    "aliases": [],
+    "wiki": "Hollywood Bowl"
+   },
+   {
+    "name": "Red Rocks Amphitheatre",
+    "aliases": [
+     "Red Rocks",
+     "Red Rocks Amphitheater"
+    ],
+    "wiki": "Red Rocks Amphitheatre"
+   },
+   {
+    "name": "O2 Arena",
+    "aliases": [
+     "The O2",
+     "O2",
+     "The O2 Arena"
+    ],
+    "wiki": "The O2 Arena"
+   },
+   {
+    "name": "Sydney Opera House",
+    "aliases": [
+     "Opera House"
+    ],
+    "wiki": "Sydney Opera House"
+   },
+   {
+    "name": "Radio City Music Hall",
+    "aliases": [
+     "Radio City"
+    ],
+    "wiki": "Radio City Music Hall"
+   },
+   {
+    "name": "The Grand Ole Opry",
+    "aliases": [
+     "Grand Ole Opry",
+     "Opry"
+    ],
+    "wiki": "Grand Ole Opry"
+   },
+   {
+    "name": "Ryman Auditorium",
+    "aliases": [
+     "The Ryman",
+     "Ryman"
+    ],
+    "wiki": "Ryman Auditorium"
+   },
+   {
+    "name": "The Fillmore",
+    "aliases": [
+     "Fillmore",
+     "Fillmore West",
+     "Fillmore East"
+    ],
+    "wiki": "The Fillmore"
+   },
+   {
+    "name": "Apollo Theater",
+    "aliases": [
+     "The Apollo",
+     "Apollo"
+    ],
+    "wiki": "Apollo Theater"
+   },
+   {
+    "name": "CBGB",
+    "aliases": [],
+    "wiki": "CBGB"
+   },
+   {
+    "name": "The Cavern Club",
+    "aliases": [
+     "Cavern Club"
+    ],
+    "wiki": "The Cavern Club"
+   },
+   {
+    "name": "The Whisky a Go Go",
+    "aliases": [
+     "Whisky a Go Go",
+     "Whiskey a Go Go",
+     "The Whisky"
+    ],
+    "wiki": "Whisky a Go Go"
+   },
+   {
+    "name": "The Roxy",
+    "aliases": [
+     "Roxy Theatre",
+     "Roxy"
+    ],
+    "wiki": "Roxy Theatre (West Hollywood, California)"
+   },
+   {
+    "name": "Troubadour",
+    "aliases": [
+     "The Troubadour"
+    ],
+    "wiki": "Troubadour (West Hollywood, California)"
+   },
+   {
+    "name": "The Rose Bowl",
+    "aliases": [
+     "Rose Bowl"
+    ],
+    "wiki": "Rose Bowl (stadium)"
+   },
+   {
+    "name": "Glastonbury",
+    "aliases": [
+     "Glastonbury Festival",
+     "Worthy Farm"
+    ],
+    "wiki": "Glastonbury Festival"
+   },
+   {
+    "name": "Woodstock",
+    "aliases": [
+     "Woodstock Festival"
+    ],
+    "wiki": "Woodstock"
+   },
+   {
+    "name": "Coachella",
+    "aliases": [
+     "Coachella Valley Music and Arts Festival"
+    ],
+    "wiki": "Coachella"
+   },
+   {
+    "name": "Lincoln Center",
+    "aliases": [],
+    "wiki": "Lincoln Center"
+   },
+   {
+    "name": "Metropolitan Opera House",
+    "aliases": [
+     "The Met",
+     "Metropolitan Opera",
+     "The Met Opera",
+     "Met Opera House"
+    ],
+    "wiki": "Metropolitan Opera House (Lincoln Center)"
+   },
+   {
+    "name": "Royal Opera House",
+    "aliases": [
+     "Covent Garden"
+    ],
+    "wiki": "Royal Opera House"
+   },
+   {
+    "name": "La Scala",
+    "aliases": [
+     "Teatro alla Scala"
+    ],
+    "wiki": "La Scala"
+   },
+   {
+    "name": "Vienna State Opera",
+    "aliases": [
+     "Wiener Staatsoper"
+    ],
+    "wiki": "Vienna State Opera"
+   },
+   {
+    "name": "Musikverein",
+    "aliases": [],
+    "wiki": "Musikverein"
+   },
+   {
+    "name": "Walt Disney Concert Hall",
+    "aliases": [
+     "Disney Hall"
+    ],
+    "wiki": "Walt Disney Concert Hall"
+   },
+   {
+    "name": "Kennedy Center",
+    "aliases": [
+     "John F. Kennedy Center",
+     "The Kennedy Center"
+    ],
+    "wiki": "Kennedy Center"
+   },
+   {
+    "name": "Staples Center",
+    "aliases": [
+     "Crypto.com Arena",
+     "Crypto Arena"
+    ],
+    "wiki": "Crypto.com Arena"
+   },
+   {
+    "name": "The Forum",
+    "aliases": [
+     "Forum",
+     "Inglewood Forum",
+     "Kia Forum"
+    ],
+    "wiki": "Kia Forum"
+   },
+   {
+    "name": "Barclays Center",
+    "aliases": [],
+    "wiki": "Barclays Center"
+   },
+   {
+    "name": "Wrigley Field",
+    "aliases": [],
+    "wiki": "Wrigley Field"
+   },
+   {
+    "name": "Fenway Park",
+    "aliases": [],
+    "wiki": "Fenway Park"
+   },
+   {
+    "name": "Yankee Stadium",
+    "aliases": [],
+    "wiki": "Yankee Stadium"
+   },
+   {
+    "name": "Citi Field",
+    "aliases": [],
+    "wiki": "Citi Field"
+   },
+   {
+    "name": "MetLife Stadium",
+    "aliases": [],
+    "wiki": "MetLife Stadium"
+   },
+   {
+    "name": "Giants Stadium",
+    "aliases": [],
+    "wiki": "Giants Stadium"
+   },
+   {
+    "name": "Shea Stadium",
+    "aliases": [],
+    "wiki": "Shea Stadium"
+   },
+   {
+    "name": "Soldier Field",
+    "aliases": [],
+    "wiki": "Soldier Field"
+   },
+   {
+    "name": "Gorge Amphitheatre",
+    "aliases": [
+     "The Gorge",
+     "Gorge Amphitheater"
+    ],
+    "wiki": "The Gorge Amphitheatre"
+   },
+   {
+    "name": "Wolf Trap",
+    "aliases": [],
+    "wiki": "Wolf Trap National Park for the Performing Arts"
+   },
+   {
+    "name": "Tanglewood",
+    "aliases": [],
+    "wiki": "Tanglewood"
+   },
+   {
+    "name": "Ravinia",
+    "aliases": [
+     "Ravinia Festival"
+    ],
+    "wiki": "Ravinia Festival"
+   },
+   {
+    "name": "Bonnaroo",
+    "aliases": [],
+    "wiki": "Bonnaroo"
+   },
+   {
+    "name": "Lollapalooza",
+    "aliases": [
+     "Lolla"
+    ],
+    "wiki": "Lollapalooza"
+   },
+   {
+    "name": "Austin City Limits",
+    "aliases": [
+     "ACL"
+    ],
+    "wiki": "Austin City Limits Music Festival"
+   },
+   {
+    "name": "Newport Folk Festival",
+    "aliases": [
+     "Newport Folk"
+    ],
+    "wiki": "Newport Folk Festival"
+   },
+   {
+    "name": "Monterey Pop Festival",
+    "aliases": [
+     "Monterey Pop"
+    ],
+    "wiki": "Monterey International Pop Festival"
+   },
+   {
+    "name": "Altamont",
+    "aliases": [
+     "Altamont Speedway"
+    ],
+    "wiki": "Altamont Free Concert"
+   },
+   {
+    "name": "Isle of Wight Festival",
+    "aliases": [
+     "Isle of Wight"
+    ],
+    "wiki": "Isle of Wight Festival"
+   },
+   {
+    "name": "Reading Festival",
+    "aliases": [
+     "Reading"
+    ],
+    "wiki": "Reading and Leeds Festivals"
+   },
+   {
+    "name": "Download Festival",
+    "aliases": [
+     "Donington Park",
+     "Donington"
+    ],
+    "wiki": "Download Festival"
+   },
+   {
+    "name": "Hammersmith Apollo",
+    "aliases": [
+     "Hammersmith Odeon",
+     "Eventim Apollo"
+    ],
+    "wiki": "Hammersmith Apollo"
+   },
+   {
+    "name": "Brixton Academy",
+    "aliases": [
+     "O2 Academy Brixton"
+    ],
+    "wiki": "Brixton Academy"
+   },
+   {
+    "name": "Camden Roundhouse",
+    "aliases": [
+     "The Roundhouse",
+     "Roundhouse"
+    ],
+    "wiki": "Roundhouse (venue)"
+   },
+   {
+    "name": "Ronnie Scott's",
+    "aliases": [
+     "Ronnie Scotts"
+    ],
+    "wiki": "Ronnie Scott's Jazz Club"
+   },
+   {
+    "name": "Marquee Club",
+    "aliases": [
+     "The Marquee"
+    ],
+    "wiki": "Marquee Club"
+   },
+   {
+    "name": "100 Club",
+    "aliases": [],
+    "wiki": "100 Club"
+   },
+   {
+    "name": "Abbey Road Studios",
+    "aliases": [
+     "Abbey Road"
+    ],
+    "wiki": "Abbey Road Studios"
+   },
+   {
+    "name": "Hammersmith Palais",
+    "aliases": [],
+    "wiki": "Hammersmith Palais"
+   },
+   {
+    "name": "Murrayfield Stadium",
+    "aliases": [
+     "Murrayfield"
+    ],
+    "wiki": "Murrayfield Stadium"
+   },
+   {
+    "name": "Croke Park",
+    "aliases": [],
+    "wiki": "Croke Park"
+   },
+   {
+    "name": "Slane Castle",
+    "aliases": [
+     "Slane"
+    ],
+    "wiki": "Slane Castle"
+   },
+   {
+    "name": "Principality Stadium",
+    "aliases": [
+     "Millennium Stadium"
+    ],
+    "wiki": "Millennium Stadium"
+   },
+   {
+    "name": "Olympia",
+    "aliases": [
+     "L'Olympia",
+     "Olympia Paris"
+    ],
+    "wiki": "Olympia (Paris)"
+   },
+   {
+    "name": "Stade de France",
+    "aliases": [],
+    "wiki": "Stade de France"
+   },
+   {
+    "name": "Bataclan",
+    "aliases": [
+     "Le Bataclan"
+    ],
+    "wiki": "Bataclan (theatre)"
+   },
+   {
+    "name": "Berghain",
+    "aliases": [],
+    "wiki": "Berghain"
+   },
+   {
+    "name": "Concertgebouw",
+    "aliases": [
+     "Royal Concertgebouw"
+    ],
+    "wiki": "Concertgebouw, Amsterdam"
+   },
+   {
+    "name": "Paradiso",
+    "aliases": [],
+    "wiki": "Paradiso (Amsterdam)"
+   },
+   {
+    "name": "Tokyo Dome",
+    "aliases": [],
+    "wiki": "Tokyo Dome"
+   },
+   {
+    "name": "Nippon Budokan",
+    "aliases": [
+     "Budokan"
+    ],
+    "wiki": "Nippon Budokan"
+   },
+   {
+    "name": "Maracanã",
+    "aliases": [
+     "Maracana"
+    ],
+    "wiki": "Maracanã Stadium"
+   },
+   {
+    "name": "Rock in Rio",
+    "aliases": [],
+    "wiki": "Rock in Rio"
+   },
+   {
+    "name": "Teatro Colón",
+    "aliases": [
+     "Teatro Colon"
+    ],
+    "wiki": "Teatro Colón"
+   },
+   {
+    "name": "Estadio Azteca",
+    "aliases": [
+     "Azteca"
+    ],
+    "wiki": "Estadio Azteca"
+   },
+   {
+    "name": "Cow Palace",
+    "aliases": [],
+    "wiki": "Cow Palace"
+   },
+   {
+    "name": "Candlestick Park",
+    "aliases": [
+     "Candlestick"
+    ],
+    "wiki": "Candlestick Park"
+   },
+   {
+    "name": "Shoreline Amphitheatre",
+    "aliases": [
+     "Shoreline"
+    ],
+    "wiki": "Shoreline Amphitheatre"
+   },
+   {
+    "name": "Greek Theatre",
+    "aliases": [
+     "The Greek",
+     "Greek Theater"
+    ],
+    "wiki": "Greek Theatre (Los Angeles)"
+   },
+   {
+    "name": "Winterland Ballroom",
+    "aliases": [
+     "Winterland"
+    ],
+    "wiki": "Winterland Ballroom"
+   },
+   {
+    "name": "Bowery Ballroom",
+    "aliases": [],
+    "wiki": "Bowery Ballroom"
+   },
+   {
+    "name": "Webster Hall",
+    "aliases": [],
+    "wiki": "Webster Hall"
+   },
+   {
+    "name": "Beacon Theatre",
+    "aliases": [
+     "The Beacon",
+     "Beacon Theater"
+    ],
+    "wiki": "Beacon Theatre (New York City)"
+   },
+   {
+    "name": "Studio 54",
+    "aliases": [],
+    "wiki": "Studio 54"
+   },
+   {
+    "name": "Village Vanguard",
+    "aliases": [],
+    "wiki": "Village Vanguard"
+   },
+   {
+    "name": "Blue Note",
+    "aliases": [
+     "Blue Note Jazz Club"
+    ],
+    "wiki": "Blue Note Jazz Club"
+   },
+   {
+    "name": "Birdland",
+    "aliases": [],
+    "wiki": "Birdland (New York jazz club)"
+   },
+   {
+    "name": "Cotton Club",
+    "aliases": [
+     "The Cotton Club"
+    ],
+    "wiki": "Cotton Club"
+   },
+   {
+    "name": "Savoy Ballroom",
+    "aliases": [
+     "Savoy"
+    ],
+    "wiki": "Savoy Ballroom"
+   },
+   {
+    "name": "Preservation Hall",
+    "aliases": [],
+    "wiki": "Preservation Hall"
+   },
+   {
+    "name": "Bluebird Cafe",
+    "aliases": [
+     "The Bluebird Cafe"
+    ],
+    "wiki": "Bluebird Café"
+   },
+   {
+    "name": "Sphere",
+    "aliases": [
+     "MSG Sphere",
+     "The Sphere"
+    ],
+    "wiki": "Sphere (venue)"
+   },
+   {
+    "name": "T-Mobile Arena",
+    "aliases": [],
+    "wiki": "T-Mobile Arena"
+   },
+   {
+    "name": "Allegiant Stadium",
+    "aliases": [],
+    "wiki": "Allegiant Stadium"
+   },
+   {
+    "name": "SoFi Stadium",
+    "aliases": [
+     "SoFi"
+    ],
+    "wiki": "SoFi Stadium"
+   },
+   {
+    "name": "AT&T Stadium",
+    "aliases": [],
+    "wiki": "AT&T Stadium"
+   },
+   {
+    "name": "Tottenham Hotspur Stadium",
+    "aliases": [],
+    "wiki": "Tottenham Hotspur Stadium"
+   },
+   {
+    "name": "London Stadium",
+    "aliases": [],
+    "wiki": "London Stadium"
+   },
+   {
+    "name": "Hyde Park",
+    "aliases": [],
+    "wiki": "Hyde Park, London"
+   },
+   {
+    "name": "Knebworth",
+    "aliases": [
+     "Knebworth House"
+    ],
+    "wiki": "Knebworth House"
+   }
+  ]
+ }
+}

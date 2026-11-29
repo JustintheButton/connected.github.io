@@ -1,0 +1,6583 @@
+{
+ "Name something found in a toolbox": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Hammer",
+    "aliases": [],
+    "wiki": "Hammer"
+   },
+   {
+    "name": "Screwdriver",
+    "aliases": [],
+    "wiki": "Screwdriver"
+   },
+   {
+    "name": "Wrench",
+    "aliases": [],
+    "wiki": "Wrench"
+   },
+   {
+    "name": "Pliers",
+    "aliases": [],
+    "wiki": "Pliers"
+   },
+   {
+    "name": "Tape measure",
+    "aliases": [
+     "Measuring tape"
+    ],
+    "wiki": "Tape measure"
+   },
+   {
+    "name": "Saw",
+    "aliases": [
+     "Hand saw"
+    ],
+    "wiki": "Saw"
+   },
+   {
+    "name": "Level",
+    "aliases": [
+     "Spirit level"
+    ],
+    "wiki": "Spirit level"
+   },
+   {
+    "name": "Nails",
+    "aliases": [
+     "Nail"
+    ],
+    "wiki": "Nail (fastener)"
+   },
+   {
+    "name": "Screws",
+    "aliases": [
+     "Screw"
+    ],
+    "wiki": "Screw"
+   },
+   {
+    "name": "Drill",
+    "aliases": [
+     "Power drill"
+    ],
+    "wiki": "Drill"
+   },
+   {
+    "name": "Utility knife",
+    "aliases": [
+     "Box cutter",
+     "Stanley knife"
+    ],
+    "wiki": "Utility knife"
+   },
+   {
+    "name": "Allen key",
+    "aliases": [
+     "Hex key",
+     "Allen wrench"
+    ],
+    "wiki": "Hex key"
+   },
+   {
+    "name": "Socket wrench",
+    "aliases": [
+     "Socket set",
+     "Socket"
+    ],
+    "wiki": "Socket wrench"
+   },
+   {
+    "name": "Adjustable wrench",
+    "aliases": [
+     "Crescent wrench",
+     "Adjustable spanner"
+    ],
+    "wiki": "Adjustable spanner"
+   },
+   {
+    "name": "Locking pliers",
+    "aliases": [
+     "Vise grips",
+     "Vice grips"
+    ],
+    "wiki": "Locking pliers"
+   },
+   {
+    "name": "Needle-nose pliers",
+    "aliases": [
+     "Long-nose pliers"
+    ],
+    "wiki": "Needle-nose pliers"
+   },
+   {
+    "name": "Wire cutters",
+    "aliases": [
+     "Side cutters",
+     "Wire snips"
+    ],
+    "wiki": "Diagonal pliers"
+   },
+   {
+    "name": "Wire strippers",
+    "aliases": [
+     "Wire stripper"
+    ],
+    "wiki": "Wire stripper"
+   },
+   {
+    "name": "Chisel",
+    "aliases": [],
+    "wiki": "Chisel"
+   },
+   {
+    "name": "Hacksaw",
+    "aliases": [],
+    "wiki": "Hacksaw"
+   },
+   {
+    "name": "File",
+    "aliases": [
+     "Metal file"
+    ],
+    "wiki": "File (tool)"
+   },
+   {
+    "name": "Rasp",
+    "aliases": [],
+    "wiki": "Rasp"
+   },
+   {
+    "name": "Clamp",
+    "aliases": [],
+    "wiki": "Clamp (tool)"
+   },
+   {
+    "name": "C-clamp",
+    "aliases": [
+     "G-clamp"
+    ],
+    "wiki": "Clamp (tool)"
+   },
+   {
+    "name": "Mallet",
+    "aliases": [],
+    "wiki": "Mallet"
+   },
+   {
+    "name": "Sledgehammer",
+    "aliases": [],
+    "wiki": "Sledgehammer"
+   },
+   {
+    "name": "Crowbar",
+    "aliases": [
+     "Pry bar",
+     "Wrecking bar"
+    ],
+    "wiki": "Crowbar"
+   },
+   {
+    "name": "Hatchet",
+    "aliases": [],
+    "wiki": "Hatchet"
+   },
+   {
+    "name": "Axe",
+    "aliases": [],
+    "wiki": "Axe"
+   },
+   {
+    "name": "Flashlight",
+    "aliases": [
+     "Torch"
+    ],
+    "wiki": "Flashlight"
+   },
+   {
+    "name": "Duct tape",
+    "aliases": [
+     "Gaffer tape"
+    ],
+    "wiki": "Duct tape"
+   },
+   {
+    "name": "Electrical tape",
+    "aliases": [
+     "Insulating tape"
+    ],
+    "wiki": "Electrical tape"
+   },
+   {
+    "name": "Masking tape",
+    "aliases": [
+     "Painter's tape"
+    ],
+    "wiki": "Masking tape"
+   },
+   {
+    "name": "Sandpaper",
+    "aliases": [
+     "Sanding paper"
+    ],
+    "wiki": "Sandpaper"
+   },
+   {
+    "name": "Bolts",
+    "aliases": [
+     "Bolt"
+    ],
+    "wiki": "Bolt (fastener)"
+   },
+   {
+    "name": "Nuts",
+    "aliases": [
+     "Nut"
+    ],
+    "wiki": "Nut (hardware)"
+   },
+   {
+    "name": "Washers",
+    "aliases": [
+     "Washer"
+    ],
+    "wiki": "Washer (hardware)"
+   },
+   {
+    "name": "Staple gun",
+    "aliases": [
+     "Stapler"
+    ],
+    "wiki": "Staple gun"
+   },
+   {
+    "name": "Glue",
+    "aliases": [
+     "Adhesive"
+    ],
+    "wiki": "Adhesive"
+   },
+   {
+    "name": "Super glue",
+    "aliases": [
+     "Superglue",
+     "Krazy Glue"
+    ],
+    "wiki": "Cyanoacrylate"
+   },
+   {
+    "name": "Putty knife",
+    "aliases": [
+     "Scraper"
+    ],
+    "wiki": "Putty knife"
+   },
+   {
+    "name": "Awl",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Center punch",
+    "aliases": [
+     "Punch"
+    ],
+    "wiki": "Punch (tool)"
+   },
+   {
+    "name": "Plumb bob",
+    "aliases": [
+     "Plumb line"
+    ],
+    "wiki": "Plumb bob"
+   },
+   {
+    "name": "Speed square",
+    "aliases": [
+     "Square",
+     "Carpenter's square"
+    ],
+    "wiki": "Speed square"
+   },
+   {
+    "name": "Combination square",
+    "aliases": [
+     "Try square"
+    ],
+    "wiki": "Combination square"
+   },
+   {
+    "name": "Caulk gun",
+    "aliases": [
+     "Caulking gun"
+    ],
+    "wiki": "Caulk"
+   },
+   {
+    "name": "Pipe wrench",
+    "aliases": [
+     "Stillson wrench"
+    ],
+    "wiki": "Pipe wrench"
+   },
+   {
+    "name": "Torque wrench",
+    "aliases": [],
+    "wiki": "Torque wrench"
+   },
+   {
+    "name": "Ratchet",
+    "aliases": [],
+    "wiki": "Ratchet (device)"
+   },
+   {
+    "name": "Multimeter",
+    "aliases": [],
+    "wiki": "Multimeter"
+   },
+   {
+    "name": "Voltage tester",
+    "aliases": [
+     "Circuit tester"
+    ],
+    "wiki": "Test light"
+   },
+   {
+    "name": "Stud finder",
+    "aliases": [
+     "Stud sensor"
+    ],
+    "wiki": "Stud finder"
+   },
+   {
+    "name": "Laser level",
+    "aliases": [],
+    "wiki": "Laser level"
+   },
+   {
+    "name": "Chalk line",
+    "aliases": [],
+    "wiki": "Chalk line"
+   },
+   {
+    "name": "Pencil",
+    "aliases": [
+     "Carpenter's pencil"
+    ],
+    "wiki": "Pencil"
+   },
+   {
+    "name": "Marker",
+    "aliases": [
+     "Sharpie"
+    ],
+    "wiki": "Marker pen"
+   },
+   {
+    "name": "Safety glasses",
+    "aliases": [
+     "Goggles",
+     "Safety goggles"
+    ],
+    "wiki": "Goggles"
+   },
+   {
+    "name": "Work gloves",
+    "aliases": [
+     "Gloves"
+    ],
+    "wiki": "Glove"
+   },
+   {
+    "name": "Zip ties",
+    "aliases": [
+     "Cable ties",
+     "Cable tie"
+    ],
+    "wiki": "Cable tie"
+   },
+   {
+    "name": "Rope",
+    "aliases": [],
+    "wiki": "Rope"
+   },
+   {
+    "name": "Twine",
+    "aliases": [
+     "String"
+    ],
+    "wiki": "Twine"
+   },
+   {
+    "name": "Hand plane",
+    "aliases": [
+     "Plane"
+    ],
+    "wiki": "Plane (tool)"
+   },
+   {
+    "name": "Jigsaw",
+    "aliases": [],
+    "wiki": "Jigsaw (tool)"
+   },
+   {
+    "name": "Circular saw",
+    "aliases": [],
+    "wiki": "Circular saw"
+   },
+   {
+    "name": "Coping saw",
+    "aliases": [],
+    "wiki": "Coping saw"
+   },
+   {
+    "name": "Tin snips",
+    "aliases": [
+     "Aviation snips"
+    ],
+    "wiki": "Snips"
+   },
+   {
+    "name": "Drill bits",
+    "aliases": [
+     "Drill bit"
+    ],
+    "wiki": "Drill bit"
+   },
+   {
+    "name": "Nail set",
+    "aliases": [
+     "Nail punch"
+    ],
+    "wiki": "Punch (tool)"
+   },
+   {
+    "name": "Soldering iron",
+    "aliases": [],
+    "wiki": "Soldering iron"
+   },
+   {
+    "name": "Solder",
+    "aliases": [],
+    "wiki": "Solder"
+   },
+   {
+    "name": "Pocket knife",
+    "aliases": [
+     "Pocketknife"
+    ],
+    "wiki": "Pocketknife"
+   },
+   {
+    "name": "Multitool",
+    "aliases": [
+     "Multi-tool",
+     "Leatherman"
+    ],
+    "wiki": "Multi-tool"
+   },
+   {
+    "name": "Ruler",
+    "aliases": [
+     "Rule"
+    ],
+    "wiki": "Ruler"
+   },
+   {
+    "name": "Scissors",
+    "aliases": [],
+    "wiki": "Scissors"
+   },
+   {
+    "name": "Tweezers",
+    "aliases": [],
+    "wiki": "Tweezers"
+   },
+   {
+    "name": "Hot glue gun",
+    "aliases": [
+     "Glue gun"
+    ],
+    "wiki": "Hot-melt adhesive"
+   },
+   {
+    "name": "Rivet gun",
+    "aliases": [
+     "Pop rivet gun",
+     "Rivet"
+    ],
+    "wiki": "Rivet"
+   },
+   {
+    "name": "Magnet",
+    "aliases": [],
+    "wiki": "Magnet"
+   },
+   {
+    "name": "Wall anchors",
+    "aliases": [
+     "Anchors",
+     "Drywall anchor"
+    ],
+    "wiki": "Anchor bolt"
+   },
+   {
+    "name": "Lubricating oil",
+    "aliases": [
+     "Oil",
+     "WD-40"
+    ],
+    "wiki": "WD-40"
+   },
+   {
+    "name": "Extension cord",
+    "aliases": [],
+    "wiki": "Extension cord"
+   },
+   {
+    "name": "Utility hook",
+    "aliases": [
+     "Hook"
+    ],
+    "wiki": "Hook"
+   },
+   {
+    "name": "Screwdriver bits",
+    "aliases": [
+     "Bits"
+    ],
+    "wiki": "Screwdriver"
+   },
+   {
+    "name": "Pry tool",
+    "aliases": [
+     "Putty"
+    ],
+    "wiki": "Putty"
+   },
+   {
+    "name": "Wood glue",
+    "aliases": [],
+    "wiki": "Wood glue"
+   },
+   {
+    "name": "Hex bolts",
+    "aliases": [
+     "Hex bolt"
+    ],
+    "wiki": "Bolt (fastener)"
+   },
+   {
+    "name": "Spade bit",
+    "aliases": [
+     "Auger bit"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Nail puller",
+    "aliases": [
+     "Cat's paw"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Tool belt",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Bubble level",
+    "aliases": [],
+    "wiki": "Spirit level"
+   },
+   {
+    "name": "Thread tape",
+    "aliases": [
+     "Teflon tape",
+     "Plumber's tape"
+    ],
+    "wiki": "Thread seal tape"
+   },
+   {
+    "name": "Rubber mallet",
+    "aliases": [],
+    "wiki": "Mallet"
+   },
+   {
+    "name": "Hammer drill",
+    "aliases": [],
+    "wiki": "Hammer drill"
+   },
+   {
+    "name": "Bolt cutters",
+    "aliases": [],
+    "wiki": "Bolt cutter"
+   },
+   {
+    "name": "Tape",
+    "aliases": [],
+    "wiki": "Tape measure"
+   },
+   {
+    "name": "Pipe cutter",
+    "aliases": [],
+    "wiki": "Pipecutter"
+   },
+   {
+    "name": "Angle grinder",
+    "aliases": [
+     "Grinder"
+    ],
+    "wiki": "Angle grinder"
+   },
+   {
+    "name": "Sanding block",
+    "aliases": [],
+    "wiki": "Sandpaper"
+   }
+  ]
+ },
+ "Name a kitchen appliance": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Refrigerator",
+    "aliases": [
+     "Fridge"
+    ],
+    "wiki": "Refrigerator"
+   },
+   {
+    "name": "Microwave",
+    "aliases": [
+     "Microwave oven"
+    ],
+    "wiki": "Microwave oven"
+   },
+   {
+    "name": "Oven",
+    "aliases": [],
+    "wiki": "Oven"
+   },
+   {
+    "name": "Stove",
+    "aliases": [
+     "Cooker",
+     "Range"
+    ],
+    "wiki": "Kitchen stove"
+   },
+   {
+    "name": "Dishwasher",
+    "aliases": [],
+    "wiki": "Dishwasher"
+   },
+   {
+    "name": "Toaster",
+    "aliases": [],
+    "wiki": "Toaster"
+   },
+   {
+    "name": "Blender",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Coffee maker",
+    "aliases": [
+     "Coffee machine",
+     "Coffeemaker",
+     "Coffee pot"
+    ],
+    "wiki": "Coffeemaker"
+   },
+   {
+    "name": "Kettle",
+    "aliases": [
+     "Electric kettle"
+    ],
+    "wiki": "Kettle"
+   },
+   {
+    "name": "Air fryer",
+    "aliases": [],
+    "wiki": "Convection oven"
+   },
+   {
+    "name": "Slow cooker",
+    "aliases": [
+     "Crock-Pot",
+     "Crockpot"
+    ],
+    "wiki": "Slow cooker"
+   },
+   {
+    "name": "Pressure cooker",
+    "aliases": [
+     "Instant Pot"
+    ],
+    "wiki": "Pressure cooker"
+   },
+   {
+    "name": "Rice cooker",
+    "aliases": [],
+    "wiki": "Rice cooker"
+   },
+   {
+    "name": "Food processor",
+    "aliases": [],
+    "wiki": "Food processor"
+   },
+   {
+    "name": "Stand mixer",
+    "aliases": [
+     "Mixer",
+     "KitchenAid"
+    ],
+    "wiki": "Mixer (appliance)"
+   },
+   {
+    "name": "Hand mixer",
+    "aliases": [
+     "Electric mixer",
+     "Hand blender"
+    ],
+    "wiki": "Mixer (appliance)"
+   },
+   {
+    "name": "Toaster oven",
+    "aliases": [],
+    "wiki": "Toaster"
+   },
+   {
+    "name": "Freezer",
+    "aliases": [
+     "Deep freezer"
+    ],
+    "wiki": "Refrigerator"
+   },
+   {
+    "name": "Range hood",
+    "aliases": [
+     "Extractor fan",
+     "Exhaust hood"
+    ],
+    "wiki": "Kitchen hood"
+   },
+   {
+    "name": "Garbage disposal",
+    "aliases": [
+     "Waste disposal unit",
+     "Disposal"
+    ],
+    "wiki": "Garbage disposal unit"
+   },
+   {
+    "name": "Juicer",
+    "aliases": [],
+    "wiki": "Juicer"
+   },
+   {
+    "name": "Espresso machine",
+    "aliases": [
+     "Espresso maker"
+    ],
+    "wiki": "Espresso machine"
+   },
+   {
+    "name": "Waffle maker",
+    "aliases": [
+     "Waffle iron"
+    ],
+    "wiki": "Waffle iron"
+   },
+   {
+    "name": "Sandwich maker",
+    "aliases": [
+     "Toastie maker",
+     "Sandwich toaster"
+    ],
+    "wiki": "Pie iron"
+   },
+   {
+    "name": "Panini press",
+    "aliases": [
+     "Panini maker"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Electric grill",
+    "aliases": [
+     "Grill"
+    ],
+    "wiki": "Barbecue grill"
+   },
+   {
+    "name": "Deep fryer",
+    "aliases": [
+     "Fryer"
+    ],
+    "wiki": "Deep fryer"
+   },
+   {
+    "name": "Bread maker",
+    "aliases": [
+     "Bread machine"
+    ],
+    "wiki": "Bread machine"
+   },
+   {
+    "name": "Ice maker",
+    "aliases": [
+     "Ice machine"
+    ],
+    "wiki": "Icemaker"
+   },
+   {
+    "name": "Wine fridge",
+    "aliases": [
+     "Wine cooler"
+    ],
+    "wiki": "Wine cooler"
+   },
+   {
+    "name": "Water dispenser",
+    "aliases": [
+     "Water cooler"
+    ],
+    "wiki": "Water dispenser"
+   },
+   {
+    "name": "Electric can opener",
+    "aliases": [
+     "Can opener"
+    ],
+    "wiki": "Can opener"
+   },
+   {
+    "name": "Popcorn maker",
+    "aliases": [
+     "Popcorn machine"
+    ],
+    "wiki": "Popcorn maker"
+   },
+   {
+    "name": "Hot plate",
+    "aliases": [
+     "Hotplate"
+    ],
+    "wiki": "Hot plate"
+   },
+   {
+    "name": "Induction cooktop",
+    "aliases": [
+     "Induction cooker"
+    ],
+    "wiki": "Induction cooking"
+   },
+   {
+    "name": "Cooktop",
+    "aliases": [
+     "Hob",
+     "Stovetop"
+    ],
+    "wiki": "Stove"
+   },
+   {
+    "name": "Griddle",
+    "aliases": [
+     "Electric griddle"
+    ],
+    "wiki": "Griddle"
+   },
+   {
+    "name": "Immersion blender",
+    "aliases": [
+     "Stick blender"
+    ],
+    "wiki": "Immersion blender"
+   },
+   {
+    "name": "Milk frother",
+    "aliases": [
+     "Frother"
+    ],
+    "wiki": "Milk frother"
+   },
+   {
+    "name": "Coffee grinder",
+    "aliases": [],
+    "wiki": "Burr mill"
+   },
+   {
+    "name": "Meat grinder",
+    "aliases": [
+     "Mincer"
+    ],
+    "wiki": "Meat grinder"
+   },
+   {
+    "name": "Electric knife",
+    "aliases": [
+     "Electric carving knife"
+    ],
+    "wiki": "Electric knife"
+   },
+   {
+    "name": "Sous vide",
+    "aliases": [
+     "Sous vide cooker"
+    ],
+    "wiki": "Sous vide"
+   },
+   {
+    "name": "Soda machine",
+    "aliases": [
+     "SodaStream"
+    ],
+    "wiki": "SodaStream"
+   },
+   {
+    "name": "Ice cream maker",
+    "aliases": [
+     "Ice cream machine"
+    ],
+    "wiki": "Ice cream maker"
+   },
+   {
+    "name": "Pasta maker",
+    "aliases": [
+     "Pasta machine"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Food dehydrator",
+    "aliases": [
+     "Dehydrator"
+    ],
+    "wiki": "Food dehydrator"
+   },
+   {
+    "name": "Food steamer",
+    "aliases": [
+     "Steamer"
+    ],
+    "wiki": "Food steamer"
+   },
+   {
+    "name": "Vacuum sealer",
+    "aliases": [],
+    "wiki": "Vacuum packing"
+   },
+   {
+    "name": "Rotisserie",
+    "aliases": [],
+    "wiki": "Rotisserie"
+   },
+   {
+    "name": "Convection oven",
+    "aliases": [],
+    "wiki": "Convection oven"
+   },
+   {
+    "name": "Keurig",
+    "aliases": [
+     "Pod coffee maker"
+    ],
+    "wiki": "Keurig"
+   },
+   {
+    "name": "Percolator",
+    "aliases": [
+     "Coffee percolator"
+    ],
+    "wiki": "Coffee percolator"
+   },
+   {
+    "name": "Citrus juicer",
+    "aliases": [
+     "Citrus squeezer"
+    ],
+    "wiki": "Juicer"
+   },
+   {
+    "name": "Egg cooker",
+    "aliases": [],
+    "wiki": "Egg boiler"
+   },
+   {
+    "name": "Crepe maker",
+    "aliases": [],
+    "wiki": "Crêpe maker"
+   },
+   {
+    "name": "Cotton candy machine",
+    "aliases": [],
+    "wiki": "Cotton candy"
+   },
+   {
+    "name": "Yogurt maker",
+    "aliases": [],
+    "wiki": "Yogurt"
+   },
+   {
+    "name": "Electric skillet",
+    "aliases": [
+     "Electric frying pan"
+    ],
+    "wiki": "Frying pan"
+   },
+   {
+    "name": "Trash compactor",
+    "aliases": [],
+    "wiki": "Waste compaction"
+   },
+   {
+    "name": "Kitchen scale",
+    "aliases": [
+     "Digital scale"
+    ],
+    "wiki": "Weighing scale"
+   },
+   {
+    "name": "Tea maker",
+    "aliases": [],
+    "wiki": "Chaiwala"
+   },
+   {
+    "name": "Hot water dispenser",
+    "aliases": [
+     "Water boiler"
+    ],
+    "wiki": "Electric water boiler"
+   },
+   {
+    "name": "Soup maker",
+    "aliases": [],
+    "wiki": "Soup"
+   },
+   {
+    "name": "Smoothie maker",
+    "aliases": [
+     "Smoothie blender"
+    ],
+    "wiki": "Smoothie"
+   },
+   {
+    "name": "Bottle warmer",
+    "aliases": [],
+    "wiki": "Baby bottle"
+   },
+   {
+    "name": "Toaster pastry",
+    "aliases": [
+     "Pop-up toaster"
+    ],
+    "wiki": "Toaster"
+   },
+   {
+    "name": "Rice steamer",
+    "aliases": [],
+    "wiki": "Steaming"
+   },
+   {
+    "name": "Fondue pot",
+    "aliases": [
+     "Fondue set"
+    ],
+    "wiki": "Fondue"
+   },
+   {
+    "name": "Chest freezer",
+    "aliases": [],
+    "wiki": "Refrigerator"
+   },
+   {
+    "name": "Warming drawer",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Stand blender",
+    "aliases": [
+     "Countertop blender"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Mini fridge",
+    "aliases": [
+     "Mini refrigerator"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Bread toaster",
+    "aliases": [],
+    "wiki": "Toaster"
+   },
+   {
+    "name": "Pizza oven",
+    "aliases": [],
+    "wiki": "Pizza oven"
+   },
+   {
+    "name": "Raclette grill",
+    "aliases": [],
+    "wiki": "Raclette"
+   },
+   {
+    "name": "Soda maker",
+    "aliases": [
+     "Carbonator"
+    ],
+    "wiki": "Carbonation"
+   }
+  ]
+ },
+ "Name a mode of transport": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Car",
+    "aliases": [
+     "Automobile"
+    ],
+    "wiki": "Car"
+   },
+   {
+    "name": "Bus",
+    "aliases": [],
+    "wiki": "Bus"
+   },
+   {
+    "name": "Train",
+    "aliases": [],
+    "wiki": "Train"
+   },
+   {
+    "name": "Plane",
+    "aliases": [
+     "Airplane",
+     "Aeroplane",
+     "Aircraft"
+    ],
+    "wiki": "Airplane"
+   },
+   {
+    "name": "Bicycle",
+    "aliases": [
+     "Bike",
+     "Cycle"
+    ],
+    "wiki": "Bicycle"
+   },
+   {
+    "name": "Motorcycle",
+    "aliases": [
+     "Motorbike"
+    ],
+    "wiki": "Motorcycle"
+   },
+   {
+    "name": "Boat",
+    "aliases": [],
+    "wiki": "Boat"
+   },
+   {
+    "name": "Ship",
+    "aliases": [],
+    "wiki": "Ship"
+   },
+   {
+    "name": "Taxi",
+    "aliases": [
+     "Cab",
+     "Taxicab"
+    ],
+    "wiki": "Taxi"
+   },
+   {
+    "name": "Subway",
+    "aliases": [
+     "Metro",
+     "Underground",
+     "Tube"
+    ],
+    "wiki": "Rapid transit"
+   },
+   {
+    "name": "Tram",
+    "aliases": [
+     "Streetcar",
+     "Trolley"
+    ],
+    "wiki": "Tram"
+   },
+   {
+    "name": "Helicopter",
+    "aliases": [
+     "Chopper"
+    ],
+    "wiki": "Helicopter"
+   },
+   {
+    "name": "Truck",
+    "aliases": [
+     "Lorry"
+    ],
+    "wiki": "Truck"
+   },
+   {
+    "name": "Van",
+    "aliases": [],
+    "wiki": "Van"
+   },
+   {
+    "name": "Scooter",
+    "aliases": [
+     "Kick scooter"
+    ],
+    "wiki": "Kick scooter"
+   },
+   {
+    "name": "Skateboard",
+    "aliases": [],
+    "wiki": "Skateboard"
+   },
+   {
+    "name": "Walking",
+    "aliases": [
+     "Walk",
+     "On foot"
+    ],
+    "wiki": "Walking"
+   },
+   {
+    "name": "Ferry",
+    "aliases": [],
+    "wiki": "Ferry"
+   },
+   {
+    "name": "Canoe",
+    "aliases": [],
+    "wiki": "Canoe"
+   },
+   {
+    "name": "Kayak",
+    "aliases": [],
+    "wiki": "Kayak"
+   },
+   {
+    "name": "Sailboat",
+    "aliases": [
+     "Sailing boat"
+    ],
+    "wiki": "Sailboat"
+   },
+   {
+    "name": "Yacht",
+    "aliases": [],
+    "wiki": "Yacht"
+   },
+   {
+    "name": "Rowboat",
+    "aliases": [
+     "Rowing boat"
+    ],
+    "wiki": "Rowing"
+   },
+   {
+    "name": "Hot air balloon",
+    "aliases": [
+     "Balloon"
+    ],
+    "wiki": "Hot air balloon"
+   },
+   {
+    "name": "Rocket",
+    "aliases": [
+     "Spaceship",
+     "Spacecraft"
+    ],
+    "wiki": "Rocket"
+   },
+   {
+    "name": "Horse",
+    "aliases": [
+     "Horseback"
+    ],
+    "wiki": "Horse"
+   },
+   {
+    "name": "Camel",
+    "aliases": [],
+    "wiki": "Camel"
+   },
+   {
+    "name": "Elephant",
+    "aliases": [],
+    "wiki": "Elephant"
+   },
+   {
+    "name": "Donkey",
+    "aliases": [],
+    "wiki": "Donkey"
+   },
+   {
+    "name": "Tuk-tuk",
+    "aliases": [
+     "Auto rickshaw"
+    ],
+    "wiki": "Auto rickshaw"
+   },
+   {
+    "name": "Rickshaw",
+    "aliases": [],
+    "wiki": "Rickshaw"
+   },
+   {
+    "name": "Segway",
+    "aliases": [],
+    "wiki": "Segway"
+   },
+   {
+    "name": "Hoverboard",
+    "aliases": [
+     "Self-balancing scooter"
+    ],
+    "wiki": "Self-balancing scooter"
+   },
+   {
+    "name": "Roller skates",
+    "aliases": [],
+    "wiki": "Roller skates"
+   },
+   {
+    "name": "Rollerblades",
+    "aliases": [
+     "Inline skates"
+    ],
+    "wiki": "Inline skates"
+   },
+   {
+    "name": "Skis",
+    "aliases": [
+     "Ski"
+    ],
+    "wiki": "Ski"
+   },
+   {
+    "name": "Snowmobile",
+    "aliases": [
+     "Snow machine",
+     "Skidoo"
+    ],
+    "wiki": "Snowmobile"
+   },
+   {
+    "name": "Sled",
+    "aliases": [
+     "Sledge",
+     "Toboggan"
+    ],
+    "wiki": "Sled"
+   },
+   {
+    "name": "Sleigh",
+    "aliases": [],
+    "wiki": "Sleigh"
+   },
+   {
+    "name": "Dog sled",
+    "aliases": [],
+    "wiki": "Dog sled"
+   },
+   {
+    "name": "Cable car",
+    "aliases": [
+     "Aerial tramway"
+    ],
+    "wiki": "Aerial tramway"
+   },
+   {
+    "name": "Gondola",
+    "aliases": [],
+    "wiki": "Gondola"
+   },
+   {
+    "name": "Chairlift",
+    "aliases": [
+     "Ski lift"
+    ],
+    "wiki": "Chairlift"
+   },
+   {
+    "name": "Funicular",
+    "aliases": [],
+    "wiki": "Funicular"
+   },
+   {
+    "name": "Monorail",
+    "aliases": [],
+    "wiki": "Monorail"
+   },
+   {
+    "name": "Maglev",
+    "aliases": [],
+    "wiki": "Maglev"
+   },
+   {
+    "name": "Bullet train",
+    "aliases": [
+     "High-speed train",
+     "Shinkansen"
+    ],
+    "wiki": "High-speed rail"
+   },
+   {
+    "name": "Steam train",
+    "aliases": [
+     "Steam locomotive"
+    ],
+    "wiki": "Steam locomotive"
+   },
+   {
+    "name": "Locomotive",
+    "aliases": [],
+    "wiki": "Locomotive"
+   },
+   {
+    "name": "Limousine",
+    "aliases": [
+     "Limo"
+    ],
+    "wiki": "Limousine"
+   },
+   {
+    "name": "Ambulance",
+    "aliases": [],
+    "wiki": "Ambulance"
+   },
+   {
+    "name": "Pickup truck",
+    "aliases": [
+     "Pickup"
+    ],
+    "wiki": "Pickup truck"
+   },
+   {
+    "name": "SUV",
+    "aliases": [
+     "Sport utility vehicle"
+    ],
+    "wiki": "SUV"
+   },
+   {
+    "name": "Minivan",
+    "aliases": [],
+    "wiki": "Minivan"
+   },
+   {
+    "name": "Jeep",
+    "aliases": [],
+    "wiki": "Jeep"
+   },
+   {
+    "name": "Tractor",
+    "aliases": [],
+    "wiki": "Tractor"
+   },
+   {
+    "name": "Golf cart",
+    "aliases": [
+     "Golf buggy"
+    ],
+    "wiki": "Golf cart"
+   },
+   {
+    "name": "Jet ski",
+    "aliases": [
+     "Personal watercraft"
+    ],
+    "wiki": "Jet ski"
+   },
+   {
+    "name": "Hovercraft",
+    "aliases": [],
+    "wiki": "Hovercraft"
+   },
+   {
+    "name": "Submarine",
+    "aliases": [
+     "Sub"
+    ],
+    "wiki": "Submarine"
+   },
+   {
+    "name": "Cruise ship",
+    "aliases": [
+     "Cruise liner"
+    ],
+    "wiki": "Cruise ship"
+   },
+   {
+    "name": "Speedboat",
+    "aliases": [
+     "Motorboat"
+    ],
+    "wiki": "Motorboat"
+   },
+   {
+    "name": "Raft",
+    "aliases": [],
+    "wiki": "Raft"
+   },
+   {
+    "name": "Barge",
+    "aliases": [],
+    "wiki": "Barge"
+   },
+   {
+    "name": "Cargo ship",
+    "aliases": [
+     "Freighter"
+    ],
+    "wiki": "Cargo ship"
+   },
+   {
+    "name": "Jet",
+    "aliases": [
+     "Jet plane"
+    ],
+    "wiki": "Jet aircraft"
+   },
+   {
+    "name": "Glider",
+    "aliases": [],
+    "wiki": "Glider (sailplane)"
+   },
+   {
+    "name": "Hang glider",
+    "aliases": [],
+    "wiki": "Hang gliding"
+   },
+   {
+    "name": "Paraglider",
+    "aliases": [
+     "Paragliding"
+    ],
+    "wiki": "Paragliding"
+   },
+   {
+    "name": "Airship",
+    "aliases": [
+     "Blimp",
+     "Zeppelin"
+    ],
+    "wiki": "Airship"
+   },
+   {
+    "name": "Space shuttle",
+    "aliases": [],
+    "wiki": "Space Shuttle"
+   },
+   {
+    "name": "Moped",
+    "aliases": [],
+    "wiki": "Moped"
+   },
+   {
+    "name": "Quad bike",
+    "aliases": [
+     "ATV",
+     "All-terrain vehicle",
+     "Four-wheeler"
+    ],
+    "wiki": "All-terrain vehicle"
+   },
+   {
+    "name": "Dune buggy",
+    "aliases": [
+     "Beach buggy"
+    ],
+    "wiki": "Dune buggy"
+   },
+   {
+    "name": "Carriage",
+    "aliases": [
+     "Horse and carriage",
+     "Horse-drawn carriage"
+    ],
+    "wiki": "Carriage"
+   },
+   {
+    "name": "Stagecoach",
+    "aliases": [],
+    "wiki": "Stagecoach"
+   },
+   {
+    "name": "Chariot",
+    "aliases": [],
+    "wiki": "Chariot"
+   },
+   {
+    "name": "Wagon",
+    "aliases": [],
+    "wiki": "Wagon"
+   },
+   {
+    "name": "Cart",
+    "aliases": [],
+    "wiki": "Cart"
+   },
+   {
+    "name": "Trolleybus",
+    "aliases": [
+     "Trolley bus"
+    ],
+    "wiki": "Trolleybus"
+   },
+   {
+    "name": "Minibus",
+    "aliases": [],
+    "wiki": "Minibus"
+   },
+   {
+    "name": "Coach",
+    "aliases": [
+     "Coach bus"
+    ],
+    "wiki": "Coach (bus)"
+   },
+   {
+    "name": "School bus",
+    "aliases": [],
+    "wiki": "School bus"
+   },
+   {
+    "name": "Double-decker bus",
+    "aliases": [
+     "Double decker"
+    ],
+    "wiki": "Double-decker bus"
+   },
+   {
+    "name": "Uber",
+    "aliases": [
+     "Ride share",
+     "Ridesharing"
+    ],
+    "wiki": "Uber"
+   },
+   {
+    "name": "Lyft",
+    "aliases": [],
+    "wiki": "Lyft"
+   },
+   {
+    "name": "Light rail",
+    "aliases": [],
+    "wiki": "Light rail"
+   },
+   {
+    "name": "Electric scooter",
+    "aliases": [
+     "E-scooter"
+    ],
+    "wiki": "E-scooter"
+   },
+   {
+    "name": "Electric bike",
+    "aliases": [
+     "E-bike",
+     "Electric bicycle"
+    ],
+    "wiki": "E-bike"
+   },
+   {
+    "name": "Unicycle",
+    "aliases": [],
+    "wiki": "Unicycle"
+   },
+   {
+    "name": "Tricycle",
+    "aliases": [
+     "Trike"
+    ],
+    "wiki": "Tricycle"
+   },
+   {
+    "name": "Tandem bicycle",
+    "aliases": [
+     "Tandem"
+    ],
+    "wiki": "Tandem bicycle"
+   },
+   {
+    "name": "Water taxi",
+    "aliases": [],
+    "wiki": "Water taxi"
+   },
+   {
+    "name": "Zip line",
+    "aliases": [
+     "Zipline",
+     "Zip-line"
+    ],
+    "wiki": "Zip line"
+   },
+   {
+    "name": "Palanquin",
+    "aliases": [
+     "Sedan chair"
+    ],
+    "wiki": "Litter (vehicle)"
+   },
+   {
+    "name": "Dinghy",
+    "aliases": [],
+    "wiki": "Dinghy"
+   },
+   {
+    "name": "Catamaran",
+    "aliases": [],
+    "wiki": "Catamaran"
+   },
+   {
+    "name": "Hitchhiking",
+    "aliases": [
+     "Hitchhike"
+    ],
+    "wiki": "Hitchhiking"
+   },
+   {
+    "name": "Ox cart",
+    "aliases": [
+     "Oxcart"
+    ],
+    "wiki": "Bullock cart"
+   },
+   {
+    "name": "Mule",
+    "aliases": [],
+    "wiki": "Mule"
+   },
+   {
+    "name": "Wheelchair",
+    "aliases": [],
+    "wiki": "Wheelchair"
+   },
+   {
+    "name": "Pedicab",
+    "aliases": [
+     "Cycle rickshaw"
+    ],
+    "wiki": "Cycle rickshaw"
+   },
+   {
+    "name": "Gondola lift",
+    "aliases": [],
+    "wiki": "Gondola lift"
+   },
+   {
+    "name": "Racing car",
+    "aliases": [
+     "Race car"
+    ],
+    "wiki": "Auto racing"
+   },
+   {
+    "name": "Convertible",
+    "aliases": [],
+    "wiki": "Convertible"
+   },
+   {
+    "name": "Sports car",
+    "aliases": [],
+    "wiki": "Sports car"
+   },
+   {
+    "name": "Bobsled",
+    "aliases": [
+     "Bobsleigh"
+    ],
+    "wiki": "Bobsleigh"
+   },
+   {
+    "name": "Snowshoes",
+    "aliases": [
+     "Snowshoe"
+    ],
+    "wiki": "Snowshoe"
+   }
+  ]
+ },
+ "Name a piece of furniture": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Chair",
+    "aliases": [],
+    "wiki": "Chair"
+   },
+   {
+    "name": "Table",
+    "aliases": [],
+    "wiki": "Table (furniture)"
+   },
+   {
+    "name": "Bed",
+    "aliases": [],
+    "wiki": "Bed"
+   },
+   {
+    "name": "Sofa",
+    "aliases": [
+     "Couch",
+     "Settee"
+    ],
+    "wiki": "Couch"
+   },
+   {
+    "name": "Desk",
+    "aliases": [],
+    "wiki": "Desk"
+   },
+   {
+    "name": "Bookshelf",
+    "aliases": [
+     "Bookcase"
+    ],
+    "wiki": "Bookcase"
+   },
+   {
+    "name": "Dresser",
+    "aliases": [
+     "Chest of drawers",
+     "Drawers"
+    ],
+    "wiki": "Chest of drawers"
+   },
+   {
+    "name": "Wardrobe",
+    "aliases": [
+     "Armoire",
+     "Closet"
+    ],
+    "wiki": "Wardrobe"
+   },
+   {
+    "name": "Nightstand",
+    "aliases": [
+     "Bedside table",
+     "Night table"
+    ],
+    "wiki": "Nightstand"
+   },
+   {
+    "name": "Coffee table",
+    "aliases": [
+     "Cocktail table"
+    ],
+    "wiki": "Coffee table"
+   },
+   {
+    "name": "Dining table",
+    "aliases": [
+     "Dinner table"
+    ],
+    "wiki": "Dining room"
+   },
+   {
+    "name": "Stool",
+    "aliases": [],
+    "wiki": "Stool (seat)"
+   },
+   {
+    "name": "Bar stool",
+    "aliases": [
+     "Barstool"
+    ],
+    "wiki": "Bar stool"
+   },
+   {
+    "name": "Bench",
+    "aliases": [],
+    "wiki": "Bench (furniture)"
+   },
+   {
+    "name": "Ottoman",
+    "aliases": [
+     "Footstool",
+     "Pouf"
+    ],
+    "wiki": "Ottoman (furniture)"
+   },
+   {
+    "name": "Armchair",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Recliner",
+    "aliases": [
+     "La-Z-Boy"
+    ],
+    "wiki": "Recliner"
+   },
+   {
+    "name": "Rocking chair",
+    "aliases": [
+     "Rocker"
+    ],
+    "wiki": "Rocking chair"
+   },
+   {
+    "name": "Cabinet",
+    "aliases": [
+     "Cupboard"
+    ],
+    "wiki": "Cabinetry"
+   },
+   {
+    "name": "Shelf",
+    "aliases": [
+     "Shelves",
+     "Shelving"
+    ],
+    "wiki": "Shelf (storage)"
+   },
+   {
+    "name": "TV stand",
+    "aliases": [
+     "Television stand",
+     "Entertainment center"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Futon",
+    "aliases": [],
+    "wiki": "Futon"
+   },
+   {
+    "name": "Bunk bed",
+    "aliases": [
+     "Bunk beds"
+    ],
+    "wiki": "Bunk bed"
+   },
+   {
+    "name": "Crib",
+    "aliases": [
+     "Cot"
+    ],
+    "wiki": "Infant bed"
+   },
+   {
+    "name": "Cradle",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Bassinet",
+    "aliases": [
+     "Moses basket"
+    ],
+    "wiki": "Bassinet"
+   },
+   {
+    "name": "High chair",
+    "aliases": [
+     "Highchair"
+    ],
+    "wiki": "High chair"
+   },
+   {
+    "name": "Loveseat",
+    "aliases": [
+     "Love seat"
+    ],
+    "wiki": "Loveseat"
+   },
+   {
+    "name": "Sectional",
+    "aliases": [
+     "Sectional sofa"
+    ],
+    "wiki": "Couch"
+   },
+   {
+    "name": "Chaise lounge",
+    "aliases": [
+     "Chaise longue"
+    ],
+    "wiki": "Chaise longue"
+   },
+   {
+    "name": "Hammock",
+    "aliases": [],
+    "wiki": "Hammock"
+   },
+   {
+    "name": "Vanity",
+    "aliases": [
+     "Dressing table",
+     "Vanity table"
+    ],
+    "wiki": "Dressing table"
+   },
+   {
+    "name": "Sideboard",
+    "aliases": [
+     "Buffet"
+    ],
+    "wiki": "Sideboard"
+   },
+   {
+    "name": "Hutch",
+    "aliases": [
+     "China cabinet"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Credenza",
+    "aliases": [],
+    "wiki": "Credenza"
+   },
+   {
+    "name": "Console table",
+    "aliases": [
+     "Hall table"
+    ],
+    "wiki": "Console table"
+   },
+   {
+    "name": "End table",
+    "aliases": [
+     "Side table"
+    ],
+    "wiki": "Table (furniture)"
+   },
+   {
+    "name": "Folding chair",
+    "aliases": [],
+    "wiki": "Folding chair"
+   },
+   {
+    "name": "Deck chair",
+    "aliases": [
+     "Lawn chair",
+     "Beach chair"
+    ],
+    "wiki": "Deckchair"
+   },
+   {
+    "name": "Bean bag",
+    "aliases": [
+     "Bean bag chair",
+     "Beanbag"
+    ],
+    "wiki": "Bean bag chair"
+   },
+   {
+    "name": "Daybed",
+    "aliases": [
+     "Day bed"
+    ],
+    "wiki": "Daybed"
+   },
+   {
+    "name": "Waterbed",
+    "aliases": [
+     "Water bed"
+    ],
+    "wiki": "Waterbed"
+   },
+   {
+    "name": "Headboard",
+    "aliases": [],
+    "wiki": "Headboard (furniture)"
+   },
+   {
+    "name": "Filing cabinet",
+    "aliases": [
+     "File cabinet"
+    ],
+    "wiki": "Filing cabinet"
+   },
+   {
+    "name": "Kitchen island",
+    "aliases": [
+     "Island"
+    ],
+    "wiki": "Kitchen island"
+   },
+   {
+    "name": "Coat rack",
+    "aliases": [
+     "Hat stand",
+     "Coat stand"
+    ],
+    "wiki": "Hatstand"
+   },
+   {
+    "name": "Umbrella stand",
+    "aliases": [],
+    "wiki": "Umbrella stand"
+   },
+   {
+    "name": "Shoe rack",
+    "aliases": [],
+    "wiki": "Shoe rack"
+   },
+   {
+    "name": "Pew",
+    "aliases": [],
+    "wiki": "Pew"
+   },
+   {
+    "name": "Throne",
+    "aliases": [],
+    "wiki": "Throne"
+   },
+   {
+    "name": "Sofa bed",
+    "aliases": [
+     "Pull-out couch"
+    ],
+    "wiki": "Sofa bed"
+   },
+   {
+    "name": "Murphy bed",
+    "aliases": [
+     "Wall bed"
+    ],
+    "wiki": "Murphy bed"
+   },
+   {
+    "name": "Trundle bed",
+    "aliases": [],
+    "wiki": "Trundle bed"
+   },
+   {
+    "name": "Four-poster bed",
+    "aliases": [
+     "Canopy bed"
+    ],
+    "wiki": "Four-poster bed"
+   },
+   {
+    "name": "Room divider",
+    "aliases": [
+     "Folding screen",
+     "Screen"
+    ],
+    "wiki": "Folding screen"
+   },
+   {
+    "name": "Chest",
+    "aliases": [
+     "Trunk",
+     "Blanket chest"
+    ],
+    "wiki": "Chest (furniture)"
+   },
+   {
+    "name": "Toy box",
+    "aliases": [
+     "Toy chest"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Hope chest",
+    "aliases": [],
+    "wiki": "Hope chest"
+   },
+   {
+    "name": "Piano bench",
+    "aliases": [
+     "Piano stool"
+    ],
+    "wiki": "Piano stool"
+   },
+   {
+    "name": "Drafting table",
+    "aliases": [],
+    "wiki": "Drawing board"
+   },
+   {
+    "name": "Workbench",
+    "aliases": [
+     "Work bench"
+    ],
+    "wiki": "Workbench"
+   },
+   {
+    "name": "Picnic table",
+    "aliases": [],
+    "wiki": "Picnic table"
+   },
+   {
+    "name": "Adirondack chair",
+    "aliases": [],
+    "wiki": "Adirondack chair"
+   },
+   {
+    "name": "Office chair",
+    "aliases": [
+     "Swivel chair",
+     "Desk chair"
+    ],
+    "wiki": "Office chair"
+   },
+   {
+    "name": "Gaming chair",
+    "aliases": [],
+    "wiki": "Gaming chair"
+   },
+   {
+    "name": "Standing desk",
+    "aliases": [
+     "Sit-stand desk"
+    ],
+    "wiki": "Standing desk"
+   },
+   {
+    "name": "Lectern",
+    "aliases": [
+     "Podium"
+    ],
+    "wiki": "Lectern"
+   },
+   {
+    "name": "Etagere",
+    "aliases": [],
+    "wiki": "Étagère"
+   },
+   {
+    "name": "Tallboy",
+    "aliases": [
+     "Highboy"
+    ],
+    "wiki": "Tallboy (furniture)"
+   },
+   {
+    "name": "Lowboy",
+    "aliases": [],
+    "wiki": "Lowboy"
+   },
+   {
+    "name": "Settle",
+    "aliases": [],
+    "wiki": "Settle (furniture)"
+   },
+   {
+    "name": "Divan",
+    "aliases": [],
+    "wiki": "Divan"
+   },
+   {
+    "name": "Chesterfield",
+    "aliases": [
+     "Chesterfield sofa"
+    ],
+    "wiki": "Couch"
+   },
+   {
+    "name": "Papasan chair",
+    "aliases": [
+     "Papasan"
+    ],
+    "wiki": "Papasan chair"
+   },
+   {
+    "name": "Egg chair",
+    "aliases": [],
+    "wiki": "Egg (chair)"
+   },
+   {
+    "name": "Bar cabinet",
+    "aliases": [
+     "Liquor cabinet"
+    ],
+    "wiki": "Cellarette"
+   },
+   {
+    "name": "Nesting tables",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Dining chair",
+    "aliases": [],
+    "wiki": "Chair"
+   },
+   {
+    "name": "Wingback chair",
+    "aliases": [
+     "Wing chair"
+    ],
+    "wiki": "Wing chair"
+   },
+   {
+    "name": "Club chair",
+    "aliases": [],
+    "wiki": "Club chair"
+   },
+   {
+    "name": "Lounge chair",
+    "aliases": [],
+    "wiki": "Chaise longue"
+   },
+   {
+    "name": "Patio set",
+    "aliases": [
+     "Patio furniture"
+    ],
+    "wiki": "Garden furniture"
+   },
+   {
+    "name": "Bunk",
+    "aliases": [],
+    "wiki": "Bunk bed"
+   },
+   {
+    "name": "Mattress",
+    "aliases": [],
+    "wiki": "Mattress"
+   },
+   {
+    "name": "Bedframe",
+    "aliases": [
+     "Bed frame"
+    ],
+    "wiki": "Bed frame"
+   },
+   {
+    "name": "Chaise",
+    "aliases": [],
+    "wiki": "Chaise longue"
+   },
+   {
+    "name": "Wine rack",
+    "aliases": [],
+    "wiki": "Wine rack"
+   },
+   {
+    "name": "Magazine rack",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Bookends",
+    "aliases": [],
+    "wiki": "Bookend"
+   },
+   {
+    "name": "Tv cabinet",
+    "aliases": [
+     "Media console"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Dining set",
+    "aliases": [],
+    "wiki": "Dining room"
+   },
+   {
+    "name": "Window seat",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Storage bench",
+    "aliases": [],
+    "wiki": "Bench (furniture)"
+   },
+   {
+    "name": "Sleeper sofa",
+    "aliases": [
+     "Sleeper"
+    ],
+    "wiki": "Sofa bed"
+   },
+   {
+    "name": "Kneeler",
+    "aliases": [
+     "Prie-dieu"
+    ],
+    "wiki": "Prie-dieu"
+   },
+   {
+    "name": "Barber chair",
+    "aliases": [],
+    "wiki": "Barber chair"
+   },
+   {
+    "name": "Bar",
+    "aliases": [],
+    "wiki": "Bar (establishment)"
+   }
+  ]
+ },
+ "Name a profession that wears a uniform": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Police officer",
+    "aliases": [
+     "Policeman",
+     "Policewoman",
+     "Cop"
+    ],
+    "wiki": "Police officer"
+   },
+   {
+    "name": "Firefighter",
+    "aliases": [
+     "Fireman"
+    ],
+    "wiki": "Firefighter"
+   },
+   {
+    "name": "Nurse",
+    "aliases": [],
+    "wiki": "Nursing"
+   },
+   {
+    "name": "Doctor",
+    "aliases": [
+     "Physician"
+    ],
+    "wiki": "Medical doctor"
+   },
+   {
+    "name": "Soldier",
+    "aliases": [],
+    "wiki": "Soldier"
+   },
+   {
+    "name": "Pilot",
+    "aliases": [
+     "Airline pilot"
+    ],
+    "wiki": "Aircraft pilot"
+   },
+   {
+    "name": "Flight attendant",
+    "aliases": [
+     "Stewardess",
+     "Air hostess",
+     "Cabin crew"
+    ],
+    "wiki": "Flight attendant"
+   },
+   {
+    "name": "Chef",
+    "aliases": [],
+    "wiki": "Chef"
+   },
+   {
+    "name": "Mail carrier",
+    "aliases": [
+     "Postman",
+     "Mailman",
+     "Letter carrier",
+     "Postal worker"
+    ],
+    "wiki": "Mail carrier"
+   },
+   {
+    "name": "Paramedic",
+    "aliases": [
+     "EMT"
+    ],
+    "wiki": "Paramedic"
+   },
+   {
+    "name": "Security guard",
+    "aliases": [
+     "Security"
+    ],
+    "wiki": "Security guard"
+   },
+   {
+    "name": "Sailor",
+    "aliases": [
+     "Seaman"
+    ],
+    "wiki": "Sailor"
+   },
+   {
+    "name": "Marine",
+    "aliases": [
+     "Marines"
+    ],
+    "wiki": "Marines"
+   },
+   {
+    "name": "Waiter",
+    "aliases": [
+     "Waitress",
+     "Server"
+    ],
+    "wiki": "Waiting staff"
+   },
+   {
+    "name": "Bus driver",
+    "aliases": [],
+    "wiki": "Bus driver"
+   },
+   {
+    "name": "Mechanic",
+    "aliases": [
+     "Auto mechanic"
+    ],
+    "wiki": "Mechanic"
+   },
+   {
+    "name": "Courier",
+    "aliases": [
+     "Delivery driver"
+    ],
+    "wiki": "Courier"
+   },
+   {
+    "name": "Butcher",
+    "aliases": [],
+    "wiki": "Butcher"
+   },
+   {
+    "name": "Baker",
+    "aliases": [],
+    "wiki": "Baker"
+   },
+   {
+    "name": "Barista",
+    "aliases": [],
+    "wiki": "Barista"
+   },
+   {
+    "name": "Dentist",
+    "aliases": [],
+    "wiki": "Dentist"
+   },
+   {
+    "name": "Surgeon",
+    "aliases": [],
+    "wiki": "Surgeon"
+   },
+   {
+    "name": "Veterinarian",
+    "aliases": [
+     "Vet"
+    ],
+    "wiki": "Veterinarian"
+   },
+   {
+    "name": "Pharmacist",
+    "aliases": [],
+    "wiki": "Pharmacist"
+   },
+   {
+    "name": "Cleaner",
+    "aliases": [
+     "Janitor",
+     "Custodian"
+    ],
+    "wiki": "Cleaner"
+   },
+   {
+    "name": "Maid",
+    "aliases": [
+     "Housekeeper"
+    ],
+    "wiki": "Maid"
+   },
+   {
+    "name": "Referee",
+    "aliases": [
+     "Umpire"
+    ],
+    "wiki": "Referee"
+   },
+   {
+    "name": "Judge",
+    "aliases": [],
+    "wiki": "Judge"
+   },
+   {
+    "name": "Priest",
+    "aliases": [],
+    "wiki": "Priest"
+   },
+   {
+    "name": "Nun",
+    "aliases": [],
+    "wiki": "Nun"
+   },
+   {
+    "name": "Crossing guard",
+    "aliases": [
+     "Lollipop lady"
+    ],
+    "wiki": "Crossing guard"
+   },
+   {
+    "name": "Traffic warden",
+    "aliases": [
+     "Parking enforcement officer",
+     "Meter maid"
+    ],
+    "wiki": "Parking enforcement officer"
+   },
+   {
+    "name": "Park ranger",
+    "aliases": [
+     "Ranger"
+    ],
+    "wiki": "Park ranger"
+   },
+   {
+    "name": "Border patrol agent",
+    "aliases": [
+     "Border guard"
+    ],
+    "wiki": "Border guard"
+   },
+   {
+    "name": "Customs officer",
+    "aliases": [
+     "Customs agent"
+    ],
+    "wiki": "Customs"
+   },
+   {
+    "name": "Prison guard",
+    "aliases": [
+     "Correctional officer",
+     "Prison officer"
+    ],
+    "wiki": "Prison officer"
+   },
+   {
+    "name": "Sheriff",
+    "aliases": [],
+    "wiki": "Sheriff"
+   },
+   {
+    "name": "Coast guard",
+    "aliases": [],
+    "wiki": "Coast guard"
+   },
+   {
+    "name": "Doorman",
+    "aliases": [],
+    "wiki": "Doorman (profession)"
+   },
+   {
+    "name": "Bellhop",
+    "aliases": [
+     "Bellboy"
+    ],
+    "wiki": "Bellhop"
+   },
+   {
+    "name": "Valet",
+    "aliases": [],
+    "wiki": "Valet"
+   },
+   {
+    "name": "Chauffeur",
+    "aliases": [],
+    "wiki": "Chauffeur"
+   },
+   {
+    "name": "Train conductor",
+    "aliases": [
+     "Conductor"
+    ],
+    "wiki": "Conductor (train crew)"
+   },
+   {
+    "name": "Ship captain",
+    "aliases": [
+     "Captain"
+    ],
+    "wiki": "Sea captain"
+   },
+   {
+    "name": "Astronaut",
+    "aliases": [],
+    "wiki": "Astronaut"
+   },
+   {
+    "name": "Butler",
+    "aliases": [],
+    "wiki": "Butler"
+   },
+   {
+    "name": "Lifeguard",
+    "aliases": [],
+    "wiki": "Lifeguard"
+   },
+   {
+    "name": "Zookeeper",
+    "aliases": [],
+    "wiki": "Zookeeper"
+   },
+   {
+    "name": "Construction worker",
+    "aliases": [
+     "Builder"
+    ],
+    "wiki": "Construction worker"
+   },
+   {
+    "name": "Dental hygienist",
+    "aliases": [
+     "Hygienist"
+    ],
+    "wiki": "Dental hygienist"
+   },
+   {
+    "name": "Orderly",
+    "aliases": [
+     "Hospital orderly"
+    ],
+    "wiki": "Orderly"
+   },
+   {
+    "name": "Midwife",
+    "aliases": [],
+    "wiki": "Midwife"
+   },
+   {
+    "name": "Army officer",
+    "aliases": [
+     "General"
+    ],
+    "wiki": "Officer (armed forces)"
+   },
+   {
+    "name": "Garbage collector",
+    "aliases": [
+     "Garbage man",
+     "Sanitation worker",
+     "Refuse collector",
+     "Bin man"
+    ],
+    "wiki": "Waste collector"
+   },
+   {
+    "name": "Usher",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Bouncer",
+    "aliases": [],
+    "wiki": "Bouncer"
+   },
+   {
+    "name": "Immigration officer",
+    "aliases": [],
+    "wiki": "Immigration officer"
+   },
+   {
+    "name": "TSA agent",
+    "aliases": [
+     "TSA officer"
+    ],
+    "wiki": "Transportation Security Administration"
+   },
+   {
+    "name": "Train driver",
+    "aliases": [
+     "Locomotive engineer"
+    ],
+    "wiki": "Train driver"
+   },
+   {
+    "name": "Scientist",
+    "aliases": [
+     "Lab technician"
+    ],
+    "wiki": "Scientist"
+   },
+   {
+    "name": "Cashier",
+    "aliases": [],
+    "wiki": "Cashier"
+   },
+   {
+    "name": "Cook",
+    "aliases": [
+     "Line cook"
+    ],
+    "wiki": "Cook (profession)"
+   },
+   {
+    "name": "Beefeater",
+    "aliases": [
+     "Yeoman Warder"
+    ],
+    "wiki": "Yeomen Warders"
+   },
+   {
+    "name": "Royal guard",
+    "aliases": [
+     "Queen's Guard"
+    ],
+    "wiki": "King's Guard"
+   },
+   {
+    "name": "Taxi driver",
+    "aliases": [
+     "Cab driver"
+    ],
+    "wiki": "Taxi"
+   },
+   {
+    "name": "Bartender",
+    "aliases": [
+     "Barman",
+     "Barmaid"
+    ],
+    "wiki": "Bartender"
+   },
+   {
+    "name": "Hotel receptionist",
+    "aliases": [
+     "Receptionist"
+    ],
+    "wiki": "Receptionist"
+   },
+   {
+    "name": "Delivery person",
+    "aliases": [
+     "Delivery man"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Detective",
+    "aliases": [],
+    "wiki": "Detective"
+   },
+   {
+    "name": "Mountie",
+    "aliases": [
+     "Royal Canadian Mounted Police"
+    ],
+    "wiki": "Royal Canadian Mounted Police"
+   },
+   {
+    "name": "Fighter pilot",
+    "aliases": [],
+    "wiki": "Fighter pilot"
+   },
+   {
+    "name": "Air traffic controller",
+    "aliases": [
+     "Air traffic control"
+    ],
+    "wiki": "Air traffic controller"
+   },
+   {
+    "name": "Pizza delivery driver",
+    "aliases": [
+     "Pizza delivery"
+    ],
+    "wiki": "Pizza delivery"
+   },
+   {
+    "name": "Gas station attendant",
+    "aliases": [
+     "Petrol pump attendant"
+    ],
+    "wiki": "Filling station attendant"
+   },
+   {
+    "name": "Teacher",
+    "aliases": [],
+    "wiki": "Teacher"
+   },
+   {
+    "name": "Radiographer",
+    "aliases": [
+     "X-ray technician"
+    ],
+    "wiki": "Radiographer"
+   },
+   {
+    "name": "Medical assistant",
+    "aliases": [],
+    "wiki": "Medical assistant"
+   },
+   {
+    "name": "Veterinary nurse",
+    "aliases": [
+     "Vet tech"
+    ],
+    "wiki": "Paraveterinary worker"
+   },
+   {
+    "name": "Cheerleader",
+    "aliases": [],
+    "wiki": "Cheerleading"
+   },
+   {
+    "name": "Marching band member",
+    "aliases": [
+     "Drum major"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Athlete",
+    "aliases": [],
+    "wiki": "Athlete"
+   },
+   {
+    "name": "Airman",
+    "aliases": [
+     "Air Force"
+    ],
+    "wiki": "Airman"
+   },
+   {
+    "name": "Cadet",
+    "aliases": [],
+    "wiki": "Cadet"
+   },
+   {
+    "name": "Naval officer",
+    "aliases": [
+     "Navy officer"
+    ],
+    "wiki": "Officer (armed forces)"
+   },
+   {
+    "name": "Admiral",
+    "aliases": [],
+    "wiki": "Admiral"
+   },
+   {
+    "name": "Guard",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Lollipop man",
+    "aliases": [],
+    "wiki": "Crossing guard"
+   }
+  ]
+ },
+ "Name a holiday tradition": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Christmas tree",
+    "aliases": [],
+    "wiki": "Christmas tree"
+   },
+   {
+    "name": "Gift giving",
+    "aliases": [
+     "Giving gifts",
+     "Exchanging gifts",
+     "Presents"
+    ],
+    "wiki": "Gift"
+   },
+   {
+    "name": "Caroling",
+    "aliases": [
+     "Christmas carols",
+     "Christmas carol",
+     "Carols"
+    ],
+    "wiki": "Christmas carol"
+   },
+   {
+    "name": "Santa Claus",
+    "aliases": [
+     "Santa",
+     "Father Christmas",
+     "St. Nick"
+    ],
+    "wiki": "Santa Claus"
+   },
+   {
+    "name": "Christmas stockings",
+    "aliases": [
+     "Stockings",
+     "Stocking"
+    ],
+    "wiki": "Christmas stocking"
+   },
+   {
+    "name": "Advent calendar",
+    "aliases": [],
+    "wiki": "Advent calendar"
+   },
+   {
+    "name": "Easter egg hunt",
+    "aliases": [
+     "Egg hunt"
+    ],
+    "wiki": "Egg hunt"
+   },
+   {
+    "name": "Fireworks",
+    "aliases": [],
+    "wiki": "Fireworks"
+   },
+   {
+    "name": "Trick-or-treating",
+    "aliases": [
+     "Trick or treat"
+    ],
+    "wiki": "Trick-or-treating"
+   },
+   {
+    "name": "Pumpkin carving",
+    "aliases": [
+     "Jack-o'-lantern",
+     "Jack o'lantern"
+    ],
+    "wiki": "Jack-o'-lantern"
+   },
+   {
+    "name": "Halloween costumes",
+    "aliases": [
+     "Costumes",
+     "Dressing up"
+    ],
+    "wiki": "Halloween costume"
+   },
+   {
+    "name": "Thanksgiving dinner",
+    "aliases": [
+     "Turkey dinner"
+    ],
+    "wiki": "Thanksgiving dinner"
+   },
+   {
+    "name": "Turkey",
+    "aliases": [
+     "Roast turkey"
+    ],
+    "wiki": "Turkey as food"
+   },
+   {
+    "name": "Easter eggs",
+    "aliases": [
+     "Egg decorating",
+     "Dyeing eggs"
+    ],
+    "wiki": "Easter egg"
+   },
+   {
+    "name": "Easter bunny",
+    "aliases": [],
+    "wiki": "Easter Bunny"
+   },
+   {
+    "name": "Menorah",
+    "aliases": [
+     "Lighting the menorah",
+     "Menorah lighting"
+    ],
+    "wiki": "Hanukkah menorah"
+   },
+   {
+    "name": "Dreidel",
+    "aliases": [],
+    "wiki": "Dreidel"
+   },
+   {
+    "name": "Hanukkah gelt",
+    "aliases": [
+     "Gelt"
+    ],
+    "wiki": "Hanukkah gelt"
+   },
+   {
+    "name": "Kinara",
+    "aliases": [
+     "Kwanzaa candles"
+    ],
+    "wiki": "Kinara"
+   },
+   {
+    "name": "Yule log",
+    "aliases": [],
+    "wiki": "Yule log"
+   },
+   {
+    "name": "Mistletoe",
+    "aliases": [
+     "Kissing under the mistletoe"
+    ],
+    "wiki": "Mistletoe"
+   },
+   {
+    "name": "Wreath",
+    "aliases": [
+     "Christmas wreath"
+    ],
+    "wiki": "Wreath"
+   },
+   {
+    "name": "Eggnog",
+    "aliases": [],
+    "wiki": "Eggnog"
+   },
+   {
+    "name": "Gingerbread house",
+    "aliases": [],
+    "wiki": "Gingerbread house"
+   },
+   {
+    "name": "Christmas lights",
+    "aliases": [
+     "Holiday lights",
+     "Fairy lights"
+    ],
+    "wiki": "Christmas lights"
+   },
+   {
+    "name": "Midnight Mass",
+    "aliases": [],
+    "wiki": "Midnight Mass"
+   },
+   {
+    "name": "Nativity scene",
+    "aliases": [
+     "Nativity"
+    ],
+    "wiki": "Nativity scene"
+   },
+   {
+    "name": "Christmas cards",
+    "aliases": [
+     "Holiday cards",
+     "Christmas card"
+    ],
+    "wiki": "Christmas card"
+   },
+   {
+    "name": "Christmas dinner",
+    "aliases": [],
+    "wiki": "Christmas dinner"
+   },
+   {
+    "name": "Fruitcake",
+    "aliases": [
+     "Fruit cake"
+    ],
+    "wiki": "Fruitcake"
+   },
+   {
+    "name": "Candy canes",
+    "aliases": [
+     "Candy cane"
+    ],
+    "wiki": "Candy cane"
+   },
+   {
+    "name": "Elf on the Shelf",
+    "aliases": [],
+    "wiki": "The Elf on the Shelf"
+   },
+   {
+    "name": "Secret Santa",
+    "aliases": [
+     "Kris Kringle"
+    ],
+    "wiki": "Secret Santa"
+   },
+   {
+    "name": "White elephant",
+    "aliases": [
+     "Yankee swap"
+    ],
+    "wiki": "White elephant gift exchange"
+   },
+   {
+    "name": "Ugly sweater",
+    "aliases": [
+     "Christmas jumper",
+     "Ugly Christmas sweater"
+    ],
+    "wiki": "Christmas jumper"
+   },
+   {
+    "name": "Christmas crackers",
+    "aliases": [
+     "Crackers",
+     "Christmas cracker"
+    ],
+    "wiki": "Christmas cracker"
+   },
+   {
+    "name": "Boxing Day",
+    "aliases": [],
+    "wiki": "Boxing Day"
+   },
+   {
+    "name": "Christmas pudding",
+    "aliases": [
+     "Plum pudding",
+     "Figgy pudding"
+    ],
+    "wiki": "Christmas pudding"
+   },
+   {
+    "name": "Mince pies",
+    "aliases": [
+     "Mince pie"
+    ],
+    "wiki": "Mince pie"
+   },
+   {
+    "name": "Panettone",
+    "aliases": [],
+    "wiki": "Panettone"
+   },
+   {
+    "name": "New Year's resolutions",
+    "aliases": [
+     "Resolutions",
+     "New Year's resolution"
+    ],
+    "wiki": "New Year's resolution"
+   },
+   {
+    "name": "Ball drop",
+    "aliases": [
+     "Times Square ball",
+     "Countdown"
+    ],
+    "wiki": "Times Square Ball"
+   },
+   {
+    "name": "Auld Lang Syne",
+    "aliases": [],
+    "wiki": "Auld Lang Syne"
+   },
+   {
+    "name": "Parade",
+    "aliases": [
+     "Parades"
+    ],
+    "wiki": "Parade"
+   },
+   {
+    "name": "Barbecue",
+    "aliases": [
+     "BBQ",
+     "Cookout"
+    ],
+    "wiki": "Barbecue"
+   },
+   {
+    "name": "Picnic",
+    "aliases": [],
+    "wiki": "Picnic"
+   },
+   {
+    "name": "Diya",
+    "aliases": [
+     "Diyas",
+     "Diwali lamps"
+    ],
+    "wiki": "Diya (lamp)"
+   },
+   {
+    "name": "Rangoli",
+    "aliases": [],
+    "wiki": "Rangoli"
+   },
+   {
+    "name": "Holi colors",
+    "aliases": [
+     "Throwing colored powder",
+     "Colored powder"
+    ],
+    "wiki": "Holi"
+   },
+   {
+    "name": "Mooncakes",
+    "aliases": [
+     "Mooncake"
+    ],
+    "wiki": "Mooncake"
+   },
+   {
+    "name": "Red envelopes",
+    "aliases": [
+     "Red envelope",
+     "Hongbao"
+    ],
+    "wiki": "Red envelope"
+   },
+   {
+    "name": "Lion dance",
+    "aliases": [],
+    "wiki": "Lion dance"
+   },
+   {
+    "name": "Dragon boat racing",
+    "aliases": [
+     "Dragon boat"
+    ],
+    "wiki": "Dragon boat"
+   },
+   {
+    "name": "Seder",
+    "aliases": [
+     "Passover seder"
+    ],
+    "wiki": "Passover Seder"
+   },
+   {
+    "name": "Matzo",
+    "aliases": [
+     "Matzah"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Fasting",
+    "aliases": [
+     "Ramadan fasting"
+    ],
+    "wiki": "Fasting in Islam"
+   },
+   {
+    "name": "Henna",
+    "aliases": [
+     "Mehndi"
+    ],
+    "wiki": "Henna"
+   },
+   {
+    "name": "Pancake day",
+    "aliases": [
+     "Pancake Tuesday",
+     "Shrove Tuesday"
+    ],
+    "wiki": "Shrove Tuesday"
+   },
+   {
+    "name": "Mardi Gras",
+    "aliases": [
+     "Carnival"
+    ],
+    "wiki": "Mardi Gras"
+   },
+   {
+    "name": "King cake",
+    "aliases": [],
+    "wiki": "King cake"
+   },
+   {
+    "name": "Maypole dancing",
+    "aliases": [
+     "Maypole"
+    ],
+    "wiki": "Maypole"
+   },
+   {
+    "name": "Bonfire",
+    "aliases": [
+     "Bonfire Night"
+    ],
+    "wiki": "Bonfire"
+   },
+   {
+    "name": "Remembrance poppy",
+    "aliases": [
+     "Poppy"
+    ],
+    "wiki": "Remembrance poppy"
+   },
+   {
+    "name": "Hot cross buns",
+    "aliases": [
+     "Hot cross bun"
+    ],
+    "wiki": "Hot cross bun"
+   },
+   {
+    "name": "Easter basket",
+    "aliases": [],
+    "wiki": "Easter basket"
+   },
+   {
+    "name": "Egg rolling",
+    "aliases": [],
+    "wiki": "Egg rolling"
+   },
+   {
+    "name": "Ofrenda",
+    "aliases": [
+     "Day of the Dead altar"
+    ],
+    "wiki": "Ofrenda"
+   },
+   {
+    "name": "Sugar skulls",
+    "aliases": [
+     "Calavera"
+    ],
+    "wiki": "Calavera"
+   },
+   {
+    "name": "Las Posadas",
+    "aliases": [
+     "Posadas"
+    ],
+    "wiki": "Las Posadas"
+   },
+   {
+    "name": "Pinata",
+    "aliases": [
+     "Piñata"
+    ],
+    "wiki": "Piñata"
+   },
+   {
+    "name": "Advent wreath",
+    "aliases": [],
+    "wiki": "Advent wreath"
+   },
+   {
+    "name": "Black Friday",
+    "aliases": [],
+    "wiki": "Black Friday (shopping)"
+   },
+   {
+    "name": "Cranberry sauce",
+    "aliases": [],
+    "wiki": "Cranberry sauce"
+   },
+   {
+    "name": "Pumpkin pie",
+    "aliases": [],
+    "wiki": "Pumpkin pie"
+   },
+   {
+    "name": "Wishbone",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Latkes",
+    "aliases": [
+     "Latke"
+    ],
+    "wiki": "Latke"
+   },
+   {
+    "name": "Sufganiyot",
+    "aliases": [
+     "Jelly donuts",
+     "Sufganiyah"
+    ],
+    "wiki": "Sufganiyah"
+   },
+   {
+    "name": "Gift wrapping",
+    "aliases": [
+     "Wrapping presents"
+    ],
+    "wiki": "Gift wrapping"
+   },
+   {
+    "name": "Sparklers",
+    "aliases": [
+     "Sparkler"
+    ],
+    "wiki": "Sparkler"
+   },
+   {
+    "name": "Bobbing for apples",
+    "aliases": [
+     "Apple bobbing"
+    ],
+    "wiki": "Apple bobbing"
+   },
+   {
+    "name": "Tinsel",
+    "aliases": [],
+    "wiki": "Tinsel"
+   },
+   {
+    "name": "Ornaments",
+    "aliases": [
+     "Baubles",
+     "Christmas ornaments"
+    ],
+    "wiki": "Christmas ornament"
+   },
+   {
+    "name": "Snowman building",
+    "aliases": [
+     "Snowman"
+    ],
+    "wiki": "Snowman"
+   },
+   {
+    "name": "Sledding",
+    "aliases": [],
+    "wiki": "Sled"
+   },
+   {
+    "name": "Macy's Thanksgiving Day Parade",
+    "aliases": [
+     "Macy's parade"
+    ],
+    "wiki": "Macy's Thanksgiving Day Parade"
+   },
+   {
+    "name": "Tree lighting",
+    "aliases": [],
+    "wiki": "Christmas tree"
+   },
+   {
+    "name": "Cookies for Santa",
+    "aliases": [
+     "Milk and cookies"
+    ],
+    "wiki": "Santa Claus"
+   },
+   {
+    "name": "Gingerbread men",
+    "aliases": [
+     "Gingerbread cookies"
+    ],
+    "wiki": "Gingerbread"
+   },
+   {
+    "name": "Holiday movies",
+    "aliases": [
+     "Christmas movies"
+    ],
+    "wiki": "List of Christmas films"
+   },
+   {
+    "name": "Family gathering",
+    "aliases": [
+     "Family reunion"
+    ],
+    "wiki": "Family reunion"
+   },
+   {
+    "name": "Hanukkah",
+    "aliases": [],
+    "wiki": "Hanukkah"
+   },
+   {
+    "name": "Easter parade",
+    "aliases": [],
+    "wiki": "Easter parade"
+   },
+   {
+    "name": "Valentine's cards",
+    "aliases": [
+     "Valentines",
+     "Valentine"
+    ],
+    "wiki": "Valentine's Day"
+   },
+   {
+    "name": "Giving flowers",
+    "aliases": [
+     "Flowers"
+    ],
+    "wiki": "Flower"
+   },
+   {
+    "name": "Lantern festival",
+    "aliases": [
+     "Lanterns",
+     "Paper lanterns"
+    ],
+    "wiki": "Lantern Festival"
+   },
+   {
+    "name": "Fourth of July parade",
+    "aliases": [],
+    "wiki": "Independence Day (United States)"
+   },
+   {
+    "name": "Yankee candle",
+    "aliases": [
+     "Candle lighting"
+    ],
+    "wiki": "Candle"
+   },
+   {
+    "name": "Sauna",
+    "aliases": [],
+    "wiki": "Sauna"
+   },
+   {
+    "name": "Eid feast",
+    "aliases": [
+     "Eid al-Fitr"
+    ],
+    "wiki": "Eid al-Fitr"
+   },
+   {
+    "name": "Eid prayers",
+    "aliases": [
+     "Eid prayer"
+    ],
+    "wiki": "Eid prayers"
+   },
+   {
+    "name": "Chocolate eggs",
+    "aliases": [],
+    "wiki": "Easter egg"
+   }
+  ]
+ },
+ "Name a fabric": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Cotton",
+    "aliases": [],
+    "wiki": "Cotton"
+   },
+   {
+    "name": "Silk",
+    "aliases": [],
+    "wiki": "Silk"
+   },
+   {
+    "name": "Wool",
+    "aliases": [],
+    "wiki": "Wool"
+   },
+   {
+    "name": "Linen",
+    "aliases": [],
+    "wiki": "Linen"
+   },
+   {
+    "name": "Polyester",
+    "aliases": [],
+    "wiki": "Polyester"
+   },
+   {
+    "name": "Denim",
+    "aliases": [],
+    "wiki": "Denim"
+   },
+   {
+    "name": "Nylon",
+    "aliases": [],
+    "wiki": "Nylon"
+   },
+   {
+    "name": "Velvet",
+    "aliases": [],
+    "wiki": "Velvet"
+   },
+   {
+    "name": "Satin",
+    "aliases": [],
+    "wiki": "Satin"
+   },
+   {
+    "name": "Leather",
+    "aliases": [],
+    "wiki": "Leather"
+   },
+   {
+    "name": "Fleece",
+    "aliases": [
+     "Polar fleece"
+    ],
+    "wiki": "Polar fleece"
+   },
+   {
+    "name": "Flannel",
+    "aliases": [],
+    "wiki": "Flannel"
+   },
+   {
+    "name": "Corduroy",
+    "aliases": [
+     "Cord"
+    ],
+    "wiki": "Corduroy"
+   },
+   {
+    "name": "Cashmere",
+    "aliases": [
+     "Cashmere wool"
+    ],
+    "wiki": "Cashmere wool"
+   },
+   {
+    "name": "Lace",
+    "aliases": [],
+    "wiki": "Lace"
+   },
+   {
+    "name": "Chiffon",
+    "aliases": [],
+    "wiki": "Chiffon (fabric)"
+   },
+   {
+    "name": "Tweed",
+    "aliases": [],
+    "wiki": "Tweed"
+   },
+   {
+    "name": "Spandex",
+    "aliases": [
+     "Lycra",
+     "Elastane"
+    ],
+    "wiki": "Spandex"
+   },
+   {
+    "name": "Rayon",
+    "aliases": [
+     "Viscose"
+    ],
+    "wiki": "Rayon"
+   },
+   {
+    "name": "Acrylic",
+    "aliases": [
+     "Acrylic fiber"
+    ],
+    "wiki": "Acrylic fiber"
+   },
+   {
+    "name": "Canvas",
+    "aliases": [],
+    "wiki": "Canvas"
+   },
+   {
+    "name": "Suede",
+    "aliases": [],
+    "wiki": "Suede"
+   },
+   {
+    "name": "Jersey",
+    "aliases": [],
+    "wiki": "Jersey (fabric)"
+   },
+   {
+    "name": "Terry cloth",
+    "aliases": [
+     "Towelling",
+     "Terrycloth"
+    ],
+    "wiki": "Terrycloth"
+   },
+   {
+    "name": "Taffeta",
+    "aliases": [],
+    "wiki": "Taffeta"
+   },
+   {
+    "name": "Organza",
+    "aliases": [],
+    "wiki": "Organza"
+   },
+   {
+    "name": "Tulle",
+    "aliases": [],
+    "wiki": "Tulle (netting)"
+   },
+   {
+    "name": "Muslin",
+    "aliases": [],
+    "wiki": "Muslin"
+   },
+   {
+    "name": "Gingham",
+    "aliases": [],
+    "wiki": "Gingham"
+   },
+   {
+    "name": "Seersucker",
+    "aliases": [],
+    "wiki": "Seersucker"
+   },
+   {
+    "name": "Chambray",
+    "aliases": [],
+    "wiki": "Chambray"
+   },
+   {
+    "name": "Twill",
+    "aliases": [],
+    "wiki": "Twill"
+   },
+   {
+    "name": "Poplin",
+    "aliases": [],
+    "wiki": "Poplin"
+   },
+   {
+    "name": "Crepe",
+    "aliases": [
+     "Crêpe"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Georgette",
+    "aliases": [],
+    "wiki": "Georgette"
+   },
+   {
+    "name": "Damask",
+    "aliases": [],
+    "wiki": "Damask"
+   },
+   {
+    "name": "Brocade",
+    "aliases": [],
+    "wiki": "Brocade"
+   },
+   {
+    "name": "Tartan",
+    "aliases": [
+     "Plaid"
+    ],
+    "wiki": "Tartan"
+   },
+   {
+    "name": "Houndstooth",
+    "aliases": [],
+    "wiki": "Houndstooth"
+   },
+   {
+    "name": "Herringbone",
+    "aliases": [],
+    "wiki": "Herringbone (cloth)"
+   },
+   {
+    "name": "Mohair",
+    "aliases": [],
+    "wiki": "Mohair"
+   },
+   {
+    "name": "Angora",
+    "aliases": [
+     "Angora wool"
+    ],
+    "wiki": "Angora wool"
+   },
+   {
+    "name": "Alpaca",
+    "aliases": [
+     "Alpaca wool"
+    ],
+    "wiki": "Alpaca fiber"
+   },
+   {
+    "name": "Hemp",
+    "aliases": [],
+    "wiki": "Hemp"
+   },
+   {
+    "name": "Jute",
+    "aliases": [],
+    "wiki": "Jute"
+   },
+   {
+    "name": "Burlap",
+    "aliases": [
+     "Hessian"
+    ],
+    "wiki": "Hessian fabric"
+   },
+   {
+    "name": "Bamboo",
+    "aliases": [
+     "Bamboo fabric"
+    ],
+    "wiki": "Bamboo textile"
+   },
+   {
+    "name": "Lyocell",
+    "aliases": [
+     "Tencel"
+    ],
+    "wiki": "Lyocell"
+   },
+   {
+    "name": "Modal",
+    "aliases": [],
+    "wiki": "Rayon"
+   },
+   {
+    "name": "Gabardine",
+    "aliases": [],
+    "wiki": "Gabardine"
+   },
+   {
+    "name": "Cheesecloth",
+    "aliases": [],
+    "wiki": "Cheesecloth"
+   },
+   {
+    "name": "Felt",
+    "aliases": [],
+    "wiki": "Felt"
+   },
+   {
+    "name": "Chenille",
+    "aliases": [],
+    "wiki": "Chenille fabric"
+   },
+   {
+    "name": "Velour",
+    "aliases": [],
+    "wiki": "Velour"
+   },
+   {
+    "name": "Velveteen",
+    "aliases": [],
+    "wiki": "Velveteen"
+   },
+   {
+    "name": "Moleskin",
+    "aliases": [],
+    "wiki": "Moleskin"
+   },
+   {
+    "name": "Neoprene",
+    "aliases": [],
+    "wiki": "Neoprene"
+   },
+   {
+    "name": "Gore-Tex",
+    "aliases": [],
+    "wiki": "Gore-Tex"
+   },
+   {
+    "name": "Microfiber",
+    "aliases": [
+     "Microfibre"
+    ],
+    "wiki": "Microfiber"
+   },
+   {
+    "name": "Sateen",
+    "aliases": [],
+    "wiki": "Sateen"
+   },
+   {
+    "name": "Calico",
+    "aliases": [],
+    "wiki": "Calico"
+   },
+   {
+    "name": "Batiste",
+    "aliases": [],
+    "wiki": "Cambric"
+   },
+   {
+    "name": "Voile",
+    "aliases": [],
+    "wiki": "Voile"
+   },
+   {
+    "name": "Madras",
+    "aliases": [],
+    "wiki": "Madras (cloth)"
+   },
+   {
+    "name": "Oxford cloth",
+    "aliases": [
+     "Oxford"
+    ],
+    "wiki": "Oxford (cloth)"
+   },
+   {
+    "name": "Percale",
+    "aliases": [],
+    "wiki": "Percale"
+   },
+   {
+    "name": "Ticking",
+    "aliases": [],
+    "wiki": "Ticking (textile)"
+   },
+   {
+    "name": "Mesh",
+    "aliases": [],
+    "wiki": "Mesh"
+   },
+   {
+    "name": "Pashmina",
+    "aliases": [],
+    "wiki": "Pashmina (material)"
+   },
+   {
+    "name": "Ramie",
+    "aliases": [],
+    "wiki": "Ramie"
+   },
+   {
+    "name": "Lame",
+    "aliases": [
+     "Lamé"
+    ],
+    "wiki": "Lamé (fabric)"
+   },
+   {
+    "name": "Charmeuse",
+    "aliases": [],
+    "wiki": "Charmeuse"
+   },
+   {
+    "name": "Faux fur",
+    "aliases": [
+     "Fake fur"
+    ],
+    "wiki": "Fake fur"
+   },
+   {
+    "name": "Sherpa",
+    "aliases": [
+     "Sherpa fleece"
+    ],
+    "wiki": "Sherpa (fabric)"
+   },
+   {
+    "name": "Boucle",
+    "aliases": [
+     "Bouclé"
+    ],
+    "wiki": "Bouclé"
+   },
+   {
+    "name": "Shantung",
+    "aliases": [],
+    "wiki": "Shandong"
+   },
+   {
+    "name": "Challis",
+    "aliases": [],
+    "wiki": "Challis (fabric)"
+   },
+   {
+    "name": "Lurex",
+    "aliases": [],
+    "wiki": "Lurex"
+   },
+   {
+    "name": "Buckram",
+    "aliases": [],
+    "wiki": "Buckram"
+   },
+   {
+    "name": "Baize",
+    "aliases": [],
+    "wiki": "Baize"
+   },
+   {
+    "name": "Serge",
+    "aliases": [],
+    "wiki": "Serge (fabric)"
+   },
+   {
+    "name": "Worsted",
+    "aliases": [],
+    "wiki": "Worsted"
+   },
+   {
+    "name": "Merino",
+    "aliases": [
+     "Merino wool"
+    ],
+    "wiki": "Merino"
+   },
+   {
+    "name": "Cambric",
+    "aliases": [],
+    "wiki": "Cambric"
+   },
+   {
+    "name": "Dimity",
+    "aliases": [],
+    "wiki": "Dimity"
+   },
+   {
+    "name": "Grosgrain",
+    "aliases": [],
+    "wiki": "Grosgrain"
+   },
+   {
+    "name": "Moire",
+    "aliases": [
+     "Moiré"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Tricot",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Ponte",
+    "aliases": [],
+    "wiki": "Ponte (fabric)"
+   },
+   {
+    "name": "Chino",
+    "aliases": [
+     "Chino cloth"
+    ],
+    "wiki": "Chino cloth"
+   },
+   {
+    "name": "Fustian",
+    "aliases": [],
+    "wiki": "Fustian"
+   },
+   {
+    "name": "Toile",
+    "aliases": [],
+    "wiki": "Toile"
+   },
+   {
+    "name": "Cretonne",
+    "aliases": [],
+    "wiki": "Cretonne"
+   },
+   {
+    "name": "Oilcloth",
+    "aliases": [],
+    "wiki": "Oilcloth"
+   },
+   {
+    "name": "Gauze",
+    "aliases": [],
+    "wiki": "Gauze"
+   },
+   {
+    "name": "Eyelet",
+    "aliases": [
+     "Broderie anglaise"
+    ],
+    "wiki": "Broderie anglaise"
+   },
+   {
+    "name": "Pique",
+    "aliases": [
+     "Piqué"
+    ],
+    "wiki": "Piqué (weaving)"
+   },
+   {
+    "name": "Cordura",
+    "aliases": [],
+    "wiki": "Cordura"
+   },
+   {
+    "name": "Ripstop",
+    "aliases": [],
+    "wiki": "Ripstop"
+   },
+   {
+    "name": "Dacron",
+    "aliases": [],
+    "wiki": "Polyethylene terephthalate"
+   },
+   {
+    "name": "Vicuna",
+    "aliases": [
+     "Vicuña"
+    ],
+    "wiki": "Vicuña"
+   },
+   {
+    "name": "Cupro",
+    "aliases": [],
+    "wiki": "Cuprammonium rayon"
+   },
+   {
+    "name": "Hopsack",
+    "aliases": [],
+    "wiki": "Plain weave"
+   },
+   {
+    "name": "Tapestry",
+    "aliases": [],
+    "wiki": "Tapestry"
+   },
+   {
+    "name": "Kevlar",
+    "aliases": [],
+    "wiki": "Kevlar"
+   },
+   {
+    "name": "Sailcloth",
+    "aliases": [],
+    "wiki": "Sailcloth"
+   },
+   {
+    "name": "Camel hair",
+    "aliases": [],
+    "wiki": "Camel hair"
+   },
+   {
+    "name": "Knit",
+    "aliases": [
+     "Knit fabric"
+    ],
+    "wiki": "Knitting"
+   },
+   {
+    "name": "Lambswool",
+    "aliases": [],
+    "wiki": "Lambswool"
+   },
+   {
+    "name": "Mull",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Netting",
+    "aliases": [
+     "Net"
+    ],
+    "wiki": "Set-off (law)"
+   }
+  ]
+ },
+ "Name a hobby": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Reading",
+    "aliases": [],
+    "wiki": "Reading"
+   },
+   {
+    "name": "Painting",
+    "aliases": [],
+    "wiki": "Painting"
+   },
+   {
+    "name": "Drawing",
+    "aliases": [],
+    "wiki": "Drawing"
+   },
+   {
+    "name": "Cooking",
+    "aliases": [],
+    "wiki": "Cooking"
+   },
+   {
+    "name": "Baking",
+    "aliases": [],
+    "wiki": "Baking"
+   },
+   {
+    "name": "Gardening",
+    "aliases": [],
+    "wiki": "Gardening"
+   },
+   {
+    "name": "Photography",
+    "aliases": [],
+    "wiki": "Photography"
+   },
+   {
+    "name": "Fishing",
+    "aliases": [],
+    "wiki": "Fishing"
+   },
+   {
+    "name": "Hiking",
+    "aliases": [],
+    "wiki": "Hiking"
+   },
+   {
+    "name": "Camping",
+    "aliases": [],
+    "wiki": "Camping"
+   },
+   {
+    "name": "Knitting",
+    "aliases": [],
+    "wiki": "Knitting"
+   },
+   {
+    "name": "Crocheting",
+    "aliases": [
+     "Crochet"
+    ],
+    "wiki": "Crochet"
+   },
+   {
+    "name": "Sewing",
+    "aliases": [],
+    "wiki": "Sewing"
+   },
+   {
+    "name": "Playing guitar",
+    "aliases": [
+     "Guitar"
+    ],
+    "wiki": "Guitar"
+   },
+   {
+    "name": "Playing piano",
+    "aliases": [
+     "Piano"
+    ],
+    "wiki": "Piano"
+   },
+   {
+    "name": "Singing",
+    "aliases": [],
+    "wiki": "Singing"
+   },
+   {
+    "name": "Dancing",
+    "aliases": [
+     "Dance"
+    ],
+    "wiki": "Dance"
+   },
+   {
+    "name": "Writing",
+    "aliases": [
+     "Creative writing"
+    ],
+    "wiki": "Writing"
+   },
+   {
+    "name": "Yoga",
+    "aliases": [],
+    "wiki": "Yoga"
+   },
+   {
+    "name": "Running",
+    "aliases": [
+     "Jogging"
+    ],
+    "wiki": "Running"
+   },
+   {
+    "name": "Cycling",
+    "aliases": [
+     "Biking"
+    ],
+    "wiki": "Cycling"
+   },
+   {
+    "name": "Swimming",
+    "aliases": [],
+    "wiki": "Swimming"
+   },
+   {
+    "name": "Surfing",
+    "aliases": [],
+    "wiki": "Surfing"
+   },
+   {
+    "name": "Skiing",
+    "aliases": [],
+    "wiki": "Skiing"
+   },
+   {
+    "name": "Snowboarding",
+    "aliases": [],
+    "wiki": "Snowboarding"
+   },
+   {
+    "name": "Skateboarding",
+    "aliases": [],
+    "wiki": "Skateboarding"
+   },
+   {
+    "name": "Rock climbing",
+    "aliases": [
+     "Climbing"
+    ],
+    "wiki": "Rock climbing"
+   },
+   {
+    "name": "Golf",
+    "aliases": [
+     "Golfing"
+    ],
+    "wiki": "Golf"
+   },
+   {
+    "name": "Tennis",
+    "aliases": [],
+    "wiki": "Tennis"
+   },
+   {
+    "name": "Basketball",
+    "aliases": [],
+    "wiki": "Basketball"
+   },
+   {
+    "name": "Soccer",
+    "aliases": [
+     "Football"
+    ],
+    "wiki": "Association football"
+   },
+   {
+    "name": "Baseball",
+    "aliases": [],
+    "wiki": "Baseball"
+   },
+   {
+    "name": "Volleyball",
+    "aliases": [],
+    "wiki": "Volleyball"
+   },
+   {
+    "name": "Chess",
+    "aliases": [],
+    "wiki": "Chess"
+   },
+   {
+    "name": "Video games",
+    "aliases": [
+     "Gaming"
+    ],
+    "wiki": "Video game"
+   },
+   {
+    "name": "Board games",
+    "aliases": [
+     "Board game"
+    ],
+    "wiki": "Board game"
+   },
+   {
+    "name": "Puzzles",
+    "aliases": [
+     "Jigsaw puzzles",
+     "Jigsaw puzzle"
+    ],
+    "wiki": "Jigsaw puzzle"
+   },
+   {
+    "name": "Crossword puzzles",
+    "aliases": [
+     "Crosswords"
+    ],
+    "wiki": "Crossword"
+   },
+   {
+    "name": "Sudoku",
+    "aliases": [],
+    "wiki": "Sudoku"
+   },
+   {
+    "name": "Collecting",
+    "aliases": [],
+    "wiki": "Collecting"
+   },
+   {
+    "name": "Stamp collecting",
+    "aliases": [
+     "Philately"
+    ],
+    "wiki": "Stamp collecting"
+   },
+   {
+    "name": "Coin collecting",
+    "aliases": [
+     "Numismatics"
+    ],
+    "wiki": "Coin collecting"
+   },
+   {
+    "name": "Bird watching",
+    "aliases": [
+     "Birding",
+     "Birdwatching"
+    ],
+    "wiki": "Birdwatching"
+   },
+   {
+    "name": "Stargazing",
+    "aliases": [
+     "Astronomy"
+    ],
+    "wiki": "Amateur astronomy"
+   },
+   {
+    "name": "Woodworking",
+    "aliases": [
+     "Carpentry"
+    ],
+    "wiki": "Woodworking"
+   },
+   {
+    "name": "Pottery",
+    "aliases": [
+     "Ceramics"
+    ],
+    "wiki": "Pottery"
+   },
+   {
+    "name": "Origami",
+    "aliases": [],
+    "wiki": "Origami"
+   },
+   {
+    "name": "Calligraphy",
+    "aliases": [],
+    "wiki": "Calligraphy"
+   },
+   {
+    "name": "Scrapbooking",
+    "aliases": [],
+    "wiki": "Scrapbooking"
+   },
+   {
+    "name": "Embroidery",
+    "aliases": [],
+    "wiki": "Embroidery"
+   },
+   {
+    "name": "Quilting",
+    "aliases": [],
+    "wiki": "Quilting"
+   },
+   {
+    "name": "Cross-stitch",
+    "aliases": [
+     "Cross stitch"
+    ],
+    "wiki": "Cross-stitch"
+   },
+   {
+    "name": "Weaving",
+    "aliases": [],
+    "wiki": "Weaving"
+   },
+   {
+    "name": "Candle making",
+    "aliases": [],
+    "wiki": "Candle"
+   },
+   {
+    "name": "Soap making",
+    "aliases": [
+     "Soapmaking"
+    ],
+    "wiki": "Soap"
+   },
+   {
+    "name": "Jewelry making",
+    "aliases": [
+     "Jewellery making"
+    ],
+    "wiki": "Jewellery design"
+   },
+   {
+    "name": "Model building",
+    "aliases": [
+     "Scale models",
+     "Model making"
+    ],
+    "wiki": "Scale model"
+   },
+   {
+    "name": "Lego",
+    "aliases": [
+     "Legos",
+     "Lego building"
+    ],
+    "wiki": "Lego"
+   },
+   {
+    "name": "Model trains",
+    "aliases": [
+     "Model railroading"
+    ],
+    "wiki": "Rail transport modelling"
+   },
+   {
+    "name": "Hunting",
+    "aliases": [],
+    "wiki": "Hunting"
+   },
+   {
+    "name": "Archery",
+    "aliases": [],
+    "wiki": "Archery"
+   },
+   {
+    "name": "Karaoke",
+    "aliases": [],
+    "wiki": "Karaoke"
+   },
+   {
+    "name": "Sculpting",
+    "aliases": [
+     "Sculpture"
+    ],
+    "wiki": "Sculpture"
+   },
+   {
+    "name": "Blogging",
+    "aliases": [
+     "Blog"
+    ],
+    "wiki": "Blog"
+   },
+   {
+    "name": "Podcasting",
+    "aliases": [
+     "Podcast"
+    ],
+    "wiki": "Podcast"
+   },
+   {
+    "name": "Filmmaking",
+    "aliases": [
+     "Making movies",
+     "Video editing"
+    ],
+    "wiki": "Filmmaking"
+   },
+   {
+    "name": "Acting",
+    "aliases": [
+     "Theater",
+     "Theatre"
+    ],
+    "wiki": "Acting"
+   },
+   {
+    "name": "Magic tricks",
+    "aliases": [
+     "Magic"
+    ],
+    "wiki": "Magic (illusion)"
+   },
+   {
+    "name": "Juggling",
+    "aliases": [],
+    "wiki": "Juggling"
+   },
+   {
+    "name": "Traveling",
+    "aliases": [
+     "Travel"
+    ],
+    "wiki": "Travel"
+   },
+   {
+    "name": "Genealogy",
+    "aliases": [
+     "Family history"
+    ],
+    "wiki": "Genealogy"
+   },
+   {
+    "name": "Metal detecting",
+    "aliases": [],
+    "wiki": "Metal detector"
+   },
+   {
+    "name": "Geocaching",
+    "aliases": [],
+    "wiki": "Geocaching"
+   },
+   {
+    "name": "Kayaking",
+    "aliases": [
+     "Kayak"
+    ],
+    "wiki": "Kayaking"
+   },
+   {
+    "name": "Sailing",
+    "aliases": [],
+    "wiki": "Sailing"
+   },
+   {
+    "name": "Scuba diving",
+    "aliases": [
+     "Diving"
+    ],
+    "wiki": "Scuba diving"
+   },
+   {
+    "name": "Boxing",
+    "aliases": [],
+    "wiki": "Boxing"
+   },
+   {
+    "name": "Martial arts",
+    "aliases": [
+     "Karate"
+    ],
+    "wiki": "Martial arts"
+   },
+   {
+    "name": "Weightlifting",
+    "aliases": [
+     "Lifting weights",
+     "Weight training"
+    ],
+    "wiki": "Strength training"
+   },
+   {
+    "name": "Pilates",
+    "aliases": [],
+    "wiki": "Pilates"
+   },
+   {
+    "name": "Bowling",
+    "aliases": [],
+    "wiki": "Bowling"
+   },
+   {
+    "name": "Billiards",
+    "aliases": [
+     "Pool"
+    ],
+    "wiki": "Cue sports"
+   },
+   {
+    "name": "Darts",
+    "aliases": [],
+    "wiki": "Darts"
+   },
+   {
+    "name": "Frisbee",
+    "aliases": [
+     "Ultimate frisbee",
+     "Disc golf"
+    ],
+    "wiki": "Frisbee"
+   },
+   {
+    "name": "Bonsai",
+    "aliases": [],
+    "wiki": "Bonsai"
+   },
+   {
+    "name": "Card games",
+    "aliases": [
+     "Playing cards",
+     "Cards"
+    ],
+    "wiki": "Card game"
+   },
+   {
+    "name": "Poker",
+    "aliases": [],
+    "wiki": "Poker"
+   },
+   {
+    "name": "Bridge",
+    "aliases": [
+     "Contract bridge"
+    ],
+    "wiki": "Contract bridge"
+   },
+   {
+    "name": "Mahjong",
+    "aliases": [],
+    "wiki": "Mahjong"
+   },
+   {
+    "name": "Cosplay",
+    "aliases": [],
+    "wiki": "Cosplay"
+   },
+   {
+    "name": "Watching movies",
+    "aliases": [
+     "Movies"
+    ],
+    "wiki": "Film"
+   },
+   {
+    "name": "Listening to music",
+    "aliases": [
+     "Music"
+    ],
+    "wiki": "Music"
+   },
+   {
+    "name": "DJing",
+    "aliases": [
+     "DJ"
+    ],
+    "wiki": "Disc jockey"
+   },
+   {
+    "name": "Homebrewing",
+    "aliases": [
+     "Brewing",
+     "Home brewing"
+    ],
+    "wiki": "Homebrewing"
+   },
+   {
+    "name": "Wine tasting",
+    "aliases": [],
+    "wiki": "Wine tasting"
+   },
+   {
+    "name": "Antiquing",
+    "aliases": [
+     "Antiques"
+    ],
+    "wiki": "Antique"
+   },
+   {
+    "name": "Rock collecting",
+    "aliases": [
+     "Rockhounding"
+    ],
+    "wiki": "Amateur geology"
+   },
+   {
+    "name": "Beekeeping",
+    "aliases": [],
+    "wiki": "Beekeeping"
+   },
+   {
+    "name": "Fishkeeping",
+    "aliases": [
+     "Aquarium",
+     "Keeping fish"
+    ],
+    "wiki": "Fishkeeping"
+   },
+   {
+    "name": "Foraging",
+    "aliases": [],
+    "wiki": "Foraging"
+   },
+   {
+    "name": "Horseback riding",
+    "aliases": [
+     "Horse riding",
+     "Equestrianism"
+    ],
+    "wiki": "Equestrianism"
+   },
+   {
+    "name": "Rowing",
+    "aliases": [],
+    "wiki": "Rowing (sport)"
+   },
+   {
+    "name": "Ice skating",
+    "aliases": [],
+    "wiki": "Ice skating"
+   },
+   {
+    "name": "Roller skating",
+    "aliases": [],
+    "wiki": "Roller skating"
+   },
+   {
+    "name": "Volunteering",
+    "aliases": [],
+    "wiki": "Volunteering"
+   },
+   {
+    "name": "Learning languages",
+    "aliases": [
+     "Language learning"
+    ],
+    "wiki": "Language acquisition"
+   },
+   {
+    "name": "Coding",
+    "aliases": [
+     "Programming",
+     "Computer programming"
+    ],
+    "wiki": "Computer programming"
+   },
+   {
+    "name": "3D printing",
+    "aliases": [],
+    "wiki": "3D printing"
+   },
+   {
+    "name": "Amateur radio",
+    "aliases": [
+     "Ham radio"
+    ],
+    "wiki": "Amateur radio"
+   },
+   {
+    "name": "Flying drones",
+    "aliases": [
+     "Drones",
+     "Drone flying"
+    ],
+    "wiki": "Unmanned aerial vehicle"
+   },
+   {
+    "name": "Kite flying",
+    "aliases": [],
+    "wiki": "Kite"
+   },
+   {
+    "name": "Whittling",
+    "aliases": [],
+    "wiki": "Whittling"
+   },
+   {
+    "name": "Leatherworking",
+    "aliases": [
+     "Leather crafting"
+    ],
+    "wiki": "Leather crafting"
+   },
+   {
+    "name": "Blacksmithing",
+    "aliases": [],
+    "wiki": "Blacksmith"
+   },
+   {
+    "name": "Dungeons & Dragons",
+    "aliases": [
+     "D&D",
+     "Dungeons and Dragons"
+    ],
+    "wiki": "Dungeons & Dragons"
+   },
+   {
+    "name": "Skydiving",
+    "aliases": [],
+    "wiki": "Parachuting"
+   },
+   {
+    "name": "Paintball",
+    "aliases": [],
+    "wiki": "Paintball"
+   },
+   {
+    "name": "Paddleboarding",
+    "aliases": [
+     "Stand up paddleboarding"
+    ],
+    "wiki": "Standup paddleboarding"
+   },
+   {
+    "name": "Badminton",
+    "aliases": [],
+    "wiki": "Badminton"
+   },
+   {
+    "name": "Table tennis",
+    "aliases": [
+     "Ping pong"
+    ],
+    "wiki": "Table tennis"
+   },
+   {
+    "name": "Cricket",
+    "aliases": [],
+    "wiki": "Cricket"
+   },
+   {
+    "name": "Rugby",
+    "aliases": [],
+    "wiki": "Rugby union"
+   },
+   {
+    "name": "Hockey",
+    "aliases": [
+     "Ice hockey"
+    ],
+    "wiki": "Ice hockey"
+   },
+   {
+    "name": "Gymnastics",
+    "aliases": [],
+    "wiki": "Gymnastics"
+   },
+   {
+    "name": "Fencing",
+    "aliases": [],
+    "wiki": "Fencing"
+   },
+   {
+    "name": "Working out",
+    "aliases": [
+     "Gym",
+     "Exercise"
+    ],
+    "wiki": "Exercise"
+   },
+   {
+    "name": "Meditation",
+    "aliases": [],
+    "wiki": "Meditation"
+   },
+   {
+    "name": "DIY",
+    "aliases": [
+     "Do it yourself",
+     "Home improvement"
+    ],
+    "wiki": "Do it yourself"
+   },
+   {
+    "name": "Crafting",
+    "aliases": [
+     "Arts and crafts",
+     "Crafts"
+    ],
+    "wiki": "Handicraft"
+   },
+   {
+    "name": "Flower arranging",
+    "aliases": [
+     "Floral design"
+    ],
+    "wiki": "Floral design"
+   },
+   {
+    "name": "Journaling",
+    "aliases": [
+     "Diary"
+    ],
+    "wiki": "Diary"
+   },
+   {
+    "name": "Bird feeding",
+    "aliases": [],
+    "wiki": "Bird feeding"
+   },
+   {
+    "name": "Pickling",
+    "aliases": [],
+    "wiki": "Pickling"
+   },
+   {
+    "name": "Thrifting",
+    "aliases": [],
+    "wiki": "Charity shop"
+   },
+   {
+    "name": "Rafting",
+    "aliases": [
+     "White water rafting"
+    ],
+    "wiki": "Rafting"
+   },
+   {
+    "name": "Bungee jumping",
+    "aliases": [],
+    "wiki": "Bungee jumping"
+   },
+   {
+    "name": "Trivia",
+    "aliases": [
+     "Pub quiz"
+    ],
+    "wiki": "Pub quiz"
+   },
+   {
+    "name": "Sketching",
+    "aliases": [],
+    "wiki": "Sketch (drawing)"
+   },
+   {
+    "name": "Watercolor painting",
+    "aliases": [
+     "Watercolor"
+    ],
+    "wiki": "Watercolor painting"
+   },
+   {
+    "name": "Digital art",
+    "aliases": [],
+    "wiki": "Digital art"
+   },
+   {
+    "name": "Stand-up comedy",
+    "aliases": [
+     "Comedy"
+    ],
+    "wiki": "Stand-up comedy"
+   },
+   {
+    "name": "Playing drums",
+    "aliases": [
+     "Drums"
+    ],
+    "wiki": "Drum kit"
+   },
+   {
+    "name": "Playing violin",
+    "aliases": [
+     "Violin"
+    ],
+    "wiki": "Violin"
+   },
+   {
+    "name": "Songwriting",
+    "aliases": [],
+    "wiki": "Songwriter"
+   },
+   {
+    "name": "Mixology",
+    "aliases": [
+     "Cocktail making"
+    ],
+    "wiki": "Mixology"
+   },
+   {
+    "name": "Interior decorating",
+    "aliases": [
+     "Interior design"
+    ],
+    "wiki": "Interior design"
+   },
+   {
+    "name": "Car restoration",
+    "aliases": [
+     "Restoring cars"
+    ],
+    "wiki": "Classic car"
+   },
+   {
+    "name": "Fantasy sports",
+    "aliases": [
+     "Fantasy football"
+    ],
+    "wiki": "Fantasy sport"
+   },
+   {
+    "name": "Skating",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Bouldering",
+    "aliases": [],
+    "wiki": "Bouldering"
+   },
+   {
+    "name": "Trail running",
+    "aliases": [],
+    "wiki": "Trail running"
+   },
+   {
+    "name": "Pickleball",
+    "aliases": [],
+    "wiki": "Pickleball"
+   }
+  ]
+ },
+ "Name something you would pack for a beach trip": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Towel",
+    "aliases": [
+     "Beach towel"
+    ],
+    "wiki": "Towel"
+   },
+   {
+    "name": "Sunscreen",
+    "aliases": [
+     "Sunblock",
+     "Suntan lotion",
+     "Sun cream"
+    ],
+    "wiki": "Sunscreen"
+   },
+   {
+    "name": "Sunglasses",
+    "aliases": [
+     "Shades"
+    ],
+    "wiki": "Sunglasses"
+   },
+   {
+    "name": "Swimsuit",
+    "aliases": [
+     "Bathing suit",
+     "Swimming costume",
+     "Swimwear",
+     "Bathers"
+    ],
+    "wiki": "Swimsuit"
+   },
+   {
+    "name": "Bikini",
+    "aliases": [],
+    "wiki": "Bikini"
+   },
+   {
+    "name": "Swim trunks",
+    "aliases": [
+     "Board shorts",
+     "Swim shorts"
+    ],
+    "wiki": "Boardshorts"
+   },
+   {
+    "name": "Sun hat",
+    "aliases": [
+     "Hat",
+     "Beach hat"
+    ],
+    "wiki": "Sun hat"
+   },
+   {
+    "name": "Flip-flops",
+    "aliases": [
+     "Sandals",
+     "Thongs",
+     "Jandals",
+     "Slides"
+    ],
+    "wiki": "Flip-flops"
+   },
+   {
+    "name": "Beach umbrella",
+    "aliases": [
+     "Umbrella",
+     "Parasol"
+    ],
+    "wiki": "Umbrella"
+   },
+   {
+    "name": "Beach chair",
+    "aliases": [
+     "Chair"
+    ],
+    "wiki": "Deckchair"
+   },
+   {
+    "name": "Cooler",
+    "aliases": [
+     "Esky",
+     "Ice chest"
+    ],
+    "wiki": "Cooler"
+   },
+   {
+    "name": "Water bottle",
+    "aliases": [
+     "Water"
+    ],
+    "wiki": "Water bottle"
+   },
+   {
+    "name": "Snacks",
+    "aliases": [
+     "Snack"
+    ],
+    "wiki": "Snack"
+   },
+   {
+    "name": "Sandwiches",
+    "aliases": [
+     "Sandwich"
+    ],
+    "wiki": "Sandwich"
+   },
+   {
+    "name": "Beach bag",
+    "aliases": [
+     "Tote bag",
+     "Tote"
+    ],
+    "wiki": "Tote bag"
+   },
+   {
+    "name": "Sand bucket",
+    "aliases": [
+     "Bucket",
+     "Pail"
+    ],
+    "wiki": "Bucket"
+   },
+   {
+    "name": "Shovel",
+    "aliases": [
+     "Spade"
+    ],
+    "wiki": "Shovel"
+   },
+   {
+    "name": "Beach ball",
+    "aliases": [],
+    "wiki": "Beach ball"
+   },
+   {
+    "name": "Frisbee",
+    "aliases": [],
+    "wiki": "Frisbee"
+   },
+   {
+    "name": "Boogie board",
+    "aliases": [
+     "Bodyboard"
+    ],
+    "wiki": "Bodyboarding"
+   },
+   {
+    "name": "Surfboard",
+    "aliases": [],
+    "wiki": "Surfboard"
+   },
+   {
+    "name": "Snorkel",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Snorkel mask",
+    "aliases": [
+     "Mask",
+     "Diving mask"
+    ],
+    "wiki": "Diving mask"
+   },
+   {
+    "name": "Fins",
+    "aliases": [
+     "Flippers"
+    ],
+    "wiki": "Swimfin"
+   },
+   {
+    "name": "Swim goggles",
+    "aliases": [
+     "Goggles"
+    ],
+    "wiki": "Goggles"
+   },
+   {
+    "name": "Floaties",
+    "aliases": [
+     "Water wings",
+     "Arm bands"
+    ],
+    "wiki": "Inflatable armbands"
+   },
+   {
+    "name": "Inner tube",
+    "aliases": [
+     "Tube"
+    ],
+    "wiki": "Inner tube"
+   },
+   {
+    "name": "Pool noodle",
+    "aliases": [
+     "Noodle"
+    ],
+    "wiki": "Pool noodle"
+   },
+   {
+    "name": "Air mattress",
+    "aliases": [
+     "Pool float",
+     "Inflatable"
+    ],
+    "wiki": "Air mattress"
+   },
+   {
+    "name": "Life jacket",
+    "aliases": [
+     "Lifejacket",
+     "Personal flotation device"
+    ],
+    "wiki": "Personal flotation device"
+   },
+   {
+    "name": "Sarong",
+    "aliases": [
+     "Cover-up",
+     "Wrap"
+    ],
+    "wiki": "Sarong"
+   },
+   {
+    "name": "Rash guard",
+    "aliases": [
+     "Rash vest"
+    ],
+    "wiki": "Rash guard"
+   },
+   {
+    "name": "Wetsuit",
+    "aliases": [],
+    "wiki": "Wetsuit"
+   },
+   {
+    "name": "Shorts",
+    "aliases": [],
+    "wiki": "Shorts"
+   },
+   {
+    "name": "T-shirt",
+    "aliases": [
+     "Tee",
+     "Shirt"
+    ],
+    "wiki": "T-shirt"
+   },
+   {
+    "name": "Lip balm",
+    "aliases": [
+     "Chapstick"
+    ],
+    "wiki": "Lip balm"
+   },
+   {
+    "name": "Aloe vera",
+    "aliases": [
+     "After-sun",
+     "Aloe"
+    ],
+    "wiki": "Aloe vera"
+   },
+   {
+    "name": "Bug spray",
+    "aliases": [
+     "Insect repellent",
+     "Mosquito repellent"
+    ],
+    "wiki": "Insect repellent"
+   },
+   {
+    "name": "Book",
+    "aliases": [
+     "Novel"
+    ],
+    "wiki": "Book"
+   },
+   {
+    "name": "Magazine",
+    "aliases": [],
+    "wiki": "Magazine"
+   },
+   {
+    "name": "Phone",
+    "aliases": [
+     "Cell phone",
+     "Mobile phone"
+    ],
+    "wiki": "Mobile phone"
+   },
+   {
+    "name": "Camera",
+    "aliases": [],
+    "wiki": "Camera"
+   },
+   {
+    "name": "Bluetooth speaker",
+    "aliases": [
+     "Speaker"
+    ],
+    "wiki": "Loudspeaker"
+   },
+   {
+    "name": "Beach blanket",
+    "aliases": [
+     "Blanket",
+     "Picnic blanket"
+    ],
+    "wiki": "Blanket"
+   },
+   {
+    "name": "Beach mat",
+    "aliases": [
+     "Mat"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Beach tent",
+    "aliases": [
+     "Tent",
+     "Cabana"
+    ],
+    "wiki": "Tent"
+   },
+   {
+    "name": "Windbreak",
+    "aliases": [],
+    "wiki": "Windbreak"
+   },
+   {
+    "name": "Kite",
+    "aliases": [],
+    "wiki": "Kite"
+   },
+   {
+    "name": "Volleyball",
+    "aliases": [],
+    "wiki": "Volleyball"
+   },
+   {
+    "name": "Playing cards",
+    "aliases": [
+     "Cards",
+     "Deck of cards"
+    ],
+    "wiki": "Playing card"
+   },
+   {
+    "name": "Cash",
+    "aliases": [
+     "Money"
+    ],
+    "wiki": "Money"
+   },
+   {
+    "name": "Wallet",
+    "aliases": [],
+    "wiki": "Wallet"
+   },
+   {
+    "name": "Keys",
+    "aliases": [],
+    "wiki": "Lock and key"
+   },
+   {
+    "name": "Hair ties",
+    "aliases": [
+     "Hair tie",
+     "Scrunchie"
+    ],
+    "wiki": "Hair tie"
+   },
+   {
+    "name": "Hairbrush",
+    "aliases": [
+     "Comb",
+     "Brush"
+    ],
+    "wiki": "Hairbrush"
+   },
+   {
+    "name": "Hand fan",
+    "aliases": [
+     "Fan",
+     "Handheld fan"
+    ],
+    "wiki": "Hand fan"
+   },
+   {
+    "name": "Ice packs",
+    "aliases": [
+     "Ice pack"
+    ],
+    "wiki": "Ice pack"
+   },
+   {
+    "name": "Watermelon",
+    "aliases": [],
+    "wiki": "Watermelon"
+   },
+   {
+    "name": "Fruit",
+    "aliases": [],
+    "wiki": "Fruit"
+   },
+   {
+    "name": "Drinks",
+    "aliases": [
+     "Beverages",
+     "Beverage"
+    ],
+    "wiki": "Drink"
+   },
+   {
+    "name": "Beer",
+    "aliases": [],
+    "wiki": "Beer"
+   },
+   {
+    "name": "Wet wipes",
+    "aliases": [
+     "Wipes",
+     "Wet wipe"
+    ],
+    "wiki": "Wet wipe"
+   },
+   {
+    "name": "Tissues",
+    "aliases": [
+     "Tissue"
+    ],
+    "wiki": "Facial tissue"
+   },
+   {
+    "name": "First aid kit",
+    "aliases": [
+     "First aid"
+    ],
+    "wiki": "First aid kit"
+   },
+   {
+    "name": "Hand sanitizer",
+    "aliases": [
+     "Sanitizer"
+    ],
+    "wiki": "Hand sanitizer"
+   },
+   {
+    "name": "Dry bag",
+    "aliases": [
+     "Waterproof bag"
+    ],
+    "wiki": "Dry bag"
+   },
+   {
+    "name": "Clothes",
+    "aliases": [
+     "Change of clothes",
+     "Clothing"
+    ],
+    "wiki": "Clothing"
+   },
+   {
+    "name": "Underwear",
+    "aliases": [],
+    "wiki": "Underwear"
+   },
+   {
+    "name": "Toiletries",
+    "aliases": [
+     "Toiletry bag"
+    ],
+    "wiki": "Toiletry bag"
+   },
+   {
+    "name": "Fishing rod",
+    "aliases": [
+     "Fishing pole"
+    ],
+    "wiki": "Fishing rod"
+   },
+   {
+    "name": "Metal detector",
+    "aliases": [],
+    "wiki": "Metal detector"
+   },
+   {
+    "name": "GoPro",
+    "aliases": [
+     "Action camera"
+    ],
+    "wiki": "GoPro"
+   },
+   {
+    "name": "Hammock",
+    "aliases": [],
+    "wiki": "Hammock"
+   },
+   {
+    "name": "Power bank",
+    "aliases": [
+     "Portable charger",
+     "Charger"
+    ],
+    "wiki": "Battery pack"
+   },
+   {
+    "name": "Picnic basket",
+    "aliases": [],
+    "wiki": "Picnic basket"
+   },
+   {
+    "name": "Thermos",
+    "aliases": [
+     "Flask"
+    ],
+    "wiki": "Vacuum flask"
+   },
+   {
+    "name": "Beach shoes",
+    "aliases": [
+     "Water shoes"
+    ],
+    "wiki": "Water shoe"
+   },
+   {
+    "name": "Sandcastle molds",
+    "aliases": [
+     "Sand toys",
+     "Sand molds"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Hoodie",
+    "aliases": [
+     "Sweatshirt"
+    ],
+    "wiki": "Hoodie"
+   },
+   {
+    "name": "Jacket",
+    "aliases": [],
+    "wiki": "Jacket"
+   },
+   {
+    "name": "Scarf",
+    "aliases": [],
+    "wiki": "Scarf"
+   },
+   {
+    "name": "Visor",
+    "aliases": [],
+    "wiki": "Visor"
+   },
+   {
+    "name": "Cap",
+    "aliases": [
+     "Baseball cap"
+    ],
+    "wiki": "Baseball cap"
+   },
+   {
+    "name": "Paddleboard",
+    "aliases": [
+     "Stand up paddleboard"
+    ],
+    "wiki": "Standup paddleboarding"
+   },
+   {
+    "name": "Kayak",
+    "aliases": [],
+    "wiki": "Kayak"
+   },
+   {
+    "name": "Boat",
+    "aliases": [],
+    "wiki": "Boat"
+   },
+   {
+    "name": "Binoculars",
+    "aliases": [],
+    "wiki": "Binoculars"
+   },
+   {
+    "name": "Journal",
+    "aliases": [
+     "Diary"
+    ],
+    "wiki": "Diary"
+   },
+   {
+    "name": "Trash bag",
+    "aliases": [
+     "Garbage bag",
+     "Bin bag"
+    ],
+    "wiki": "Bin bag"
+   },
+   {
+    "name": "Zinc",
+    "aliases": [
+     "Zinc oxide"
+    ],
+    "wiki": "Zinc oxide"
+   },
+   {
+    "name": "Shampoo",
+    "aliases": [],
+    "wiki": "Shampoo"
+   },
+   {
+    "name": "Moisturizer",
+    "aliases": [
+     "Lotion"
+    ],
+    "wiki": "Moisturizer"
+   },
+   {
+    "name": "Dress",
+    "aliases": [
+     "Sundress"
+    ],
+    "wiki": "Sundress"
+   },
+   {
+    "name": "Cooler bag",
+    "aliases": [],
+    "wiki": "Cooler"
+   },
+   {
+    "name": "Lunch",
+    "aliases": [],
+    "wiki": "Lunch"
+   },
+   {
+    "name": "Chips",
+    "aliases": [],
+    "wiki": "Potato chips"
+   },
+   {
+    "name": "Ice",
+    "aliases": [],
+    "wiki": "Ice"
+   },
+   {
+    "name": "Playing paddleball",
+    "aliases": [
+     "Paddleball"
+    ],
+    "wiki": "Paddle ball"
+   }
+  ]
+ },
+ "Name a color with an unusual name": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Chartreuse",
+    "aliases": [],
+    "wiki": "Chartreuse (color)"
+   },
+   {
+    "name": "Vermilion",
+    "aliases": [
+     "Vermillion"
+    ],
+    "wiki": "Vermilion"
+   },
+   {
+    "name": "Cerulean",
+    "aliases": [],
+    "wiki": "Cerulean"
+   },
+   {
+    "name": "Fuchsia",
+    "aliases": [],
+    "wiki": "Fuchsia (color)"
+   },
+   {
+    "name": "Magenta",
+    "aliases": [],
+    "wiki": "Magenta"
+   },
+   {
+    "name": "Turquoise",
+    "aliases": [],
+    "wiki": "Turquoise (color)"
+   },
+   {
+    "name": "Teal",
+    "aliases": [],
+    "wiki": "Teal"
+   },
+   {
+    "name": "Mauve",
+    "aliases": [],
+    "wiki": "Mauve"
+   },
+   {
+    "name": "Periwinkle",
+    "aliases": [],
+    "wiki": "Periwinkle (color)"
+   },
+   {
+    "name": "Burgundy",
+    "aliases": [],
+    "wiki": "Burgundy (color)"
+   },
+   {
+    "name": "Maroon",
+    "aliases": [],
+    "wiki": "Maroon"
+   },
+   {
+    "name": "Indigo",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Lavender",
+    "aliases": [],
+    "wiki": "Lavender (color)"
+   },
+   {
+    "name": "Coral",
+    "aliases": [],
+    "wiki": "Coral (color)"
+   },
+   {
+    "name": "Salmon",
+    "aliases": [],
+    "wiki": "Salmon (color)"
+   },
+   {
+    "name": "Taupe",
+    "aliases": [],
+    "wiki": "Taupe"
+   },
+   {
+    "name": "Ochre",
+    "aliases": [
+     "Ocher"
+    ],
+    "wiki": "Ochre"
+   },
+   {
+    "name": "Sienna",
+    "aliases": [
+     "Burnt sienna"
+    ],
+    "wiki": "Sienna"
+   },
+   {
+    "name": "Umber",
+    "aliases": [
+     "Burnt umber",
+     "Raw umber"
+    ],
+    "wiki": "Umber"
+   },
+   {
+    "name": "Puce",
+    "aliases": [],
+    "wiki": "Puce"
+   },
+   {
+    "name": "Fawn",
+    "aliases": [],
+    "wiki": "Fawn (colour)"
+   },
+   {
+    "name": "Ecru",
+    "aliases": [],
+    "wiki": "Ecru"
+   },
+   {
+    "name": "Beige",
+    "aliases": [],
+    "wiki": "Beige"
+   },
+   {
+    "name": "Cyan",
+    "aliases": [],
+    "wiki": "Cyan"
+   },
+   {
+    "name": "Amaranth",
+    "aliases": [],
+    "wiki": "Amaranth (color)"
+   },
+   {
+    "name": "Aquamarine",
+    "aliases": [],
+    "wiki": "Aquamarine (color)"
+   },
+   {
+    "name": "Azure",
+    "aliases": [],
+    "wiki": "Azure (color)"
+   },
+   {
+    "name": "Carmine",
+    "aliases": [],
+    "wiki": "Carmine"
+   },
+   {
+    "name": "Cerise",
+    "aliases": [],
+    "wiki": "Cerise (color)"
+   },
+   {
+    "name": "Cobalt blue",
+    "aliases": [
+     "Cobalt"
+    ],
+    "wiki": "Cobalt blue"
+   },
+   {
+    "name": "Crimson",
+    "aliases": [],
+    "wiki": "Crimson"
+   },
+   {
+    "name": "Eggplant",
+    "aliases": [],
+    "wiki": "Eggplant (color)"
+   },
+   {
+    "name": "Emerald",
+    "aliases": [],
+    "wiki": "Shades of green"
+   },
+   {
+    "name": "Gamboge",
+    "aliases": [],
+    "wiki": "Gamboge"
+   },
+   {
+    "name": "Heliotrope",
+    "aliases": [],
+    "wiki": "Heliotrope (color)"
+   },
+   {
+    "name": "Jade",
+    "aliases": [],
+    "wiki": "Shades of green"
+   },
+   {
+    "name": "Khaki",
+    "aliases": [],
+    "wiki": "Khaki"
+   },
+   {
+    "name": "Lilac",
+    "aliases": [],
+    "wiki": "Lilac (color)"
+   },
+   {
+    "name": "Mulberry",
+    "aliases": [],
+    "wiki": "Mulberry (color)"
+   },
+   {
+    "name": "Mustard",
+    "aliases": [],
+    "wiki": "Mustard (color)"
+   },
+   {
+    "name": "Navy blue",
+    "aliases": [
+     "Navy"
+    ],
+    "wiki": "Navy blue"
+   },
+   {
+    "name": "Olive",
+    "aliases": [],
+    "wiki": "Olive (color)"
+   },
+   {
+    "name": "Orchid",
+    "aliases": [],
+    "wiki": "Orchid (color)"
+   },
+   {
+    "name": "Peach",
+    "aliases": [],
+    "wiki": "Peach (color)"
+   },
+   {
+    "name": "Plum",
+    "aliases": [],
+    "wiki": "Plum (color)"
+   },
+   {
+    "name": "Raspberry",
+    "aliases": [],
+    "wiki": "Raspberry (color)"
+   },
+   {
+    "name": "Rust",
+    "aliases": [],
+    "wiki": "Rust (color)"
+   },
+   {
+    "name": "Saffron",
+    "aliases": [],
+    "wiki": "Saffron (color)"
+   },
+   {
+    "name": "Sage",
+    "aliases": [],
+    "wiki": "Sage (color)"
+   },
+   {
+    "name": "Sapphire",
+    "aliases": [],
+    "wiki": "Shades of blue"
+   },
+   {
+    "name": "Scarlet",
+    "aliases": [],
+    "wiki": "Scarlet (color)"
+   },
+   {
+    "name": "Sepia",
+    "aliases": [],
+    "wiki": "Sepia (color)"
+   },
+   {
+    "name": "Tangerine",
+    "aliases": [],
+    "wiki": "Tangerine (color)"
+   },
+   {
+    "name": "Thistle",
+    "aliases": [],
+    "wiki": "Shades of purple"
+   },
+   {
+    "name": "Viridian",
+    "aliases": [],
+    "wiki": "Viridian"
+   },
+   {
+    "name": "Wisteria",
+    "aliases": [],
+    "wiki": "Lavender (color)"
+   },
+   {
+    "name": "Celadon",
+    "aliases": [],
+    "wiki": "Celadon"
+   },
+   {
+    "name": "Verdigris",
+    "aliases": [],
+    "wiki": "Verdigris"
+   },
+   {
+    "name": "Cornflower blue",
+    "aliases": [
+     "Cornflower"
+    ],
+    "wiki": "Cornflower blue"
+   },
+   {
+    "name": "Cadet blue",
+    "aliases": [],
+    "wiki": "Cadet grey"
+   },
+   {
+    "name": "Alice blue",
+    "aliases": [
+     "Aliceblue"
+    ],
+    "wiki": "Alice blue"
+   },
+   {
+    "name": "Tyrian purple",
+    "aliases": [],
+    "wiki": "Tyrian purple"
+   },
+   {
+    "name": "Prussian blue",
+    "aliases": [],
+    "wiki": "Prussian blue"
+   },
+   {
+    "name": "Burnt orange",
+    "aliases": [],
+    "wiki": "Shades of orange"
+   },
+   {
+    "name": "Atomic tangerine",
+    "aliases": [],
+    "wiki": "Shades of orange"
+   },
+   {
+    "name": "Razzmatazz",
+    "aliases": [],
+    "wiki": "Shades of rose"
+   },
+   {
+    "name": "Electric blue",
+    "aliases": [],
+    "wiki": "Electric blue (color)"
+   },
+   {
+    "name": "Midnight blue",
+    "aliases": [],
+    "wiki": "Midnight blue"
+   },
+   {
+    "name": "Robin's egg blue",
+    "aliases": [
+     "Robin egg blue"
+    ],
+    "wiki": "Robin egg blue"
+   },
+   {
+    "name": "Hunter green",
+    "aliases": [],
+    "wiki": "Shades of green"
+   },
+   {
+    "name": "Kelly green",
+    "aliases": [],
+    "wiki": "Shades of green"
+   },
+   {
+    "name": "British racing green",
+    "aliases": [],
+    "wiki": "British racing green"
+   },
+   {
+    "name": "Sea green",
+    "aliases": [],
+    "wiki": "Spring green"
+   },
+   {
+    "name": "Ultramarine",
+    "aliases": [],
+    "wiki": "Ultramarine"
+   },
+   {
+    "name": "Cinnabar",
+    "aliases": [],
+    "wiki": "Shades of red"
+   },
+   {
+    "name": "Byzantium",
+    "aliases": [],
+    "wiki": "Byzantium (color)"
+   },
+   {
+    "name": "Champagne",
+    "aliases": [],
+    "wiki": "Champagne (color)"
+   },
+   {
+    "name": "Bone",
+    "aliases": [],
+    "wiki": "Shades of white"
+   },
+   {
+    "name": "Ivory",
+    "aliases": [],
+    "wiki": "Ivory (color)"
+   },
+   {
+    "name": "Mahogany",
+    "aliases": [],
+    "wiki": "Mahogany (color)"
+   },
+   {
+    "name": "Chestnut",
+    "aliases": [],
+    "wiki": "Chestnut (color)"
+   },
+   {
+    "name": "Auburn",
+    "aliases": [],
+    "wiki": "Auburn hair"
+   },
+   {
+    "name": "Russet",
+    "aliases": [],
+    "wiki": "Russet (color)"
+   },
+   {
+    "name": "Tawny",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Cinnamon",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Copper",
+    "aliases": [],
+    "wiki": "Copper (color)"
+   },
+   {
+    "name": "Bronze",
+    "aliases": [],
+    "wiki": "Bronze (color)"
+   },
+   {
+    "name": "Pewter",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Gunmetal",
+    "aliases": [],
+    "wiki": "Shades of gray"
+   },
+   {
+    "name": "Charcoal",
+    "aliases": [],
+    "wiki": "Shades of gray"
+   },
+   {
+    "name": "Slate",
+    "aliases": [
+     "Slate gray"
+    ],
+    "wiki": "Slate gray"
+   },
+   {
+    "name": "Mint",
+    "aliases": [
+     "Mint green"
+    ],
+    "wiki": "Spring green"
+   },
+   {
+    "name": "Pistachio",
+    "aliases": [],
+    "wiki": "Shades of chartreuse"
+   },
+   {
+    "name": "Avocado",
+    "aliases": [],
+    "wiki": "Shades of chartreuse"
+   },
+   {
+    "name": "Harlequin",
+    "aliases": [],
+    "wiki": "Shades of green"
+   },
+   {
+    "name": "Citron",
+    "aliases": [],
+    "wiki": "Citron (color)"
+   },
+   {
+    "name": "Bittersweet",
+    "aliases": [],
+    "wiki": "List of Crayola crayon colors"
+   },
+   {
+    "name": "Cardinal",
+    "aliases": [],
+    "wiki": "Cardinal (color)"
+   },
+   {
+    "name": "Oxblood",
+    "aliases": [],
+    "wiki": "Oxblood"
+   },
+   {
+    "name": "Claret",
+    "aliases": [],
+    "wiki": "Wine red"
+   },
+   {
+    "name": "Aubergine",
+    "aliases": [],
+    "wiki": "Eggplant (color)"
+   },
+   {
+    "name": "Amethyst",
+    "aliases": [],
+    "wiki": "Lavender (color)"
+   },
+   {
+    "name": "Tiffany blue",
+    "aliases": [],
+    "wiki": "Tiffany Blue"
+   },
+   {
+    "name": "Powder blue",
+    "aliases": [],
+    "wiki": "Powder blue"
+   },
+   {
+    "name": "Smalt",
+    "aliases": [],
+    "wiki": "Smalt"
+   },
+   {
+    "name": "Zaffre",
+    "aliases": [],
+    "wiki": "Zaffre"
+   },
+   {
+    "name": "Falu red",
+    "aliases": [],
+    "wiki": "Falun red"
+   },
+   {
+    "name": "Isabelline",
+    "aliases": [],
+    "wiki": "Isabelline (colour)"
+   },
+   {
+    "name": "Brunswick green",
+    "aliases": [],
+    "wiki": "Spring green"
+   },
+   {
+    "name": "Paris green",
+    "aliases": [],
+    "wiki": "Paris green"
+   },
+   {
+    "name": "Shocking pink",
+    "aliases": [],
+    "wiki": "Shades of pink"
+   },
+   {
+    "name": "Gainsboro",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Bisque",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Goldenrod",
+    "aliases": [],
+    "wiki": "Goldenrod"
+   },
+   {
+    "name": "Rosy brown",
+    "aliases": [],
+    "wiki": "X11 color names"
+   },
+   {
+    "name": "Lemon chiffon",
+    "aliases": [],
+    "wiki": "Lemon (color)"
+   },
+   {
+    "name": "Papaya whip",
+    "aliases": [],
+    "wiki": "Shades of orange"
+   },
+   {
+    "name": "Hot pink",
+    "aliases": [],
+    "wiki": "Shades of pink"
+   },
+   {
+    "name": "Eau de nil",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Sea foam",
+    "aliases": [
+     "Seafoam green"
+    ],
+    "wiki": "Spring green"
+   },
+   {
+    "name": "Wine",
+    "aliases": [],
+    "wiki": "Wine red"
+   },
+   {
+    "name": "Cream",
+    "aliases": [],
+    "wiki": "Cream (colour)"
+   },
+   {
+    "name": "Eggshell",
+    "aliases": [],
+    "wiki": "Eggshell (color)"
+   },
+   {
+    "name": "Lime",
+    "aliases": [],
+    "wiki": "Lime (color)"
+   },
+   {
+    "name": "Cranberry",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Blush",
+    "aliases": [],
+    "wiki": "Blush (color)"
+   },
+   {
+    "name": "Ash",
+    "aliases": [
+     "Ash gray"
+    ],
+    "wiki": "Shades of gray"
+   },
+   {
+    "name": "Sky blue",
+    "aliases": [],
+    "wiki": "Sky blue"
+   },
+   {
+    "name": "Baby blue",
+    "aliases": [],
+    "wiki": "Baby blue"
+   },
+   {
+    "name": "Duck egg blue",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Dandelion",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Caput mortuum",
+    "aliases": [],
+    "wiki": "Caput mortuum"
+   },
+   {
+    "name": "Mango",
+    "aliases": [],
+    "wiki": "Shades of yellow"
+   },
+   {
+    "name": "Lapis lazuli",
+    "aliases": [],
+    "wiki": "Lapis lazuli"
+   },
+   {
+    "name": "Rose",
+    "aliases": [],
+    "wiki": "Rose (color)"
+   },
+   {
+    "name": "Titian",
+    "aliases": [],
+    "wiki": null
+   }
+  ]
+ }
+}

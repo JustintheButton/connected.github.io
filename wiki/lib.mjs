@@ -13,12 +13,23 @@ export const readJson = (path, fallback) => (existsSync(path) ? JSON.parse(readF
 export const writeJson = (path, value, pretty) => writeFileSync(path, JSON.stringify(value, null, pretty ? 1 : 0) + "\n");
 export const sleep = ms => new Promise(r => setTimeout(r, ms));
 
+// Downloaded article links (2-links.mjs): one {"t": title, "l": [linked titles]} per line.
+export const linksFile = join(dataDir, "links.ndjson");
+export function loadLinks() {
+  const links = new Map();
+  if (existsSync(linksFile)) for (const line of readFileSync(linksFile, "utf8").split("\n")) {
+    if (!line) continue;
+    try { const { t, l } = JSON.parse(line); links.set(t, l); } catch { /* a line cut short by a stopped run */ }
+  }
+  return links;
+}
+
 // The game's own bank and helpers, read straight from src/game.html.
 export async function loadGame() {
   const src = readFileSync(join(root, "src/game.html"), "utf8");
   const cut = n => src.slice(src.indexOf("/* " + n + "-START */"), src.indexOf("/* " + n + "-END */"));
   const file = join(dataDir, "game-bank.mjs");
-  writeFileSync(file, cut("SETTINGS") + "\n" + cut("BANK") + "\n" + cut("PURE") + "\nexport { ANSWER_BANK, EASY_QUESTIONS, normTile, pairKey };\n");
+  writeFileSync(file, cut("SETTINGS") + "\n" + cut("BANK") + "\n" + cut("PURE") + "\nexport { ANSWER_BANK, QUESTION_BANK, EASY_QUESTIONS, normTile, pairKey };\n");
   return import(pathToFileURL(file).href + "?t=" + Date.now());
 }
 
@@ -51,8 +62,11 @@ async function slot() {
   nextAt = at + GAP;
   if (at > now) await sleep(at - now);
 }
-export async function rest(path, { json = true } = {}) {
-  const url = "https://en.wikipedia.org/api/rest_v1/" + path;
+export const rest = (path, opts) => get("https://en.wikipedia.org/api/rest_v1/" + path, opts);
+// The Action API (api.php), e.g. action({ action: "query", titles: "A|B", redirects: 1 }).
+export const action = params => get("https://en.wikipedia.org/w/api.php?" + new URLSearchParams({ format: "json", formatversion: "2", ...params }));
+async function get(url, { json = true } = {}) {
+  const path = url.replace(/^https:\/\/[^/]+\//, "").slice(0, 120);
   for (let attempt = 0; ; attempt++) {
     await slot();
     let res;

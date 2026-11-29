@@ -1,0 +1,5645 @@
+{
+ "Name a luxury brand": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Gucci",
+    "aliases": [],
+    "wiki": "Gucci"
+   },
+   {
+    "name": "Louis Vuitton",
+    "aliases": [
+     "LV"
+    ],
+    "wiki": "Louis Vuitton"
+   },
+   {
+    "name": "Chanel",
+    "aliases": [],
+    "wiki": "Chanel"
+   },
+   {
+    "name": "Hermès",
+    "aliases": [
+     "Hermes"
+    ],
+    "wiki": "Hermès"
+   },
+   {
+    "name": "Prada",
+    "aliases": [],
+    "wiki": "Prada"
+   },
+   {
+    "name": "Dior",
+    "aliases": [
+     "Christian Dior"
+    ],
+    "wiki": "Dior"
+   },
+   {
+    "name": "Rolex",
+    "aliases": [],
+    "wiki": "Rolex"
+   },
+   {
+    "name": "Cartier",
+    "aliases": [],
+    "wiki": "Cartier (brand)"
+   },
+   {
+    "name": "Tiffany & Co.",
+    "aliases": [
+     "Tiffany"
+    ],
+    "wiki": "Tiffany & Co."
+   },
+   {
+    "name": "Burberry",
+    "aliases": [],
+    "wiki": "Burberry"
+   },
+   {
+    "name": "Versace",
+    "aliases": [],
+    "wiki": "Versace"
+   },
+   {
+    "name": "Fendi",
+    "aliases": [],
+    "wiki": "Fendi"
+   },
+   {
+    "name": "Balenciaga",
+    "aliases": [],
+    "wiki": "Balenciaga"
+   },
+   {
+    "name": "Givenchy",
+    "aliases": [],
+    "wiki": "Givenchy"
+   },
+   {
+    "name": "Yves Saint Laurent",
+    "aliases": [
+     "YSL",
+     "Saint Laurent"
+    ],
+    "wiki": "Yves Saint Laurent (fashion house)"
+   },
+   {
+    "name": "Armani",
+    "aliases": [
+     "Giorgio Armani"
+    ],
+    "wiki": "Armani"
+   },
+   {
+    "name": "Ralph Lauren",
+    "aliases": [],
+    "wiki": "Ralph Lauren Corporation"
+   },
+   {
+    "name": "Valentino",
+    "aliases": [],
+    "wiki": "Valentino (fashion house)"
+   },
+   {
+    "name": "Bulgari",
+    "aliases": [
+     "Bvlgari"
+    ],
+    "wiki": "Bulgari"
+   },
+   {
+    "name": "Omega",
+    "aliases": [],
+    "wiki": "Omega SA"
+   },
+   {
+    "name": "Patek Philippe",
+    "aliases": [],
+    "wiki": "Patek Philippe"
+   },
+   {
+    "name": "Audemars Piguet",
+    "aliases": [],
+    "wiki": "Audemars Piguet"
+   },
+   {
+    "name": "Ferrari",
+    "aliases": [],
+    "wiki": "Ferrari"
+   },
+   {
+    "name": "Lamborghini",
+    "aliases": [],
+    "wiki": "Lamborghini"
+   },
+   {
+    "name": "Rolls-Royce",
+    "aliases": [
+     "Rolls Royce"
+    ],
+    "wiki": "Rolls-Royce Motor Cars"
+   },
+   {
+    "name": "Bentley",
+    "aliases": [],
+    "wiki": "Bentley"
+   },
+   {
+    "name": "Maserati",
+    "aliases": [],
+    "wiki": "Maserati"
+   },
+   {
+    "name": "Aston Martin",
+    "aliases": [],
+    "wiki": "Aston Martin"
+   },
+   {
+    "name": "Porsche",
+    "aliases": [],
+    "wiki": "Porsche"
+   },
+   {
+    "name": "Mercedes-Benz",
+    "aliases": [
+     "Mercedes"
+    ],
+    "wiki": "Mercedes-Benz"
+   },
+   {
+    "name": "BMW",
+    "aliases": [],
+    "wiki": "BMW"
+   },
+   {
+    "name": "Bugatti",
+    "aliases": [],
+    "wiki": "Bugatti"
+   },
+   {
+    "name": "Maybach",
+    "aliases": [],
+    "wiki": "Maybach"
+   },
+   {
+    "name": "Moncler",
+    "aliases": [],
+    "wiki": "Moncler"
+   },
+   {
+    "name": "Céline",
+    "aliases": [
+     "Celine"
+    ],
+    "wiki": "Celine (brand)"
+   },
+   {
+    "name": "Loewe",
+    "aliases": [],
+    "wiki": "Loewe (fashion brand)"
+   },
+   {
+    "name": "Bottega Veneta",
+    "aliases": [],
+    "wiki": "Bottega Veneta"
+   },
+   {
+    "name": "Salvatore Ferragamo",
+    "aliases": [
+     "Ferragamo"
+    ],
+    "wiki": "Salvatore Ferragamo (company)"
+   },
+   {
+    "name": "Tom Ford",
+    "aliases": [],
+    "wiki": "Tom Ford (brand)"
+   },
+   {
+    "name": "Dolce & Gabbana",
+    "aliases": [
+     "D&G",
+     "Dolce and Gabbana"
+    ],
+    "wiki": "Dolce & Gabbana"
+   },
+   {
+    "name": "Coach",
+    "aliases": [],
+    "wiki": "Coach New York"
+   },
+   {
+    "name": "Michael Kors",
+    "aliases": [],
+    "wiki": "Capri Holdings"
+   },
+   {
+    "name": "Kate Spade",
+    "aliases": [
+     "Kate Spade New York"
+    ],
+    "wiki": "Kate Spade New York"
+   },
+   {
+    "name": "Tory Burch",
+    "aliases": [],
+    "wiki": "Tory Burch"
+   },
+   {
+    "name": "Mulberry",
+    "aliases": [],
+    "wiki": "Mulberry Group"
+   },
+   {
+    "name": "Jimmy Choo",
+    "aliases": [],
+    "wiki": "Jimmy Choo (fashion house)"
+   },
+   {
+    "name": "Christian Louboutin",
+    "aliases": [
+     "Louboutin"
+    ],
+    "wiki": "Christian Louboutin"
+   },
+   {
+    "name": "Manolo Blahnik",
+    "aliases": [],
+    "wiki": "Manolo Blahnik"
+   },
+   {
+    "name": "Stella McCartney",
+    "aliases": [],
+    "wiki": "Stella McCartney"
+   },
+   {
+    "name": "Alexander McQueen",
+    "aliases": [],
+    "wiki": "Alexander McQueen (fashion house)"
+   },
+   {
+    "name": "Off-White",
+    "aliases": [],
+    "wiki": "Shades of white"
+   },
+   {
+    "name": "Chloé",
+    "aliases": [
+     "Chloe"
+    ],
+    "wiki": "Chloé"
+   },
+   {
+    "name": "Lanvin",
+    "aliases": [],
+    "wiki": "Lanvin"
+   },
+   {
+    "name": "Kenzo",
+    "aliases": [],
+    "wiki": "Kenzo (brand)"
+   },
+   {
+    "name": "Balmain",
+    "aliases": [],
+    "wiki": "Balmain (fashion house)"
+   },
+   {
+    "name": "Hugo Boss",
+    "aliases": [
+     "Boss"
+    ],
+    "wiki": "Hugo Boss"
+   },
+   {
+    "name": "Berluti",
+    "aliases": [],
+    "wiki": "Berluti"
+   },
+   {
+    "name": "Loro Piana",
+    "aliases": [],
+    "wiki": "Loro Piana"
+   },
+   {
+    "name": "Brunello Cucinelli",
+    "aliases": [],
+    "wiki": "Brunello Cucinelli"
+   },
+   {
+    "name": "Zegna",
+    "aliases": [
+     "Ermenegildo Zegna"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Canada Goose",
+    "aliases": [],
+    "wiki": "Canada goose"
+   },
+   {
+    "name": "TAG Heuer",
+    "aliases": [],
+    "wiki": "TAG Heuer"
+   },
+   {
+    "name": "Breitling",
+    "aliases": [],
+    "wiki": "Breitling SA"
+   },
+   {
+    "name": "IWC",
+    "aliases": [
+     "IWC Schaffhausen"
+    ],
+    "wiki": "IWC Schaffhausen"
+   },
+   {
+    "name": "Jaeger-LeCoultre",
+    "aliases": [
+     "JLC"
+    ],
+    "wiki": "Jaeger-LeCoultre"
+   },
+   {
+    "name": "Vacheron Constantin",
+    "aliases": [],
+    "wiki": "Vacheron Constantin"
+   },
+   {
+    "name": "Richard Mille",
+    "aliases": [],
+    "wiki": "Richard Mille"
+   },
+   {
+    "name": "Hublot",
+    "aliases": [],
+    "wiki": "Hublot"
+   },
+   {
+    "name": "Chopard",
+    "aliases": [],
+    "wiki": "Chopard"
+   },
+   {
+    "name": "Van Cleef & Arpels",
+    "aliases": [],
+    "wiki": "Van Cleef & Arpels"
+   },
+   {
+    "name": "Harry Winston",
+    "aliases": [],
+    "wiki": "Harry Winston, Inc."
+   },
+   {
+    "name": "Graff",
+    "aliases": [],
+    "wiki": "Graff (jewellers)"
+   },
+   {
+    "name": "Mikimoto",
+    "aliases": [],
+    "wiki": "Mikimoto"
+   },
+   {
+    "name": "Montblanc",
+    "aliases": [
+     "Mont Blanc"
+    ],
+    "wiki": "Montblanc (company)"
+   },
+   {
+    "name": "Dunhill",
+    "aliases": [
+     "Alfred Dunhill"
+    ],
+    "wiki": "Alfred Dunhill"
+   },
+   {
+    "name": "Goyard",
+    "aliases": [],
+    "wiki": "Goyard"
+   },
+   {
+    "name": "Longchamp",
+    "aliases": [],
+    "wiki": "Longchamp (company)"
+   },
+   {
+    "name": "Moët & Chandon",
+    "aliases": [
+     "Moet",
+     "Moët"
+    ],
+    "wiki": "Moët & Chandon"
+   },
+   {
+    "name": "Dom Pérignon",
+    "aliases": [
+     "Dom Perignon"
+    ],
+    "wiki": "Dom Pérignon"
+   },
+   {
+    "name": "Veuve Clicquot",
+    "aliases": [],
+    "wiki": "Veuve Clicquot"
+   },
+   {
+    "name": "Hennessy",
+    "aliases": [],
+    "wiki": "Hennessy"
+   },
+   {
+    "name": "Rémy Martin",
+    "aliases": [
+     "Remy Martin"
+    ],
+    "wiki": "Rémy Martin"
+   },
+   {
+    "name": "Lexus",
+    "aliases": [],
+    "wiki": "Lexus"
+   },
+   {
+    "name": "Land Rover",
+    "aliases": [],
+    "wiki": "Land Rover"
+   },
+   {
+    "name": "Jaguar",
+    "aliases": [],
+    "wiki": "Jaguar Cars"
+   },
+   {
+    "name": "Four Seasons",
+    "aliases": [
+     "Four Seasons Hotels"
+    ],
+    "wiki": "Four Seasons Hotels and Resorts"
+   },
+   {
+    "name": "Ritz-Carlton",
+    "aliases": [
+     "Ritz Carlton"
+    ],
+    "wiki": "The Ritz-Carlton Hotel Company"
+   },
+   {
+    "name": "Waldorf Astoria",
+    "aliases": [],
+    "wiki": "Waldorf Astoria Hotels & Resorts"
+   },
+   {
+    "name": "Mandarin Oriental",
+    "aliases": [],
+    "wiki": "Mandarin Oriental Hotel Group"
+   },
+   {
+    "name": "Bang & Olufsen",
+    "aliases": [
+     "B&O"
+    ],
+    "wiki": "Bang & Olufsen"
+   },
+   {
+    "name": "Swarovski",
+    "aliases": [],
+    "wiki": "Swarovski"
+   },
+   {
+    "name": "Lalique",
+    "aliases": [],
+    "wiki": "Lalique"
+   },
+   {
+    "name": "Baccarat",
+    "aliases": [],
+    "wiki": "Baccarat (company)"
+   },
+   {
+    "name": "Tumi",
+    "aliases": [],
+    "wiki": "Tumi Inc."
+   },
+   {
+    "name": "Rimowa",
+    "aliases": [],
+    "wiki": "Rimowa"
+   },
+   {
+    "name": "Bally",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Max Mara",
+    "aliases": [],
+    "wiki": "Max Mara"
+   },
+   {
+    "name": "Miu Miu",
+    "aliases": [],
+    "wiki": "Miu Miu"
+   },
+   {
+    "name": "Marc Jacobs",
+    "aliases": [],
+    "wiki": "Marc Jacobs"
+   },
+   {
+    "name": "Diane von Furstenberg",
+    "aliases": [
+     "DVF"
+    ],
+    "wiki": "Diane von Fürstenberg"
+   },
+   {
+    "name": "Oscar de la Renta",
+    "aliases": [],
+    "wiki": "Oscar de la Renta"
+   },
+   {
+    "name": "Vera Wang",
+    "aliases": [],
+    "wiki": "Vera Wang"
+   },
+   {
+    "name": "Carolina Herrera",
+    "aliases": [],
+    "wiki": "Carolina Herrera"
+   },
+   {
+    "name": "Alexander Wang",
+    "aliases": [],
+    "wiki": "Alexander Wang (designer)"
+   },
+   {
+    "name": "Thom Browne",
+    "aliases": [],
+    "wiki": "Thom Browne"
+   },
+   {
+    "name": "Acne Studios",
+    "aliases": [],
+    "wiki": "Acne Studios"
+   },
+   {
+    "name": "Isabel Marant",
+    "aliases": [],
+    "wiki": "Isabel Marant"
+   },
+   {
+    "name": "Jil Sander",
+    "aliases": [],
+    "wiki": "Jil Sander (company)"
+   },
+   {
+    "name": "Dries Van Noten",
+    "aliases": [],
+    "wiki": "Dries van Noten"
+   },
+   {
+    "name": "Maison Margiela",
+    "aliases": [
+     "Margiela"
+    ],
+    "wiki": "Maison Margiela"
+   },
+   {
+    "name": "Rick Owens",
+    "aliases": [],
+    "wiki": "Rick Owens"
+   },
+   {
+    "name": "Piaget",
+    "aliases": [],
+    "wiki": "Piaget SA"
+   },
+   {
+    "name": "Panerai",
+    "aliases": [],
+    "wiki": "Panerai"
+   },
+   {
+    "name": "Golden Goose",
+    "aliases": [],
+    "wiki": "Golden Goose (company)"
+   },
+   {
+    "name": "Pomellato",
+    "aliases": [],
+    "wiki": "Pomellato"
+   },
+   {
+    "name": "Boucheron",
+    "aliases": [],
+    "wiki": "Boucheron"
+   },
+   {
+    "name": "Chaumet",
+    "aliases": [],
+    "wiki": "Chaumet"
+   },
+   {
+    "name": "Tod's",
+    "aliases": [
+     "Tods"
+    ],
+    "wiki": "Tod's"
+   },
+   {
+    "name": "Missoni",
+    "aliases": [],
+    "wiki": "Missoni"
+   },
+   {
+    "name": "Pucci",
+    "aliases": [
+     "Emilio Pucci"
+    ],
+    "wiki": "Emilio Pucci"
+   },
+   {
+    "name": "Roberto Cavalli",
+    "aliases": [],
+    "wiki": "Roberto Cavalli"
+   },
+   {
+    "name": "Moschino",
+    "aliases": [],
+    "wiki": "Moschino"
+   },
+   {
+    "name": "Pagani",
+    "aliases": [],
+    "wiki": "Pagani Automobili"
+   },
+   {
+    "name": "Koenigsegg",
+    "aliases": [],
+    "wiki": "Koenigsegg"
+   },
+   {
+    "name": "McLaren",
+    "aliases": [],
+    "wiki": "McLaren Automotive"
+   },
+   {
+    "name": "Cadillac",
+    "aliases": [],
+    "wiki": "Cadillac"
+   },
+   {
+    "name": "Steinway & Sons",
+    "aliases": [
+     "Steinway"
+    ],
+    "wiki": "Steinway & Sons"
+   }
+  ]
+ },
+ "Name a sneaker brand": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Nike",
+    "aliases": [],
+    "wiki": "Nike, Inc."
+   },
+   {
+    "name": "Adidas",
+    "aliases": [],
+    "wiki": "Adidas"
+   },
+   {
+    "name": "Puma",
+    "aliases": [],
+    "wiki": "Puma (brand)"
+   },
+   {
+    "name": "Reebok",
+    "aliases": [],
+    "wiki": "Reebok"
+   },
+   {
+    "name": "New Balance",
+    "aliases": [],
+    "wiki": "New Balance"
+   },
+   {
+    "name": "Converse",
+    "aliases": [],
+    "wiki": "Converse (brand)"
+   },
+   {
+    "name": "Vans",
+    "aliases": [],
+    "wiki": "Vans"
+   },
+   {
+    "name": "Jordan",
+    "aliases": [
+     "Air Jordan",
+     "Jordan Brand"
+    ],
+    "wiki": "Air Jordan"
+   },
+   {
+    "name": "Asics",
+    "aliases": [],
+    "wiki": "Asics"
+   },
+   {
+    "name": "Fila",
+    "aliases": [],
+    "wiki": "Fila"
+   },
+   {
+    "name": "Skechers",
+    "aliases": [],
+    "wiki": "Skechers"
+   },
+   {
+    "name": "Under Armour",
+    "aliases": [],
+    "wiki": "Under Armour"
+   },
+   {
+    "name": "Saucony",
+    "aliases": [],
+    "wiki": "Saucony"
+   },
+   {
+    "name": "Hoka",
+    "aliases": [
+     "Hoka One One"
+    ],
+    "wiki": "Hoka"
+   },
+   {
+    "name": "On",
+    "aliases": [
+     "On Running"
+    ],
+    "wiki": "On (company)"
+   },
+   {
+    "name": "Brooks",
+    "aliases": [
+     "Brooks Running"
+    ],
+    "wiki": "Brooks Sports"
+   },
+   {
+    "name": "Mizuno",
+    "aliases": [],
+    "wiki": "Mizuno"
+   },
+   {
+    "name": "Diadora",
+    "aliases": [],
+    "wiki": "Diadora"
+   },
+   {
+    "name": "K-Swiss",
+    "aliases": [
+     "KSwiss"
+    ],
+    "wiki": "K-Swiss"
+   },
+   {
+    "name": "Le Coq Sportif",
+    "aliases": [],
+    "wiki": "Le Coq Sportif"
+   },
+   {
+    "name": "Umbro",
+    "aliases": [],
+    "wiki": "Umbro"
+   },
+   {
+    "name": "Lotto",
+    "aliases": [
+     "Lotto Sport Italia"
+    ],
+    "wiki": "Lotto Sport Italia"
+   },
+   {
+    "name": "Onitsuka Tiger",
+    "aliases": [],
+    "wiki": "Onitsuka Tiger"
+   },
+   {
+    "name": "Yeezy",
+    "aliases": [],
+    "wiki": "Yeezy (company)"
+   },
+   {
+    "name": "Veja",
+    "aliases": [],
+    "wiki": "Veja (brand)"
+   },
+   {
+    "name": "Common Projects",
+    "aliases": [],
+    "wiki": "Common Projects"
+   },
+   {
+    "name": "Golden Goose",
+    "aliases": [],
+    "wiki": "Golden Goose (company)"
+   },
+   {
+    "name": "Balenciaga",
+    "aliases": [],
+    "wiki": "Balenciaga"
+   },
+   {
+    "name": "Keds",
+    "aliases": [],
+    "wiki": "Keds"
+   },
+   {
+    "name": "Ellesse",
+    "aliases": [],
+    "wiki": "Ellesse"
+   },
+   {
+    "name": "Kappa",
+    "aliases": [],
+    "wiki": "Kappa (brand)"
+   },
+   {
+    "name": "Hi-Tec",
+    "aliases": [],
+    "wiki": "Hi-Tec"
+   },
+   {
+    "name": "Etonic",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Anta",
+    "aliases": [
+     "Anta Sports"
+    ],
+    "wiki": "Anta Sports"
+   },
+   {
+    "name": "Li-Ning",
+    "aliases": [
+     "Li Ning"
+    ],
+    "wiki": "Li-Ning"
+   },
+   {
+    "name": "Peak",
+    "aliases": [
+     "Peak Sport Products"
+    ],
+    "wiki": "Peak Sport Products"
+   },
+   {
+    "name": "Salomon",
+    "aliases": [],
+    "wiki": "Salomon Group"
+   },
+   {
+    "name": "Merrell",
+    "aliases": [],
+    "wiki": "Merrell (company)"
+   },
+   {
+    "name": "Altra",
+    "aliases": [],
+    "wiki": "Altra Running"
+   },
+   {
+    "name": "Karhu",
+    "aliases": [],
+    "wiki": "Karhu (sports brand)"
+   },
+   {
+    "name": "Autry",
+    "aliases": [],
+    "wiki": "Autry"
+   },
+   {
+    "name": "Axel Arigato",
+    "aliases": [],
+    "wiki": "Axel Arigato"
+   },
+   {
+    "name": "Supra",
+    "aliases": [],
+    "wiki": "Supra (footwear brand)"
+   },
+   {
+    "name": "DC Shoes",
+    "aliases": [
+     "DC"
+    ],
+    "wiki": "DC Shoes"
+   },
+   {
+    "name": "Etnies",
+    "aliases": [],
+    "wiki": "Etnies"
+   },
+   {
+    "name": "Globe",
+    "aliases": [],
+    "wiki": "Globe International"
+   },
+   {
+    "name": "Emerica",
+    "aliases": [],
+    "wiki": "Sole Technology"
+   },
+   {
+    "name": "Lakai",
+    "aliases": [],
+    "wiki": "Lakai Limited Footwear"
+   },
+   {
+    "name": "Feiyue",
+    "aliases": [],
+    "wiki": "Feiyue"
+   },
+   {
+    "name": "Warrior",
+    "aliases": [],
+    "wiki": "Warrior (shoes)"
+   },
+   {
+    "name": "Palladium",
+    "aliases": [],
+    "wiki": "Palladium Boots"
+   },
+   {
+    "name": "Superga",
+    "aliases": [],
+    "wiki": "Superga"
+   },
+   {
+    "name": "Gola",
+    "aliases": [],
+    "wiki": "Gola (brand)"
+   },
+   {
+    "name": "Ewing Athletics",
+    "aliases": [],
+    "wiki": "Ewing Athletics"
+   },
+   {
+    "name": "LA Gear",
+    "aliases": [],
+    "wiki": "LA Gear"
+   },
+   {
+    "name": "British Knights",
+    "aliases": [],
+    "wiki": "British Knights"
+   },
+   {
+    "name": "Allbirds",
+    "aliases": [],
+    "wiki": "Allbirds"
+   },
+   {
+    "name": "Hummel",
+    "aliases": [],
+    "wiki": "Hummel International"
+   },
+   {
+    "name": "Joma",
+    "aliases": [],
+    "wiki": "Joma"
+   },
+   {
+    "name": "Kelme",
+    "aliases": [],
+    "wiki": "Kelme (company)"
+   },
+   {
+    "name": "Tretorn",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Pro-Keds",
+    "aliases": [],
+    "wiki": "Keds"
+   },
+   {
+    "name": "Y-3",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Nobull",
+    "aliases": [],
+    "wiki": "Nobull"
+   },
+   {
+    "name": "Inov-8",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Topo Athletic",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Avia",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Pony",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Munich",
+    "aliases": [],
+    "wiki": "Munich"
+   },
+   {
+    "name": "Bape",
+    "aliases": [
+     "A Bathing Ape"
+    ],
+    "wiki": "A Bathing Ape"
+   }
+  ]
+ },
+ "Name a toy company": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Mattel",
+    "aliases": [],
+    "wiki": "Mattel"
+   },
+   {
+    "name": "Hasbro",
+    "aliases": [],
+    "wiki": "Hasbro"
+   },
+   {
+    "name": "Lego",
+    "aliases": [
+     "LEGO Group"
+    ],
+    "wiki": "The Lego Group"
+   },
+   {
+    "name": "Fisher-Price",
+    "aliases": [],
+    "wiki": "Fisher-Price"
+   },
+   {
+    "name": "Playmobil",
+    "aliases": [],
+    "wiki": "Playmobil"
+   },
+   {
+    "name": "Bandai",
+    "aliases": [
+     "Bandai Namco"
+    ],
+    "wiki": "Bandai"
+   },
+   {
+    "name": "Tomy",
+    "aliases": [
+     "Takara Tomy"
+    ],
+    "wiki": "Tomy"
+   },
+   {
+    "name": "Funko",
+    "aliases": [],
+    "wiki": "Funko"
+   },
+   {
+    "name": "Spin Master",
+    "aliases": [],
+    "wiki": "Spin Master"
+   },
+   {
+    "name": "MGA Entertainment",
+    "aliases": [
+     "MGA"
+    ],
+    "wiki": "MGA Entertainment"
+   },
+   {
+    "name": "Jakks Pacific",
+    "aliases": [
+     "JAKKS"
+    ],
+    "wiki": "Jakks Pacific"
+   },
+   {
+    "name": "Melissa & Doug",
+    "aliases": [],
+    "wiki": "Melissa & Doug"
+   },
+   {
+    "name": "Ravensburger",
+    "aliases": [],
+    "wiki": "Ravensburger"
+   },
+   {
+    "name": "Mega Bloks",
+    "aliases": [
+     "Mega Brands"
+    ],
+    "wiki": "Mega Brands"
+   },
+   {
+    "name": "K'Nex",
+    "aliases": [
+     "Knex"
+    ],
+    "wiki": "K'Nex"
+   },
+   {
+    "name": "Little Tikes",
+    "aliases": [],
+    "wiki": "Little Tikes"
+   },
+   {
+    "name": "Radio Flyer",
+    "aliases": [],
+    "wiki": "Radio Flyer"
+   },
+   {
+    "name": "Crayola",
+    "aliases": [],
+    "wiki": "Crayola"
+   },
+   {
+    "name": "Ty",
+    "aliases": [
+     "Ty Inc."
+    ],
+    "wiki": "Ty (company)"
+   },
+   {
+    "name": "Build-A-Bear Workshop",
+    "aliases": [
+     "Build-A-Bear"
+    ],
+    "wiki": "Build-A-Bear Workshop"
+   },
+   {
+    "name": "Steiff",
+    "aliases": [],
+    "wiki": "Steiff"
+   },
+   {
+    "name": "Schleich",
+    "aliases": [],
+    "wiki": "Schleich"
+   },
+   {
+    "name": "VTech",
+    "aliases": [],
+    "wiki": "VTech"
+   },
+   {
+    "name": "LeapFrog",
+    "aliases": [],
+    "wiki": "LeapFrog Enterprises"
+   },
+   {
+    "name": "Matchbox",
+    "aliases": [],
+    "wiki": "Matchbox (brand)"
+   },
+   {
+    "name": "Hornby",
+    "aliases": [],
+    "wiki": "Hornby Railways"
+   },
+   {
+    "name": "Lionel",
+    "aliases": [],
+    "wiki": "Lionel, LLC"
+   },
+   {
+    "name": "Bachmann",
+    "aliases": [],
+    "wiki": "Bachmann Industries"
+   },
+   {
+    "name": "Revell",
+    "aliases": [],
+    "wiki": "Revell"
+   },
+   {
+    "name": "Tamiya",
+    "aliases": [],
+    "wiki": "Tamiya Corporation"
+   },
+   {
+    "name": "Meccano",
+    "aliases": [],
+    "wiki": "Meccano"
+   },
+   {
+    "name": "Kenner",
+    "aliases": [],
+    "wiki": "Kenner Products"
+   },
+   {
+    "name": "Milton Bradley",
+    "aliases": [
+     "Milton Bradley Company"
+    ],
+    "wiki": "Milton Bradley Company"
+   },
+   {
+    "name": "Parker Brothers",
+    "aliases": [],
+    "wiki": "Parker Brothers"
+   },
+   {
+    "name": "Tyco Toys",
+    "aliases": [
+     "Tyco"
+    ],
+    "wiki": "Tyco Toys"
+   },
+   {
+    "name": "Coleco",
+    "aliases": [],
+    "wiki": "Coleco"
+   },
+   {
+    "name": "Ideal Toy Company",
+    "aliases": [
+     "Ideal"
+    ],
+    "wiki": "Ideal Toy Company"
+   },
+   {
+    "name": "Playskool",
+    "aliases": [],
+    "wiki": "Playskool"
+   },
+   {
+    "name": "Zuru",
+    "aliases": [],
+    "wiki": "Zuru (company)"
+   },
+   {
+    "name": "Basic Fun",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Jazwares",
+    "aliases": [],
+    "wiki": "Jazwares"
+   },
+   {
+    "name": "Moose Toys",
+    "aliases": [],
+    "wiki": "Moose Toys"
+   },
+   {
+    "name": "Hape",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Brio",
+    "aliases": [],
+    "wiki": "Brio (company)"
+   },
+   {
+    "name": "Bruder",
+    "aliases": [],
+    "wiki": "Bruder (toy manufacturer)"
+   },
+   {
+    "name": "Wham-O",
+    "aliases": [
+     "Whamo"
+    ],
+    "wiki": "Wham-O"
+   },
+   {
+    "name": "Learning Resources",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Thames & Kosmos",
+    "aliases": [],
+    "wiki": "Thames & Kosmos"
+   },
+   {
+    "name": "Mega Construx",
+    "aliases": [],
+    "wiki": "Mega Brands"
+   },
+   {
+    "name": "Epoch",
+    "aliases": [],
+    "wiki": "Epoch Co."
+   },
+   {
+    "name": "Gund",
+    "aliases": [],
+    "wiki": "Gund"
+   },
+   {
+    "name": "Kidrobot",
+    "aliases": [],
+    "wiki": "Kidrobot"
+   },
+   {
+    "name": "Mezco Toyz",
+    "aliases": [],
+    "wiki": "Mezco Toyz"
+   },
+   {
+    "name": "Hot Toys",
+    "aliases": [],
+    "wiki": "Hot Toys"
+   },
+   {
+    "name": "Sideshow Collectibles",
+    "aliases": [],
+    "wiki": "Sideshow Collectibles"
+   },
+   {
+    "name": "McFarlane Toys",
+    "aliases": [],
+    "wiki": "McFarlane Toys"
+   },
+   {
+    "name": "NECA",
+    "aliases": [],
+    "wiki": "National Entertainment Collectibles Association"
+   },
+   {
+    "name": "Playmates Toys",
+    "aliases": [],
+    "wiki": "Playmates Toys"
+   },
+   {
+    "name": "Lanard Toys",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Buddy L",
+    "aliases": [],
+    "wiki": "Buddy L"
+   },
+   {
+    "name": "Marx Toys",
+    "aliases": [
+     "Louis Marx and Company"
+    ],
+    "wiki": "Louis Marx and Company"
+   },
+   {
+    "name": "Tootsietoy",
+    "aliases": [],
+    "wiki": "TootsieToy"
+   },
+   {
+    "name": "Toys R Us",
+    "aliases": [
+     "Toys \"R\" Us"
+    ],
+    "wiki": "Toys \"R\" Us"
+   },
+   {
+    "name": "FAO Schwarz",
+    "aliases": [],
+    "wiki": "FAO Schwarz"
+   },
+   {
+    "name": "American Girl",
+    "aliases": [],
+    "wiki": "American Girl"
+   },
+   {
+    "name": "Original Appalachian Artworks",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Cepia",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "WowWee",
+    "aliases": [],
+    "wiki": "WowWee"
+   },
+   {
+    "name": "Sphero",
+    "aliases": [],
+    "wiki": "Sphero"
+   },
+   {
+    "name": "Wonder Workshop",
+    "aliases": [],
+    "wiki": "Wonder Workshop"
+   },
+   {
+    "name": "Schylling",
+    "aliases": [],
+    "wiki": "NeeDoh"
+   },
+   {
+    "name": "Janod",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Djeco",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Haba",
+    "aliases": [],
+    "wiki": "Habermaaß"
+   },
+   {
+    "name": "Goki",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Plan Toys",
+    "aliases": [],
+    "wiki": "Plan Toys"
+   },
+   {
+    "name": "Uncle Milton",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Poof-Slinky",
+    "aliases": [],
+    "wiki": "Slinky"
+   },
+   {
+    "name": "James Industries",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Smart Games",
+    "aliases": [],
+    "wiki": "SmartGames"
+   },
+   {
+    "name": "Bburago",
+    "aliases": [],
+    "wiki": "Bburago"
+   },
+   {
+    "name": "Maisto",
+    "aliases": [],
+    "wiki": "Maisto"
+   },
+   {
+    "name": "Siku",
+    "aliases": [],
+    "wiki": "Siku Toys"
+   },
+   {
+    "name": "Corgi Toys",
+    "aliases": [
+     "Corgi"
+    ],
+    "wiki": "Corgi Toys"
+   },
+   {
+    "name": "Dinky Toys",
+    "aliases": [
+     "Dinky"
+    ],
+    "wiki": "Dinky Toys"
+   },
+   {
+    "name": "Britains",
+    "aliases": [],
+    "wiki": "Britains"
+   },
+   {
+    "name": "Airfix",
+    "aliases": [],
+    "wiki": "Airfix"
+   },
+   {
+    "name": "Subbuteo",
+    "aliases": [],
+    "wiki": "Subbuteo"
+   },
+   {
+    "name": "Scalextric",
+    "aliases": [],
+    "wiki": "Scalextric"
+   },
+   {
+    "name": "Giochi Preziosi",
+    "aliases": [],
+    "wiki": "Giochi Preziosi"
+   },
+   {
+    "name": "Famosa",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Simba Dickie Group",
+    "aliases": [
+     "Simba"
+    ],
+    "wiki": "Simba Dickie Group"
+   },
+   {
+    "name": "Dickie Toys",
+    "aliases": [],
+    "wiki": "Simba Dickie Group"
+   },
+   {
+    "name": "Cobi",
+    "aliases": [],
+    "wiki": "Cobi (building blocks)"
+   }
+  ]
+ },
+ "Name a famous mascot": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Ronald McDonald",
+    "aliases": [],
+    "wiki": "Ronald McDonald"
+   },
+   {
+    "name": "Mickey Mouse",
+    "aliases": [],
+    "wiki": "Mickey Mouse"
+   },
+   {
+    "name": "Tony the Tiger",
+    "aliases": [],
+    "wiki": "Tony the Tiger"
+   },
+   {
+    "name": "Colonel Sanders",
+    "aliases": [],
+    "wiki": "Colonel Sanders"
+   },
+   {
+    "name": "Mr. Peanut",
+    "aliases": [
+     "Mister Peanut"
+    ],
+    "wiki": "Mr. Peanut"
+   },
+   {
+    "name": "Michelin Man",
+    "aliases": [
+     "Bibendum",
+     "Bib"
+    ],
+    "wiki": "Michelin Man"
+   },
+   {
+    "name": "Pillsbury Doughboy",
+    "aliases": [
+     "Poppin' Fresh",
+     "Doughboy"
+    ],
+    "wiki": "Pillsbury Doughboy"
+   },
+   {
+    "name": "Energizer Bunny",
+    "aliases": [
+     "Duracell Bunny"
+    ],
+    "wiki": "Energizer Bunny"
+   },
+   {
+    "name": "Geico Gecko",
+    "aliases": [
+     "Gecko",
+     "The Gecko"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Kool-Aid Man",
+    "aliases": [
+     "Kool Aid Man"
+    ],
+    "wiki": "Kool-Aid Man"
+   },
+   {
+    "name": "Jolly Green Giant",
+    "aliases": [
+     "Green Giant"
+    ],
+    "wiki": "Green Giant"
+   },
+   {
+    "name": "Cap'n Crunch",
+    "aliases": [
+     "Captain Crunch"
+    ],
+    "wiki": "Cap'n Crunch"
+   },
+   {
+    "name": "Trix Rabbit",
+    "aliases": [
+     "Trix"
+    ],
+    "wiki": "Trix (cereal)"
+   },
+   {
+    "name": "Lucky the Leprechaun",
+    "aliases": [
+     "Lucky Charms Leprechaun"
+    ],
+    "wiki": "Lucky Charms"
+   },
+   {
+    "name": "Snap, Crackle and Pop",
+    "aliases": [
+     "Snap Crackle Pop"
+    ],
+    "wiki": "Snap, Crackle and Pop"
+   },
+   {
+    "name": "Chester Cheetah",
+    "aliases": [],
+    "wiki": "Chester Cheetah"
+   },
+   {
+    "name": "Mr. Clean",
+    "aliases": [
+     "Mister Clean"
+    ],
+    "wiki": "Mr. Clean"
+   },
+   {
+    "name": "Betty Crocker",
+    "aliases": [],
+    "wiki": "Betty Crocker"
+   },
+   {
+    "name": "Wendy",
+    "aliases": [
+     "Wendy's Girl"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Burger King",
+    "aliases": [
+     "The King",
+     "The Burger King"
+    ],
+    "wiki": "Burger King"
+   },
+   {
+    "name": "Jack",
+    "aliases": [
+     "Jack in the Box"
+    ],
+    "wiki": "Jack Box"
+   },
+   {
+    "name": "Noid",
+    "aliases": [
+     "The Noid"
+    ],
+    "wiki": "The Noid"
+   },
+   {
+    "name": "Mr. Monopoly",
+    "aliases": [
+     "Rich Uncle Pennybags",
+     "Uncle Pennybags",
+     "Monopoly Man"
+    ],
+    "wiki": "Mr. Monopoly"
+   },
+   {
+    "name": "Smokey Bear",
+    "aliases": [
+     "Smokey the Bear",
+     "Smokey"
+    ],
+    "wiki": "Smokey Bear"
+   },
+   {
+    "name": "McGruff the Crime Dog",
+    "aliases": [
+     "McGruff"
+    ],
+    "wiki": "McGruff the Crime Dog"
+   },
+   {
+    "name": "Pikachu",
+    "aliases": [],
+    "wiki": "Pikachu"
+   },
+   {
+    "name": "Mario",
+    "aliases": [],
+    "wiki": "Mario"
+   },
+   {
+    "name": "Sonic the Hedgehog",
+    "aliases": [
+     "Sonic"
+    ],
+    "wiki": "Sonic the Hedgehog"
+   },
+   {
+    "name": "Hello Kitty",
+    "aliases": [],
+    "wiki": "Hello Kitty"
+   },
+   {
+    "name": "Kumamon",
+    "aliases": [],
+    "wiki": "Kumamon"
+   },
+   {
+    "name": "Bob's Big Boy",
+    "aliases": [
+     "Big Boy"
+    ],
+    "wiki": "Big Boy Restaurants"
+   },
+   {
+    "name": "Julius Pringles",
+    "aliases": [
+     "Pringles Man",
+     "Mr. Pringles"
+    ],
+    "wiki": "Pringles"
+   },
+   {
+    "name": "Sun-Maid Girl",
+    "aliases": [],
+    "wiki": "Sun-Maid"
+   },
+   {
+    "name": "Quaker Oats Man",
+    "aliases": [
+     "Quaker Man"
+    ],
+    "wiki": "Quaker Oats Company"
+   },
+   {
+    "name": "Land O'Lakes Maiden",
+    "aliases": [
+     "Mia"
+    ],
+    "wiki": "Land O'Lakes"
+   },
+   {
+    "name": "Aflac Duck",
+    "aliases": [
+     "Aflac"
+    ],
+    "wiki": "Aflac"
+   },
+   {
+    "name": "Clippy",
+    "aliases": [
+     "Clippit"
+    ],
+    "wiki": "Office Assistant"
+   },
+   {
+    "name": "Tux",
+    "aliases": [],
+    "wiki": "Tux (mascot)"
+   },
+   {
+    "name": "Duo",
+    "aliases": [
+     "Duolingo Owl",
+     "Duolingo"
+    ],
+    "wiki": "Duolingo"
+   },
+   {
+    "name": "Octocat",
+    "aliases": [
+     "GitHub Octocat"
+    ],
+    "wiki": "GitHub"
+   },
+   {
+    "name": "Phillie Phanatic",
+    "aliases": [
+     "Phanatic"
+    ],
+    "wiki": "Phillie Phanatic"
+   },
+   {
+    "name": "Gritty",
+    "aliases": [],
+    "wiki": "Gritty"
+   },
+   {
+    "name": "Mr. Met",
+    "aliases": [],
+    "wiki": "Mr. Met"
+   },
+   {
+    "name": "Benny the Bull",
+    "aliases": [
+     "Benny"
+    ],
+    "wiki": "Benny the Bull"
+   },
+   {
+    "name": "Bucky Badger",
+    "aliases": [],
+    "wiki": "Bucky Badger"
+   },
+   {
+    "name": "Charlie the Tuna",
+    "aliases": [],
+    "wiki": "Charlie the Tuna"
+   },
+   {
+    "name": "Speedy Alka-Seltzer",
+    "aliases": [
+     "Speedy"
+    ],
+    "wiki": "Alka-Seltzer"
+   },
+   {
+    "name": "Elsie the Cow",
+    "aliases": [
+     "Elsie"
+    ],
+    "wiki": "Elsie the Cow"
+   },
+   {
+    "name": "Reddy Kilowatt",
+    "aliases": [],
+    "wiki": "Reddy Kilowatt"
+   },
+   {
+    "name": "Joe Camel",
+    "aliases": [],
+    "wiki": "Joe Camel"
+   },
+   {
+    "name": "Marlboro Man",
+    "aliases": [],
+    "wiki": "Marlboro Man"
+   },
+   {
+    "name": "Hamburglar",
+    "aliases": [
+     "The Hamburglar"
+    ],
+    "wiki": "McDonaldland"
+   },
+   {
+    "name": "Grimace",
+    "aliases": [],
+    "wiki": "McDonaldland"
+   },
+   {
+    "name": "Birdie the Early Bird",
+    "aliases": [
+     "Birdie"
+    ],
+    "wiki": "McDonaldland"
+   },
+   {
+    "name": "Mr. Whipple",
+    "aliases": [],
+    "wiki": "Mr. Whipple"
+   },
+   {
+    "name": "Mr. Zip",
+    "aliases": [],
+    "wiki": "Mr. ZIP"
+   },
+   {
+    "name": "Captain Morgan",
+    "aliases": [],
+    "wiki": "Captain Morgan"
+   },
+   {
+    "name": "Count Chocula",
+    "aliases": [
+     "Chocula"
+    ],
+    "wiki": "Monster cereals"
+   },
+   {
+    "name": "Toucan Sam",
+    "aliases": [
+     "Sam the Toucan"
+    ],
+    "wiki": "Toucan Sam"
+   },
+   {
+    "name": "Sugar Bear",
+    "aliases": [
+     "Sugar Crisp Bear"
+    ],
+    "wiki": "Sugar Bear"
+   },
+   {
+    "name": "Cheerios Bee",
+    "aliases": [
+     "Buzz Bee"
+    ],
+    "wiki": "Honey Nut Cheerios"
+   },
+   {
+    "name": "Snuggle Bear",
+    "aliases": [
+     "Snuggle"
+    ],
+    "wiki": "Snuggle"
+   },
+   {
+    "name": "Chuck E. Cheese",
+    "aliases": [
+     "Chuck E."
+    ],
+    "wiki": "Chuck E. Cheese"
+   },
+   {
+    "name": "Vlasic Stork",
+    "aliases": [
+     "Stork"
+    ],
+    "wiki": "Vlasic Pickles"
+   },
+   {
+    "name": "Dig 'Em Frog",
+    "aliases": [
+     "Dig Em"
+    ],
+    "wiki": "Honey Smacks"
+   },
+   {
+    "name": "Nesquik Bunny",
+    "aliases": [
+     "Quicky"
+    ],
+    "wiki": "Nesquik"
+   },
+   {
+    "name": "Flo",
+    "aliases": [
+     "Flo from Progressive"
+    ],
+    "wiki": "Flo (Progressive Insurance)"
+   },
+   {
+    "name": "Android Robot",
+    "aliases": [
+     "Bugdroid",
+     "Android"
+    ],
+    "wiki": "Android (operating system)"
+   },
+   {
+    "name": "Freddie",
+    "aliases": [
+     "Freddie the Chimp"
+    ],
+    "wiki": "Mailchimp"
+   },
+   {
+    "name": "Wally the Green Monster",
+    "aliases": [
+     "Wally"
+    ],
+    "wiki": "Wally the Green Monster"
+   },
+   {
+    "name": "Pac-Man",
+    "aliases": [],
+    "wiki": "Pac-Man"
+   },
+   {
+    "name": "Nipper",
+    "aliases": [
+     "His Master's Voice"
+    ],
+    "wiki": "Nipper"
+   },
+   {
+    "name": "Miss Chiquita",
+    "aliases": [
+     "Chiquita Banana"
+    ],
+    "wiki": "Chiquita"
+   },
+   {
+    "name": "Gerber Baby",
+    "aliases": [],
+    "wiki": "Gerber Products Company"
+   },
+   {
+    "name": "Morton Salt Girl",
+    "aliases": [
+     "Morton Salt Umbrella Girl"
+    ],
+    "wiki": "Morton Salt"
+   },
+   {
+    "name": "Little Debbie",
+    "aliases": [],
+    "wiki": "McKee Foods"
+   },
+   {
+    "name": "Orville Redenbacher",
+    "aliases": [],
+    "wiki": "Orville Redenbacher"
+   },
+   {
+    "name": "Cracker Jack Sailor Jack",
+    "aliases": [
+     "Sailor Jack"
+    ],
+    "wiki": "Cracker Jack"
+   },
+   {
+    "name": "Ernie Keebler",
+    "aliases": [
+     "Keebler Elf",
+     "Keebler Elves"
+    ],
+    "wiki": "Keebler Company"
+   },
+   {
+    "name": "Uncle Ben",
+    "aliases": [],
+    "wiki": "Ben's Original"
+   },
+   {
+    "name": "Aunt Jemima",
+    "aliases": [],
+    "wiki": "Aunt Jemima"
+   },
+   {
+    "name": "Dino",
+    "aliases": [
+     "Sinclair Dino"
+    ],
+    "wiki": "Sinclair Oil Corporation"
+   },
+   {
+    "name": "Mobil Pegasus",
+    "aliases": [
+     "Pegasus"
+    ],
+    "wiki": "Pegasus"
+   },
+   {
+    "name": "Tiger",
+    "aliases": [
+     "Esso Tiger"
+    ],
+    "wiki": "Esso"
+   },
+   {
+    "name": "Spuds MacKenzie",
+    "aliases": [],
+    "wiki": "Spuds MacKenzie"
+   },
+   {
+    "name": "Mr. Yuk",
+    "aliases": [],
+    "wiki": "Mr. Yuk"
+   },
+   {
+    "name": "Taco Bell Chihuahua",
+    "aliases": [
+     "Gidget"
+    ],
+    "wiki": "Taco Bell chihuahua"
+   }
+  ]
+ },
+ "Name a watchmaker": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Rolex",
+    "aliases": [],
+    "wiki": "Rolex"
+   },
+   {
+    "name": "Omega",
+    "aliases": [
+     "Omega Watches"
+    ],
+    "wiki": "Omega SA"
+   },
+   {
+    "name": "Patek Philippe",
+    "aliases": [],
+    "wiki": "Patek Philippe"
+   },
+   {
+    "name": "Audemars Piguet",
+    "aliases": [
+     "AP"
+    ],
+    "wiki": "Audemars Piguet"
+   },
+   {
+    "name": "Cartier",
+    "aliases": [],
+    "wiki": "Cartier (brand)"
+   },
+   {
+    "name": "TAG Heuer",
+    "aliases": [],
+    "wiki": "TAG Heuer"
+   },
+   {
+    "name": "Seiko",
+    "aliases": [],
+    "wiki": "Seiko"
+   },
+   {
+    "name": "Casio",
+    "aliases": [],
+    "wiki": "Casio"
+   },
+   {
+    "name": "Citizen",
+    "aliases": [
+     "Citizen Watch"
+    ],
+    "wiki": "Citizen Watch"
+   },
+   {
+    "name": "Swatch",
+    "aliases": [],
+    "wiki": "Swatch"
+   },
+   {
+    "name": "Breitling",
+    "aliases": [],
+    "wiki": "Breitling SA"
+   },
+   {
+    "name": "IWC",
+    "aliases": [
+     "IWC Schaffhausen"
+    ],
+    "wiki": "IWC Schaffhausen"
+   },
+   {
+    "name": "Tissot",
+    "aliases": [],
+    "wiki": "Tissot"
+   },
+   {
+    "name": "Longines",
+    "aliases": [],
+    "wiki": "Longines"
+   },
+   {
+    "name": "Hublot",
+    "aliases": [],
+    "wiki": "Hublot"
+   },
+   {
+    "name": "Panerai",
+    "aliases": [],
+    "wiki": "Panerai"
+   },
+   {
+    "name": "Richard Mille",
+    "aliases": [],
+    "wiki": "Richard Mille"
+   },
+   {
+    "name": "Vacheron Constantin",
+    "aliases": [],
+    "wiki": "Vacheron Constantin"
+   },
+   {
+    "name": "Jaeger-LeCoultre",
+    "aliases": [
+     "JLC"
+    ],
+    "wiki": "Jaeger-LeCoultre"
+   },
+   {
+    "name": "A. Lange & Söhne",
+    "aliases": [
+     "Lange",
+     "A. Lange and Sohne"
+    ],
+    "wiki": "A. Lange & Söhne"
+   },
+   {
+    "name": "Breguet",
+    "aliases": [
+     "Abraham-Louis Breguet"
+    ],
+    "wiki": "Breguet (brand)"
+   },
+   {
+    "name": "Blancpain",
+    "aliases": [],
+    "wiki": "Blancpain"
+   },
+   {
+    "name": "Zenith",
+    "aliases": [],
+    "wiki": "Zenith (watchmaker)"
+   },
+   {
+    "name": "Tudor",
+    "aliases": [
+     "Tudor Watches"
+    ],
+    "wiki": "Tudor Watches"
+   },
+   {
+    "name": "Grand Seiko",
+    "aliases": [],
+    "wiki": "Grand Seiko"
+   },
+   {
+    "name": "Hamilton",
+    "aliases": [
+     "Hamilton Watch Company"
+    ],
+    "wiki": "Hamilton Watch Company"
+   },
+   {
+    "name": "Bulova",
+    "aliases": [],
+    "wiki": "Bulova"
+   },
+   {
+    "name": "Timex",
+    "aliases": [],
+    "wiki": "Timex Group USA"
+   },
+   {
+    "name": "Fossil",
+    "aliases": [],
+    "wiki": "Fossil Group"
+   },
+   {
+    "name": "Movado",
+    "aliases": [],
+    "wiki": "Movado"
+   },
+   {
+    "name": "Rado",
+    "aliases": [],
+    "wiki": "Rado (watchmaker)"
+   },
+   {
+    "name": "Oris",
+    "aliases": [],
+    "wiki": "Oris"
+   },
+   {
+    "name": "Chopard",
+    "aliases": [],
+    "wiki": "Chopard"
+   },
+   {
+    "name": "Piaget",
+    "aliases": [],
+    "wiki": "Piaget SA"
+   },
+   {
+    "name": "Girard-Perregaux",
+    "aliases": [],
+    "wiki": "Girard-Perregaux"
+   },
+   {
+    "name": "Ulysse Nardin",
+    "aliases": [],
+    "wiki": "Ulysse Nardin"
+   },
+   {
+    "name": "Glashütte Original",
+    "aliases": [
+     "Glashutte Original"
+    ],
+    "wiki": "Glashütte Original"
+   },
+   {
+    "name": "Nomos",
+    "aliases": [
+     "Nomos Glashütte"
+    ],
+    "wiki": "Nomos Glashütte"
+   },
+   {
+    "name": "Junghans",
+    "aliases": [],
+    "wiki": "Junghans"
+   },
+   {
+    "name": "Sinn",
+    "aliases": [],
+    "wiki": "Sinn (watchmaker)"
+   },
+   {
+    "name": "Bell & Ross",
+    "aliases": [],
+    "wiki": "Bell & Ross"
+   },
+   {
+    "name": "Baume & Mercier",
+    "aliases": [],
+    "wiki": "Baume et Mercier"
+   },
+   {
+    "name": "Raymond Weil",
+    "aliases": [],
+    "wiki": "Raymond Weil"
+   },
+   {
+    "name": "Frederique Constant",
+    "aliases": [
+     "Frédérique Constant"
+    ],
+    "wiki": "Frédérique Constant"
+   },
+   {
+    "name": "Maurice Lacroix",
+    "aliases": [],
+    "wiki": "Maurice Lacroix"
+   },
+   {
+    "name": "Victorinox",
+    "aliases": [],
+    "wiki": "Victorinox"
+   },
+   {
+    "name": "Luminox",
+    "aliases": [],
+    "wiki": "Luminox"
+   },
+   {
+    "name": "Invicta",
+    "aliases": [],
+    "wiki": "Invicta Watch Group"
+   },
+   {
+    "name": "Shinola",
+    "aliases": [],
+    "wiki": "Shinola"
+   },
+   {
+    "name": "Daniel Wellington",
+    "aliases": [],
+    "wiki": "Daniel Wellington"
+   },
+   {
+    "name": "MVMT",
+    "aliases": [],
+    "wiki": "MVMT Watches"
+   },
+   {
+    "name": "Skagen",
+    "aliases": [],
+    "wiki": "Skagen Denmark"
+   },
+   {
+    "name": "Orient",
+    "aliases": [
+     "Orient Watch"
+    ],
+    "wiki": "Orient Watch"
+   },
+   {
+    "name": "Bremont",
+    "aliases": [],
+    "wiki": "Bremont"
+   },
+   {
+    "name": "Christopher Ward",
+    "aliases": [],
+    "wiki": "Christopher Ward (watchmaker)"
+   },
+   {
+    "name": "Vostok",
+    "aliases": [],
+    "wiki": "Vostok (watches)"
+   },
+   {
+    "name": "Raketa",
+    "aliases": [],
+    "wiki": "Raketa"
+   },
+   {
+    "name": "Roger Dubuis",
+    "aliases": [],
+    "wiki": "Roger Dubuis"
+   },
+   {
+    "name": "Parmigiani Fleurier",
+    "aliases": [],
+    "wiki": "Parmigiani Fleurier"
+   },
+   {
+    "name": "Franck Muller",
+    "aliases": [],
+    "wiki": "Franck Muller"
+   },
+   {
+    "name": "Corum",
+    "aliases": [],
+    "wiki": "Corum (watchmakers)"
+   },
+   {
+    "name": "F.P. Journe",
+    "aliases": [
+     "FP Journe"
+    ],
+    "wiki": "F. P. Journe"
+   },
+   {
+    "name": "Greubel Forsey",
+    "aliases": [],
+    "wiki": "Greubel Forsey"
+   },
+   {
+    "name": "H. Moser & Cie",
+    "aliases": [
+     "Moser"
+    ],
+    "wiki": "H. Moser & Cie."
+   },
+   {
+    "name": "MB&F",
+    "aliases": [],
+    "wiki": "MB&F"
+   },
+   {
+    "name": "Urwerk",
+    "aliases": [],
+    "wiki": "Finsterforst"
+   },
+   {
+    "name": "Elgin",
+    "aliases": [
+     "Elgin National Watch Company"
+    ],
+    "wiki": "Elgin National Watch Company"
+   },
+   {
+    "name": "Waltham",
+    "aliases": [
+     "Waltham Watch Company"
+    ],
+    "wiki": "Waltham Watch Company"
+   },
+   {
+    "name": "Gruen",
+    "aliases": [],
+    "wiki": "Gruen Watch Company"
+   },
+   {
+    "name": "Heuer",
+    "aliases": [],
+    "wiki": "Heuer"
+   },
+   {
+    "name": "Jacob & Co",
+    "aliases": [
+     "Jacob & Co."
+    ],
+    "wiki": "Jacob & Co"
+   },
+   {
+    "name": "Czapek",
+    "aliases": [],
+    "wiki": "Czapek & Cie"
+   },
+   {
+    "name": "Doxa",
+    "aliases": [],
+    "wiki": "Doxa SA"
+   },
+   {
+    "name": "Hanhart",
+    "aliases": [],
+    "wiki": "Hanhart"
+   },
+   {
+    "name": "Fortis",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Alpina",
+    "aliases": [
+     "Alpina Watches"
+    ],
+    "wiki": "Frédérique Constant"
+   },
+   {
+    "name": "George Daniels",
+    "aliases": [],
+    "wiki": "George Daniels (watchmaker)"
+   },
+   {
+    "name": "John Harrison",
+    "aliases": [],
+    "wiki": "John Harrison"
+   },
+   {
+    "name": "Thomas Tompion",
+    "aliases": [],
+    "wiki": "Thomas Tompion"
+   }
+  ]
+ },
+ "Name a company more than 100 years old": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Coca-Cola",
+    "aliases": [
+     "Coke"
+    ],
+    "wiki": "The Coca-Cola Company"
+   },
+   {
+    "name": "Ford",
+    "aliases": [
+     "Ford Motor Company"
+    ],
+    "wiki": "Ford Motor Company"
+   },
+   {
+    "name": "General Electric",
+    "aliases": [
+     "GE"
+    ],
+    "wiki": "General Electric"
+   },
+   {
+    "name": "IBM",
+    "aliases": [],
+    "wiki": "IBM"
+   },
+   {
+    "name": "Disney",
+    "aliases": [
+     "Walt Disney Company"
+    ],
+    "wiki": "The Walt Disney Company"
+   },
+   {
+    "name": "Procter & Gamble",
+    "aliases": [
+     "P&G"
+    ],
+    "wiki": "Procter & Gamble"
+   },
+   {
+    "name": "Johnson & Johnson",
+    "aliases": [
+     "J&J"
+    ],
+    "wiki": "Johnson & Johnson"
+   },
+   {
+    "name": "Colgate-Palmolive",
+    "aliases": [
+     "Colgate"
+    ],
+    "wiki": "Colgate-Palmolive"
+   },
+   {
+    "name": "Kellogg's",
+    "aliases": [
+     "Kellogg"
+    ],
+    "wiki": "Kellanova"
+   },
+   {
+    "name": "Heinz",
+    "aliases": [
+     "H.J. Heinz"
+    ],
+    "wiki": "Heinz"
+   },
+   {
+    "name": "Nestlé",
+    "aliases": [
+     "Nestle"
+    ],
+    "wiki": "Nestlé"
+   },
+   {
+    "name": "Levi Strauss & Co.",
+    "aliases": [
+     "Levi's",
+     "Levis",
+     "Levi Strauss"
+    ],
+    "wiki": "Levi Strauss & Co."
+   },
+   {
+    "name": "Harley-Davidson",
+    "aliases": [
+     "Harley Davidson"
+    ],
+    "wiki": "Harley-Davidson"
+   },
+   {
+    "name": "General Motors",
+    "aliases": [
+     "GM"
+    ],
+    "wiki": "General Motors"
+   },
+   {
+    "name": "BMW",
+    "aliases": [],
+    "wiki": "BMW"
+   },
+   {
+    "name": "Peugeot",
+    "aliases": [],
+    "wiki": "Peugeot"
+   },
+   {
+    "name": "Renault",
+    "aliases": [],
+    "wiki": "Renault"
+   },
+   {
+    "name": "Fiat",
+    "aliases": [],
+    "wiki": "Fiat"
+   },
+   {
+    "name": "Michelin",
+    "aliases": [],
+    "wiki": "Michelin"
+   },
+   {
+    "name": "Goodyear",
+    "aliases": [
+     "Goodyear Tire and Rubber Company"
+    ],
+    "wiki": "Goodyear Tire and Rubber Company"
+   },
+   {
+    "name": "Firestone",
+    "aliases": [],
+    "wiki": "Firestone (company)"
+   },
+   {
+    "name": "Shell",
+    "aliases": [
+     "Royal Dutch Shell"
+    ],
+    "wiki": "Shell plc"
+   },
+   {
+    "name": "BP",
+    "aliases": [
+     "British Petroleum"
+    ],
+    "wiki": "BP"
+   },
+   {
+    "name": "ExxonMobil",
+    "aliases": [
+     "Exxon",
+     "Exxon Mobil"
+    ],
+    "wiki": "ExxonMobil"
+   },
+   {
+    "name": "Chevron",
+    "aliases": [],
+    "wiki": "Chevron Corporation"
+   },
+   {
+    "name": "Macy's",
+    "aliases": [
+     "Macys"
+    ],
+    "wiki": "Macy's"
+   },
+   {
+    "name": "Harrods",
+    "aliases": [],
+    "wiki": "Harrods"
+   },
+   {
+    "name": "Tiffany & Co.",
+    "aliases": [
+     "Tiffany"
+    ],
+    "wiki": "Tiffany & Co."
+   },
+   {
+    "name": "Cartier",
+    "aliases": [],
+    "wiki": "Cartier (brand)"
+   },
+   {
+    "name": "Louis Vuitton",
+    "aliases": [
+     "LV"
+    ],
+    "wiki": "Louis Vuitton"
+   },
+   {
+    "name": "Hermès",
+    "aliases": [
+     "Hermes"
+    ],
+    "wiki": "Hermès"
+   },
+   {
+    "name": "Gucci",
+    "aliases": [],
+    "wiki": "Gucci"
+   },
+   {
+    "name": "Rolex",
+    "aliases": [],
+    "wiki": "Rolex"
+   },
+   {
+    "name": "Omega",
+    "aliases": [],
+    "wiki": "Omega SA"
+   },
+   {
+    "name": "Patek Philippe",
+    "aliases": [],
+    "wiki": "Patek Philippe"
+   },
+   {
+    "name": "Nintendo",
+    "aliases": [],
+    "wiki": "Nintendo"
+   },
+   {
+    "name": "Kodak",
+    "aliases": [
+     "Eastman Kodak"
+    ],
+    "wiki": "Kodak"
+   },
+   {
+    "name": "Siemens",
+    "aliases": [],
+    "wiki": "Siemens"
+   },
+   {
+    "name": "Bayer",
+    "aliases": [],
+    "wiki": "Bayer"
+   },
+   {
+    "name": "BASF",
+    "aliases": [],
+    "wiki": "BASF"
+   },
+   {
+    "name": "Allianz",
+    "aliases": [],
+    "wiki": "Allianz"
+   },
+   {
+    "name": "Hershey",
+    "aliases": [
+     "The Hershey Company"
+    ],
+    "wiki": "The Hershey Company"
+   },
+   {
+    "name": "Mars",
+    "aliases": [
+     "Mars, Incorporated"
+    ],
+    "wiki": "Mars Inc."
+   },
+   {
+    "name": "Cadbury",
+    "aliases": [],
+    "wiki": "Cadbury"
+   },
+   {
+    "name": "Wrigley",
+    "aliases": [
+     "Wrigley Company"
+    ],
+    "wiki": "Wrigley Company"
+   },
+   {
+    "name": "Campbell's",
+    "aliases": [
+     "Campbell Soup Company"
+    ],
+    "wiki": "Campbell's"
+   },
+   {
+    "name": "Kraft",
+    "aliases": [
+     "Kraft Foods"
+    ],
+    "wiki": "Kraft Foods"
+   },
+   {
+    "name": "Hormel",
+    "aliases": [],
+    "wiki": "Hormel Foods"
+   },
+   {
+    "name": "Anheuser-Busch",
+    "aliases": [
+     "Budweiser"
+    ],
+    "wiki": "Anheuser-Busch"
+   },
+   {
+    "name": "Heineken",
+    "aliases": [],
+    "wiki": "Heineken"
+   },
+   {
+    "name": "Guinness",
+    "aliases": [],
+    "wiki": "Guinness"
+   },
+   {
+    "name": "Jack Daniel's",
+    "aliases": [
+     "Jack Daniels"
+    ],
+    "wiki": "Jack Daniel's"
+   },
+   {
+    "name": "Jim Beam",
+    "aliases": [],
+    "wiki": "Jim Beam"
+   },
+   {
+    "name": "Dr Pepper",
+    "aliases": [
+     "Dr. Pepper"
+    ],
+    "wiki": "Dr Pepper"
+   },
+   {
+    "name": "Pepsi",
+    "aliases": [
+     "PepsiCo"
+    ],
+    "wiki": "PepsiCo"
+   },
+   {
+    "name": "Smucker's",
+    "aliases": [
+     "Smucker"
+    ],
+    "wiki": "The J.M. Smucker Company"
+   },
+   {
+    "name": "Quaker Oats",
+    "aliases": [
+     "Quaker"
+    ],
+    "wiki": "Quaker Oats Company"
+   },
+   {
+    "name": "General Mills",
+    "aliases": [],
+    "wiki": "General Mills"
+   },
+   {
+    "name": "Gillette",
+    "aliases": [],
+    "wiki": "Gillette"
+   },
+   {
+    "name": "Singer",
+    "aliases": [
+     "Singer Corporation"
+    ],
+    "wiki": "Singer Corporation"
+   },
+   {
+    "name": "Steinway & Sons",
+    "aliases": [
+     "Steinway"
+    ],
+    "wiki": "Steinway & Sons"
+   },
+   {
+    "name": "Hasbro",
+    "aliases": [],
+    "wiki": "Hasbro"
+   },
+   {
+    "name": "Crayola",
+    "aliases": [],
+    "wiki": "Crayola"
+   },
+   {
+    "name": "Boeing",
+    "aliases": [],
+    "wiki": "Boeing"
+   },
+   {
+    "name": "Lockheed Martin",
+    "aliases": [
+     "Lockheed"
+    ],
+    "wiki": "Lockheed Martin"
+   },
+   {
+    "name": "Bank of America",
+    "aliases": [],
+    "wiki": "Bank of America"
+   },
+   {
+    "name": "JPMorgan Chase",
+    "aliases": [
+     "JP Morgan",
+     "Chase"
+    ],
+    "wiki": "JPMorgan Chase"
+   },
+   {
+    "name": "Wells Fargo",
+    "aliases": [],
+    "wiki": "Wells Fargo"
+   },
+   {
+    "name": "Goldman Sachs",
+    "aliases": [],
+    "wiki": "Goldman Sachs"
+   },
+   {
+    "name": "American Express",
+    "aliases": [
+     "AmEx"
+    ],
+    "wiki": "American Express"
+   },
+   {
+    "name": "Citibank",
+    "aliases": [
+     "Citi",
+     "Citigroup"
+    ],
+    "wiki": "Citigroup"
+   },
+   {
+    "name": "Barclays",
+    "aliases": [],
+    "wiki": "Barclays"
+   },
+   {
+    "name": "HSBC",
+    "aliases": [],
+    "wiki": "HSBC"
+   },
+   {
+    "name": "Lloyds Bank",
+    "aliases": [
+     "Lloyds"
+    ],
+    "wiki": "Lloyds Bank"
+   },
+   {
+    "name": "BNY Mellon",
+    "aliases": [
+     "Bank of New York"
+    ],
+    "wiki": "BNY"
+   },
+   {
+    "name": "Western Union",
+    "aliases": [],
+    "wiki": "Western Union"
+   },
+   {
+    "name": "Pfizer",
+    "aliases": [],
+    "wiki": "Pfizer"
+   },
+   {
+    "name": "Merck",
+    "aliases": [
+     "Merck & Co."
+    ],
+    "wiki": "Merck & Co."
+   },
+   {
+    "name": "Abbott",
+    "aliases": [
+     "Abbott Laboratories"
+    ],
+    "wiki": "Abbott Laboratories"
+   },
+   {
+    "name": "Sherwin-Williams",
+    "aliases": [],
+    "wiki": "Sherwin-Williams"
+   },
+   {
+    "name": "DuPont",
+    "aliases": [],
+    "wiki": "DuPont"
+   },
+   {
+    "name": "3M",
+    "aliases": [],
+    "wiki": "3M"
+   },
+   {
+    "name": "Caterpillar",
+    "aliases": [],
+    "wiki": "Caterpillar Inc."
+   },
+   {
+    "name": "John Deere",
+    "aliases": [
+     "Deere",
+     "Deere & Company"
+    ],
+    "wiki": "John Deere"
+   },
+   {
+    "name": "Kohler",
+    "aliases": [],
+    "wiki": "Kohler Co."
+   },
+   {
+    "name": "Hallmark",
+    "aliases": [
+     "Hallmark Cards"
+    ],
+    "wiki": "Hallmark Cards"
+   },
+   {
+    "name": "The New York Times",
+    "aliases": [
+     "New York Times",
+     "NYT"
+    ],
+    "wiki": "The New York Times Company"
+   },
+   {
+    "name": "Reuters",
+    "aliases": [],
+    "wiki": "Reuters"
+   },
+   {
+    "name": "Sotheby's",
+    "aliases": [
+     "Sothebys"
+    ],
+    "wiki": "Sotheby's"
+   },
+   {
+    "name": "Christie's",
+    "aliases": [
+     "Christies"
+    ],
+    "wiki": "Christie's"
+   },
+   {
+    "name": "Twinings",
+    "aliases": [],
+    "wiki": "Twinings"
+   },
+   {
+    "name": "Fortnum & Mason",
+    "aliases": [],
+    "wiki": "Fortnum & Mason"
+   },
+   {
+    "name": "Burberry",
+    "aliases": [],
+    "wiki": "Burberry"
+   },
+   {
+    "name": "Converse",
+    "aliases": [],
+    "wiki": "Converse (brand)"
+   },
+   {
+    "name": "Prada",
+    "aliases": [],
+    "wiki": "Prada"
+   },
+   {
+    "name": "Whirlpool",
+    "aliases": [],
+    "wiki": "Whirlpool Corporation"
+   },
+   {
+    "name": "Maytag",
+    "aliases": [],
+    "wiki": "Maytag"
+   },
+   {
+    "name": "Hoover",
+    "aliases": [],
+    "wiki": "The Hoover Company"
+   },
+   {
+    "name": "Remington Arms",
+    "aliases": [
+     "Remington"
+    ],
+    "wiki": "Remington Arms"
+   },
+   {
+    "name": "Smith & Wesson",
+    "aliases": [],
+    "wiki": "Smith & Wesson"
+   },
+   {
+    "name": "Colt",
+    "aliases": [
+     "Colt's Manufacturing Company"
+    ],
+    "wiki": "Colt's Manufacturing Company"
+   },
+   {
+    "name": "Winchester",
+    "aliases": [
+     "Winchester Repeating Arms Company"
+    ],
+    "wiki": "Winchester Repeating Arms Company"
+   },
+   {
+    "name": "Oxford University Press",
+    "aliases": [],
+    "wiki": "Oxford University Press"
+   },
+   {
+    "name": "Cambridge University Press",
+    "aliases": [],
+    "wiki": "Cambridge University Press"
+   },
+   {
+    "name": "Hertz",
+    "aliases": [],
+    "wiki": "Hertz Global Holdings"
+   },
+   {
+    "name": "Greyhound",
+    "aliases": [
+     "Greyhound Lines"
+    ],
+    "wiki": "Greyhound Lines"
+   },
+   {
+    "name": "Lipton",
+    "aliases": [],
+    "wiki": "Lipton"
+   },
+   {
+    "name": "Arm & Hammer",
+    "aliases": [],
+    "wiki": "Arm & Hammer"
+   },
+   {
+    "name": "Avon",
+    "aliases": [
+     "Avon Products"
+    ],
+    "wiki": "Avon Products"
+   },
+   {
+    "name": "L'Oréal",
+    "aliases": [
+     "L'Oreal"
+    ],
+    "wiki": "L'Oréal"
+   },
+   {
+    "name": "Chanel",
+    "aliases": [],
+    "wiki": "Chanel"
+   },
+   {
+    "name": "Nivea",
+    "aliases": [
+     "Beiersdorf"
+    ],
+    "wiki": "Beiersdorf"
+   },
+   {
+    "name": "Sears",
+    "aliases": [],
+    "wiki": "Sears"
+   },
+   {
+    "name": "Kroger",
+    "aliases": [],
+    "wiki": "Kroger"
+   },
+   {
+    "name": "Tesco",
+    "aliases": [],
+    "wiki": "Tesco"
+   },
+   {
+    "name": "Sainsbury's",
+    "aliases": [
+     "Sainsburys"
+    ],
+    "wiki": "Sainsbury's"
+   },
+   {
+    "name": "Marks & Spencer",
+    "aliases": [
+     "M&S"
+    ],
+    "wiki": "Marks & Spencer"
+   },
+   {
+    "name": "Boots",
+    "aliases": [],
+    "wiki": "Boots (company)"
+   },
+   {
+    "name": "Selfridges",
+    "aliases": [],
+    "wiki": "Selfridges"
+   },
+   {
+    "name": "John Lewis",
+    "aliases": [],
+    "wiki": "John Lewis Partnership"
+   },
+   {
+    "name": "KLM",
+    "aliases": [],
+    "wiki": "KLM"
+   },
+   {
+    "name": "Qantas",
+    "aliases": [],
+    "wiki": "Qantas"
+   },
+   {
+    "name": "Mitsubishi",
+    "aliases": [],
+    "wiki": "Mitsubishi"
+   },
+   {
+    "name": "Suntory",
+    "aliases": [],
+    "wiki": "Suntory"
+   },
+   {
+    "name": "Kikkoman",
+    "aliases": [],
+    "wiki": "Kikkoman"
+   },
+   {
+    "name": "Shiseido",
+    "aliases": [],
+    "wiki": "Shiseido"
+   },
+   {
+    "name": "Carlsberg",
+    "aliases": [],
+    "wiki": "Carlsberg Group"
+   },
+   {
+    "name": "AT&T",
+    "aliases": [],
+    "wiki": "AT&T"
+   },
+   {
+    "name": "Wall Street Journal",
+    "aliases": [
+     "WSJ"
+    ],
+    "wiki": "The Wall Street Journal"
+   },
+   {
+    "name": "The Washington Post",
+    "aliases": [
+     "Washington Post"
+    ],
+    "wiki": "The Washington Post"
+   },
+   {
+    "name": "Eli Lilly",
+    "aliases": [
+     "Lilly"
+    ],
+    "wiki": "Eli Lilly and Company"
+   },
+   {
+    "name": "Lloyd's of London",
+    "aliases": [
+     "Lloyd's"
+    ],
+    "wiki": "Lloyd's of London"
+   },
+   {
+    "name": "Rothschild",
+    "aliases": [],
+    "wiki": "Rothschild"
+   },
+   {
+    "name": "Cunard",
+    "aliases": [],
+    "wiki": "Cunard Line"
+   }
+  ]
+ },
+ "Name a dish named after a place": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Buffalo wings",
+    "aliases": [
+     "Buffalo chicken wings",
+     "Buffalo wing"
+    ],
+    "wiki": "Buffalo wing"
+   },
+   {
+    "name": "Hamburger",
+    "aliases": [
+     "Burger"
+    ],
+    "wiki": "Hamburger"
+   },
+   {
+    "name": "Frankfurter",
+    "aliases": [
+     "Frankfurt sausage"
+    ],
+    "wiki": "Frankfurter Würstchen"
+   },
+   {
+    "name": "Baked Alaska",
+    "aliases": [],
+    "wiki": "Baked Alaska"
+   },
+   {
+    "name": "Boston cream pie",
+    "aliases": [],
+    "wiki": "Boston cream pie"
+   },
+   {
+    "name": "Boston baked beans",
+    "aliases": [],
+    "wiki": "Boston baked beans"
+   },
+   {
+    "name": "New York cheesecake",
+    "aliases": [
+     "New York-style cheesecake"
+    ],
+    "wiki": "Cheesecake"
+   },
+   {
+    "name": "Chicago deep-dish pizza",
+    "aliases": [
+     "Chicago-style pizza",
+     "Deep dish pizza"
+    ],
+    "wiki": "Deep-dish pizza"
+   },
+   {
+    "name": "Philly cheesesteak",
+    "aliases": [
+     "Philadelphia cheesesteak",
+     "Cheesesteak"
+    ],
+    "wiki": "Cheesesteak"
+   },
+   {
+    "name": "Manhattan clam chowder",
+    "aliases": [],
+    "wiki": "Clam chowder"
+   },
+   {
+    "name": "New England clam chowder",
+    "aliases": [],
+    "wiki": "Clam chowder"
+   },
+   {
+    "name": "Swiss roll",
+    "aliases": [],
+    "wiki": "Swiss roll"
+   },
+   {
+    "name": "Danish pastry",
+    "aliases": [
+     "Danish"
+    ],
+    "wiki": "Danish pastry"
+   },
+   {
+    "name": "French fries",
+    "aliases": [
+     "Fries"
+    ],
+    "wiki": "French fries"
+   },
+   {
+    "name": "French toast",
+    "aliases": [],
+    "wiki": "French toast"
+   },
+   {
+    "name": "Belgian waffle",
+    "aliases": [],
+    "wiki": "Waffle"
+   },
+   {
+    "name": "Welsh rarebit",
+    "aliases": [
+     "Welsh rabbit"
+    ],
+    "wiki": "Welsh rarebit"
+   },
+   {
+    "name": "Yorkshire pudding",
+    "aliases": [],
+    "wiki": "Yorkshire pudding"
+   },
+   {
+    "name": "Cornish pasty",
+    "aliases": [
+     "Pasty"
+    ],
+    "wiki": "Pasty"
+   },
+   {
+    "name": "Lancashire hotpot",
+    "aliases": [],
+    "wiki": "Lancashire hotpot"
+   },
+   {
+    "name": "Eccles cake",
+    "aliases": [],
+    "wiki": "Eccles cake"
+   },
+   {
+    "name": "Bakewell tart",
+    "aliases": [],
+    "wiki": "Bakewell tart"
+   },
+   {
+    "name": "Chelsea bun",
+    "aliases": [],
+    "wiki": "Chelsea bun"
+   },
+   {
+    "name": "Bath bun",
+    "aliases": [],
+    "wiki": "Bath bun"
+   },
+   {
+    "name": "Melton Mowbray pork pie",
+    "aliases": [],
+    "wiki": "Pork pie"
+   },
+   {
+    "name": "Scotch egg",
+    "aliases": [],
+    "wiki": "Scotch egg"
+   },
+   {
+    "name": "Scotch broth",
+    "aliases": [],
+    "wiki": "Scotch broth"
+   },
+   {
+    "name": "Irish stew",
+    "aliases": [],
+    "wiki": "Irish stew"
+   },
+   {
+    "name": "Peking duck",
+    "aliases": [
+     "Beijing duck"
+    ],
+    "wiki": "Peking duck"
+   },
+   {
+    "name": "Hainanese chicken rice",
+    "aliases": [
+     "Hainan chicken rice"
+    ],
+    "wiki": "Hainanese chicken rice"
+   },
+   {
+    "name": "Singapore noodles",
+    "aliases": [],
+    "wiki": "Singapore-style noodles"
+   },
+   {
+    "name": "Hawaiian pizza",
+    "aliases": [],
+    "wiki": "Hawaiian pizza"
+   },
+   {
+    "name": "Neapolitan pizza",
+    "aliases": [],
+    "wiki": "Neapolitan pizza"
+   },
+   {
+    "name": "Bolognese",
+    "aliases": [
+     "Spaghetti Bolognese",
+     "Bolognese sauce"
+    ],
+    "wiki": "Bolognese sauce"
+   },
+   {
+    "name": "Chicken Kiev",
+    "aliases": [],
+    "wiki": "Chicken Kiev"
+   },
+   {
+    "name": "Waldorf salad",
+    "aliases": [],
+    "wiki": "Waldorf salad"
+   },
+   {
+    "name": "Salade niçoise",
+    "aliases": [
+     "Nicoise salad",
+     "Niçoise salad"
+    ],
+    "wiki": "Salade niçoise"
+   },
+   {
+    "name": "Black Forest cake",
+    "aliases": [
+     "Black Forest gateau"
+    ],
+    "wiki": "Black Forest gateau"
+   },
+   {
+    "name": "Wiener schnitzel",
+    "aliases": [
+     "Viennese schnitzel"
+    ],
+    "wiki": "Wiener schnitzel"
+   },
+   {
+    "name": "Chicken Parmesan",
+    "aliases": [
+     "Chicken Parmigiana"
+    ],
+    "wiki": "Chicken parmesan"
+   },
+   {
+    "name": "Chicken Marsala",
+    "aliases": [],
+    "wiki": "Chicken marsala"
+   },
+   {
+    "name": "Hollandaise sauce",
+    "aliases": [
+     "Hollandaise"
+    ],
+    "wiki": "Hollandaise sauce"
+   },
+   {
+    "name": "Béarnaise sauce",
+    "aliases": [
+     "Bearnaise",
+     "Béarnaise"
+    ],
+    "wiki": "Béarnaise sauce"
+   },
+   {
+    "name": "Swedish meatballs",
+    "aliases": [],
+    "wiki": "Meatball"
+   },
+   {
+    "name": "Turkish delight",
+    "aliases": [],
+    "wiki": "Turkish delight"
+   },
+   {
+    "name": "Greek salad",
+    "aliases": [],
+    "wiki": "Greek salad"
+   },
+   {
+    "name": "Spanish omelette",
+    "aliases": [
+     "Spanish tortilla",
+     "Tortilla española"
+    ],
+    "wiki": "Spanish omelette"
+   },
+   {
+    "name": "Paella Valenciana",
+    "aliases": [],
+    "wiki": "Paella"
+   },
+   {
+    "name": "Key lime pie",
+    "aliases": [],
+    "wiki": "Key lime pie"
+   },
+   {
+    "name": "Cuban sandwich",
+    "aliases": [],
+    "wiki": "Cuban sandwich"
+   },
+   {
+    "name": "Jamaican jerk chicken",
+    "aliases": [
+     "Jerk chicken"
+    ],
+    "wiki": "Jerk (cooking)"
+   },
+   {
+    "name": "Texas toast",
+    "aliases": [],
+    "wiki": "Texas toast"
+   },
+   {
+    "name": "Kobe beef",
+    "aliases": [],
+    "wiki": "Kobe beef"
+   },
+   {
+    "name": "Cincinnati chili",
+    "aliases": [],
+    "wiki": "Cincinnati chili"
+   },
+   {
+    "name": "New York strip",
+    "aliases": [
+     "New York strip steak"
+    ],
+    "wiki": "Strip steak"
+   },
+   {
+    "name": "Denver omelette",
+    "aliases": [
+     "Western omelette"
+    ],
+    "wiki": "Omelette"
+   },
+   {
+    "name": "Hamburg steak",
+    "aliases": [],
+    "wiki": "Hamburg steak"
+   },
+   {
+    "name": "Pesto Genovese",
+    "aliases": [
+     "Genovese pesto",
+     "Pesto"
+    ],
+    "wiki": "Pesto"
+   },
+   {
+    "name": "Caprese salad",
+    "aliases": [
+     "Caprese"
+    ],
+    "wiki": "Caprese salad"
+   },
+   {
+    "name": "Milanese",
+    "aliases": [
+     "Cotoletta alla milanese",
+     "Veal Milanese"
+    ],
+    "wiki": "Cotoletta"
+   },
+   {
+    "name": "Linzer torte",
+    "aliases": [
+     "Linzer"
+    ],
+    "wiki": "Linzertorte"
+   },
+   {
+    "name": "Dutch baby",
+    "aliases": [
+     "Dutch baby pancake"
+    ],
+    "wiki": "Dutch baby pancake"
+   },
+   {
+    "name": "Vienna sausage",
+    "aliases": [],
+    "wiki": "Vienna sausage"
+   },
+   {
+    "name": "Brussels waffle",
+    "aliases": [],
+    "wiki": "Waffle"
+   },
+   {
+    "name": "Liège waffle",
+    "aliases": [
+     "Liege waffle"
+    ],
+    "wiki": "Liège waffle"
+   },
+   {
+    "name": "Bistecca alla fiorentina",
+    "aliases": [
+     "Florentine steak"
+    ],
+    "wiki": "Bistecca alla fiorentina"
+   },
+   {
+    "name": "Sicilian pizza",
+    "aliases": [],
+    "wiki": "Sicilian pizza"
+   },
+   {
+    "name": "Dover sole",
+    "aliases": [],
+    "wiki": "Common sole"
+   },
+   {
+    "name": "Eton mess",
+    "aliases": [],
+    "wiki": "Eton mess"
+   },
+   {
+    "name": "Dundee cake",
+    "aliases": [],
+    "wiki": "Dundee cake"
+   },
+   {
+    "name": "Cullen skink",
+    "aliases": [],
+    "wiki": "Cullen skink"
+   },
+   {
+    "name": "Arbroath smokie",
+    "aliases": [],
+    "wiki": "Arbroath smokie"
+   },
+   {
+    "name": "Cumberland sausage",
+    "aliases": [],
+    "wiki": "Cumberland sausage"
+   },
+   {
+    "name": "Maryland crab cakes",
+    "aliases": [
+     "Maryland crab cake"
+    ],
+    "wiki": "Crab cake"
+   },
+   {
+    "name": "Memphis ribs",
+    "aliases": [],
+    "wiki": "Memphis-style barbecue"
+   },
+   {
+    "name": "Madras curry",
+    "aliases": [],
+    "wiki": "Madras curry"
+   },
+   {
+    "name": "Bombay mix",
+    "aliases": [],
+    "wiki": "Bombay mix"
+   },
+   {
+    "name": "Hyderabadi biryani",
+    "aliases": [
+     "Hyderabad biryani"
+    ],
+    "wiki": "Hyderabadi biryani"
+   },
+   {
+    "name": "Mongolian beef",
+    "aliases": [],
+    "wiki": "Mongolian beef"
+   },
+   {
+    "name": "Hunan beef",
+    "aliases": [],
+    "wiki": "Hunan cuisine"
+   },
+   {
+    "name": "Shanghai noodles",
+    "aliases": [],
+    "wiki": "Shanghai fried noodles"
+   },
+   {
+    "name": "Yangzhou fried rice",
+    "aliases": [],
+    "wiki": "Yangzhou fried rice"
+   },
+   {
+    "name": "Nuremberg sausage",
+    "aliases": [
+     "Nürnberger"
+    ],
+    "wiki": "Nürnberger Rostbratwurst"
+   }
+  ]
+ },
+ "Name a street food": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Hot dog",
+    "aliases": [
+     "Hotdog"
+    ],
+    "wiki": "Hot dog"
+   },
+   {
+    "name": "Taco",
+    "aliases": [],
+    "wiki": "Taco"
+   },
+   {
+    "name": "Soft pretzel",
+    "aliases": [
+     "Pretzel"
+    ],
+    "wiki": "Pretzel"
+   },
+   {
+    "name": "Falafel",
+    "aliases": [],
+    "wiki": "Falafel"
+   },
+   {
+    "name": "Kebab",
+    "aliases": [
+     "Kabob"
+    ],
+    "wiki": "Kebab"
+   },
+   {
+    "name": "Döner kebab",
+    "aliases": [
+     "Doner",
+     "Doner kebab",
+     "Döner"
+    ],
+    "wiki": "Doner kebab"
+   },
+   {
+    "name": "Shawarma",
+    "aliases": [],
+    "wiki": "Shawarma"
+   },
+   {
+    "name": "Gyro",
+    "aliases": [
+     "Gyros"
+    ],
+    "wiki": "Gyros"
+   },
+   {
+    "name": "Churros",
+    "aliases": [
+     "Churro"
+    ],
+    "wiki": "Churro"
+   },
+   {
+    "name": "Crêpe",
+    "aliases": [
+     "Crepe"
+    ],
+    "wiki": "Crêpe"
+   },
+   {
+    "name": "Pizza",
+    "aliases": [],
+    "wiki": "Pizza"
+   },
+   {
+    "name": "Empanada",
+    "aliases": [],
+    "wiki": "Empanada"
+   },
+   {
+    "name": "Samosa",
+    "aliases": [],
+    "wiki": "Samosa"
+   },
+   {
+    "name": "Pani puri",
+    "aliases": [
+     "Golgappa",
+     "Puchka"
+    ],
+    "wiki": "Panipuri"
+   },
+   {
+    "name": "Bhel puri",
+    "aliases": [],
+    "wiki": "Bhel puri"
+   },
+   {
+    "name": "Vada pav",
+    "aliases": [],
+    "wiki": "Vada pav"
+   },
+   {
+    "name": "Chaat",
+    "aliases": [],
+    "wiki": "Chaat"
+   },
+   {
+    "name": "Satay",
+    "aliases": [],
+    "wiki": "Satay"
+   },
+   {
+    "name": "Pad Thai",
+    "aliases": [],
+    "wiki": "Pad thai"
+   },
+   {
+    "name": "Spring roll",
+    "aliases": [
+     "Egg roll",
+     "Spring rolls"
+    ],
+    "wiki": "Spring roll"
+   },
+   {
+    "name": "Dumpling",
+    "aliases": [
+     "Dumplings"
+    ],
+    "wiki": "Dumpling"
+   },
+   {
+    "name": "Baozi",
+    "aliases": [
+     "Bao",
+     "Steamed bun",
+     "Bao bun"
+    ],
+    "wiki": "Baozi"
+   },
+   {
+    "name": "Jianbing",
+    "aliases": [],
+    "wiki": "Jianbing"
+   },
+   {
+    "name": "Takoyaki",
+    "aliases": [],
+    "wiki": "Takoyaki"
+   },
+   {
+    "name": "Okonomiyaki",
+    "aliases": [],
+    "wiki": "Okonomiyaki"
+   },
+   {
+    "name": "Yakitori",
+    "aliases": [],
+    "wiki": "Yakitori"
+   },
+   {
+    "name": "Taiyaki",
+    "aliases": [],
+    "wiki": "Taiyaki"
+   },
+   {
+    "name": "Bánh mì",
+    "aliases": [
+     "Banh mi"
+    ],
+    "wiki": "Bánh mì"
+   },
+   {
+    "name": "Pho",
+    "aliases": [],
+    "wiki": "Pho"
+   },
+   {
+    "name": "Roasted chestnuts",
+    "aliases": [
+     "Chestnuts"
+    ],
+    "wiki": "Chestnut"
+   },
+   {
+    "name": "Elote",
+    "aliases": [
+     "Mexican street corn",
+     "Street corn"
+    ],
+    "wiki": "Corn on the cob"
+   },
+   {
+    "name": "Corn dog",
+    "aliases": [
+     "Corndog"
+    ],
+    "wiki": "Corn dog"
+   },
+   {
+    "name": "Funnel cake",
+    "aliases": [],
+    "wiki": "Funnel cake"
+   },
+   {
+    "name": "Cotton candy",
+    "aliases": [
+     "Candy floss"
+    ],
+    "wiki": "Cotton candy"
+   },
+   {
+    "name": "Popcorn",
+    "aliases": [],
+    "wiki": "Popcorn"
+   },
+   {
+    "name": "Ice cream",
+    "aliases": [],
+    "wiki": "Ice cream"
+   },
+   {
+    "name": "Waffle",
+    "aliases": [
+     "Waffles"
+    ],
+    "wiki": "Waffle"
+   },
+   {
+    "name": "Stroopwafel",
+    "aliases": [],
+    "wiki": "Stroopwafel"
+   },
+   {
+    "name": "Poffertjes",
+    "aliases": [],
+    "wiki": "Poffertjes"
+   },
+   {
+    "name": "Currywurst",
+    "aliases": [],
+    "wiki": "Currywurst"
+   },
+   {
+    "name": "Bratwurst",
+    "aliases": [
+     "Brat"
+    ],
+    "wiki": "Bratwurst"
+   },
+   {
+    "name": "Fish and chips",
+    "aliases": [],
+    "wiki": "Fish and chips"
+   },
+   {
+    "name": "French fries",
+    "aliases": [
+     "Fries",
+     "Chips"
+    ],
+    "wiki": "French fries"
+   },
+   {
+    "name": "Arepa",
+    "aliases": [],
+    "wiki": "Arepa"
+   },
+   {
+    "name": "Pupusa",
+    "aliases": [],
+    "wiki": "Pupusa"
+   },
+   {
+    "name": "Tamale",
+    "aliases": [
+     "Tamales"
+    ],
+    "wiki": "Tamale"
+   },
+   {
+    "name": "Quesadilla",
+    "aliases": [],
+    "wiki": "Quesadilla"
+   },
+   {
+    "name": "Torta",
+    "aliases": [],
+    "wiki": "Torta"
+   },
+   {
+    "name": "Esquites",
+    "aliases": [],
+    "wiki": "Esquites"
+   },
+   {
+    "name": "Coxinha",
+    "aliases": [],
+    "wiki": "Coxinha"
+   },
+   {
+    "name": "Acarajé",
+    "aliases": [
+     "Acaraje"
+    ],
+    "wiki": "Acarajé"
+   },
+   {
+    "name": "Roti",
+    "aliases": [
+     "Chapati"
+    ],
+    "wiki": "Roti"
+   },
+   {
+    "name": "Kati roll",
+    "aliases": [
+     "Kathi roll"
+    ],
+    "wiki": "Kathi roll"
+   },
+   {
+    "name": "Jalebi",
+    "aliases": [],
+    "wiki": "Jalebi"
+   },
+   {
+    "name": "Dosa",
+    "aliases": [],
+    "wiki": "Dosa (food)"
+   },
+   {
+    "name": "Pakora",
+    "aliases": [
+     "Bhaji"
+    ],
+    "wiki": "Pakora"
+   },
+   {
+    "name": "Seekh kebab",
+    "aliases": [],
+    "wiki": "Seekh kebab"
+   },
+   {
+    "name": "Tteokbokki",
+    "aliases": [],
+    "wiki": "Tteokbokki"
+   },
+   {
+    "name": "Hotteok",
+    "aliases": [],
+    "wiki": "Hotteok"
+   },
+   {
+    "name": "Gimbap",
+    "aliases": [
+     "Kimbap"
+    ],
+    "wiki": "Gimbap"
+   },
+   {
+    "name": "Fish cake",
+    "aliases": [
+     "Odeng"
+    ],
+    "wiki": "Fishcake"
+   },
+   {
+    "name": "Suya",
+    "aliases": [],
+    "wiki": "Suya"
+   },
+   {
+    "name": "Akara",
+    "aliases": [],
+    "wiki": "Akara"
+   },
+   {
+    "name": "Bunny chow",
+    "aliases": [],
+    "wiki": "Bunny chow"
+   },
+   {
+    "name": "Koshari",
+    "aliases": [
+     "Kushari"
+    ],
+    "wiki": "Koshary"
+   },
+   {
+    "name": "Ful medames",
+    "aliases": [
+     "Foul"
+    ],
+    "wiki": "Ful medames"
+   },
+   {
+    "name": "Manakish",
+    "aliases": [
+     "Manaeesh"
+    ],
+    "wiki": "Manakish"
+   },
+   {
+    "name": "Lahmacun",
+    "aliases": [],
+    "wiki": "Lahmacun"
+   },
+   {
+    "name": "Simit",
+    "aliases": [],
+    "wiki": "Simit"
+   },
+   {
+    "name": "Börek",
+    "aliases": [
+     "Borek"
+    ],
+    "wiki": "Börek"
+   },
+   {
+    "name": "Souvlaki",
+    "aliases": [],
+    "wiki": "Souvlaki"
+   },
+   {
+    "name": "Loukoumades",
+    "aliases": [],
+    "wiki": "Lokma"
+   },
+   {
+    "name": "Arancini",
+    "aliases": [],
+    "wiki": "Arancini"
+   },
+   {
+    "name": "Porchetta",
+    "aliases": [],
+    "wiki": "Porchetta"
+   },
+   {
+    "name": "Gelato",
+    "aliases": [],
+    "wiki": "Gelato"
+   },
+   {
+    "name": "Galette",
+    "aliases": [],
+    "wiki": "Galette"
+   },
+   {
+    "name": "Frites",
+    "aliases": [],
+    "wiki": "French fries"
+   },
+   {
+    "name": "Langos",
+    "aliases": [
+     "Lángos"
+    ],
+    "wiki": "Lángos"
+   },
+   {
+    "name": "Chimney cake",
+    "aliases": [
+     "Kürtőskalács"
+    ],
+    "wiki": "Kürtőskalács"
+   },
+   {
+    "name": "Pierogi",
+    "aliases": [],
+    "wiki": "Pierogi"
+   },
+   {
+    "name": "Zapiekanka",
+    "aliases": [],
+    "wiki": "Zapiekanka"
+   },
+   {
+    "name": "Shashlik",
+    "aliases": [],
+    "wiki": "Shashlik"
+   },
+   {
+    "name": "Bun cha",
+    "aliases": [],
+    "wiki": "Bun cha"
+   },
+   {
+    "name": "Banh xeo",
+    "aliases": [],
+    "wiki": "Bánh xèo"
+   },
+   {
+    "name": "Nasi goreng",
+    "aliases": [],
+    "wiki": "Nasi goreng"
+   },
+   {
+    "name": "Martabak",
+    "aliases": [],
+    "wiki": "Murtabak"
+   },
+   {
+    "name": "Bakso",
+    "aliases": [],
+    "wiki": "Bakso"
+   },
+   {
+    "name": "Roti canai",
+    "aliases": [],
+    "wiki": "Roti canai"
+   },
+   {
+    "name": "Char kway teow",
+    "aliases": [
+     "Char kuey teow"
+    ],
+    "wiki": "Char kway teow"
+   },
+   {
+    "name": "Laksa",
+    "aliases": [],
+    "wiki": "Laksa"
+   },
+   {
+    "name": "Rojak",
+    "aliases": [],
+    "wiki": "Rojak"
+   },
+   {
+    "name": "Balut",
+    "aliases": [],
+    "wiki": "Balut (food)"
+   },
+   {
+    "name": "Tanghulu",
+    "aliases": [],
+    "wiki": "Tanghulu"
+   },
+   {
+    "name": "Stinky tofu",
+    "aliases": [],
+    "wiki": "Stinky tofu"
+   },
+   {
+    "name": "Scallion pancake",
+    "aliases": [],
+    "wiki": "Scallion pancake"
+   },
+   {
+    "name": "Egg waffle",
+    "aliases": [
+     "Bubble waffle"
+    ],
+    "wiki": "Egg waffle"
+   },
+   {
+    "name": "Bubble tea",
+    "aliases": [],
+    "wiki": "Bubble tea"
+   },
+   {
+    "name": "Oyster omelette",
+    "aliases": [],
+    "wiki": "Oyster omelette"
+   },
+   {
+    "name": "Gua bao",
+    "aliases": [],
+    "wiki": "Koah-pau"
+   },
+   {
+    "name": "Mango sticky rice",
+    "aliases": [],
+    "wiki": "Mango sticky rice"
+   },
+   {
+    "name": "Som tam",
+    "aliases": [
+     "Papaya salad"
+    ],
+    "wiki": "Green papaya salad"
+   },
+   {
+    "name": "Caramel apple",
+    "aliases": [
+     "Candy apple"
+    ],
+    "wiki": "Candy apple"
+   },
+   {
+    "name": "Shaved ice",
+    "aliases": [
+     "Snow cone"
+    ],
+    "wiki": "Shaved ice"
+   },
+   {
+    "name": "Kettle corn",
+    "aliases": [],
+    "wiki": "Kettle corn"
+   },
+   {
+    "name": "Pastel",
+    "aliases": [],
+    "wiki": "Pastel (food)"
+   },
+   {
+    "name": "Karaage",
+    "aliases": [],
+    "wiki": "Karaage"
+   },
+   {
+    "name": "Dango",
+    "aliases": [],
+    "wiki": "Dango"
+   },
+   {
+    "name": "Yaki imo",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Siomay",
+    "aliases": [],
+    "wiki": "Shumai"
+   },
+   {
+    "name": "Gozleme",
+    "aliases": [
+     "Gözleme"
+    ],
+    "wiki": "Gözleme"
+   },
+   {
+    "name": "Balik ekmek",
+    "aliases": [
+     "Balık ekmek"
+    ],
+    "wiki": "Balık ekmek"
+   },
+   {
+    "name": "Choripán",
+    "aliases": [
+     "Choripan"
+    ],
+    "wiki": "Choripán"
+   },
+   {
+    "name": "Anticuchos",
+    "aliases": [
+     "Anticucho"
+    ],
+    "wiki": "Anticucho"
+   },
+   {
+    "name": "Chicharrón",
+    "aliases": [
+     "Chicharron"
+    ],
+    "wiki": "Chicharrón"
+   },
+   {
+    "name": "Pão de queijo",
+    "aliases": [
+     "Pao de queijo"
+    ],
+    "wiki": "Pão de queijo"
+   },
+   {
+    "name": "Pav bhaji",
+    "aliases": [],
+    "wiki": "Pav bhaji"
+   },
+   {
+    "name": "Momo",
+    "aliases": [
+     "Momos"
+    ],
+    "wiki": "Momo (food)"
+   },
+   {
+    "name": "Rou jia mo",
+    "aliases": [
+     "Roujiamo"
+    ],
+    "wiki": "Roujiamo"
+   }
+  ]
+ },
+ "Name a fruit that grows on a tree": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Apple",
+    "aliases": [],
+    "wiki": "Apple"
+   },
+   {
+    "name": "Orange",
+    "aliases": [
+     "Oranges"
+    ],
+    "wiki": "Orange (fruit)"
+   },
+   {
+    "name": "Banana",
+    "aliases": [],
+    "wiki": "Banana"
+   },
+   {
+    "name": "Mango",
+    "aliases": [],
+    "wiki": "Mango"
+   },
+   {
+    "name": "Peach",
+    "aliases": [],
+    "wiki": "Peach"
+   },
+   {
+    "name": "Pear",
+    "aliases": [],
+    "wiki": "Pear"
+   },
+   {
+    "name": "Cherry",
+    "aliases": [],
+    "wiki": "Cherry"
+   },
+   {
+    "name": "Plum",
+    "aliases": [],
+    "wiki": "Plum"
+   },
+   {
+    "name": "Apricot",
+    "aliases": [],
+    "wiki": "Apricot"
+   },
+   {
+    "name": "Lemon",
+    "aliases": [],
+    "wiki": "Lemon"
+   },
+   {
+    "name": "Lime",
+    "aliases": [],
+    "wiki": "Lime (fruit)"
+   },
+   {
+    "name": "Grapefruit",
+    "aliases": [],
+    "wiki": "Grapefruit"
+   },
+   {
+    "name": "Coconut",
+    "aliases": [],
+    "wiki": "Coconut"
+   },
+   {
+    "name": "Avocado",
+    "aliases": [],
+    "wiki": "Avocado"
+   },
+   {
+    "name": "Fig",
+    "aliases": [
+     "Figs"
+    ],
+    "wiki": "Fig"
+   },
+   {
+    "name": "Date",
+    "aliases": [
+     "Dates",
+     "Date palm"
+    ],
+    "wiki": "Date palm"
+   },
+   {
+    "name": "Olive",
+    "aliases": [],
+    "wiki": "Olive"
+   },
+   {
+    "name": "Pomegranate",
+    "aliases": [],
+    "wiki": "Pomegranate"
+   },
+   {
+    "name": "Papaya",
+    "aliases": [],
+    "wiki": "Papaya"
+   },
+   {
+    "name": "Guava",
+    "aliases": [],
+    "wiki": "Guava"
+   },
+   {
+    "name": "Lychee",
+    "aliases": [
+     "Litchi"
+    ],
+    "wiki": "Lychee"
+   },
+   {
+    "name": "Persimmon",
+    "aliases": [],
+    "wiki": "Persimmon"
+   },
+   {
+    "name": "Mandarin",
+    "aliases": [
+     "Mandarin orange"
+    ],
+    "wiki": "Mandarin orange"
+   },
+   {
+    "name": "Tangerine",
+    "aliases": [],
+    "wiki": "Tangerine"
+   },
+   {
+    "name": "Clementine",
+    "aliases": [],
+    "wiki": "Clementine"
+   },
+   {
+    "name": "Satsuma",
+    "aliases": [],
+    "wiki": "Citrus unshiu"
+   },
+   {
+    "name": "Nectarine",
+    "aliases": [],
+    "wiki": "Peach"
+   },
+   {
+    "name": "Quince",
+    "aliases": [],
+    "wiki": "Quince"
+   },
+   {
+    "name": "Mulberry",
+    "aliases": [],
+    "wiki": "Morus (plant)"
+   },
+   {
+    "name": "Jackfruit",
+    "aliases": [],
+    "wiki": "Jackfruit"
+   },
+   {
+    "name": "Durian",
+    "aliases": [],
+    "wiki": "Durian"
+   },
+   {
+    "name": "Breadfruit",
+    "aliases": [],
+    "wiki": "Breadfruit"
+   },
+   {
+    "name": "Starfruit",
+    "aliases": [
+     "Carambola"
+    ],
+    "wiki": "Carambola"
+   },
+   {
+    "name": "Kumquat",
+    "aliases": [],
+    "wiki": "Kumquat"
+   },
+   {
+    "name": "Pomelo",
+    "aliases": [],
+    "wiki": "Pomelo"
+   },
+   {
+    "name": "Loquat",
+    "aliases": [],
+    "wiki": "Loquat"
+   },
+   {
+    "name": "Longan",
+    "aliases": [],
+    "wiki": "Longan"
+   },
+   {
+    "name": "Rambutan",
+    "aliases": [],
+    "wiki": "Rambutan"
+   },
+   {
+    "name": "Mangosteen",
+    "aliases": [],
+    "wiki": "Mangosteen"
+   },
+   {
+    "name": "Tamarind",
+    "aliases": [],
+    "wiki": "Tamarind"
+   },
+   {
+    "name": "Soursop",
+    "aliases": [
+     "Graviola"
+    ],
+    "wiki": "Soursop"
+   },
+   {
+    "name": "Custard apple",
+    "aliases": [
+     "Cherimoya"
+    ],
+    "wiki": "Cherimoya"
+   },
+   {
+    "name": "Sugar apple",
+    "aliases": [
+     "Sweetsop"
+    ],
+    "wiki": "Annona squamosa"
+   },
+   {
+    "name": "Crabapple",
+    "aliases": [
+     "Crab apple"
+    ],
+    "wiki": "Malus"
+   },
+   {
+    "name": "Medlar",
+    "aliases": [],
+    "wiki": "Mespilus germanica"
+   },
+   {
+    "name": "Damson",
+    "aliases": [],
+    "wiki": "Damson"
+   },
+   {
+    "name": "Greengage",
+    "aliases": [
+     "Greengages"
+    ],
+    "wiki": "Greengage"
+   },
+   {
+    "name": "Sapodilla",
+    "aliases": [],
+    "wiki": "Manilkara zapota"
+   },
+   {
+    "name": "Ackee",
+    "aliases": [],
+    "wiki": "Ackee"
+   },
+   {
+    "name": "Jujube",
+    "aliases": [],
+    "wiki": "Jujube"
+   },
+   {
+    "name": "Citron",
+    "aliases": [],
+    "wiki": "Citron"
+   },
+   {
+    "name": "Yuzu",
+    "aliases": [],
+    "wiki": "Yuzu"
+   },
+   {
+    "name": "Blood orange",
+    "aliases": [],
+    "wiki": "Blood orange"
+   },
+   {
+    "name": "Bitter orange",
+    "aliases": [
+     "Seville orange"
+    ],
+    "wiki": "Bitter orange"
+   },
+   {
+    "name": "Plantain",
+    "aliases": [],
+    "wiki": "Cooking banana"
+   },
+   {
+    "name": "Pawpaw",
+    "aliases": [],
+    "wiki": "Asimina triloba"
+   },
+   {
+    "name": "Mamey sapote",
+    "aliases": [
+     "Mamey"
+    ],
+    "wiki": "Pouteria sapota"
+   },
+   {
+    "name": "Black sapote",
+    "aliases": [],
+    "wiki": "Diospyros nigra"
+   },
+   {
+    "name": "Jabuticaba",
+    "aliases": [],
+    "wiki": "Plinia cauliflora"
+   },
+   {
+    "name": "Acerola",
+    "aliases": [
+     "Barbados cherry"
+    ],
+    "wiki": "Malpighia emarginata"
+   },
+   {
+    "name": "Rose apple",
+    "aliases": [
+     "Wax apple"
+    ],
+    "wiki": "Syzygium jambos"
+   },
+   {
+    "name": "Langsat",
+    "aliases": [],
+    "wiki": "Lansium domesticum"
+   },
+   {
+    "name": "Tangelo",
+    "aliases": [],
+    "wiki": "Tangelo"
+   },
+   {
+    "name": "Bergamot",
+    "aliases": [],
+    "wiki": "Bergamot orange"
+   },
+   {
+    "name": "Salak",
+    "aliases": [
+     "Snake fruit"
+    ],
+    "wiki": "Salak"
+   },
+   {
+    "name": "Surinam cherry",
+    "aliases": [
+     "Pitanga"
+    ],
+    "wiki": "Eugenia uniflora"
+   },
+   {
+    "name": "Mirabelle",
+    "aliases": [],
+    "wiki": "Mirabelle plum"
+   },
+   {
+    "name": "Calamansi",
+    "aliases": [
+     "Calamondin"
+    ],
+    "wiki": "Calamansi"
+   },
+   {
+    "name": "Ambarella",
+    "aliases": [],
+    "wiki": "Spondias dulcis"
+   },
+   {
+    "name": "Star apple",
+    "aliases": [
+     "Caimito"
+    ],
+    "wiki": "Chrysophyllum cainito"
+   },
+   {
+    "name": "Feijoa",
+    "aliases": [
+     "Pineapple guava"
+    ],
+    "wiki": "Feijoa"
+   }
+  ]
+ },
+ "Name a fast-food chain": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "McDonald's",
+    "aliases": [
+     "McDonalds",
+     "Mickey D's",
+     "Maccas"
+    ],
+    "wiki": "McDonald's"
+   },
+   {
+    "name": "Burger King",
+    "aliases": [
+     "BK"
+    ],
+    "wiki": "Burger King"
+   },
+   {
+    "name": "Wendy's",
+    "aliases": [
+     "Wendys"
+    ],
+    "wiki": "Wendy's"
+   },
+   {
+    "name": "KFC",
+    "aliases": [
+     "Kentucky Fried Chicken"
+    ],
+    "wiki": "KFC"
+   },
+   {
+    "name": "Taco Bell",
+    "aliases": [],
+    "wiki": "Taco Bell"
+   },
+   {
+    "name": "Subway",
+    "aliases": [],
+    "wiki": "Subway (restaurant)"
+   },
+   {
+    "name": "Domino's",
+    "aliases": [
+     "Dominos"
+    ],
+    "wiki": "Domino's"
+   },
+   {
+    "name": "Pizza Hut",
+    "aliases": [],
+    "wiki": "Pizza Hut"
+   },
+   {
+    "name": "Chick-fil-A",
+    "aliases": [
+     "Chick fil A",
+     "Chickfila"
+    ],
+    "wiki": "Chick-fil-A"
+   },
+   {
+    "name": "Popeyes",
+    "aliases": [
+     "Popeye's"
+    ],
+    "wiki": "Popeyes"
+   },
+   {
+    "name": "Starbucks",
+    "aliases": [],
+    "wiki": "Starbucks"
+   },
+   {
+    "name": "Dunkin'",
+    "aliases": [
+     "Dunkin Donuts",
+     "Dunkin"
+    ],
+    "wiki": "Dunkin' Donuts"
+   },
+   {
+    "name": "Arby's",
+    "aliases": [
+     "Arbys"
+    ],
+    "wiki": "Arby's"
+   },
+   {
+    "name": "Sonic Drive-In",
+    "aliases": [
+     "Sonic"
+    ],
+    "wiki": "Sonic Drive-In"
+   },
+   {
+    "name": "Dairy Queen",
+    "aliases": [
+     "DQ"
+    ],
+    "wiki": "Dairy Queen"
+   },
+   {
+    "name": "Jack in the Box",
+    "aliases": [],
+    "wiki": "Jack in the Box"
+   },
+   {
+    "name": "Five Guys",
+    "aliases": [],
+    "wiki": "Five Guys"
+   },
+   {
+    "name": "In-N-Out Burger",
+    "aliases": [
+     "In-N-Out"
+    ],
+    "wiki": "In-N-Out Burger"
+   },
+   {
+    "name": "Shake Shack",
+    "aliases": [],
+    "wiki": "Shake Shack"
+   },
+   {
+    "name": "Chipotle",
+    "aliases": [
+     "Chipotle Mexican Grill"
+    ],
+    "wiki": "Chipotle Mexican Grill"
+   },
+   {
+    "name": "Panda Express",
+    "aliases": [],
+    "wiki": "Panda Express"
+   },
+   {
+    "name": "Papa John's",
+    "aliases": [
+     "Papa Johns"
+    ],
+    "wiki": "Papa John's"
+   },
+   {
+    "name": "Little Caesars",
+    "aliases": [],
+    "wiki": "Little Caesars"
+   },
+   {
+    "name": "Hardee's",
+    "aliases": [
+     "Hardees"
+    ],
+    "wiki": "Hardee's"
+   },
+   {
+    "name": "Carl's Jr.",
+    "aliases": [
+     "Carls Jr",
+     "Carl's Junior"
+    ],
+    "wiki": "Carl's Jr."
+   },
+   {
+    "name": "White Castle",
+    "aliases": [],
+    "wiki": "White Castle (restaurant)"
+   },
+   {
+    "name": "Whataburger",
+    "aliases": [],
+    "wiki": "Whataburger"
+   },
+   {
+    "name": "Culver's",
+    "aliases": [
+     "Culvers"
+    ],
+    "wiki": "Culver's"
+   },
+   {
+    "name": "Del Taco",
+    "aliases": [],
+    "wiki": "Del Taco"
+   },
+   {
+    "name": "El Pollo Loco",
+    "aliases": [],
+    "wiki": "El Pollo Loco"
+   },
+   {
+    "name": "Wingstop",
+    "aliases": [],
+    "wiki": "Wingstop"
+   },
+   {
+    "name": "Raising Cane's",
+    "aliases": [
+     "Raising Canes"
+    ],
+    "wiki": "Raising Cane's Chicken Fingers"
+   },
+   {
+    "name": "Zaxby's",
+    "aliases": [
+     "Zaxbys"
+    ],
+    "wiki": "Zaxby's"
+   },
+   {
+    "name": "Bojangles",
+    "aliases": [
+     "Bojangles'"
+    ],
+    "wiki": "Bojangles (restaurant)"
+   },
+   {
+    "name": "Church's Chicken",
+    "aliases": [
+     "Churchs"
+    ],
+    "wiki": "Church's Texas Chicken"
+   },
+   {
+    "name": "Jollibee",
+    "aliases": [],
+    "wiki": "Jollibee"
+   },
+   {
+    "name": "Panera Bread",
+    "aliases": [
+     "Panera"
+    ],
+    "wiki": "Panera Bread"
+   },
+   {
+    "name": "Jimmy John's",
+    "aliases": [
+     "Jimmy Johns"
+    ],
+    "wiki": "Jimmy John's"
+   },
+   {
+    "name": "Jersey Mike's",
+    "aliases": [
+     "Jersey Mikes"
+    ],
+    "wiki": "Jersey Mike's Subs"
+   },
+   {
+    "name": "Firehouse Subs",
+    "aliases": [],
+    "wiki": "Firehouse Subs"
+   },
+   {
+    "name": "Quiznos",
+    "aliases": [
+     "Quizno's"
+    ],
+    "wiki": "Quiznos"
+   },
+   {
+    "name": "Wienerschnitzel",
+    "aliases": [],
+    "wiki": "Wienerschnitzel"
+   },
+   {
+    "name": "A&W",
+    "aliases": [
+     "A&W Restaurants"
+    ],
+    "wiki": "A&W Restaurants"
+   },
+   {
+    "name": "Long John Silver's",
+    "aliases": [
+     "Long John Silvers"
+    ],
+    "wiki": "Long John Silver's"
+   },
+   {
+    "name": "Captain D's",
+    "aliases": [
+     "Captain Ds"
+    ],
+    "wiki": "Captain D's"
+   },
+   {
+    "name": "Krispy Kreme",
+    "aliases": [],
+    "wiki": "Krispy Kreme"
+   },
+   {
+    "name": "Tim Hortons",
+    "aliases": [
+     "Tim Horton's"
+    ],
+    "wiki": "Tim Hortons"
+   },
+   {
+    "name": "Nando's",
+    "aliases": [
+     "Nandos"
+    ],
+    "wiki": "Nando's"
+   },
+   {
+    "name": "Greggs",
+    "aliases": [],
+    "wiki": "Greggs"
+   },
+   {
+    "name": "Pret A Manger",
+    "aliases": [
+     "Pret"
+    ],
+    "wiki": "Pret a Manger"
+   },
+   {
+    "name": "Wimpy",
+    "aliases": [],
+    "wiki": "Wimpy (restaurant)"
+   },
+   {
+    "name": "Hungry Jack's",
+    "aliases": [],
+    "wiki": "Hungry Jack's"
+   },
+   {
+    "name": "Red Rooster",
+    "aliases": [],
+    "wiki": "Red Rooster"
+   },
+   {
+    "name": "Mos Burger",
+    "aliases": [],
+    "wiki": "MOS Burger"
+   },
+   {
+    "name": "Lotteria",
+    "aliases": [],
+    "wiki": "Lotteria"
+   },
+   {
+    "name": "Yoshinoya",
+    "aliases": [],
+    "wiki": "Yoshinoya"
+   },
+   {
+    "name": "Sukiya",
+    "aliases": [],
+    "wiki": "Sukiya (restaurant chain)"
+   },
+   {
+    "name": "Matsuya",
+    "aliases": [],
+    "wiki": "Matsuya Foods"
+   },
+   {
+    "name": "CoCo Ichibanya",
+    "aliases": [],
+    "wiki": "Ichibanya"
+   },
+   {
+    "name": "Pizza Pizza",
+    "aliases": [],
+    "wiki": "Pizza Pizza"
+   },
+   {
+    "name": "Hesburger",
+    "aliases": [],
+    "wiki": "Hesburger"
+   },
+   {
+    "name": "Max Burgers",
+    "aliases": [
+     "Max"
+    ],
+    "wiki": "Max Hamburgers"
+   },
+   {
+    "name": "Telepizza",
+    "aliases": [],
+    "wiki": "Telepizza"
+   },
+   {
+    "name": "Quick",
+    "aliases": [],
+    "wiki": "Quick (restaurant)"
+   },
+   {
+    "name": "Goody's",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Steak 'n Shake",
+    "aliases": [
+     "Steak n Shake"
+    ],
+    "wiki": "Steak 'n Shake"
+   },
+   {
+    "name": "Checkers",
+    "aliases": [
+     "Rally's"
+    ],
+    "wiki": "Checkers and Rally's"
+   },
+   {
+    "name": "Krystal",
+    "aliases": [],
+    "wiki": "Krystal (restaurant)"
+   },
+   {
+    "name": "Freddy's",
+    "aliases": [
+     "Freddy's Frozen Custard & Steakburgers"
+    ],
+    "wiki": "Freddy's Frozen Custard & Steakburgers"
+   },
+   {
+    "name": "Smashburger",
+    "aliases": [],
+    "wiki": "Smash burger"
+   },
+   {
+    "name": "Habit Burger",
+    "aliases": [
+     "The Habit Burger Grill"
+    ],
+    "wiki": "Habit Burger & Grill"
+   },
+   {
+    "name": "Fatburger",
+    "aliases": [],
+    "wiki": "Fatburger"
+   },
+   {
+    "name": "Taco John's",
+    "aliases": [],
+    "wiki": "Taco John's"
+   },
+   {
+    "name": "Taco Cabana",
+    "aliases": [],
+    "wiki": "Taco Cabana"
+   },
+   {
+    "name": "Moe's Southwest Grill",
+    "aliases": [
+     "Moe's"
+    ],
+    "wiki": "Moe's Southwest Grill"
+   },
+   {
+    "name": "Qdoba",
+    "aliases": [],
+    "wiki": "Qdoba"
+   },
+   {
+    "name": "Baja Fresh",
+    "aliases": [],
+    "wiki": "Baja Fresh"
+   },
+   {
+    "name": "Noodles & Company",
+    "aliases": [
+     "Noodles & Co"
+    ],
+    "wiki": "Noodles & Company"
+   },
+   {
+    "name": "Auntie Anne's",
+    "aliases": [],
+    "wiki": "Auntie Anne's"
+   },
+   {
+    "name": "Cinnabon",
+    "aliases": [],
+    "wiki": "Cinnabon"
+   },
+   {
+    "name": "Wetzel's Pretzels",
+    "aliases": [],
+    "wiki": "Wetzel's Pretzels"
+   },
+   {
+    "name": "Orange Julius",
+    "aliases": [],
+    "wiki": "Orange Julius"
+   },
+   {
+    "name": "Baskin-Robbins",
+    "aliases": [
+     "Baskin Robbins"
+    ],
+    "wiki": "Baskin-Robbins"
+   },
+   {
+    "name": "Cold Stone Creamery",
+    "aliases": [
+     "Cold Stone"
+    ],
+    "wiki": "Cold Stone Creamery"
+   },
+   {
+    "name": "Tropical Smoothie Cafe",
+    "aliases": [],
+    "wiki": "Tropical Smoothie Cafe"
+   },
+   {
+    "name": "Smoothie King",
+    "aliases": [],
+    "wiki": "Smoothie King"
+   },
+   {
+    "name": "Jamba",
+    "aliases": [
+     "Jamba Juice"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Sbarro",
+    "aliases": [],
+    "wiki": "Sbarro"
+   },
+   {
+    "name": "Papa Murphy's",
+    "aliases": [],
+    "wiki": "Papa Murphy's"
+   },
+   {
+    "name": "Marco's Pizza",
+    "aliases": [],
+    "wiki": "Marco's Pizza"
+   },
+   {
+    "name": "Round Table Pizza",
+    "aliases": [],
+    "wiki": "Round Table Pizza"
+   },
+   {
+    "name": "Godfather's Pizza",
+    "aliases": [],
+    "wiki": "Godfather's Pizza"
+   },
+   {
+    "name": "Hungry Howie's",
+    "aliases": [],
+    "wiki": "Hungry Howie's Pizza"
+   },
+   {
+    "name": "Cicis",
+    "aliases": [
+     "Cici's Pizza"
+    ],
+    "wiki": "Cicis Pizza"
+   },
+   {
+    "name": "Mod Pizza",
+    "aliases": [],
+    "wiki": "MOD Pizza"
+   },
+   {
+    "name": "Blaze Pizza",
+    "aliases": [],
+    "wiki": "Blaze Pizza"
+   },
+   {
+    "name": "Boston Market",
+    "aliases": [],
+    "wiki": "Boston Market"
+   },
+   {
+    "name": "Pollo Tropical",
+    "aliases": [],
+    "wiki": "Pollo Tropical"
+   },
+   {
+    "name": "Pollo Campero",
+    "aliases": [
+     "Campero"
+    ],
+    "wiki": "Pollo Campero"
+   },
+   {
+    "name": "Texas Chicken",
+    "aliases": [],
+    "wiki": "Church's Texas Chicken"
+   },
+   {
+    "name": "Slim Chickens",
+    "aliases": [],
+    "wiki": "Slim Chickens"
+   },
+   {
+    "name": "Dave's Hot Chicken",
+    "aliases": [],
+    "wiki": "Dave's Hot Chicken"
+   },
+   {
+    "name": "Cook Out",
+    "aliases": [
+     "Cookout"
+    ],
+    "wiki": "Cook Out (restaurant)"
+   },
+   {
+    "name": "Braum's",
+    "aliases": [],
+    "wiki": "Braum's"
+   },
+   {
+    "name": "Burgerville",
+    "aliases": [],
+    "wiki": "Burgerville"
+   },
+   {
+    "name": "Hot Dog on a Stick",
+    "aliases": [],
+    "wiki": "Hot Dog on a Stick"
+   },
+   {
+    "name": "Nathan's Famous",
+    "aliases": [
+     "Nathan's"
+    ],
+    "wiki": "Nathan's Famous"
+   },
+   {
+    "name": "Portillo's",
+    "aliases": [],
+    "wiki": "Portillo's Restaurants"
+   },
+   {
+    "name": "Arthur Treacher's",
+    "aliases": [],
+    "wiki": "Arthur Treacher's"
+   },
+   {
+    "name": "Roy Rogers Restaurants",
+    "aliases": [
+     "Roy Rogers"
+    ],
+    "wiki": "Roy Rogers Restaurants"
+   }
+  ]
+ }
+}

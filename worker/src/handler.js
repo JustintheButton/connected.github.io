@@ -1,10 +1,22 @@
 // The scoring proxy's request handling. No Claude code here: the judge is passed in,
 // so this file can be tested without an API key (see ../test.mjs).
 import { JUDGE_VERSION, BATCH_SIZE, TILES, bandOf, normTile, pairKey, readVerdicts } from "./generated.js";
-import { LINK_DATA } from "./linkdata.js";
-import { makeLinkFilter, FILTERED_SCORE, FILTERED_REASON } from "./linkfilter.js";
+import { makeLinkFilter } from "./linkfilter.js";
 
-const LINKS = makeLinkFilter(LINK_DATA);
+// The link filter reads its data from the Worker's static files (env.ASSETS, built by
+// wiki/4-assets.mjs). Set up once per isolate; if the data is missing, every pair is judged.
+let assetFilter = null;
+function filterFrom(env) {
+  if (!env.ASSETS) return Promise.resolve(null);
+  if (!assetFilter) {
+    const read = async path => {
+      const r = await env.ASSETS.fetch(new Request("https://linkdata.invalid/" + path));
+      return r.ok ? new Uint8Array(await r.arrayBuffer()) : null;
+    };
+    assetFilter = makeLinkFilter(read).catch(() => null).then(f => { if (!f) assetFilter = null; return f; });
+  }
+  return assetFilter;
+}
 
 const MAX_PAIRS = 60;        // one game needs 15
 const MAX_BODY_CHARS = 20000;
@@ -54,15 +66,16 @@ const cacheKey = (env, key) => "v" + JUDGE_VERSION + "." + (env.CACHE_VERSION ||
  * `judge(pairs)` takes [{a, b}] of bank spellings and resolves with the model's array of
  * {a, b, band, score, reason}, or throws a JudgeError.
  *
- * `links` is the Wikipedia link filter (linkfilter.js): pairs it rules out are answered at once
- * as unrelated, with `filtered: true`, and never reach the cache, the daily ceiling or the judge.
- * Pass null to judge every pair; LINK_FILTER = "0" in the environment does the same.
+ * `links` is the Wikipedia link filter (linkfilter.js): pairs whose articles are not related are
+ * answered at once with a low score (0 to 14) and `filtered: true`, and never reach the cache, the
+ * daily ceiling or the judge. Left out, it is read from env.ASSETS. Pass null to judge every
+ * pair; LINK_FILTER = "0" in the environment does the same.
  */
-export async function handle(request, env, judge, links = LINKS) {
+export async function handle(request, env, judge, links) {
   const cors = corsFor(request, env);
   const url = new URL(request.url);
-  const filter = env.LINK_FILTER === "0" ? null : links;
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors.headers });
+  const filter = env.LINK_FILTER === "0" ? null : links !== undefined ? links : await filterFrom(env);
   if (request.method === "GET" && url.pathname === "/") return reply({ ok: true, judgeVersion: JUDGE_VERSION, tiles: TILES.size, linkFilter: filter ? filter.info : null }, 200, cors.headers);
   if (request.method !== "POST" || url.pathname !== "/score") return reply({ error: "not_found" }, 404, cors.headers);
   if (!cors.ok) return reply({ error: "forbidden_origin" }, 403, cors.headers);
@@ -87,11 +100,12 @@ export async function handle(request, env, judge, links = LINKS) {
     if (!pairs.has(key)) pairs.set(key, { a: TILES.get(x), b: TILES.get(y), key });
   }
 
-  // Pairs the link filter rules out need no cache lookup and no judge.
+  // Pairs whose Wikipedia articles are not related need no cache lookup and no judge.
   const scored = new Map(); // key -> {s, r, cached, filtered}
-  if (filter) for (const p of pairs.values()) {
-    if (!filter.plausible(normTile(p.a), normTile(p.b))) scored.set(p.key, { s: FILTERED_SCORE, r: FILTERED_REASON, cached: false, filtered: true });
-  }
+  if (filter) await Promise.all([...pairs.values()].map(async p => {
+    const c = await filter.check(normTile(p.a), normTile(p.b)).catch(() => null);
+    if (c && !c.related) scored.set(p.key, { s: c.score, r: c.reason, cached: false, filtered: true });
+  }));
 
   // Then the shared cache.
   await Promise.all([...pairs.values()].filter(p => !scored.has(p.key)).map(async p => {

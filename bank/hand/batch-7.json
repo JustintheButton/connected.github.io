@@ -1,0 +1,5351 @@
+{
+ "Name an Olympic sport": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Swimming",
+    "aliases": [],
+    "wiki": "Competitive swimming"
+   },
+   {
+    "name": "Athletics",
+    "aliases": [
+     "Track and field",
+     "Track",
+     "Running"
+    ],
+    "wiki": "Sport of athletics"
+   },
+   {
+    "name": "Gymnastics",
+    "aliases": [
+     "Artistic gymnastics"
+    ],
+    "wiki": "Gymnastics"
+   },
+   {
+    "name": "Basketball",
+    "aliases": [],
+    "wiki": "Basketball"
+   },
+   {
+    "name": "Soccer",
+    "aliases": [
+     "Football"
+    ],
+    "wiki": "Association football"
+   },
+   {
+    "name": "Tennis",
+    "aliases": [],
+    "wiki": "Tennis"
+   },
+   {
+    "name": "Boxing",
+    "aliases": [],
+    "wiki": "Boxing"
+   },
+   {
+    "name": "Wrestling",
+    "aliases": [],
+    "wiki": "Wrestling"
+   },
+   {
+    "name": "Judo",
+    "aliases": [],
+    "wiki": "Judo"
+   },
+   {
+    "name": "Fencing",
+    "aliases": [],
+    "wiki": "Fencing"
+   },
+   {
+    "name": "Archery",
+    "aliases": [],
+    "wiki": "Archery"
+   },
+   {
+    "name": "Diving",
+    "aliases": [],
+    "wiki": "Diving (sport)"
+   },
+   {
+    "name": "Rowing",
+    "aliases": [],
+    "wiki": "Rowing"
+   },
+   {
+    "name": "Sailing",
+    "aliases": [],
+    "wiki": "Sailing"
+   },
+   {
+    "name": "Cycling",
+    "aliases": [],
+    "wiki": "Cycling"
+   },
+   {
+    "name": "Weightlifting",
+    "aliases": [],
+    "wiki": "Weightlifting"
+   },
+   {
+    "name": "Volleyball",
+    "aliases": [],
+    "wiki": "Volleyball"
+   },
+   {
+    "name": "Beach volleyball",
+    "aliases": [],
+    "wiki": "Beach volleyball"
+   },
+   {
+    "name": "Golf",
+    "aliases": [],
+    "wiki": "Golf"
+   },
+   {
+    "name": "Rugby sevens",
+    "aliases": [
+     "Rugby"
+    ],
+    "wiki": "Rugby sevens"
+   },
+   {
+    "name": "Field hockey",
+    "aliases": [
+     "Hockey"
+    ],
+    "wiki": "Field hockey"
+   },
+   {
+    "name": "Table tennis",
+    "aliases": [
+     "Ping pong"
+    ],
+    "wiki": "Table tennis"
+   },
+   {
+    "name": "Badminton",
+    "aliases": [],
+    "wiki": "Badminton"
+   },
+   {
+    "name": "Taekwondo",
+    "aliases": [],
+    "wiki": "Taekwondo"
+   },
+   {
+    "name": "Triathlon",
+    "aliases": [],
+    "wiki": "Triathlon"
+   },
+   {
+    "name": "Modern pentathlon",
+    "aliases": [
+     "Pentathlon"
+    ],
+    "wiki": "Modern pentathlon"
+   },
+   {
+    "name": "Equestrian",
+    "aliases": [
+     "Horse riding",
+     "Dressage",
+     "Show jumping"
+    ],
+    "wiki": "List of equestrian sports"
+   },
+   {
+    "name": "Shooting",
+    "aliases": [
+     "Shooting sports"
+    ],
+    "wiki": "Shooting"
+   },
+   {
+    "name": "Canoeing",
+    "aliases": [
+     "Canoe sprint"
+    ],
+    "wiki": "Canoe"
+   },
+   {
+    "name": "Kayaking",
+    "aliases": [
+     "Canoe slalom"
+    ],
+    "wiki": "Canoe slalom"
+   },
+   {
+    "name": "Handball",
+    "aliases": [
+     "Team handball"
+    ],
+    "wiki": "Handball"
+   },
+   {
+    "name": "Water polo",
+    "aliases": [],
+    "wiki": "Water polo"
+   },
+   {
+    "name": "Artistic swimming",
+    "aliases": [
+     "Synchronized swimming"
+    ],
+    "wiki": "Synchronised swimming"
+   },
+   {
+    "name": "Rhythmic gymnastics",
+    "aliases": [],
+    "wiki": "Rhythmic gymnastics"
+   },
+   {
+    "name": "Trampoline",
+    "aliases": [
+     "Trampolining"
+    ],
+    "wiki": "Trampolining"
+   },
+   {
+    "name": "Skateboarding",
+    "aliases": [],
+    "wiki": "Skateboarding"
+   },
+   {
+    "name": "Surfing",
+    "aliases": [],
+    "wiki": "Surfing"
+   },
+   {
+    "name": "Sport climbing",
+    "aliases": [
+     "Climbing"
+    ],
+    "wiki": "Sport climbing"
+   },
+   {
+    "name": "Karate",
+    "aliases": [],
+    "wiki": "Karate"
+   },
+   {
+    "name": "Breaking",
+    "aliases": [
+     "Breakdancing"
+    ],
+    "wiki": "Breakdancing"
+   },
+   {
+    "name": "Marathon swimming",
+    "aliases": [
+     "Open water swimming"
+    ],
+    "wiki": "Open water swimming"
+   },
+   {
+    "name": "BMX",
+    "aliases": [
+     "BMX racing"
+    ],
+    "wiki": "BMX racing"
+   },
+   {
+    "name": "BMX freestyle",
+    "aliases": [
+     "Freestyle BMX"
+    ],
+    "wiki": "Freestyle BMX"
+   },
+   {
+    "name": "Mountain biking",
+    "aliases": [
+     "Mountain bike racing"
+    ],
+    "wiki": "Cross-country cycling"
+   },
+   {
+    "name": "Road cycling",
+    "aliases": [
+     "Road bicycle racing"
+    ],
+    "wiki": "Road cycling"
+   },
+   {
+    "name": "Track cycling",
+    "aliases": [],
+    "wiki": "Track cycling"
+   },
+   {
+    "name": "Marathon",
+    "aliases": [],
+    "wiki": "Marathon"
+   },
+   {
+    "name": "Sprinting",
+    "aliases": [
+     "Sprint"
+    ],
+    "wiki": "Sprint (running)"
+   },
+   {
+    "name": "Hurdles",
+    "aliases": [
+     "Hurdling"
+    ],
+    "wiki": "Hurdling"
+   },
+   {
+    "name": "Long jump",
+    "aliases": [],
+    "wiki": "Long jump"
+   },
+   {
+    "name": "High jump",
+    "aliases": [],
+    "wiki": "High jump"
+   },
+   {
+    "name": "Triple jump",
+    "aliases": [],
+    "wiki": "Triple jump"
+   },
+   {
+    "name": "Pole vault",
+    "aliases": [],
+    "wiki": "Pole vault"
+   },
+   {
+    "name": "Shot put",
+    "aliases": [],
+    "wiki": "Shot put"
+   },
+   {
+    "name": "Discus throw",
+    "aliases": [],
+    "wiki": "Discus throw"
+   },
+   {
+    "name": "Javelin throw",
+    "aliases": [],
+    "wiki": "Javelin throw"
+   },
+   {
+    "name": "Hammer throw",
+    "aliases": [],
+    "wiki": "Hammer throw"
+   },
+   {
+    "name": "Decathlon",
+    "aliases": [],
+    "wiki": "Decathlon"
+   },
+   {
+    "name": "Heptathlon",
+    "aliases": [],
+    "wiki": "Heptathlon"
+   },
+   {
+    "name": "Race walking",
+    "aliases": [],
+    "wiki": "Race walking"
+   },
+   {
+    "name": "Steeplechase",
+    "aliases": [
+     "Steeplechase (athletics)"
+    ],
+    "wiki": "Steeplechase (athletics)"
+   },
+   {
+    "name": "Relay race",
+    "aliases": [
+     "Relay"
+    ],
+    "wiki": "Relay race"
+   },
+   {
+    "name": "Alpine skiing",
+    "aliases": [
+     "Skiing"
+    ],
+    "wiki": "Alpine skiing"
+   },
+   {
+    "name": "Cross-country skiing",
+    "aliases": [],
+    "wiki": "Cross-country skiing"
+   },
+   {
+    "name": "Ski jumping",
+    "aliases": [],
+    "wiki": "Ski jumping"
+   },
+   {
+    "name": "Nordic combined",
+    "aliases": [],
+    "wiki": "Nordic combined"
+   },
+   {
+    "name": "Freestyle skiing",
+    "aliases": [
+     "Moguls"
+    ],
+    "wiki": "Freestyle skiing"
+   },
+   {
+    "name": "Snowboarding",
+    "aliases": [],
+    "wiki": "Snowboarding"
+   },
+   {
+    "name": "Biathlon",
+    "aliases": [],
+    "wiki": "Biathlon"
+   },
+   {
+    "name": "Ice hockey",
+    "aliases": [],
+    "wiki": "Ice hockey"
+   },
+   {
+    "name": "Figure skating",
+    "aliases": [
+     "Ice skating"
+    ],
+    "wiki": "Figure skating"
+   },
+   {
+    "name": "Speed skating",
+    "aliases": [],
+    "wiki": "Speed skating"
+   },
+   {
+    "name": "Short track speed skating",
+    "aliases": [
+     "Short track"
+    ],
+    "wiki": "Short-track speed skating"
+   },
+   {
+    "name": "Curling",
+    "aliases": [],
+    "wiki": "Curling"
+   },
+   {
+    "name": "Bobsleigh",
+    "aliases": [
+     "Bobsled",
+     "Bobsledding"
+    ],
+    "wiki": "Bobsleigh"
+   },
+   {
+    "name": "Luge",
+    "aliases": [],
+    "wiki": "Luge"
+   },
+   {
+    "name": "Skeleton",
+    "aliases": [
+     "Skeleton (sport)"
+    ],
+    "wiki": "Skeleton"
+   },
+   {
+    "name": "Ski mountaineering",
+    "aliases": [
+     "Skimo"
+    ],
+    "wiki": "Ski mountaineering"
+   },
+   {
+    "name": "Baseball",
+    "aliases": [],
+    "wiki": "Baseball"
+   },
+   {
+    "name": "Softball",
+    "aliases": [],
+    "wiki": "Softball"
+   },
+   {
+    "name": "Cricket",
+    "aliases": [],
+    "wiki": "Cricket"
+   },
+   {
+    "name": "Tug of war",
+    "aliases": [
+     "Tug-of-war"
+    ],
+    "wiki": "Tug of war"
+   },
+   {
+    "name": "Polo",
+    "aliases": [],
+    "wiki": "Polo"
+   },
+   {
+    "name": "Lacrosse",
+    "aliases": [],
+    "wiki": "Lacrosse"
+   },
+   {
+    "name": "Rugby union",
+    "aliases": [],
+    "wiki": "Rugby union"
+   },
+   {
+    "name": "Croquet",
+    "aliases": [],
+    "wiki": "Croquet"
+   },
+   {
+    "name": "Roque",
+    "aliases": [],
+    "wiki": "Roque"
+   },
+   {
+    "name": "Jeu de paume",
+    "aliases": [
+     "Real tennis"
+    ],
+    "wiki": "Real tennis"
+   },
+   {
+    "name": "Racquets",
+    "aliases": [
+     "Rackets"
+    ],
+    "wiki": "Rackets (sport)"
+   },
+   {
+    "name": "Motorboating",
+    "aliases": [
+     "Motorboat racing"
+    ],
+    "wiki": "Motorboat"
+   },
+   {
+    "name": "Art competitions",
+    "aliases": [
+     "Art competitions"
+    ],
+    "wiki": "Art competitions at the Summer Olympics"
+   },
+   {
+    "name": "Pelota",
+    "aliases": [
+     "Basque pelota"
+    ],
+    "wiki": "Basque pelota"
+   },
+   {
+    "name": "Flag football",
+    "aliases": [
+     "Flag football"
+    ],
+    "wiki": "Flag football"
+   },
+   {
+    "name": "Squash",
+    "aliases": [
+     "Squash (sport)"
+    ],
+    "wiki": "Squash (sport)"
+   }
+  ]
+ },
+ "Name a tennis Grand Slam champion": {
+  "surnames": true,
+  "answers": [
+   {
+    "name": "Serena Williams",
+    "aliases": [],
+    "wiki": "Serena Williams"
+   },
+   {
+    "name": "Venus Williams",
+    "aliases": [],
+    "wiki": "Venus Williams"
+   },
+   {
+    "name": "Roger Federer",
+    "aliases": [],
+    "wiki": "Roger Federer"
+   },
+   {
+    "name": "Rafael Nadal",
+    "aliases": [],
+    "wiki": "Rafael Nadal"
+   },
+   {
+    "name": "Novak Djokovic",
+    "aliases": [],
+    "wiki": "Novak Djokovic"
+   },
+   {
+    "name": "Andy Murray",
+    "aliases": [],
+    "wiki": "Andy Murray"
+   },
+   {
+    "name": "Pete Sampras",
+    "aliases": [],
+    "wiki": "Pete Sampras"
+   },
+   {
+    "name": "Andre Agassi",
+    "aliases": [],
+    "wiki": "Andre Agassi"
+   },
+   {
+    "name": "Steffi Graf",
+    "aliases": [],
+    "wiki": "Steffi Graf"
+   },
+   {
+    "name": "Martina Navratilova",
+    "aliases": [],
+    "wiki": "Martina Navratilova"
+   },
+   {
+    "name": "Chris Evert",
+    "aliases": [],
+    "wiki": "Chris Evert"
+   },
+   {
+    "name": "Billie Jean King",
+    "aliases": [],
+    "wiki": "Billie Jean King"
+   },
+   {
+    "name": "Margaret Court",
+    "aliases": [],
+    "wiki": "Margaret Court"
+   },
+   {
+    "name": "Björn Borg",
+    "aliases": [
+     "Bjorn Borg"
+    ],
+    "wiki": "Björn Borg"
+   },
+   {
+    "name": "John McEnroe",
+    "aliases": [],
+    "wiki": "John McEnroe"
+   },
+   {
+    "name": "Jimmy Connors",
+    "aliases": [],
+    "wiki": "Jimmy Connors"
+   },
+   {
+    "name": "Ivan Lendl",
+    "aliases": [],
+    "wiki": "Ivan Lendl"
+   },
+   {
+    "name": "Boris Becker",
+    "aliases": [],
+    "wiki": "Boris Becker"
+   },
+   {
+    "name": "Stefan Edberg",
+    "aliases": [],
+    "wiki": "Stefan Edberg"
+   },
+   {
+    "name": "Mats Wilander",
+    "aliases": [],
+    "wiki": "Mats Wilander"
+   },
+   {
+    "name": "Rod Laver",
+    "aliases": [],
+    "wiki": "Rod Laver"
+   },
+   {
+    "name": "Ken Rosewall",
+    "aliases": [],
+    "wiki": "Ken Rosewall"
+   },
+   {
+    "name": "Arthur Ashe",
+    "aliases": [],
+    "wiki": "Arthur Ashe"
+   },
+   {
+    "name": "Stan Wawrinka",
+    "aliases": [],
+    "wiki": "Stan Wawrinka"
+   },
+   {
+    "name": "Marin Čilić",
+    "aliases": [
+     "Marin Cilic"
+    ],
+    "wiki": "Marin Čilić"
+   },
+   {
+    "name": "Juan Martín del Potro",
+    "aliases": [
+     "Juan Martin del Potro",
+     "Del Potro"
+    ],
+    "wiki": "Juan Martín del Potro"
+   },
+   {
+    "name": "Dominic Thiem",
+    "aliases": [],
+    "wiki": "Dominic Thiem"
+   },
+   {
+    "name": "Daniil Medvedev",
+    "aliases": [],
+    "wiki": "Daniil Medvedev"
+   },
+   {
+    "name": "Carlos Alcaraz",
+    "aliases": [],
+    "wiki": "Carlos Alcaraz"
+   },
+   {
+    "name": "Jannik Sinner",
+    "aliases": [],
+    "wiki": "Jannik Sinner"
+   },
+   {
+    "name": "Naomi Osaka",
+    "aliases": [],
+    "wiki": "Naomi Osaka"
+   },
+   {
+    "name": "Ashleigh Barty",
+    "aliases": [
+     "Ash Barty"
+    ],
+    "wiki": "Ashleigh Barty"
+   },
+   {
+    "name": "Iga Świątek",
+    "aliases": [
+     "Iga Swiatek"
+    ],
+    "wiki": "Iga Świątek"
+   },
+   {
+    "name": "Coco Gauff",
+    "aliases": [],
+    "wiki": "Coco Gauff"
+   },
+   {
+    "name": "Aryna Sabalenka",
+    "aliases": [],
+    "wiki": "Aryna Sabalenka"
+   },
+   {
+    "name": "Elena Rybakina",
+    "aliases": [],
+    "wiki": "Elena Rybakina"
+   },
+   {
+    "name": "Emma Raducanu",
+    "aliases": [],
+    "wiki": "Emma Raducanu"
+   },
+   {
+    "name": "Bianca Andreescu",
+    "aliases": [],
+    "wiki": "Bianca Andreescu"
+   },
+   {
+    "name": "Sloane Stephens",
+    "aliases": [],
+    "wiki": "Sloane Stephens"
+   },
+   {
+    "name": "Jelena Ostapenko",
+    "aliases": [],
+    "wiki": "Jeļena Ostapenko"
+   },
+   {
+    "name": "Garbiñe Muguruza",
+    "aliases": [
+     "Garbine Muguruza"
+    ],
+    "wiki": "Garbiñe Muguruza"
+   },
+   {
+    "name": "Angelique Kerber",
+    "aliases": [],
+    "wiki": "Angelique Kerber"
+   },
+   {
+    "name": "Simona Halep",
+    "aliases": [],
+    "wiki": "Simona Halep"
+   },
+   {
+    "name": "Caroline Wozniacki",
+    "aliases": [],
+    "wiki": "Caroline Wozniacki"
+   },
+   {
+    "name": "Maria Sharapova",
+    "aliases": [],
+    "wiki": "Maria Sharapova"
+   },
+   {
+    "name": "Victoria Azarenka",
+    "aliases": [],
+    "wiki": "Victoria Azarenka"
+   },
+   {
+    "name": "Li Na",
+    "aliases": [],
+    "wiki": "Li Na"
+   },
+   {
+    "name": "Kim Clijsters",
+    "aliases": [],
+    "wiki": "Kim Clijsters"
+   },
+   {
+    "name": "Justine Henin",
+    "aliases": [],
+    "wiki": "Justine Henin"
+   },
+   {
+    "name": "Lindsay Davenport",
+    "aliases": [],
+    "wiki": "Lindsay Davenport"
+   },
+   {
+    "name": "Jennifer Capriati",
+    "aliases": [],
+    "wiki": "Jennifer Capriati"
+   },
+   {
+    "name": "Martina Hingis",
+    "aliases": [],
+    "wiki": "Martina Hingis"
+   },
+   {
+    "name": "Monica Seles",
+    "aliases": [],
+    "wiki": "Monica Seles"
+   },
+   {
+    "name": "Arantxa Sánchez Vicario",
+    "aliases": [
+     "Arantxa Sanchez Vicario"
+    ],
+    "wiki": "Arantxa Sánchez Vicario"
+   },
+   {
+    "name": "Gabriela Sabatini",
+    "aliases": [],
+    "wiki": "Gabriela Sabatini"
+   },
+   {
+    "name": "Conchita Martínez",
+    "aliases": [
+     "Conchita Martinez"
+    ],
+    "wiki": "Conchita Martínez"
+   },
+   {
+    "name": "Mary Pierce",
+    "aliases": [],
+    "wiki": "Mary Pierce"
+   },
+   {
+    "name": "Amélie Mauresmo",
+    "aliases": [
+     "Amelie Mauresmo"
+    ],
+    "wiki": "Amélie Mauresmo"
+   },
+   {
+    "name": "Marion Bartoli",
+    "aliases": [],
+    "wiki": "Marion Bartoli"
+   },
+   {
+    "name": "Samantha Stosur",
+    "aliases": [
+     "Sam Stosur"
+    ],
+    "wiki": "Samantha Stosur"
+   },
+   {
+    "name": "Svetlana Kuznetsova",
+    "aliases": [],
+    "wiki": "Svetlana Kuznetsova"
+   },
+   {
+    "name": "Anastasia Myskina",
+    "aliases": [],
+    "wiki": "Anastasia Myskina"
+   },
+   {
+    "name": "Ana Ivanovic",
+    "aliases": [],
+    "wiki": "Ana Ivanovic"
+   },
+   {
+    "name": "Jana Novotná",
+    "aliases": [
+     "Jana Novotna"
+    ],
+    "wiki": "Jana Novotná"
+   },
+   {
+    "name": "Iva Majoli",
+    "aliases": [],
+    "wiki": "Iva Majoli"
+   },
+   {
+    "name": "Barbora Krejčíková",
+    "aliases": [
+     "Barbora Krejcikova"
+    ],
+    "wiki": "Barbora Krejčíková"
+   },
+   {
+    "name": "Petra Kvitová",
+    "aliases": [
+     "Petra Kvitova"
+    ],
+    "wiki": "Petra Kvitová"
+   },
+   {
+    "name": "Madison Keys",
+    "aliases": [],
+    "wiki": "Madison Keys"
+   },
+   {
+    "name": "Markéta Vondroušová",
+    "aliases": [
+     "Marketa Vondrousova"
+    ],
+    "wiki": "Markéta Vondroušová"
+   },
+   {
+    "name": "Sofia Kenin",
+    "aliases": [],
+    "wiki": "Sofia Kenin"
+   },
+   {
+    "name": "Flavia Pennetta",
+    "aliases": [],
+    "wiki": "Flavia Pennetta"
+   },
+   {
+    "name": "Francesca Schiavone",
+    "aliases": [],
+    "wiki": "Francesca Schiavone"
+   },
+   {
+    "name": "Sara Errani",
+    "aliases": [],
+    "wiki": "Sara Errani"
+   },
+   {
+    "name": "Taylor Townsend",
+    "aliases": [],
+    "wiki": "Taylor Townsend"
+   },
+   {
+    "name": "Evonne Goolagong",
+    "aliases": [
+     "Evonne Goolagong Cawley"
+    ],
+    "wiki": "Evonne Goolagong Cawley"
+   },
+   {
+    "name": "Virginia Wade",
+    "aliases": [],
+    "wiki": "Virginia Wade"
+   },
+   {
+    "name": "Tracy Austin",
+    "aliases": [],
+    "wiki": "Tracy Austin"
+   },
+   {
+    "name": "Hana Mandlíková",
+    "aliases": [
+     "Hana Mandlikova"
+    ],
+    "wiki": "Hana Mandlíková"
+   },
+   {
+    "name": "Pam Shriver",
+    "aliases": [],
+    "wiki": "Pam Shriver"
+   },
+   {
+    "name": "Helen Wills Moody",
+    "aliases": [],
+    "wiki": "Helen Wills"
+   },
+   {
+    "name": "Suzanne Lenglen",
+    "aliases": [],
+    "wiki": "Suzanne Lenglen"
+   },
+   {
+    "name": "Maureen Connolly",
+    "aliases": [],
+    "wiki": "Maureen Connolly"
+   },
+   {
+    "name": "Althea Gibson",
+    "aliases": [],
+    "wiki": "Althea Gibson"
+   },
+   {
+    "name": "Maria Bueno",
+    "aliases": [],
+    "wiki": "Maria Bueno"
+   },
+   {
+    "name": "Ann Jones",
+    "aliases": [],
+    "wiki": "Ann Jones (tennis)"
+   },
+   {
+    "name": "Gustavo Kuerten",
+    "aliases": [
+     "Guga"
+    ],
+    "wiki": "Gustavo Kuerten"
+   },
+   {
+    "name": "Yevgeny Kafelnikov",
+    "aliases": [
+     "Yevgeni Kafelnikov"
+    ],
+    "wiki": "Yevgeny Kafelnikov"
+   },
+   {
+    "name": "Marat Safin",
+    "aliases": [],
+    "wiki": "Marat Safin"
+   },
+   {
+    "name": "Lleyton Hewitt",
+    "aliases": [],
+    "wiki": "Lleyton Hewitt"
+   },
+   {
+    "name": "Andy Roddick",
+    "aliases": [],
+    "wiki": "Andy Roddick"
+   },
+   {
+    "name": "Juan Carlos Ferrero",
+    "aliases": [],
+    "wiki": "Juan Carlos Ferrero"
+   },
+   {
+    "name": "Carlos Moyá",
+    "aliases": [
+     "Carlos Moya"
+    ],
+    "wiki": "Carlos Moyá"
+   },
+   {
+    "name": "Thomas Johansson",
+    "aliases": [],
+    "wiki": "Thomas Johansson"
+   },
+   {
+    "name": "Albert Costa",
+    "aliases": [],
+    "wiki": "Albert Costa"
+   },
+   {
+    "name": "Gastón Gaudio",
+    "aliases": [
+     "Gaston Gaudio"
+    ],
+    "wiki": "Gastón Gaudio"
+   },
+   {
+    "name": "Goran Ivanišević",
+    "aliases": [
+     "Goran Ivanisevic"
+    ],
+    "wiki": "Goran Ivanišević"
+   },
+   {
+    "name": "Michael Chang",
+    "aliases": [],
+    "wiki": "Michael Chang"
+   },
+   {
+    "name": "Jim Courier",
+    "aliases": [],
+    "wiki": "Jim Courier"
+   },
+   {
+    "name": "Patrick Rafter",
+    "aliases": [],
+    "wiki": "Pat Rafter"
+   },
+   {
+    "name": "Petr Korda",
+    "aliases": [],
+    "wiki": "Petr Korda"
+   },
+   {
+    "name": "Richard Krajicek",
+    "aliases": [],
+    "wiki": "Richard Krajicek"
+   },
+   {
+    "name": "Michael Stich",
+    "aliases": [],
+    "wiki": "Michael Stich"
+   },
+   {
+    "name": "Sergi Bruguera",
+    "aliases": [],
+    "wiki": "Sergi Bruguera"
+   },
+   {
+    "name": "Thomas Muster",
+    "aliases": [],
+    "wiki": "Thomas Muster"
+   },
+   {
+    "name": "Andrés Gómez",
+    "aliases": [
+     "Andres Gomez"
+    ],
+    "wiki": "Andrés Gómez"
+   },
+   {
+    "name": "Yannick Noah",
+    "aliases": [],
+    "wiki": "Yannick Noah"
+   },
+   {
+    "name": "Guillermo Vilas",
+    "aliases": [],
+    "wiki": "Guillermo Vilas"
+   },
+   {
+    "name": "Ilie Năstase",
+    "aliases": [
+     "Ilie Nastase"
+    ],
+    "wiki": "Ilie Năstase"
+   },
+   {
+    "name": "Stan Smith",
+    "aliases": [],
+    "wiki": "Stan Smith"
+   },
+   {
+    "name": "Jan Kodeš",
+    "aliases": [
+     "Jan Kodes"
+    ],
+    "wiki": "Jan Kodeš"
+   },
+   {
+    "name": "John Newcombe",
+    "aliases": [],
+    "wiki": "John Newcombe"
+   },
+   {
+    "name": "Tony Roche",
+    "aliases": [],
+    "wiki": "Tony Roche"
+   },
+   {
+    "name": "Roy Emerson",
+    "aliases": [],
+    "wiki": "Roy Emerson"
+   },
+   {
+    "name": "Fred Perry",
+    "aliases": [],
+    "wiki": "Fred Perry"
+   },
+   {
+    "name": "Don Budge",
+    "aliases": [],
+    "wiki": "Don Budge"
+   },
+   {
+    "name": "Jack Kramer",
+    "aliases": [],
+    "wiki": "Jack Kramer"
+   },
+   {
+    "name": "Pancho Gonzales",
+    "aliases": [],
+    "wiki": "Pancho Gonzales"
+   },
+   {
+    "name": "Lew Hoad",
+    "aliases": [],
+    "wiki": "Lew Hoad"
+   },
+   {
+    "name": "Tony Trabert",
+    "aliases": [],
+    "wiki": "Tony Trabert"
+   },
+   {
+    "name": "Frank Sedgman",
+    "aliases": [],
+    "wiki": "Frank Sedgman"
+   },
+   {
+    "name": "Bill Tilden",
+    "aliases": [],
+    "wiki": "Bill Tilden"
+   },
+   {
+    "name": "Neale Fraser",
+    "aliases": [],
+    "wiki": "Neale Fraser"
+   },
+   {
+    "name": "Manuel Santana",
+    "aliases": [],
+    "wiki": "Manuel Santana"
+   },
+   {
+    "name": "Pat Cash",
+    "aliases": [],
+    "wiki": "Pat Cash"
+   },
+   {
+    "name": "Johan Kriek",
+    "aliases": [],
+    "wiki": "Johan Kriek"
+   },
+   {
+    "name": "Vitas Gerulaitis",
+    "aliases": [],
+    "wiki": "Vitas Gerulaitis"
+   },
+   {
+    "name": "Roscoe Tanner",
+    "aliases": [],
+    "wiki": "Roscoe Tanner"
+   },
+   {
+    "name": "Brian Teacher",
+    "aliases": [],
+    "wiki": "Brian Teacher"
+   },
+   {
+    "name": "Jaroslav Drobný",
+    "aliases": [
+     "Jaroslav Drobny"
+    ],
+    "wiki": "Jaroslav Drobný"
+   },
+   {
+    "name": "Bob Bryan",
+    "aliases": [],
+    "wiki": "Bob Bryan"
+   },
+   {
+    "name": "Mike Bryan",
+    "aliases": [],
+    "wiki": "Mike Bryan"
+   },
+   {
+    "name": "Todd Woodbridge",
+    "aliases": [],
+    "wiki": "Todd Woodbridge"
+   },
+   {
+    "name": "Mark Woodforde",
+    "aliases": [],
+    "wiki": "Mark Woodforde"
+   },
+   {
+    "name": "Leander Paes",
+    "aliases": [],
+    "wiki": "Leander Paes"
+   },
+   {
+    "name": "Mahesh Bhupathi",
+    "aliases": [],
+    "wiki": "Mahesh Bhupathi"
+   },
+   {
+    "name": "Sania Mirza",
+    "aliases": [],
+    "wiki": "Sania Mirza"
+   },
+   {
+    "name": "Rohan Bopanna",
+    "aliases": [],
+    "wiki": "Rohan Bopanna"
+   },
+   {
+    "name": "Daniel Nestor",
+    "aliases": [],
+    "wiki": "Daniel Nestor"
+   },
+   {
+    "name": "Max Mirnyi",
+    "aliases": [],
+    "wiki": "Max Mirnyi"
+   },
+   {
+    "name": "Jamie Murray",
+    "aliases": [],
+    "wiki": "Jamie Murray"
+   },
+   {
+    "name": "Nicolas Mahut",
+    "aliases": [],
+    "wiki": "Nicolas Mahut"
+   },
+   {
+    "name": "Pierre-Hugues Herbert",
+    "aliases": [],
+    "wiki": "Pierre-Hugues Herbert"
+   },
+   {
+    "name": "Rajeev Ram",
+    "aliases": [],
+    "wiki": "Rajeev Ram"
+   },
+   {
+    "name": "Gigi Fernández",
+    "aliases": [
+     "Gigi Fernandez"
+    ],
+    "wiki": "Gigi Fernández"
+   },
+   {
+    "name": "Natasha Zvereva",
+    "aliases": [],
+    "wiki": "Natasha Zvereva"
+   },
+   {
+    "name": "Lisa Raymond",
+    "aliases": [],
+    "wiki": "Lisa Raymond"
+   },
+   {
+    "name": "Cara Black",
+    "aliases": [],
+    "wiki": "Cara Black"
+   },
+   {
+    "name": "Liezel Huber",
+    "aliases": [],
+    "wiki": "Liezel Huber"
+   },
+   {
+    "name": "Hsieh Su-wei",
+    "aliases": [],
+    "wiki": "Hsieh Su-wei"
+   },
+   {
+    "name": "Katerina Siniakova",
+    "aliases": [],
+    "wiki": "Kateřina Siniaková"
+   },
+   {
+    "name": "Alex Olmedo",
+    "aliases": [],
+    "wiki": "Alex Olmedo"
+   }
+  ]
+ },
+ "Name a famous sports rivalry": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Yankees–Red Sox rivalry",
+    "aliases": [
+     "Yankees vs Red Sox",
+     "Red Sox vs Yankees",
+     "Yankees Red Sox"
+    ],
+    "wiki": "Red Sox–Yankees rivalry"
+   },
+   {
+    "name": "Lakers–Celtics rivalry",
+    "aliases": [
+     "Lakers vs Celtics",
+     "Celtics vs Lakers",
+     "Lakers Celtics"
+    ],
+    "wiki": "Celtics–Lakers rivalry"
+   },
+   {
+    "name": "El Clásico",
+    "aliases": [
+     "Real Madrid vs Barcelona",
+     "Barcelona vs Real Madrid",
+     "Real Madrid Barcelona",
+     "Clasico"
+    ],
+    "wiki": "El Clásico"
+   },
+   {
+    "name": "Manchester United–Liverpool rivalry",
+    "aliases": [
+     "Manchester United vs Liverpool",
+     "Liverpool vs Manchester United",
+     "Man United Liverpool"
+    ],
+    "wiki": "Liverpool F.C.–Manchester United F.C. rivalry"
+   },
+   {
+    "name": "Federer–Nadal rivalry",
+    "aliases": [
+     "Federer vs Nadal",
+     "Nadal vs Federer",
+     "Federer Nadal"
+    ],
+    "wiki": "Federer–Nadal rivalry"
+   },
+   {
+    "name": "Ali–Frazier rivalry",
+    "aliases": [
+     "Ali vs Frazier",
+     "Frazier vs Ali"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Michigan–Ohio State rivalry",
+    "aliases": [
+     "The Game",
+     "Michigan vs Ohio State",
+     "Ohio State vs Michigan"
+    ],
+    "wiki": "Michigan–Ohio State football rivalry"
+   },
+   {
+    "name": "Duke–North Carolina rivalry",
+    "aliases": [
+     "Duke vs UNC",
+     "Duke vs North Carolina",
+     "UNC vs Duke"
+    ],
+    "wiki": "Carolina–Duke rivalry"
+   },
+   {
+    "name": "Army–Navy Game",
+    "aliases": [
+     "Army vs Navy",
+     "Navy vs Army"
+    ],
+    "wiki": "Army–Navy Game"
+   },
+   {
+    "name": "Cowboys–Eagles rivalry",
+    "aliases": [
+     "Cowboys vs Eagles",
+     "Eagles vs Cowboys"
+    ],
+    "wiki": "Cowboys–Eagles rivalry"
+   },
+   {
+    "name": "Packers–Bears rivalry",
+    "aliases": [
+     "Packers vs Bears",
+     "Bears vs Packers"
+    ],
+    "wiki": "Bears–Packers rivalry"
+   },
+   {
+    "name": "Steelers–Ravens rivalry",
+    "aliases": [
+     "Steelers vs Ravens",
+     "Ravens vs Steelers"
+    ],
+    "wiki": "Ravens–Steelers rivalry"
+   },
+   {
+    "name": "Dodgers–Giants rivalry",
+    "aliases": [
+     "Dodgers vs Giants",
+     "Giants vs Dodgers"
+    ],
+    "wiki": "Dodgers–Giants rivalry"
+   },
+   {
+    "name": "Cubs–Cardinals rivalry",
+    "aliases": [
+     "Cubs vs Cardinals",
+     "Cardinals vs Cubs"
+    ],
+    "wiki": "Cardinals–Cubs rivalry"
+   },
+   {
+    "name": "Old Firm",
+    "aliases": [
+     "Celtic vs Rangers",
+     "Rangers vs Celtic",
+     "Celtic Rangers"
+    ],
+    "wiki": "Old Firm"
+   },
+   {
+    "name": "Superclásico",
+    "aliases": [
+     "Boca vs River",
+     "River vs Boca",
+     "Boca Juniors vs River Plate",
+     "River Plate vs Boca Juniors"
+    ],
+    "wiki": "Superclásico"
+   },
+   {
+    "name": "Derby della Madonnina",
+    "aliases": [
+     "Milan derby",
+     "AC Milan vs Inter",
+     "Inter vs AC Milan",
+     "Milan vs Inter"
+    ],
+    "wiki": "Derby della Madonnina"
+   },
+   {
+    "name": "Derby d'Italia",
+    "aliases": [
+     "Juventus vs Inter",
+     "Inter vs Juventus"
+    ],
+    "wiki": "Derby d'Italia"
+   },
+   {
+    "name": "Derby della Capitale",
+    "aliases": [
+     "Roma vs Lazio",
+     "Lazio vs Roma",
+     "Rome derby"
+    ],
+    "wiki": "Derby della Capitale"
+   },
+   {
+    "name": "Derby della Mole",
+    "aliases": [
+     "Juventus vs Torino",
+     "Turin derby"
+    ],
+    "wiki": "Derby della Mole"
+   },
+   {
+    "name": "North London derby",
+    "aliases": [
+     "Arsenal vs Tottenham",
+     "Tottenham vs Arsenal",
+     "Arsenal Tottenham"
+    ],
+    "wiki": "North London derby"
+   },
+   {
+    "name": "Manchester derby",
+    "aliases": [
+     "Man City vs Man United",
+     "Manchester United vs Manchester City",
+     "City vs United"
+    ],
+    "wiki": "Manchester derby"
+   },
+   {
+    "name": "Merseyside derby",
+    "aliases": [
+     "Liverpool vs Everton",
+     "Everton vs Liverpool"
+    ],
+    "wiki": "Merseyside derby"
+   },
+   {
+    "name": "Tyne–Wear derby",
+    "aliases": [
+     "Newcastle vs Sunderland",
+     "Sunderland vs Newcastle"
+    ],
+    "wiki": "Tyne–Wear derby"
+   },
+   {
+    "name": "Der Klassiker",
+    "aliases": [
+     "Bayern vs Dortmund",
+     "Dortmund vs Bayern",
+     "Bayern Munich vs Borussia Dortmund"
+    ],
+    "wiki": "Der Klassiker"
+   },
+   {
+    "name": "Revierderby",
+    "aliases": [
+     "Dortmund vs Schalke",
+     "Schalke vs Dortmund"
+    ],
+    "wiki": "Revierderby"
+   },
+   {
+    "name": "De Klassieker",
+    "aliases": [
+     "Ajax vs Feyenoord",
+     "Feyenoord vs Ajax"
+    ],
+    "wiki": "De Klassieker"
+   },
+   {
+    "name": "Madrid derby",
+    "aliases": [
+     "Real Madrid vs Atlético Madrid",
+     "Atletico vs Real Madrid",
+     "Real Madrid vs Atletico"
+    ],
+    "wiki": "Madrid derby"
+   },
+   {
+    "name": "Catalan derby",
+    "aliases": [
+     "Barcelona vs Espanyol",
+     "Espanyol vs Barcelona"
+    ],
+    "wiki": "Derbi Barceloní"
+   },
+   {
+    "name": "Derby of Eternal Enemies",
+    "aliases": [
+     "Olympiacos vs Panathinaikos",
+     "Panathinaikos vs Olympiacos"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Intercontinental derby",
+    "aliases": [
+     "Galatasaray vs Fenerbahçe",
+     "Fenerbahçe vs Galatasaray",
+     "Galatasaray vs Fenerbahce"
+    ],
+    "wiki": "The Intercontinental Derby (football)"
+   },
+   {
+    "name": "O Clássico",
+    "aliases": [
+     "Benfica vs Porto",
+     "Porto vs Benfica",
+     "Porto vs Benfica"
+    ],
+    "wiki": "O Clássico"
+   },
+   {
+    "name": "Fla-Flu",
+    "aliases": [
+     "Flamengo vs Fluminense",
+     "Fluminense vs Flamengo"
+    ],
+    "wiki": "Fla–Flu"
+   },
+   {
+    "name": "Brazil–Argentina football rivalry",
+    "aliases": [
+     "Brazil vs Argentina",
+     "Argentina vs Brazil",
+     "Argentina Brazil"
+    ],
+    "wiki": "Argentina–Brazil football rivalry"
+   },
+   {
+    "name": "England–Germany football rivalry",
+    "aliases": [
+     "England vs Germany",
+     "Germany vs England"
+    ],
+    "wiki": "England–Germany football rivalry"
+   },
+   {
+    "name": "United States–Mexico soccer rivalry",
+    "aliases": [
+     "USA vs Mexico",
+     "Mexico vs USA",
+     "USMNT vs Mexico"
+    ],
+    "wiki": "Mexico–United States soccer rivalry"
+   },
+   {
+    "name": "India–Pakistan cricket rivalry",
+    "aliases": [
+     "India vs Pakistan",
+     "Pakistan vs India",
+     "India Pakistan"
+    ],
+    "wiki": "India–Pakistan cricket rivalry"
+   },
+   {
+    "name": "The Ashes",
+    "aliases": [
+     "Ashes",
+     "England vs Australia",
+     "Australia vs England",
+     "England Australia cricket"
+    ],
+    "wiki": "The Ashes"
+   },
+   {
+    "name": "Messi–Ronaldo rivalry",
+    "aliases": [
+     "Messi vs Ronaldo",
+     "Ronaldo vs Messi",
+     "Messi Ronaldo"
+    ],
+    "wiki": "Messi–Ronaldo rivalry"
+   },
+   {
+    "name": "Magic Johnson–Larry Bird rivalry",
+    "aliases": [
+     "Magic vs Bird",
+     "Bird vs Magic",
+     "Magic and Bird"
+    ],
+    "wiki": "Magic Johnson"
+   },
+   {
+    "name": "Senna–Prost rivalry",
+    "aliases": [
+     "Senna vs Prost",
+     "Prost vs Senna"
+    ],
+    "wiki": "Ayrton Senna"
+   },
+   {
+    "name": "Hamilton–Verstappen rivalry",
+    "aliases": [
+     "Hamilton vs Verstappen",
+     "Verstappen vs Hamilton"
+    ],
+    "wiki": "2021 Formula One World Championship"
+   },
+   {
+    "name": "Hamilton–Rosberg rivalry",
+    "aliases": [
+     "Hamilton vs Rosberg",
+     "Rosberg vs Hamilton"
+    ],
+    "wiki": "Lewis Hamilton"
+   },
+   {
+    "name": "Hunt–Lauda rivalry",
+    "aliases": [
+     "Hunt vs Lauda",
+     "Lauda vs Hunt"
+    ],
+    "wiki": "James Hunt"
+   },
+   {
+    "name": "Brady–Manning rivalry",
+    "aliases": [
+     "Brady vs Manning",
+     "Manning vs Brady",
+     "Tom Brady vs Peyton Manning"
+    ],
+    "wiki": "Tom Brady"
+   },
+   {
+    "name": "Borg–McEnroe rivalry",
+    "aliases": [
+     "Borg vs McEnroe",
+     "McEnroe vs Borg"
+    ],
+    "wiki": "Björn Borg"
+   },
+   {
+    "name": "Evert–Navratilova rivalry",
+    "aliases": [
+     "Evert vs Navratilova",
+     "Navratilova vs Evert"
+    ],
+    "wiki": "Chris Evert"
+   },
+   {
+    "name": "Sampras–Agassi rivalry",
+    "aliases": [
+     "Sampras vs Agassi",
+     "Agassi vs Sampras"
+    ],
+    "wiki": "Pete Sampras"
+   },
+   {
+    "name": "Djokovic–Nadal rivalry",
+    "aliases": [
+     "Djokovic vs Nadal",
+     "Nadal vs Djokovic"
+    ],
+    "wiki": "Novak Djokovic"
+   },
+   {
+    "name": "Federer–Djokovic rivalry",
+    "aliases": [
+     "Federer vs Djokovic",
+     "Djokovic vs Federer"
+    ],
+    "wiki": "Roger Federer"
+   },
+   {
+    "name": "Alcaraz–Sinner rivalry",
+    "aliases": [
+     "Alcaraz vs Sinner",
+     "Sinner vs Alcaraz"
+    ],
+    "wiki": "Carlos Alcaraz"
+   },
+   {
+    "name": "Tyson–Holyfield rivalry",
+    "aliases": [
+     "Tyson vs Holyfield",
+     "Holyfield vs Tyson"
+    ],
+    "wiki": "Mike Tyson vs. Evander Holyfield"
+   },
+   {
+    "name": "Mayweather–Pacquiao rivalry",
+    "aliases": [
+     "Mayweather vs Pacquiao",
+     "Pacquiao vs Mayweather"
+    ],
+    "wiki": "Floyd Mayweather Jr. vs. Manny Pacquiao"
+   },
+   {
+    "name": "Leonard–Hearns rivalry",
+    "aliases": [
+     "Leonard vs Hearns",
+     "Hearns vs Leonard"
+    ],
+    "wiki": "Sugar Ray Leonard"
+   },
+   {
+    "name": "Louis–Schmeling rivalry",
+    "aliases": [
+     "Louis vs Schmeling",
+     "Schmeling vs Louis"
+    ],
+    "wiki": "Joe Louis vs. Max Schmeling"
+   },
+   {
+    "name": "Chamberlain–Russell rivalry",
+    "aliases": [
+     "Wilt vs Russell",
+     "Russell vs Wilt",
+     "Wilt Chamberlain vs Bill Russell"
+    ],
+    "wiki": "Wilt Chamberlain"
+   },
+   {
+    "name": "Warriors–Cavaliers rivalry",
+    "aliases": [
+     "Warriors vs Cavaliers",
+     "Cavaliers vs Warriors",
+     "Cavs vs Warriors"
+    ],
+    "wiki": "Cavaliers–Warriors rivalry"
+   },
+   {
+    "name": "Knicks–Heat rivalry",
+    "aliases": [
+     "Knicks vs Heat",
+     "Heat vs Knicks"
+    ],
+    "wiki": "Heat–Knicks rivalry"
+   },
+   {
+    "name": "Celtics–76ers rivalry",
+    "aliases": [
+     "Celtics vs 76ers",
+     "76ers vs Celtics"
+    ],
+    "wiki": "76ers–Celtics rivalry"
+   },
+   {
+    "name": "Bulls–Pistons rivalry",
+    "aliases": [
+     "Bulls vs Pistons",
+     "Pistons vs Bulls"
+    ],
+    "wiki": "Bulls–Pistons rivalry"
+   },
+   {
+    "name": "Lakers–Clippers rivalry",
+    "aliases": [
+     "Lakers vs Clippers",
+     "Clippers vs Lakers"
+    ],
+    "wiki": "Lakers–Clippers rivalry"
+   },
+   {
+    "name": "Canadiens–Maple Leafs rivalry",
+    "aliases": [
+     "Canadiens vs Maple Leafs",
+     "Maple Leafs vs Canadiens",
+     "Habs vs Leafs"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Bruins–Canadiens rivalry",
+    "aliases": [
+     "Bruins vs Canadiens",
+     "Canadiens vs Bruins"
+    ],
+    "wiki": "Bruins–Canadiens rivalry"
+   },
+   {
+    "name": "Flyers–Penguins rivalry",
+    "aliases": [
+     "Flyers vs Penguins",
+     "Penguins vs Flyers"
+    ],
+    "wiki": "Flyers–Penguins rivalry"
+   },
+   {
+    "name": "Penguins–Capitals rivalry",
+    "aliases": [
+     "Penguins vs Capitals",
+     "Capitals vs Penguins"
+    ],
+    "wiki": "Capitals–Penguins rivalry"
+   },
+   {
+    "name": "Battle of Alberta",
+    "aliases": [
+     "Oilers vs Flames",
+     "Flames vs Oilers"
+    ],
+    "wiki": "Battle of Alberta"
+   },
+   {
+    "name": "Red Wings–Avalanche rivalry",
+    "aliases": [
+     "Red Wings vs Avalanche",
+     "Avalanche vs Red Wings"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Rangers–Islanders rivalry",
+    "aliases": [
+     "Rangers vs Islanders",
+     "Islanders vs Rangers"
+    ],
+    "wiki": "Islanders–Rangers rivalry"
+   },
+   {
+    "name": "Canada–United States hockey rivalry",
+    "aliases": [
+     "USA vs Canada hockey",
+     "Canada vs USA",
+     "USA vs Canada"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "The Boat Race",
+    "aliases": [
+     "Oxford vs Cambridge",
+     "Cambridge vs Oxford",
+     "Oxford Cambridge"
+    ],
+    "wiki": "The Boat Race"
+   },
+   {
+    "name": "Harvard–Yale football rivalry",
+    "aliases": [
+     "Harvard vs Yale",
+     "Yale vs Harvard",
+     "The Harvard–Yale Game"
+    ],
+    "wiki": "Harvard–Yale football rivalry"
+   },
+   {
+    "name": "Iron Bowl",
+    "aliases": [
+     "Alabama vs Auburn",
+     "Auburn vs Alabama"
+    ],
+    "wiki": "Iron Bowl"
+   },
+   {
+    "name": "Red River Rivalry",
+    "aliases": [
+     "Texas vs Oklahoma",
+     "Oklahoma vs Texas",
+     "Red River Showdown"
+    ],
+    "wiki": "Red River Rivalry"
+   },
+   {
+    "name": "USC–UCLA rivalry",
+    "aliases": [
+     "USC vs UCLA",
+     "UCLA vs USC"
+    ],
+    "wiki": "UCLA–USC rivalry"
+   },
+   {
+    "name": "Notre Dame–USC rivalry",
+    "aliases": [
+     "Notre Dame vs USC",
+     "USC vs Notre Dame"
+    ],
+    "wiki": "Notre Dame–USC football rivalry"
+   },
+   {
+    "name": "Florida–Florida State rivalry",
+    "aliases": [
+     "Florida vs Florida State",
+     "Florida State vs Florida"
+    ],
+    "wiki": "Florida–Florida State football rivalry"
+   },
+   {
+    "name": "Big Game",
+    "aliases": [
+     "Cal vs Stanford",
+     "Stanford vs Cal"
+    ],
+    "wiki": "Big Game (American football)"
+   },
+   {
+    "name": "Cowboys–49ers rivalry",
+    "aliases": [
+     "Cowboys vs 49ers",
+     "49ers vs Cowboys"
+    ],
+    "wiki": "49ers–Cowboys rivalry"
+   },
+   {
+    "name": "Patriots–Jets rivalry",
+    "aliases": [
+     "Patriots vs Jets",
+     "Jets vs Patriots"
+    ],
+    "wiki": "Jets–Patriots rivalry"
+   },
+   {
+    "name": "Chiefs–Raiders rivalry",
+    "aliases": [
+     "Chiefs vs Raiders",
+     "Raiders vs Chiefs"
+    ],
+    "wiki": "Chiefs–Raiders rivalry"
+   },
+   {
+    "name": "Giants–Eagles rivalry",
+    "aliases": [
+     "Giants vs Eagles",
+     "Eagles vs Giants"
+    ],
+    "wiki": "Eagles–Giants rivalry"
+   },
+   {
+    "name": "Browns–Steelers rivalry",
+    "aliases": [
+     "Browns vs Steelers",
+     "Steelers vs Browns"
+    ],
+    "wiki": "Browns–Steelers rivalry"
+   },
+   {
+    "name": "Bears–Lions rivalry",
+    "aliases": [
+     "Bears vs Lions",
+     "Lions vs Bears"
+    ],
+    "wiki": "Bears–Lions rivalry"
+   },
+   {
+    "name": "Subway Series",
+    "aliases": [
+     "Yankees vs Mets",
+     "Mets vs Yankees"
+    ],
+    "wiki": "Subway Series"
+   },
+   {
+    "name": "Braves–Mets rivalry",
+    "aliases": [
+     "Braves vs Mets",
+     "Mets vs Braves"
+    ],
+    "wiki": "Braves–Mets rivalry"
+   },
+   {
+    "name": "Leeds United–Manchester United rivalry",
+    "aliases": [
+     "Leeds vs Man United",
+     "Manchester United vs Leeds"
+    ],
+    "wiki": "Leeds United F.C.–Manchester United F.C. rivalry"
+   },
+   {
+    "name": "Arsenal–Chelsea rivalry",
+    "aliases": [
+     "Arsenal vs Chelsea",
+     "Chelsea vs Arsenal"
+    ],
+    "wiki": "Arsenal F.C.–Chelsea F.C. rivalry"
+   },
+   {
+    "name": "Chelsea–Tottenham rivalry",
+    "aliases": [
+     "Chelsea vs Tottenham",
+     "Tottenham vs Chelsea"
+    ],
+    "wiki": "Chelsea F.C.–Tottenham Hotspur F.C. rivalry"
+   },
+   {
+    "name": "Arsenal–Manchester United rivalry",
+    "aliases": [
+     "Arsenal vs Manchester United",
+     "Manchester United vs Arsenal"
+    ],
+    "wiki": "Arsenal F.C.–Manchester United F.C. rivalry"
+   },
+   {
+    "name": "Australia–New Zealand rugby rivalry",
+    "aliases": [
+     "All Blacks vs Wallabies",
+     "Bledisloe Cup"
+    ],
+    "wiki": "Bledisloe Cup"
+   },
+   {
+    "name": "All Blacks–Springboks rivalry",
+    "aliases": [
+     "New Zealand vs South Africa rugby",
+     "All Blacks vs Springboks"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Ohio State–Michigan State rivalry",
+    "aliases": [
+     "Ohio State vs Michigan State"
+    ],
+    "wiki": "Michigan–Michigan State football rivalry"
+   },
+   {
+    "name": "Kentucky–Louisville rivalry",
+    "aliases": [
+     "Kentucky vs Louisville",
+     "Louisville vs Kentucky"
+    ],
+    "wiki": "Kentucky–Louisville rivalry"
+   },
+   {
+    "name": "Texas–Texas A&M rivalry",
+    "aliases": [
+     "Texas vs Texas A&M",
+     "Texas A&M vs Texas"
+    ],
+    "wiki": "Texas–Texas A&M football rivalry"
+   },
+   {
+    "name": "Alabama–Tennessee rivalry",
+    "aliases": [
+     "Alabama vs Tennessee",
+     "Tennessee vs Alabama"
+    ],
+    "wiki": "Third Saturday in October"
+   },
+   {
+    "name": "Georgia–Florida rivalry",
+    "aliases": [
+     "Georgia vs Florida",
+     "Florida vs Georgia"
+    ],
+    "wiki": "Florida–Georgia football rivalry"
+   }
+  ]
+ },
+ "Name a famous race": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Tour de France",
+    "aliases": [],
+    "wiki": "Tour de France"
+   },
+   {
+    "name": "Kentucky Derby",
+    "aliases": [],
+    "wiki": "Kentucky Derby"
+   },
+   {
+    "name": "Indianapolis 500",
+    "aliases": [
+     "Indy 500"
+    ],
+    "wiki": "Indianapolis 500"
+   },
+   {
+    "name": "Daytona 500",
+    "aliases": [],
+    "wiki": "Daytona 500"
+   },
+   {
+    "name": "Monaco Grand Prix",
+    "aliases": [
+     "Monaco GP"
+    ],
+    "wiki": "Monaco Grand Prix"
+   },
+   {
+    "name": "Boston Marathon",
+    "aliases": [],
+    "wiki": "Boston Marathon"
+   },
+   {
+    "name": "New York City Marathon",
+    "aliases": [
+     "NYC Marathon"
+    ],
+    "wiki": "New York City Marathon"
+   },
+   {
+    "name": "London Marathon",
+    "aliases": [],
+    "wiki": "London Marathon"
+   },
+   {
+    "name": "Chicago Marathon",
+    "aliases": [],
+    "wiki": "Chicago Marathon"
+   },
+   {
+    "name": "Berlin Marathon",
+    "aliases": [],
+    "wiki": "Berlin Marathon"
+   },
+   {
+    "name": "Tokyo Marathon",
+    "aliases": [],
+    "wiki": "Tokyo Marathon"
+   },
+   {
+    "name": "Paris Marathon",
+    "aliases": [],
+    "wiki": "Paris Marathon"
+   },
+   {
+    "name": "Marathon",
+    "aliases": [
+     "Marathon"
+    ],
+    "wiki": "Marathon"
+   },
+   {
+    "name": "24 Hours of Le Mans",
+    "aliases": [
+     "Le Mans"
+    ],
+    "wiki": "24 Hours of Le Mans"
+   },
+   {
+    "name": "Giro d'Italia",
+    "aliases": [
+     "Giro"
+    ],
+    "wiki": "Giro d'Italia"
+   },
+   {
+    "name": "Vuelta a España",
+    "aliases": [
+     "Vuelta",
+     "Tour of Spain"
+    ],
+    "wiki": "Vuelta a España"
+   },
+   {
+    "name": "Preakness Stakes",
+    "aliases": [
+     "Preakness"
+    ],
+    "wiki": "Preakness Stakes"
+   },
+   {
+    "name": "Belmont Stakes",
+    "aliases": [
+     "Belmont"
+    ],
+    "wiki": "Belmont Stakes"
+   },
+   {
+    "name": "Triple Crown of Thoroughbred Racing",
+    "aliases": [
+     "Triple Crown"
+    ],
+    "wiki": "Triple Crown of Thoroughbred Racing"
+   },
+   {
+    "name": "Grand National",
+    "aliases": [
+     "Aintree Grand National"
+    ],
+    "wiki": "Grand National"
+   },
+   {
+    "name": "Epsom Derby",
+    "aliases": [
+     "Derby"
+    ],
+    "wiki": "Epsom Derby"
+   },
+   {
+    "name": "Melbourne Cup",
+    "aliases": [],
+    "wiki": "Melbourne Cup"
+   },
+   {
+    "name": "Royal Ascot",
+    "aliases": [
+     "Ascot"
+    ],
+    "wiki": "Ascot Racecourse"
+   },
+   {
+    "name": "Breeders' Cup",
+    "aliases": [],
+    "wiki": "Breeders' Cup"
+   },
+   {
+    "name": "Dubai World Cup",
+    "aliases": [],
+    "wiki": "Dubai World Cup"
+   },
+   {
+    "name": "Cheltenham Gold Cup",
+    "aliases": [],
+    "wiki": "Cheltenham Gold Cup"
+   },
+   {
+    "name": "Prix de l'Arc de Triomphe",
+    "aliases": [
+     "Arc de Triomphe"
+    ],
+    "wiki": "Prix de l'Arc de Triomphe"
+   },
+   {
+    "name": "Iditarod",
+    "aliases": [
+     "Iditarod Trail Sled Dog Race"
+    ],
+    "wiki": "Iditarod Trail Sled Dog Race"
+   },
+   {
+    "name": "The Boat Race",
+    "aliases": [
+     "Boat Race"
+    ],
+    "wiki": "The Boat Race"
+   },
+   {
+    "name": "America's Cup",
+    "aliases": [],
+    "wiki": "America's Cup"
+   },
+   {
+    "name": "Sydney to Hobart",
+    "aliases": [
+     "Sydney Hobart Yacht Race"
+    ],
+    "wiki": "Sydney to Hobart Yacht Race"
+   },
+   {
+    "name": "Vendée Globe",
+    "aliases": [
+     "Vendee Globe"
+    ],
+    "wiki": "Vendée Globe"
+   },
+   {
+    "name": "The Ocean Race",
+    "aliases": [
+     "Volvo Ocean Race",
+     "Whitbread Round the World Race"
+    ],
+    "wiki": "The Ocean Race"
+   },
+   {
+    "name": "Fastnet Race",
+    "aliases": [
+     "Fastnet"
+    ],
+    "wiki": "Fastnet Race"
+   },
+   {
+    "name": "Isle of Man TT",
+    "aliases": [
+     "TT Races",
+     "Tourist Trophy"
+    ],
+    "wiki": "Isle of Man TT"
+   },
+   {
+    "name": "Dakar Rally",
+    "aliases": [
+     "Paris–Dakar Rally",
+     "Paris Dakar"
+    ],
+    "wiki": "Dakar Rally"
+   },
+   {
+    "name": "Mille Miglia",
+    "aliases": [],
+    "wiki": "Mille Miglia"
+   },
+   {
+    "name": "Targa Florio",
+    "aliases": [],
+    "wiki": "Targa Florio"
+   },
+   {
+    "name": "Bathurst 1000",
+    "aliases": [],
+    "wiki": "Bathurst 1000"
+   },
+   {
+    "name": "24 Hours of Spa",
+    "aliases": [
+     "Spa 24 Hours"
+    ],
+    "wiki": "24 Hours of Spa"
+   },
+   {
+    "name": "24 Hours Nürburgring",
+    "aliases": [
+     "Nurburgring 24"
+    ],
+    "wiki": "Nürburgring 24 Hours"
+   },
+   {
+    "name": "12 Hours of Sebring",
+    "aliases": [
+     "Sebring"
+    ],
+    "wiki": "12 Hours of Sebring"
+   },
+   {
+    "name": "24 Hours of Daytona",
+    "aliases": [
+     "Rolex 24"
+    ],
+    "wiki": "24 Hours of Daytona"
+   },
+   {
+    "name": "Coca-Cola 600",
+    "aliases": [
+     "Charlotte 600"
+    ],
+    "wiki": "Coca-Cola 600"
+   },
+   {
+    "name": "Southern 500",
+    "aliases": [],
+    "wiki": "Southern 500"
+   },
+   {
+    "name": "Brickyard 400",
+    "aliases": [],
+    "wiki": "Brickyard 400"
+   },
+   {
+    "name": "Talladega 500",
+    "aliases": [
+     "Talladega"
+    ],
+    "wiki": "Jack Link's 500"
+   },
+   {
+    "name": "Formula One",
+    "aliases": [
+     "Formula 1",
+     "F1",
+     "Grand Prix",
+     "Formula One Grand Prix"
+    ],
+    "wiki": "Formula One"
+   },
+   {
+    "name": "British Grand Prix",
+    "aliases": [],
+    "wiki": "British Grand Prix"
+   },
+   {
+    "name": "Italian Grand Prix",
+    "aliases": [
+     "Monza"
+    ],
+    "wiki": "Italian Grand Prix"
+   },
+   {
+    "name": "Singapore Grand Prix",
+    "aliases": [],
+    "wiki": "Singapore Grand Prix"
+   },
+   {
+    "name": "Las Vegas Grand Prix",
+    "aliases": [],
+    "wiki": "Las Vegas Grand Prix"
+   },
+   {
+    "name": "Belgian Grand Prix",
+    "aliases": [
+     "Spa Grand Prix"
+    ],
+    "wiki": "Belgian Grand Prix"
+   },
+   {
+    "name": "Australian Grand Prix",
+    "aliases": [],
+    "wiki": "Australian Grand Prix"
+   },
+   {
+    "name": "Brazilian Grand Prix",
+    "aliases": [],
+    "wiki": "Brazilian Grand Prix"
+   },
+   {
+    "name": "Japanese Grand Prix",
+    "aliases": [
+     "Suzuka"
+    ],
+    "wiki": "Japanese Grand Prix"
+   },
+   {
+    "name": "Miami Grand Prix",
+    "aliases": [],
+    "wiki": "Miami Grand Prix"
+   },
+   {
+    "name": "Pikes Peak International Hill Climb",
+    "aliases": [
+     "Pikes Peak"
+    ],
+    "wiki": "Pikes Peak International Hill Climb"
+   },
+   {
+    "name": "Baja 1000",
+    "aliases": [
+     "Baja 1000"
+    ],
+    "wiki": "Baja 1000"
+   },
+   {
+    "name": "Ironman World Championship",
+    "aliases": [
+     "Ironman"
+    ],
+    "wiki": "Ironman World Championship"
+   },
+   {
+    "name": "Western States Endurance Run",
+    "aliases": [
+     "Western States 100"
+    ],
+    "wiki": "Western States Endurance Run"
+   },
+   {
+    "name": "Comrades Marathon",
+    "aliases": [
+     "Comrades"
+    ],
+    "wiki": "Comrades Marathon"
+   },
+   {
+    "name": "Great North Run",
+    "aliases": [],
+    "wiki": "Great North Run"
+   },
+   {
+    "name": "Bay to Breakers",
+    "aliases": [],
+    "wiki": "Bay to Breakers"
+   },
+   {
+    "name": "Peachtree Road Race",
+    "aliases": [],
+    "wiki": "Peachtree Road Race"
+   },
+   {
+    "name": "Bloomsday Run",
+    "aliases": [
+     "Bloomsday"
+    ],
+    "wiki": "Lilac Bloomsday Run"
+   },
+   {
+    "name": "Turkey trot",
+    "aliases": [
+     "Turkey Trot"
+    ],
+    "wiki": "Turkey trot"
+   },
+   {
+    "name": "Spartan Race",
+    "aliases": [],
+    "wiki": "Spartan Race"
+   },
+   {
+    "name": "Tough Mudder",
+    "aliases": [],
+    "wiki": "Tough Mudder"
+   },
+   {
+    "name": "Color Run",
+    "aliases": [
+     "The Color Run"
+    ],
+    "wiki": "The Color Run"
+   },
+   {
+    "name": "Cannonball Baker Sea-To-Shining-Sea Memorial Trophy Dash",
+    "aliases": [
+     "Cannonball Run"
+    ],
+    "wiki": "Cannonball Baker Sea-to-Shining-Sea Memorial Trophy Dash"
+   },
+   {
+    "name": "Gumball 3000",
+    "aliases": [],
+    "wiki": "Gumball 3000"
+   },
+   {
+    "name": "Red Bull Air Race World Championship",
+    "aliases": [
+     "Red Bull Air Race"
+    ],
+    "wiki": "Red Bull Air Race World Championship"
+   },
+   {
+    "name": "Paris–Roubaix",
+    "aliases": [
+     "Paris Roubaix"
+    ],
+    "wiki": "Paris–Roubaix"
+   },
+   {
+    "name": "Tour of Flanders",
+    "aliases": [
+     "Ronde van Vlaanderen"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Milan–San Remo",
+    "aliases": [
+     "Milan San Remo"
+    ],
+    "wiki": "Milan–San Remo"
+   },
+   {
+    "name": "Liège–Bastogne–Liège",
+    "aliases": [
+     "Liege Bastogne Liege"
+    ],
+    "wiki": "Liège–Bastogne–Liège"
+   },
+   {
+    "name": "Race Across America",
+    "aliases": [
+     "RAAM"
+    ],
+    "wiki": "Race Across America"
+   },
+   {
+    "name": "Tour de France Femmes",
+    "aliases": [],
+    "wiki": "Tour de France Femmes"
+   },
+   {
+    "name": "Yukon Quest",
+    "aliases": [],
+    "wiki": "Yukon Quest"
+   },
+   {
+    "name": "Hambletonian",
+    "aliases": [],
+    "wiki": "Hambletonian Stakes"
+   },
+   {
+    "name": "Soap Box Derby",
+    "aliases": [],
+    "wiki": "Soap Box Derby"
+   },
+   {
+    "name": "Pinewood derby",
+    "aliases": [
+     "Pinewood Derby"
+    ],
+    "wiki": "Pinewood derby"
+   },
+   {
+    "name": "Vasaloppet",
+    "aliases": [],
+    "wiki": "Vasaloppet"
+   },
+   {
+    "name": "American Birkebeiner",
+    "aliases": [
+     "Birkebeiner"
+    ],
+    "wiki": "American Birkebeiner"
+   },
+   {
+    "name": "Hood to Coast Relay",
+    "aliases": [
+     "Hood to Coast"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Cooper's Hill Cheese-Rolling and Wake",
+    "aliases": [
+     "Cheese rolling",
+     "Cheese rolling race"
+    ],
+    "wiki": "Cooper's Hill Cheese-Rolling and Wake"
+   },
+   {
+    "name": "Pancake Day races",
+    "aliases": [
+     "Pancake race"
+    ],
+    "wiki": "Olney, Buckinghamshire"
+   },
+   {
+    "name": "Camel racing",
+    "aliases": [],
+    "wiki": "Camel racing"
+   },
+   {
+    "name": "Greyhound racing",
+    "aliases": [],
+    "wiki": "Greyhound racing"
+   },
+   {
+    "name": "Horse racing",
+    "aliases": [
+     "Horse race"
+    ],
+    "wiki": "Horse racing"
+   },
+   {
+    "name": "Drag racing",
+    "aliases": [
+     "Drag race"
+    ],
+    "wiki": "Drag racing"
+   },
+   {
+    "name": "NASCAR",
+    "aliases": [
+     "NASCAR Cup Series"
+    ],
+    "wiki": "NASCAR"
+   },
+   {
+    "name": "Cresta Run",
+    "aliases": [],
+    "wiki": "Cresta Run"
+   },
+   {
+    "name": "Royal Henley Regatta",
+    "aliases": [
+     "Henley Royal Regatta",
+     "Henley Regatta"
+    ],
+    "wiki": "Henley Royal Regatta"
+   },
+   {
+    "name": "Cowes Week",
+    "aliases": [],
+    "wiki": "Cowes Week"
+   },
+   {
+    "name": "Sack race",
+    "aliases": [],
+    "wiki": "Sack race"
+   },
+   {
+    "name": "Three-legged race",
+    "aliases": [],
+    "wiki": "Three-legged race"
+   },
+   {
+    "name": "Egg-and-spoon race",
+    "aliases": [
+     "Egg and spoon race"
+    ],
+    "wiki": "Egg-and-spoon race"
+   },
+   {
+    "name": "Relay race",
+    "aliases": [
+     "Relay"
+    ],
+    "wiki": "Relay race"
+   },
+   {
+    "name": "100 metres",
+    "aliases": [
+     "100 meter dash",
+     "100m",
+     "100 metre dash",
+     "Hundred meter dash"
+    ],
+    "wiki": "100 metres"
+   },
+   {
+    "name": "Mile run",
+    "aliases": [
+     "Mile"
+    ],
+    "wiki": "Mile run"
+   },
+   {
+    "name": "Steeplechase",
+    "aliases": [],
+    "wiki": "Steeplechase (athletics)"
+   },
+   {
+    "name": "Olympic marathon",
+    "aliases": [
+     "Olympic marathon"
+    ],
+    "wiki": "Marathon at the Summer Olympics"
+   },
+   {
+    "name": "Gold Cup (hydroplane)",
+    "aliases": [
+     "Gold Cup"
+    ],
+    "wiki": "APBA Gold Cup"
+   },
+   {
+    "name": "Dragon boat racing",
+    "aliases": [
+     "Dragon boat race"
+    ],
+    "wiki": "Dragon boat"
+   },
+   {
+    "name": "Powerboat racing",
+    "aliases": [
+     "Powerboat race"
+    ],
+    "wiki": "Boat racing"
+   },
+   {
+    "name": "Tour of Britain",
+    "aliases": [],
+    "wiki": "Tour of Britain Men"
+   },
+   {
+    "name": "Tour Down Under",
+    "aliases": [],
+    "wiki": "Tour Down Under"
+   },
+   {
+    "name": "Tour de Suisse",
+    "aliases": [],
+    "wiki": "Tour de Suisse"
+   },
+   {
+    "name": "Critérium du Dauphiné",
+    "aliases": [
+     "Dauphine"
+    ],
+    "wiki": "Tour Auvergne-Rhône-Alpes"
+   },
+   {
+    "name": "Amstel Gold Race",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Il Lombardia",
+    "aliases": [
+     "Giro di Lombardia"
+    ],
+    "wiki": "Giro di Lombardia"
+   },
+   {
+    "name": "Strade Bianche",
+    "aliases": [],
+    "wiki": "Strade Bianche"
+   },
+   {
+    "name": "Race of Champions",
+    "aliases": [
+     "Race of Champions"
+    ],
+    "wiki": "Race of Champions"
+   },
+   {
+    "name": "Cherry Blossom Ten Mile Run",
+    "aliases": [
+     "Cherry Blossom 10 Miler"
+    ],
+    "wiki": "Cherry Blossom Ten Mile Run"
+   },
+   {
+    "name": "Rock 'n' Roll Marathon",
+    "aliases": [
+     "Rock n Roll Marathon"
+    ],
+    "wiki": "Rock 'n' Roll Running Series"
+   },
+   {
+    "name": "Marathon des Sables",
+    "aliases": [],
+    "wiki": "Marathon des Sables"
+   },
+   {
+    "name": "Ultra-Trail du Mont-Blanc",
+    "aliases": [
+     "UTMB"
+    ],
+    "wiki": "Ultra-Trail du Mont-Blanc"
+   },
+   {
+    "name": "Badwater Ultramarathon",
+    "aliases": [
+     "Badwater 135"
+    ],
+    "wiki": "Badwater Ultramarathon"
+   },
+   {
+    "name": "Barkley Marathons",
+    "aliases": [
+     "Barkley Marathons"
+    ],
+    "wiki": "Barkley Marathons"
+   }
+  ]
+ },
+ "Name a country that has won the World Cup": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Brazil",
+    "aliases": [
+     "Brazil national football team"
+    ],
+    "wiki": "Brazil"
+   },
+   {
+    "name": "Germany",
+    "aliases": [
+     "West Germany"
+    ],
+    "wiki": "Germany"
+   },
+   {
+    "name": "Italy",
+    "aliases": [],
+    "wiki": "Italy"
+   },
+   {
+    "name": "Argentina",
+    "aliases": [],
+    "wiki": "Argentina"
+   },
+   {
+    "name": "France",
+    "aliases": [],
+    "wiki": "France"
+   },
+   {
+    "name": "Uruguay",
+    "aliases": [],
+    "wiki": "Uruguay"
+   },
+   {
+    "name": "England",
+    "aliases": [],
+    "wiki": "England"
+   },
+   {
+    "name": "Spain",
+    "aliases": [],
+    "wiki": "Spain"
+   },
+   {
+    "name": "United States",
+    "aliases": [
+     "USA",
+     "US",
+     "America",
+     "USWNT",
+     "United States women's national team"
+    ],
+    "wiki": "United States"
+   },
+   {
+    "name": "Norway",
+    "aliases": [],
+    "wiki": "Norway"
+   },
+   {
+    "name": "Japan",
+    "aliases": [],
+    "wiki": "Japan"
+   }
+  ]
+ },
+ "Name an athlete known by one name": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Pelé",
+    "aliases": [
+     "Pele"
+    ],
+    "wiki": "Pelé"
+   },
+   {
+    "name": "Neymar",
+    "aliases": [
+     "Neymar Jr"
+    ],
+    "wiki": "Neymar"
+   },
+   {
+    "name": "Ronaldinho",
+    "aliases": [],
+    "wiki": "Ronaldinho"
+   },
+   {
+    "name": "Ronaldo",
+    "aliases": [],
+    "wiki": "Ronaldo (Brazilian footballer)"
+   },
+   {
+    "name": "Kaká",
+    "aliases": [
+     "Kaka"
+    ],
+    "wiki": "Kaká"
+   },
+   {
+    "name": "Zlatan",
+    "aliases": [
+     "Zlatan Ibrahimović"
+    ],
+    "wiki": "Zlatan Ibrahimović"
+   },
+   {
+    "name": "LeBron",
+    "aliases": [
+     "LeBron James"
+    ],
+    "wiki": "LeBron James"
+   },
+   {
+    "name": "Ichiro",
+    "aliases": [
+     "Ichiro Suzuki"
+    ],
+    "wiki": "Ichiro Suzuki"
+   },
+   {
+    "name": "Garrincha",
+    "aliases": [],
+    "wiki": "Garrincha"
+   },
+   {
+    "name": "Zico",
+    "aliases": [],
+    "wiki": "Zico (footballer)"
+   },
+   {
+    "name": "Sócrates",
+    "aliases": [
+     "Socrates"
+    ],
+    "wiki": "Sócrates"
+   },
+   {
+    "name": "Romário",
+    "aliases": [
+     "Romario"
+    ],
+    "wiki": "Romário"
+   },
+   {
+    "name": "Rivaldo",
+    "aliases": [],
+    "wiki": "Rivaldo"
+   },
+   {
+    "name": "Cafu",
+    "aliases": [],
+    "wiki": "Cafu"
+   },
+   {
+    "name": "Marta",
+    "aliases": [
+     "Marta Vieira da Silva"
+    ],
+    "wiki": "Marta (footballer)"
+   },
+   {
+    "name": "Xavi",
+    "aliases": [],
+    "wiki": "Xavi"
+   },
+   {
+    "name": "Pedri",
+    "aliases": [],
+    "wiki": "Pedri"
+   },
+   {
+    "name": "Gavi",
+    "aliases": [],
+    "wiki": "Gavi (footballer)"
+   },
+   {
+    "name": "Rodri",
+    "aliases": [],
+    "wiki": "Rodri"
+   },
+   {
+    "name": "Casemiro",
+    "aliases": [],
+    "wiki": "Casemiro"
+   },
+   {
+    "name": "Fabinho",
+    "aliases": [],
+    "wiki": "Fabinho (footballer, born 1993)"
+   },
+   {
+    "name": "Alisson",
+    "aliases": [
+     "Alisson Becker"
+    ],
+    "wiki": "Alisson Becker"
+   },
+   {
+    "name": "Ederson",
+    "aliases": [
+     "Ederson Moraes"
+    ],
+    "wiki": "Ederson (footballer, born 1993)"
+   },
+   {
+    "name": "Raphinha",
+    "aliases": [],
+    "wiki": "Raphinha"
+   },
+   {
+    "name": "Richarlison",
+    "aliases": [],
+    "wiki": "Richarlison"
+   },
+   {
+    "name": "Hulk",
+    "aliases": [
+     "Hulk"
+    ],
+    "wiki": "Hulk (footballer)"
+   },
+   {
+    "name": "Willian",
+    "aliases": [],
+    "wiki": "Willian (footballer, born 1988)"
+   },
+   {
+    "name": "Oscar",
+    "aliases": [],
+    "wiki": "Oscar (footballer, born 1991)"
+   },
+   {
+    "name": "Fred",
+    "aliases": [],
+    "wiki": "Fred (footballer, born 1993)"
+   },
+   {
+    "name": "Marcelo",
+    "aliases": [],
+    "wiki": "Marcelo (footballer, born 1988)"
+   },
+   {
+    "name": "Eusébio",
+    "aliases": [
+     "Eusebio"
+    ],
+    "wiki": "Eusébio"
+   },
+   {
+    "name": "Didi",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Jairzinho",
+    "aliases": [],
+    "wiki": "Jairzinho"
+   },
+   {
+    "name": "Tostão",
+    "aliases": [
+     "Tostao"
+    ],
+    "wiki": "Tostão"
+   },
+   {
+    "name": "Bebeto",
+    "aliases": [],
+    "wiki": "Bebeto"
+   },
+   {
+    "name": "Careca",
+    "aliases": [],
+    "wiki": "Careca"
+   },
+   {
+    "name": "Dunga",
+    "aliases": [],
+    "wiki": "Dunga"
+   },
+   {
+    "name": "Dida",
+    "aliases": [],
+    "wiki": "Dida (footballer, born 1973)"
+   },
+   {
+    "name": "Juninho",
+    "aliases": [
+     "Juninho Pernambucano"
+    ],
+    "wiki": "Juninho Pernambucano"
+   },
+   {
+    "name": "Deco",
+    "aliases": [],
+    "wiki": "Deco"
+   },
+   {
+    "name": "Pepe",
+    "aliases": [],
+    "wiki": "Pepe"
+   },
+   {
+    "name": "Nani",
+    "aliases": [],
+    "wiki": "Nani (footballer)"
+   },
+   {
+    "name": "Raúl",
+    "aliases": [
+     "Raul"
+    ],
+    "wiki": "Raúl González"
+   },
+   {
+    "name": "Guti",
+    "aliases": [],
+    "wiki": "Guti"
+   },
+   {
+    "name": "Isco",
+    "aliases": [],
+    "wiki": "Isco"
+   },
+   {
+    "name": "Koke",
+    "aliases": [],
+    "wiki": "Koke (footballer, born 1992)"
+   },
+   {
+    "name": "Chicharito",
+    "aliases": [
+     "Javier Hernández"
+    ],
+    "wiki": "Javier Hernández"
+   },
+   {
+    "name": "Jorginho",
+    "aliases": [],
+    "wiki": "Jorginho (footballer, born December 1991)"
+   },
+   {
+    "name": "Fernandinho",
+    "aliases": [],
+    "wiki": "Fernandinho"
+   },
+   {
+    "name": "Thiago",
+    "aliases": [],
+    "wiki": "Thiago Alcântara"
+   },
+   {
+    "name": "Marquinhos",
+    "aliases": [],
+    "wiki": "Marquinhos"
+   },
+   {
+    "name": "Kléberson",
+    "aliases": [
+     "Kleberson"
+    ],
+    "wiki": "Kléberson"
+   },
+   {
+    "name": "Denílson",
+    "aliases": [
+     "Denilson"
+    ],
+    "wiki": "Denílson"
+   },
+   {
+    "name": "Edmundo",
+    "aliases": [],
+    "wiki": "Edmundo (footballer)"
+   },
+   {
+    "name": "Ademir",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Leônidas",
+    "aliases": [
+     "Leonidas"
+    ],
+    "wiki": "Leônidas (footballer, born 1913)"
+   },
+   {
+    "name": "Vavá",
+    "aliases": [
+     "Vava"
+    ],
+    "wiki": "Vavá"
+   },
+   {
+    "name": "Formiga",
+    "aliases": [],
+    "wiki": "Formiga (footballer, born 1978)"
+   },
+   {
+    "name": "Cristiane",
+    "aliases": [],
+    "wiki": "Cristiane (footballer)"
+   },
+   {
+    "name": "Sissi",
+    "aliases": [],
+    "wiki": "Sissi (footballer)"
+   },
+   {
+    "name": "Hakuhō",
+    "aliases": [
+     "Hakuho"
+    ],
+    "wiki": "Hakuhō Shō"
+   },
+   {
+    "name": "Asashōryū",
+    "aliases": [
+     "Asashoryu"
+    ],
+    "wiki": "Asashōryū Akinori"
+   },
+   {
+    "name": "Nenê",
+    "aliases": [
+     "Nene"
+    ],
+    "wiki": "Nenê"
+   },
+   {
+    "name": "Hernanes",
+    "aliases": [],
+    "wiki": "Hernanes"
+   },
+   {
+    "name": "Gilberto",
+    "aliases": [],
+    "wiki": "Gilberto Silva"
+   },
+   {
+    "name": "Lúcio",
+    "aliases": [
+     "Lucio"
+    ],
+    "wiki": "Lúcio"
+   },
+   {
+    "name": "Diego",
+    "aliases": [],
+    "wiki": "Diego (footballer, born 1985)"
+   },
+   {
+    "name": "Maxi",
+    "aliases": [],
+    "wiki": "Maxi Rodríguez"
+   },
+   {
+    "name": "Dani Alves",
+    "aliases": [
+     "Alves"
+    ],
+    "wiki": "Dani Alves"
+   },
+   {
+    "name": "Shaq",
+    "aliases": [
+     "Shaquille O'Neal"
+    ],
+    "wiki": "Shaquille O'Neal"
+   },
+   {
+    "name": "Kobe",
+    "aliases": [
+     "Kobe Bryant"
+    ],
+    "wiki": "Kobe Bryant"
+   },
+   {
+    "name": "Tiger",
+    "aliases": [
+     "Tiger Woods"
+    ],
+    "wiki": "Tiger Woods"
+   },
+   {
+    "name": "Magic",
+    "aliases": [
+     "Magic Johnson"
+    ],
+    "wiki": "Magic Johnson"
+   },
+   {
+    "name": "Cristiano",
+    "aliases": [
+     "Cristiano Ronaldo"
+    ],
+    "wiki": "Cristiano Ronaldo"
+   }
+  ]
+ },
+ "Name an esport": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "League of Legends",
+    "aliases": [
+     "LoL"
+    ],
+    "wiki": "League of Legends"
+   },
+   {
+    "name": "Dota 2",
+    "aliases": [
+     "Dota"
+    ],
+    "wiki": "Dota 2"
+   },
+   {
+    "name": "Counter-Strike",
+    "aliases": [
+     "CS",
+     "CS:GO",
+     "CSGO",
+     "CS2",
+     "Counter Strike",
+     "Counter-Strike 2",
+     "Global Offensive",
+     "Counter-Strike: Global Offensive"
+    ],
+    "wiki": "Counter-Strike"
+   },
+   {
+    "name": "Valorant",
+    "aliases": [],
+    "wiki": "Valorant"
+   },
+   {
+    "name": "Overwatch",
+    "aliases": [
+     "Overwatch 2"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Fortnite",
+    "aliases": [],
+    "wiki": "Fortnite"
+   },
+   {
+    "name": "Rocket League",
+    "aliases": [],
+    "wiki": "Rocket League"
+   },
+   {
+    "name": "Call of Duty",
+    "aliases": [
+     "COD"
+    ],
+    "wiki": "Call of Duty"
+   },
+   {
+    "name": "Apex Legends",
+    "aliases": [
+     "Apex"
+    ],
+    "wiki": "Apex Legends"
+   },
+   {
+    "name": "Rainbow Six Siege",
+    "aliases": [
+     "R6",
+     "Rainbow Six",
+     "Rainbow 6 Siege"
+    ],
+    "wiki": "Tom Clancy's Rainbow Six Siege"
+   },
+   {
+    "name": "StarCraft",
+    "aliases": [
+     "StarCraft 2",
+     "StarCraft II",
+     "Brood War"
+    ],
+    "wiki": "StarCraft"
+   },
+   {
+    "name": "Hearthstone",
+    "aliases": [],
+    "wiki": "Hearthstone"
+   },
+   {
+    "name": "Super Smash Bros.",
+    "aliases": [
+     "Smash",
+     "Smash Bros",
+     "Super Smash Bros"
+    ],
+    "wiki": "Super Smash Bros."
+   },
+   {
+    "name": "Super Smash Bros. Melee",
+    "aliases": [
+     "Melee"
+    ],
+    "wiki": "Super Smash Bros. Melee"
+   },
+   {
+    "name": "Super Smash Bros. Ultimate",
+    "aliases": [
+     "Smash Ultimate"
+    ],
+    "wiki": "Super Smash Bros. Ultimate"
+   },
+   {
+    "name": "Street Fighter",
+    "aliases": [
+     "SF6",
+     "Street Fighter 6"
+    ],
+    "wiki": "Street Fighter"
+   },
+   {
+    "name": "Tekken",
+    "aliases": [
+     "Tekken 8"
+    ],
+    "wiki": "Tekken"
+   },
+   {
+    "name": "Mortal Kombat",
+    "aliases": [],
+    "wiki": "Mortal Kombat"
+   },
+   {
+    "name": "Guilty Gear",
+    "aliases": [
+     "Guilty Gear Strive"
+    ],
+    "wiki": "Guilty Gear"
+   },
+   {
+    "name": "Dragon Ball FighterZ",
+    "aliases": [
+     "DBFZ"
+    ],
+    "wiki": "Dragon Ball FighterZ"
+   },
+   {
+    "name": "Fighting games",
+    "aliases": [
+     "Fighting game"
+    ],
+    "wiki": "Fighting game"
+   },
+   {
+    "name": "FIFA",
+    "aliases": [
+     "EA Sports FC",
+     "EA FC",
+     "FIFA 23"
+    ],
+    "wiki": "FIFA (video game series)"
+   },
+   {
+    "name": "Madden NFL",
+    "aliases": [
+     "Madden"
+    ],
+    "wiki": "Madden NFL"
+   },
+   {
+    "name": "NBA 2K",
+    "aliases": [
+     "2K"
+    ],
+    "wiki": "NBA 2K"
+   },
+   {
+    "name": "PUBG",
+    "aliases": [
+     "PlayerUnknown's Battlegrounds"
+    ],
+    "wiki": "PUBG: Battlegrounds"
+   },
+   {
+    "name": "Heroes of the Storm",
+    "aliases": [
+     "HotS"
+    ],
+    "wiki": "Heroes of the Storm"
+   },
+   {
+    "name": "Smite",
+    "aliases": [],
+    "wiki": "Smite (video game)"
+   },
+   {
+    "name": "Arena of Valor",
+    "aliases": [],
+    "wiki": "Arena of Valor"
+   },
+   {
+    "name": "Honor of Kings",
+    "aliases": [],
+    "wiki": "Honor of Kings"
+   },
+   {
+    "name": "Mobile Legends: Bang Bang",
+    "aliases": [
+     "Mobile Legends",
+     "MLBB"
+    ],
+    "wiki": "Mobile Legends: Bang Bang"
+   },
+   {
+    "name": "Free Fire",
+    "aliases": [
+     "Garena Free Fire"
+    ],
+    "wiki": "Free Fire (video game)"
+   },
+   {
+    "name": "Clash Royale",
+    "aliases": [],
+    "wiki": "Clash Royale"
+   },
+   {
+    "name": "Brawl Stars",
+    "aliases": [],
+    "wiki": "Brawl Stars"
+   },
+   {
+    "name": "Pokémon Unite",
+    "aliases": [
+     "Pokemon Unite"
+    ],
+    "wiki": "Pokémon Unite"
+   },
+   {
+    "name": "Pokémon",
+    "aliases": [
+     "Pokemon",
+     "Pokemon VGC",
+     "VGC"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Halo",
+    "aliases": [
+     "Halo Infinite"
+    ],
+    "wiki": "Halo (franchise)"
+   },
+   {
+    "name": "Gears of War",
+    "aliases": [],
+    "wiki": "Gears of War"
+   },
+   {
+    "name": "Quake",
+    "aliases": [
+     "Quake Champions",
+     "Quake Live"
+    ],
+    "wiki": "Quake (video game)"
+   },
+   {
+    "name": "Team Fortress 2",
+    "aliases": [
+     "TF2"
+    ],
+    "wiki": "Team Fortress 2"
+   },
+   {
+    "name": "Age of Empires II",
+    "aliases": [
+     "Age of Empires",
+     "AoE2"
+    ],
+    "wiki": "Age of Empires II"
+   },
+   {
+    "name": "Warcraft III",
+    "aliases": [
+     "Warcraft 3"
+    ],
+    "wiki": "Warcraft III: Reign of Chaos"
+   },
+   {
+    "name": "World of Warcraft",
+    "aliases": [
+     "WoW"
+    ],
+    "wiki": "World of Warcraft"
+   },
+   {
+    "name": "Magic: The Gathering Arena",
+    "aliases": [
+     "MTG Arena",
+     "Magic the Gathering"
+    ],
+    "wiki": "Magic: The Gathering Arena"
+   },
+   {
+    "name": "Teamfight Tactics",
+    "aliases": [
+     "TFT"
+    ],
+    "wiki": "Teamfight Tactics"
+   },
+   {
+    "name": "Legends of Runeterra",
+    "aliases": [],
+    "wiki": "Legends of Runeterra"
+   },
+   {
+    "name": "Wild Rift",
+    "aliases": [
+     "LoL Wild Rift"
+    ],
+    "wiki": "League of Legends: Wild Rift"
+   },
+   {
+    "name": "Marvel Rivals",
+    "aliases": [],
+    "wiki": "Marvel Rivals"
+   },
+   {
+    "name": "Trackmania",
+    "aliases": [],
+    "wiki": "TrackMania"
+   },
+   {
+    "name": "Gran Turismo",
+    "aliases": [],
+    "wiki": "Gran Turismo (series)"
+   },
+   {
+    "name": "iRacing",
+    "aliases": [],
+    "wiki": "IRacing"
+   },
+   {
+    "name": "Tetris",
+    "aliases": [
+     "Tetris"
+    ],
+    "wiki": "Tetris"
+   },
+   {
+    "name": "Splatoon",
+    "aliases": [],
+    "wiki": "Splatoon"
+   },
+   {
+    "name": "Paladins",
+    "aliases": [],
+    "wiki": "Paladin"
+   },
+   {
+    "name": "CrossFire",
+    "aliases": [
+     "Crossfire"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Dota Underlords",
+    "aliases": [],
+    "wiki": "Dota Underlords"
+   },
+   {
+    "name": "Auto Chess",
+    "aliases": [],
+    "wiki": "Dota Auto Chess"
+   },
+   {
+    "name": "Minecraft",
+    "aliases": [],
+    "wiki": "Minecraft"
+   },
+   {
+    "name": "Escape from Tarkov",
+    "aliases": [
+     "Tarkov"
+    ],
+    "wiki": "Escape from Tarkov"
+   },
+   {
+    "name": "Battlefield",
+    "aliases": [],
+    "wiki": "Battlefield"
+   },
+   {
+    "name": "Titanfall",
+    "aliases": [],
+    "wiki": "Titanfall"
+   },
+   {
+    "name": "Destiny 2",
+    "aliases": [
+     "Destiny"
+    ],
+    "wiki": "Destiny 2"
+   },
+   {
+    "name": "Splitgate",
+    "aliases": [],
+    "wiki": "Splitgate"
+   },
+   {
+    "name": "Brawlhalla",
+    "aliases": [],
+    "wiki": "Brawlhalla"
+   },
+   {
+    "name": "Killer Instinct",
+    "aliases": [],
+    "wiki": "Killer Instinct"
+   },
+   {
+    "name": "The King of Fighters",
+    "aliases": [
+     "KOF"
+    ],
+    "wiki": "The King of Fighters"
+   },
+   {
+    "name": "Soulcalibur",
+    "aliases": [],
+    "wiki": "Soulcalibur"
+   },
+   {
+    "name": "Virtua Fighter",
+    "aliases": [],
+    "wiki": "Virtua Fighter"
+   },
+   {
+    "name": "NHL",
+    "aliases": [
+     "NHL 24"
+    ],
+    "wiki": "NHL (video game series)"
+   },
+   {
+    "name": "Mario Kart",
+    "aliases": [
+     "Mario Kart"
+    ],
+    "wiki": "Mario Kart"
+   },
+   {
+    "name": "Counter-Strike: Source",
+    "aliases": [
+     "CS Source"
+    ],
+    "wiki": "Counter-Strike: Source"
+   },
+   {
+    "name": "Warzone",
+    "aliases": [
+     "Call of Duty: Warzone"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "World of Tanks",
+    "aliases": [
+     "WoT"
+    ],
+    "wiki": "World of Tanks"
+   },
+   {
+    "name": "Vainglory",
+    "aliases": [],
+    "wiki": "Vanity"
+   },
+   {
+    "name": "Artifact",
+    "aliases": [
+     "Artifact (video game)"
+    ],
+    "wiki": "Artifact (video game)"
+   },
+   {
+    "name": "Street Fighter V",
+    "aliases": [
+     "SFV"
+    ],
+    "wiki": "Street Fighter V"
+   },
+   {
+    "name": "Super Mario",
+    "aliases": [
+     "Super Mario"
+    ],
+    "wiki": "Super Mario"
+   },
+   {
+    "name": "Sim racing",
+    "aliases": [
+     "Sim Racing"
+    ],
+    "wiki": "Sim racing"
+   },
+   {
+    "name": "Pro Evolution Soccer",
+    "aliases": [
+     "PES"
+    ],
+    "wiki": "EFootball"
+   }
+  ]
+ },
+ "Name a video game character": {
+  "surnames": false,
+  "answers": [
+   {
+    "name": "Mario",
+    "aliases": [
+     "Super Mario"
+    ],
+    "wiki": "Mario"
+   },
+   {
+    "name": "Luigi",
+    "aliases": [],
+    "wiki": "Luigi (character)"
+   },
+   {
+    "name": "Link",
+    "aliases": [
+     "Link"
+    ],
+    "wiki": "Link (The Legend of Zelda)"
+   },
+   {
+    "name": "Sonic the Hedgehog",
+    "aliases": [
+     "Sonic"
+    ],
+    "wiki": "Sonic the Hedgehog (character)"
+   },
+   {
+    "name": "Pikachu",
+    "aliases": [],
+    "wiki": "Pikachu"
+   },
+   {
+    "name": "Princess Peach",
+    "aliases": [
+     "Peach"
+    ],
+    "wiki": "Princess Peach"
+   },
+   {
+    "name": "Bowser",
+    "aliases": [],
+    "wiki": "Bowser"
+   },
+   {
+    "name": "Donkey Kong",
+    "aliases": [
+     "DK"
+    ],
+    "wiki": "Donkey Kong (character)"
+   },
+   {
+    "name": "Yoshi",
+    "aliases": [],
+    "wiki": "Yoshi"
+   },
+   {
+    "name": "Kirby",
+    "aliases": [
+     "Kirby (character)"
+    ],
+    "wiki": "Kirby (character)"
+   },
+   {
+    "name": "Samus Aran",
+    "aliases": [
+     "Samus"
+    ],
+    "wiki": "Samus Aran"
+   },
+   {
+    "name": "Zelda",
+    "aliases": [
+     "Princess Zelda"
+    ],
+    "wiki": "Princess Zelda"
+   },
+   {
+    "name": "Pac-Man",
+    "aliases": [
+     "Pacman"
+    ],
+    "wiki": "Pac-Man (character)"
+   },
+   {
+    "name": "Lara Croft",
+    "aliases": [],
+    "wiki": "Lara Croft"
+   },
+   {
+    "name": "Master Chief",
+    "aliases": [
+     "John-117"
+    ],
+    "wiki": "Master Chief (Halo)"
+   },
+   {
+    "name": "Kratos",
+    "aliases": [],
+    "wiki": "Kratos (God of War)"
+   },
+   {
+    "name": "Crash Bandicoot",
+    "aliases": [
+     "Crash"
+    ],
+    "wiki": "Crash Bandicoot (character)"
+   },
+   {
+    "name": "Mega Man",
+    "aliases": [
+     "Megaman"
+    ],
+    "wiki": "Mega Man (character)"
+   },
+   {
+    "name": "Steve",
+    "aliases": [
+     "Minecraft Steve"
+    ],
+    "wiki": "Steve (Minecraft)"
+   },
+   {
+    "name": "Creeper",
+    "aliases": [
+     "Minecraft Creeper"
+    ],
+    "wiki": "Creeper (Minecraft)"
+   },
+   {
+    "name": "Cloud Strife",
+    "aliases": [
+     "Cloud"
+    ],
+    "wiki": "Cloud Strife"
+   },
+   {
+    "name": "Sephiroth",
+    "aliases": [],
+    "wiki": "Sefirot"
+   },
+   {
+    "name": "Solid Snake",
+    "aliases": [
+     "Snake"
+    ],
+    "wiki": "Solid Snake"
+   },
+   {
+    "name": "Ryu",
+    "aliases": [
+     "Ryu (Street Fighter)"
+    ],
+    "wiki": "Ryu (Street Fighter)"
+   },
+   {
+    "name": "Chun-Li",
+    "aliases": [],
+    "wiki": "Chun-Li"
+   },
+   {
+    "name": "Ken Masters",
+    "aliases": [
+     "Ken"
+    ],
+    "wiki": "Ken Masters"
+   },
+   {
+    "name": "Sub-Zero",
+    "aliases": [
+     "Sub-Zero (Mortal Kombat)"
+    ],
+    "wiki": "Sub-Zero (Mortal Kombat)"
+   },
+   {
+    "name": "Scorpion",
+    "aliases": [
+     "Scorpion (Mortal Kombat)"
+    ],
+    "wiki": "Scorpion"
+   },
+   {
+    "name": "Wario",
+    "aliases": [],
+    "wiki": "Wario"
+   },
+   {
+    "name": "Waluigi",
+    "aliases": [],
+    "wiki": "Waluigi"
+   },
+   {
+    "name": "Toad",
+    "aliases": [
+     "Toad (Mario)"
+    ],
+    "wiki": "Toad"
+   },
+   {
+    "name": "Daisy",
+    "aliases": [
+     "Princess Daisy"
+    ],
+    "wiki": "Princess Daisy"
+   },
+   {
+    "name": "Rosalina",
+    "aliases": [],
+    "wiki": "Rosalina (Mario)"
+   },
+   {
+    "name": "Diddy Kong",
+    "aliases": [],
+    "wiki": "Diddy Kong"
+   },
+   {
+    "name": "Ganondorf",
+    "aliases": [
+     "Ganon"
+    ],
+    "wiki": "Ganon"
+   },
+   {
+    "name": "Tails",
+    "aliases": [
+     "Miles \"Tails\" Prower"
+    ],
+    "wiki": "Tails (Sonic the Hedgehog)"
+   },
+   {
+    "name": "Knuckles the Echidna",
+    "aliases": [
+     "Knuckles"
+    ],
+    "wiki": "Knuckles the Echidna"
+   },
+   {
+    "name": "Dr. Eggman",
+    "aliases": [
+     "Eggman",
+     "Robotnik",
+     "Dr. Robotnik"
+    ],
+    "wiki": "Doctor Eggman"
+   },
+   {
+    "name": "Shadow the Hedgehog",
+    "aliases": [
+     "Shadow"
+    ],
+    "wiki": "Shadow the Hedgehog"
+   },
+   {
+    "name": "Amy Rose",
+    "aliases": [
+     "Amy"
+    ],
+    "wiki": "List of Sonic the Hedgehog characters"
+   },
+   {
+    "name": "Ms. Pac-Man",
+    "aliases": [
+     "Ms. Pac-Man (character)"
+    ],
+    "wiki": "Ms. Pac-Man"
+   },
+   {
+    "name": "Charizard",
+    "aliases": [],
+    "wiki": "Charizard"
+   },
+   {
+    "name": "Mewtwo",
+    "aliases": [],
+    "wiki": "Mewtwo"
+   },
+   {
+    "name": "Eevee",
+    "aliases": [],
+    "wiki": "Eevee"
+   },
+   {
+    "name": "Jigglypuff",
+    "aliases": [],
+    "wiki": "Jigglypuff"
+   },
+   {
+    "name": "Squirtle",
+    "aliases": [],
+    "wiki": "Squirtle"
+   },
+   {
+    "name": "Bulbasaur",
+    "aliases": [],
+    "wiki": "Bulbasaur"
+   },
+   {
+    "name": "Charmander",
+    "aliases": [],
+    "wiki": "Charmander"
+   },
+   {
+    "name": "Snorlax",
+    "aliases": [],
+    "wiki": "Snorlax"
+   },
+   {
+    "name": "Lucario",
+    "aliases": [],
+    "wiki": "Lucario"
+   },
+   {
+    "name": "Greninja",
+    "aliases": [],
+    "wiki": "List of generation VI Pokémon"
+   },
+   {
+    "name": "Meowth",
+    "aliases": [],
+    "wiki": "Meowth"
+   },
+   {
+    "name": "Gengar",
+    "aliases": [],
+    "wiki": "Gengar"
+   },
+   {
+    "name": "Mew",
+    "aliases": [],
+    "wiki": "Mew (Pokémon)"
+   },
+   {
+    "name": "Nathan Drake",
+    "aliases": [
+     "Drake"
+    ],
+    "wiki": "Nathan Drake"
+   },
+   {
+    "name": "Ellie",
+    "aliases": [
+     "Ellie (The Last of Us)"
+    ],
+    "wiki": "Ellie"
+   },
+   {
+    "name": "Joel Miller",
+    "aliases": [
+     "Joel"
+    ],
+    "wiki": "Joel (The Last of Us)"
+   },
+   {
+    "name": "Aloy",
+    "aliases": [],
+    "wiki": "Aloy"
+   },
+   {
+    "name": "Geralt of Rivia",
+    "aliases": [
+     "Geralt"
+    ],
+    "wiki": "Geralt of Rivia"
+   },
+   {
+    "name": "Ezio Auditore",
+    "aliases": [
+     "Ezio"
+    ],
+    "wiki": "Ezio Auditore da Firenze"
+   },
+   {
+    "name": "Altaïr Ibn-La'Ahad",
+    "aliases": [
+     "Altair"
+    ],
+    "wiki": "List of Assassin's Creed characters"
+   },
+   {
+    "name": "Gordon Freeman",
+    "aliases": [],
+    "wiki": "Gordon Freeman"
+   },
+   {
+    "name": "GLaDOS",
+    "aliases": [],
+    "wiki": "GLaDOS"
+   },
+   {
+    "name": "Chell",
+    "aliases": [],
+    "wiki": "Chell (Portal)"
+   },
+   {
+    "name": "Doomguy",
+    "aliases": [
+     "Doom Slayer",
+     "Doom Guy"
+    ],
+    "wiki": "Doomguy"
+   },
+   {
+    "name": "Duke Nukem",
+    "aliases": [
+     "Duke Nukem (character)"
+    ],
+    "wiki": "Duke Nukem"
+   },
+   {
+    "name": "Marcus Fenix",
+    "aliases": [],
+    "wiki": "Marcus Fenix"
+   },
+   {
+    "name": "Commander Shepard",
+    "aliases": [
+     "Shepard"
+    ],
+    "wiki": "Commander Shepard"
+   },
+   {
+    "name": "Arthur Morgan",
+    "aliases": [],
+    "wiki": "Arthur Morgan"
+   },
+   {
+    "name": "John Marston",
+    "aliases": [],
+    "wiki": "John Marston"
+   },
+   {
+    "name": "Carl Johnson",
+    "aliases": [
+     "CJ"
+    ],
+    "wiki": "Carl Johnson (Grand Theft Auto)"
+   },
+   {
+    "name": "Niko Bellic",
+    "aliases": [],
+    "wiki": "Niko Bellic"
+   },
+   {
+    "name": "Tommy Vercetti",
+    "aliases": [],
+    "wiki": "Tommy Vercetti"
+   },
+   {
+    "name": "Trevor Philips",
+    "aliases": [],
+    "wiki": "Trevor Philips"
+   },
+   {
+    "name": "Franklin Clinton",
+    "aliases": [],
+    "wiki": "Grand Theft Auto V"
+   },
+   {
+    "name": "Agent 47",
+    "aliases": [
+     "Agent 47"
+    ],
+    "wiki": "Agent 47"
+   },
+   {
+    "name": "Sam Fisher",
+    "aliases": [],
+    "wiki": "Sam Fisher (Splinter Cell)"
+   },
+   {
+    "name": "Max Payne",
+    "aliases": [
+     "Max Payne (character)"
+    ],
+    "wiki": "Max Payne"
+   },
+   {
+    "name": "Dante",
+    "aliases": [
+     "Dante (Devil May Cry)"
+    ],
+    "wiki": "Dante Alighieri"
+   },
+   {
+    "name": "Bayonetta",
+    "aliases": [
+     "Bayonetta (character)"
+    ],
+    "wiki": "Bayonetta"
+   },
+   {
+    "name": "Sans",
+    "aliases": [
+     "Sans (Undertale)"
+    ],
+    "wiki": "Sans (Undertale)"
+   },
+   {
+    "name": "Papyrus",
+    "aliases": [
+     "Papyrus (Undertale)"
+    ],
+    "wiki": "Papyrus"
+   },
+   {
+    "name": "Frisk",
+    "aliases": [
+     "Frisk (Undertale)"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Isabelle",
+    "aliases": [
+     "Isabelle (Animal Crossing)"
+    ],
+    "wiki": "Isabelle"
+   },
+   {
+    "name": "Tom Nook",
+    "aliases": [],
+    "wiki": "Tom Nook"
+   },
+   {
+    "name": "K.K. Slider",
+    "aliases": [
+     "KK Slider"
+    ],
+    "wiki": "K.K. Slider"
+   },
+   {
+    "name": "Blathers",
+    "aliases": [],
+    "wiki": "List of Animal Crossing series characters"
+   },
+   {
+    "name": "Villager",
+    "aliases": [
+     "Villager (Animal Crossing)"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Fox McCloud",
+    "aliases": [
+     "Fox"
+    ],
+    "wiki": "Fox McCloud"
+   },
+   {
+    "name": "Falco Lombardi",
+    "aliases": [
+     "Falco"
+    ],
+    "wiki": "List of Star Fox characters"
+   },
+   {
+    "name": "Captain Falcon",
+    "aliases": [],
+    "wiki": "F-Zero"
+   },
+   {
+    "name": "Ness",
+    "aliases": [
+     "Ness (EarthBound)"
+    ],
+    "wiki": "Ness (EarthBound)"
+   },
+   {
+    "name": "Marth",
+    "aliases": [],
+    "wiki": "Marth (Fire Emblem)"
+   },
+   {
+    "name": "Pit",
+    "aliases": [
+     "Pit (Kid Icarus)"
+    ],
+    "wiki": "Kid Icarus (series)"
+   },
+   {
+    "name": "Olimar",
+    "aliases": [
+     "Captain Olimar"
+    ],
+    "wiki": "Captain Olimar"
+   },
+   {
+    "name": "Little Mac",
+    "aliases": [],
+    "wiki": "Little Mac"
+   },
+   {
+    "name": "Ridley",
+    "aliases": [
+     "Ridley (Metroid)"
+    ],
+    "wiki": "Ridley (Metroid)"
+   },
+   {
+    "name": "Birdo",
+    "aliases": [],
+    "wiki": "Birdo"
+   },
+   {
+    "name": "Koopa Troopa",
+    "aliases": [
+     "Koopa"
+    ],
+    "wiki": "Koopa Troopa"
+   },
+   {
+    "name": "Goomba",
+    "aliases": [],
+    "wiki": "Goomba"
+   },
+   {
+    "name": "Boo",
+    "aliases": [
+     "Boo (Mario)"
+    ],
+    "wiki": "List of Mario franchise enemies"
+   },
+   {
+    "name": "Shy Guy",
+    "aliases": [],
+    "wiki": "Shy Guy"
+   },
+   {
+    "name": "Bowser Jr.",
+    "aliases": [
+     "Bowser Jr."
+    ],
+    "wiki": "Bowser Jr."
+   },
+   {
+    "name": "King Boo",
+    "aliases": [],
+    "wiki": "Mario (franchise)"
+   },
+   {
+    "name": "Kamek",
+    "aliases": [],
+    "wiki": "Mario (franchise)"
+   },
+   {
+    "name": "Toadette",
+    "aliases": [],
+    "wiki": "Toadette"
+   },
+   {
+    "name": "Lakitu",
+    "aliases": [],
+    "wiki": "List of Mario franchise enemies"
+   },
+   {
+    "name": "Piranha Plant",
+    "aliases": [],
+    "wiki": "Piranha Plant"
+   },
+   {
+    "name": "Navi",
+    "aliases": [
+     "Navi (The Legend of Zelda)"
+    ],
+    "wiki": "Navi (The Legend of Zelda)"
+   },
+   {
+    "name": "Midna",
+    "aliases": [],
+    "wiki": "Midna"
+   },
+   {
+    "name": "Impa",
+    "aliases": [],
+    "wiki": "Universe of The Legend of Zelda"
+   },
+   {
+    "name": "Sheik",
+    "aliases": [],
+    "wiki": null
+   },
+   {
+    "name": "Epona",
+    "aliases": [],
+    "wiki": "Epona"
+   },
+   {
+    "name": "Tingle",
+    "aliases": [
+     "Tingle (The Legend of Zelda)"
+    ],
+    "wiki": "Tingle (The Legend of Zelda)"
+   },
+   {
+    "name": "Spyro",
+    "aliases": [
+     "Spyro the Dragon"
+    ],
+    "wiki": "Spyro (character)"
+   },
+   {
+    "name": "Rayman",
+    "aliases": [
+     "Rayman (character)"
+    ],
+    "wiki": "Rayman"
+   },
+   {
+    "name": "Sly Cooper",
+    "aliases": [
+     "Sly Cooper (character)"
+    ],
+    "wiki": "Sly Cooper"
+   },
+   {
+    "name": "Ratchet and Clank",
+    "aliases": [
+     "Ratchet",
+     "Clank"
+    ],
+    "wiki": "Ratchet & Clank"
+   },
+   {
+    "name": "Jak and Daxter",
+    "aliases": [
+     "Jak",
+     "Daxter"
+    ],
+    "wiki": "Jak and Daxter"
+   },
+   {
+    "name": "Banjo",
+    "aliases": [
+     "Banjo-Kazooie"
+    ],
+    "wiki": "Banjo-Kazooie"
+   },
+   {
+    "name": "Conker",
+    "aliases": [
+     "Conker the Squirrel"
+    ],
+    "wiki": "Conker (series)"
+   },
+   {
+    "name": "Sackboy",
+    "aliases": [],
+    "wiki": "Sackboy"
+   },
+   {
+    "name": "Earthworm Jim",
+    "aliases": [
+     "Earthworm Jim (character)"
+    ],
+    "wiki": "Earthworm Jim"
+   },
+   {
+    "name": "Q*bert",
+    "aliases": [
+     "Qbert"
+    ],
+    "wiki": "Q*bert"
+   },
+   {
+    "name": "Frogger",
+    "aliases": [
+     "Frogger"
+    ],
+    "wiki": "Frogger"
+   },
+   {
+    "name": "Dig Dug",
+    "aliases": [],
+    "wiki": "Dig Dug"
+   },
+   {
+    "name": "Blinky",
+    "aliases": [
+     "Blinky (Pac-Man)"
+    ],
+    "wiki": "Ghosts (Pac-Man)"
+   },
+   {
+    "name": "Bomberman",
+    "aliases": [
+     "Bomberman"
+    ],
+    "wiki": "Bomberman"
+   },
+   {
+    "name": "Cuphead",
+    "aliases": [],
+    "wiki": "Cuphead"
+   },
+   {
+    "name": "Mugman",
+    "aliases": [],
+    "wiki": "Cuphead"
+   },
+   {
+    "name": "Shovel Knight",
+    "aliases": [],
+    "wiki": "Shovel Knight"
+   },
+   {
+    "name": "The Knight",
+    "aliases": [
+     "Hollow Knight"
+    ],
+    "wiki": "Hollow Knight"
+   },
+   {
+    "name": "Madeline",
+    "aliases": [
+     "Madeline (Celeste)"
+    ],
+    "wiki": "Madeline"
+   },
+   {
+    "name": "Sora",
+    "aliases": [
+     "Sora (Kingdom Hearts)"
+    ],
+    "wiki": "Sora (Kingdom Hearts)"
+   },
+   {
+    "name": "Tidus",
+    "aliases": [],
+    "wiki": "Tidus"
+   },
+   {
+    "name": "Squall Leonhart",
+    "aliases": [
+     "Squall"
+    ],
+    "wiki": "Squall Leonhart"
+   },
+   {
+    "name": "Noctis Lucis Caelum",
+    "aliases": [
+     "Noctis"
+    ],
+    "wiki": "Noctis Lucis Caelum"
+   },
+   {
+    "name": "Lightning",
+    "aliases": [
+     "Claire Farron"
+    ],
+    "wiki": "Lightning (Final Fantasy)"
+   },
+   {
+    "name": "Yuna",
+    "aliases": [
+     "Yuna (Final Fantasy)"
+    ],
+    "wiki": "Yuna (Final Fantasy)"
+   },
+   {
+    "name": "Tifa Lockhart",
+    "aliases": [
+     "Tifa"
+    ],
+    "wiki": "Tifa Lockhart"
+   },
+   {
+    "name": "Aerith Gainsborough",
+    "aliases": [
+     "Aerith",
+     "Aeris"
+    ],
+    "wiki": "Aerith Gainsborough"
+   },
+   {
+    "name": "Joker",
+    "aliases": [
+     "Joker (Persona 5)"
+    ],
+    "wiki": "Joker (Arkhamverse)"
+   },
+   {
+    "name": "Simon Belmont",
+    "aliases": [
+     "Simon Belmont"
+    ],
+    "wiki": "Simon Belmont"
+   },
+   {
+    "name": "Alucard",
+    "aliases": [
+     "Alucard (Castlevania)"
+    ],
+    "wiki": "Alucard (Castlevania)"
+   },
+   {
+    "name": "Phoenix Wright",
+    "aliases": [
+     "Phoenix Wright"
+    ],
+    "wiki": "Phoenix Wright"
+   },
+   {
+    "name": "Professor Layton",
+    "aliases": [
+     "Hershel Layton"
+    ],
+    "wiki": "Professor Layton"
+   },
+   {
+    "name": "Tracer",
+    "aliases": [
+     "Tracer (Overwatch)"
+    ],
+    "wiki": "Tracer (Overwatch)"
+   },
+   {
+    "name": "Mercy",
+    "aliases": [
+     "Mercy (Overwatch)"
+    ],
+    "wiki": "Mercy"
+   },
+   {
+    "name": "D.Va",
+    "aliases": [
+     "DVa"
+    ],
+    "wiki": "D.Va"
+   },
+   {
+    "name": "Reinhardt",
+    "aliases": [
+     "Reinhardt (Overwatch)"
+    ],
+    "wiki": "Reinhardt (Overwatch)"
+   },
+   {
+    "name": "Genji",
+    "aliases": [
+     "Genji (Overwatch)"
+    ],
+    "wiki": "Genji (Overwatch)"
+   },
+   {
+    "name": "Widowmaker",
+    "aliases": [],
+    "wiki": "Widowmaker (Overwatch)"
+   },
+   {
+    "name": "Winston",
+    "aliases": [
+     "Winston (Overwatch)"
+    ],
+    "wiki": "Winston (Overwatch)"
+   },
+   {
+    "name": "Soldier: 76",
+    "aliases": [
+     "Soldier 76"
+    ],
+    "wiki": "Soldier: 76"
+   },
+   {
+    "name": "Jett",
+    "aliases": [
+     "Jett (Valorant)"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Ahri",
+    "aliases": [
+     "Ahri (League of Legends)"
+    ],
+    "wiki": "K/DA"
+   },
+   {
+    "name": "Jinx",
+    "aliases": [
+     "Jinx (Arcane)"
+    ],
+    "wiki": "Jinx (League of Legends)"
+   },
+   {
+    "name": "Teemo",
+    "aliases": [
+     "Teemo (League of Legends)"
+    ],
+    "wiki": "League of Legends"
+   },
+   {
+    "name": "Lux",
+    "aliases": [
+     "Lux (League of Legends)"
+    ],
+    "wiki": "Lux"
+   },
+   {
+    "name": "Yasuo",
+    "aliases": [
+     "Yasuo (League of Legends)"
+    ],
+    "wiki": "Yasuo"
+   },
+   {
+    "name": "Kerrigan",
+    "aliases": [
+     "Sarah Kerrigan"
+    ],
+    "wiki": "Sarah Kerrigan"
+   },
+   {
+    "name": "Jim Raynor",
+    "aliases": [],
+    "wiki": "Jim Raynor"
+   },
+   {
+    "name": "Arthas Menethil",
+    "aliases": [
+     "Arthas"
+    ],
+    "wiki": "Arthas Menethil"
+   },
+   {
+    "name": "Thrall",
+    "aliases": [],
+    "wiki": "Thrall"
+   },
+   {
+    "name": "Illidan Stormrage",
+    "aliases": [
+     "Illidan"
+    ],
+    "wiki": "Illidan Stormrage"
+   },
+   {
+    "name": "Freddy Fazbear",
+    "aliases": [
+     "Freddy"
+    ],
+    "wiki": "Five Nights at Freddy's"
+   },
+   {
+    "name": "Heihachi Mishima",
+    "aliases": [
+     "Heihachi"
+    ],
+    "wiki": "Heihachi Mishima"
+   },
+   {
+    "name": "Kazuya Mishima",
+    "aliases": [
+     "Kazuya"
+    ],
+    "wiki": "Kazuya Mishima"
+   },
+   {
+    "name": "Jin Kazama",
+    "aliases": [
+     "Jin"
+    ],
+    "wiki": "Jin Kazama"
+   },
+   {
+    "name": "Liu Kang",
+    "aliases": [
+     "Liu Kang"
+    ],
+    "wiki": "Liu Kang"
+   },
+   {
+    "name": "Raiden",
+    "aliases": [
+     "Raiden (Mortal Kombat)"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Johnny Cage",
+    "aliases": [
+     "Johnny Cage"
+    ],
+    "wiki": "Johnny Cage"
+   },
+   {
+    "name": "Guile",
+    "aliases": [
+     "Guile (Street Fighter)"
+    ],
+    "wiki": "Guile (Street Fighter)"
+   },
+   {
+    "name": "Blanka",
+    "aliases": [],
+    "wiki": "Blanka"
+   },
+   {
+    "name": "Zangief",
+    "aliases": [],
+    "wiki": "Zangief"
+   },
+   {
+    "name": "Dhalsim",
+    "aliases": [],
+    "wiki": "Dhalsim"
+   },
+   {
+    "name": "M. Bison",
+    "aliases": [
+     "Bison",
+     "Vega",
+     "M Bison"
+    ],
+    "wiki": "M. Bison"
+   },
+   {
+    "name": "Akuma",
+    "aliases": [
+     "Akuma (Street Fighter)"
+    ],
+    "wiki": "Akuma (Street Fighter)"
+   },
+   {
+    "name": "Cammy",
+    "aliases": [
+     "Cammy White"
+    ],
+    "wiki": "Cammy"
+   },
+   {
+    "name": "Terry Bogard",
+    "aliases": [
+     "Terry Bogard"
+    ],
+    "wiki": "Terry Bogard"
+   },
+   {
+    "name": "Dixie Kong",
+    "aliases": [],
+    "wiki": "List of Donkey Kong characters"
+   },
+   {
+    "name": "Cranky Kong",
+    "aliases": [],
+    "wiki": "Donkey Kong (character)"
+   },
+   {
+    "name": "Funky Kong",
+    "aliases": [],
+    "wiki": "List of Donkey Kong characters"
+   },
+   {
+    "name": "Pauline",
+    "aliases": [
+     "Pauline (Mario)"
+    ],
+    "wiki": "Pauline (Nintendo)"
+   },
+   {
+    "name": "Captain Toad",
+    "aliases": [],
+    "wiki": "Toad (Mario)"
+   },
+   {
+    "name": "Mr. Game & Watch",
+    "aliases": [
+     "Mr Game and Watch"
+    ],
+    "wiki": "Game & Watch"
+   },
+   {
+    "name": "Inkling",
+    "aliases": [
+     "Inkling (Splatoon)"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Solaire of Astora",
+    "aliases": [
+     "Solaire"
+    ],
+    "wiki": "Solaire of Astora"
+   },
+   {
+    "name": "Malenia",
+    "aliases": [
+     "Malenia",
+     "Blade of Miquella"
+    ],
+    "wiki": "Malenia"
+   },
+   {
+    "name": "Dovahkiin",
+    "aliases": [
+     "Dragonborn"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Miles Morales",
+    "aliases": [
+     "Miles Morales"
+    ],
+    "wiki": "Miles Morales"
+   },
+   {
+    "name": "Tony Hawk",
+    "aliases": [],
+    "wiki": "Tony Hawk"
+   },
+   {
+    "name": "Ryu Hayabusa",
+    "aliases": [
+     "Ryu Hayabusa"
+    ],
+    "wiki": "Ryu Hayabusa"
+   },
+   {
+    "name": "Kazuma Kiryu",
+    "aliases": [],
+    "wiki": "Kazuma Kiryu"
+   },
+   {
+    "name": "Pyra",
+    "aliases": [
+     "Pyra (Xenoblade)"
+    ],
+    "wiki": "Pyra and Mythra"
+   },
+   {
+    "name": "Pichu",
+    "aliases": [],
+    "wiki": "List of generation II Pokémon"
+   },
+   {
+    "name": "Togepi",
+    "aliases": [],
+    "wiki": "List of generation II Pokémon"
+   },
+   {
+    "name": "Psyduck",
+    "aliases": [],
+    "wiki": "Psyduck"
+   },
+   {
+    "name": "Lapras",
+    "aliases": [],
+    "wiki": "List of generation I Pokémon"
+   },
+   {
+    "name": "Mimikyu",
+    "aliases": [],
+    "wiki": "Mimikyu"
+   },
+   {
+    "name": "Dragonite",
+    "aliases": [],
+    "wiki": "Dragonite"
+   },
+   {
+    "name": "Gyarados",
+    "aliases": [],
+    "wiki": "Magikarp and Gyarados"
+   },
+   {
+    "name": "Blastoise",
+    "aliases": [],
+    "wiki": "Blastoise"
+   },
+   {
+    "name": "Venusaur",
+    "aliases": [],
+    "wiki": "List of generation I Pokémon"
+   },
+   {
+    "name": "Raichu",
+    "aliases": [],
+    "wiki": "Raichu"
+   },
+   {
+    "name": "Lucina",
+    "aliases": [
+     "Lucina (Fire Emblem)"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Roy",
+    "aliases": [
+     "Roy (Fire Emblem)"
+    ],
+    "wiki": "Roy"
+   },
+   {
+    "name": "Ike",
+    "aliases": [
+     "Ike (Fire Emblem)"
+    ],
+    "wiki": "Ike (Fire Emblem)"
+   },
+   {
+    "name": "Dr. Mario",
+    "aliases": [
+     "Doctor Mario"
+    ],
+    "wiki": "Dr. Mario"
+   },
+   {
+    "name": "Bob-omb",
+    "aliases": [
+     "Bob-omb"
+    ],
+    "wiki": "List of Mario franchise enemies"
+   },
+   {
+    "name": "Chain Chomp",
+    "aliases": [],
+    "wiki": "Chain Chomp"
+   },
+   {
+    "name": "Cappy",
+    "aliases": [
+     "Cappy (Super Mario Odyssey)"
+    ],
+    "wiki": null
+   },
+   {
+    "name": "Silver the Hedgehog",
+    "aliases": [
+     "Silver"
+    ],
+    "wiki": "List of Sonic the Hedgehog characters"
+   },
+   {
+    "name": "Cream the Rabbit",
+    "aliases": [
+     "Cream"
+    ],
+    "wiki": "List of Sonic the Hedgehog characters"
+   },
+   {
+    "name": "Big the Cat",
+    "aliases": [
+     "Big"
+    ],
+    "wiki": "List of Sonic the Hedgehog characters"
+   },
+   {
+    "name": "Rouge the Bat",
+    "aliases": [
+     "Rouge"
+    ],
+    "wiki": "List of Sonic the Hedgehog characters"
+   },
+   {
+    "name": "Metal Sonic",
+    "aliases": [
+     "Metal Sonic"
+    ],
+    "wiki": "List of Sonic the Hedgehog characters"
+   },
+   {
+    "name": "Blaze the Cat",
+    "aliases": [
+     "Blaze"
+    ],
+    "wiki": "List of Sonic the Hedgehog characters"
+   },
+   {
+    "name": "Mr. Resetti",
+    "aliases": [
+     "Resetti"
+    ],
+    "wiki": "Mr. Resetti"
+   }
+  ]
+ }
+}
