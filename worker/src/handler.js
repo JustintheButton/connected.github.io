@@ -35,7 +35,9 @@ function corsFor(request, env) {
   };
 }
 
-const cacheKey = key => "v" + JUDGE_VERSION + ":" + key;
+// Cache keys carry the rules version and the proxy's own CACHE_VERSION, which is raised
+// whenever the judge model or its instructions change so old scores are not reused.
+const cacheKey = (env, key) => "v" + JUDGE_VERSION + "." + (env.CACHE_VERSION || "1") + ":" + key;
 
 /**
  * POST /score  {pairs: [{a, b}, ...]}
@@ -79,7 +81,7 @@ export async function handle(request, env, judge) {
   // Shared cache first.
   const scored = new Map(); // key -> {s, r, cached}
   await Promise.all([...pairs.values()].map(async p => {
-    const hit = await env.SCORES.get(cacheKey(p.key), "json");
+    const hit = await env.SCORES.get(cacheKey(env, p.key), "json");
     if (hit && Number.isInteger(hit.s) && hit.s >= 0 && hit.s <= 100) scored.set(p.key, { s: hit.s, r: String(hit.r || ""), cached: true });
   }));
 
@@ -103,7 +105,7 @@ export async function handle(request, env, judge) {
       for (const [key, v] of got) {
         scored.set(key, { s: v.s, r: v.r, cached: false });
         // A failed cache write (for example the plan's daily write limit) must not lose the score.
-        writes.push(env.SCORES.put(cacheKey(key), JSON.stringify({ s: v.s, r: v.r, t: Date.now() })).catch(e => console.error("cache write failed", e)));
+        writes.push(env.SCORES.put(cacheKey(env, key), JSON.stringify({ s: v.s, r: v.r, t: Date.now() })).catch(e => console.error("cache write failed", e)));
       }
       judged += got.size;
       await Promise.all(writes);
@@ -117,6 +119,8 @@ export async function handle(request, env, judge) {
     if (v) results.push({ a: p.a, b: p.b, band: bandOf(v.s).id, score: v.s, reason: v.r, cached: v.cached });
     else missing.push({ a: p.a, b: p.b });
   }
-  if (failure && !results.length) return reply({ error: failure.code }, failure.status, cors.headers);
+  // JUDGE_DEBUG = "1" adds the raw reason for a judge failure to the response, for diagnosing a new model.
+  const debug = failure && env.JUDGE_DEBUG === "1" && failure.detail ? { detail: failure.detail } : {};
+  if (failure && !results.length) return reply({ error: failure.code, ...debug }, failure.status, cors.headers);
   return reply(failure ? { results, missing, error: failure.code } : { results, missing }, 200, cors.headers);
 }

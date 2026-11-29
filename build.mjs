@@ -37,11 +37,17 @@ ${between("BANK")}
 ${between("PURE")}
 // Every answer in the bank: normalized name -> the spelling shown on a tile.
 const TILES = new Map();
-for (const spec of Object.values(ANSWER_BANK)) for (const line of spec.answers) {
-  const name = line.split("|")[0];
-  TILES.set(normTile(name), name);
+// What kind of thing each tile is, from its question: "Name a mythical creature" -> "a mythical creature".
+const TILE_KINDS = new Map();
+for (const [question, spec] of Object.entries(ANSWER_BANK)) {
+  const kind = question.replace(/^Name\\s+/i, "").replace(/[?.]+$/, "");
+  for (const line of spec.answers) {
+    const name = line.split("|")[0], key = normTile(name);
+    TILES.set(key, name);
+    if (!TILE_KINDS.has(key)) TILE_KINDS.set(key, kind);
+  }
 }
-export { JUDGE_RULES, JUDGE_VERSION, BATCH_SIZE, BANDS, TILES, bandOf, normTile, pairKey, readVerdicts };
+export { JUDGE_RULES, JUDGE_VERSION, BATCH_SIZE, BANDS, TILES, TILE_KINDS, bandOf, normTile, pairKey, readVerdicts };
 `;
 writeFileSync(join(root, "worker/src/generated.js"), generated);
 

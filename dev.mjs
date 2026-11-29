@@ -3,8 +3,8 @@
 //
 //   node build.mjs && node dev.mjs          then open http://localhost:4173
 //
-// Without an API key the judge is a stand-in that makes up scores (every reason says so).
-// With ANTHROPIC_API_KEY set in the environment, and `npm install` run in worker/, it is the real judge.
+// The judge here is a stand-in that makes up scores (every reason says so). The real judge
+// only runs inside the deployed Cloudflare Worker.
 import { createServer } from "node:http";
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -19,7 +19,6 @@ const origin = "http://localhost:" + port;
 const store = new Map();
 const env = {
   ALLOWED_ORIGINS: origin,
-  ANTHROPIC_API_KEY: process.env.ANTHROPIC_API_KEY,
   SCORES: {
     async get(key, type) { const v = store.get(key); return v == null ? null : type === "json" ? JSON.parse(v) : v; },
     async put(key, value) { store.set(key, value); },
@@ -35,11 +34,7 @@ function standIn(pairs) {
     return { a: p.a, b: p.b, band, score, reason: "Stand-in score for local testing, not a real judgment." };
   });
 }
-let judge = async pairs => standIn(pairs);
-if (env.ANTHROPIC_API_KEY) {
-  const { createJudge } = await import("./worker/src/judge.js");
-  judge = createJudge(env);
-}
+const judge = async pairs => standIn(pairs);
 
 createServer(async (req, res) => {
   try {
@@ -63,4 +58,4 @@ createServer(async (req, res) => {
     res.writeHead(500, { "content-type": "application/json" });
     res.end('{"error":"dev_server_error"}');
   }
-}).listen(port, () => console.log("Game and " + (env.ANTHROPIC_API_KEY ? "real" : "stand-in") + " judge at " + origin));
+}).listen(port, () => console.log("Game and stand-in judge at " + origin));

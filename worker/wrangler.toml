@@ -12,12 +12,17 @@ id = "dabfc1fe88c740debce38a5a4bdc6796"
 [vars]
 # Sites allowed to call the proxy from a browser, comma separated.
 ALLOWED_ORIGINS = "https://justinthebutton.github.io"
-# Most new pairs judged per day, as a ceiling on the API bill. A game is 15 pairs.
+# Most new pairs judged per day, as a ceiling on how much of the free allowance is used. A game is 15 pairs.
 # Cloudflare's free plan allows about 1,000 cache writes a day, so stay under that unless you upgrade.
 DAILY_NEW_PAIRS = "900"
-# The Claude model that judges.
-JUDGE_MODEL = "claude-opus-5-5"
-# How hard the judge thinks: low, medium or high.
-JUDGE_EFFORT = "low"
+# The Cloudflare Workers AI model that judges. "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+# is about three times quicker but made up facts in testing.
+JUDGE_MODEL = "@cf/openai/gpt-oss-120b"
+# Raise this when the model or the judge's instructions change, so cached scores are redone.
+CACHE_VERSION = "3"
+# Set to "1" to include the raw reason for a judge failure in the proxy's error responses.
+JUDGE_DEBUG = "0"
 
-# The API key is a secret, not a var: `npx wrangler secret put ANTHROPIC_API_KEY`
+# The judge runs on Cloudflare Workers AI: no API key, free daily allowance.
+[ai]
+binding = "AI"

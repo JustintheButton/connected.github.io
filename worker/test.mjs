@@ -30,7 +30,7 @@ assert.equal(res.status, 200);
 assert.equal(res.headers.get("Access-Control-Allow-Origin"), ORIGIN);
 assert.deepEqual(body.results, [{ a: "Ayrton Senna", b: "Ferrari F40", band: "70-89", score: 89, reason: "Stand-in reason.", cached: false }]);
 assert.deepEqual(calls, [[{ a: "Ayrton Senna", b: "Ferrari F40" }]]);
-assert.ok(env.store.has("v1:ayrton senna|ferrari f40"));
+assert.ok(env.store.has("v1.1:ayrton senna|ferrari f40"));
 
 // Asking again, in the other order, is served from the cache without calling the judge.
 res = await handle(post([{ a: "Ayrton Senna", b: "Ferrari F40" }, { a: "Ferrari F40", b: "Ayrton Senna" }]), env, judge);

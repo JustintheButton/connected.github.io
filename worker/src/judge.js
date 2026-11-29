@@ -1,11 +1,22 @@
-// The one place that talks to Claude.
-import Anthropic from "@anthropic-ai/sdk";
-import { JUDGE_RULES, BANDS } from "./generated.js";
+// The one place that talks to the judge model: an open model run by Cloudflare Workers AI,
+// reached through the `AI` binding in wrangler.toml. It needs no API key and uses the
+// account's free daily allowance; when that runs out, calls fail instead of being billed.
+import { JUDGE_RULES, BANDS, TILE_KINDS, normTile } from "./generated.js";
 import { JudgeError } from "./handler.js";
 
-const MODEL = "claude-opus-5-5";
+// An open reasoning model. In testing it gave specific, mostly accurate reasons where
+// @cf/meta/llama-3.3-70b-instruct-fp8-fast (about three times quicker) made up facts.
+const MODEL = "@cf/openai/gpt-oss-120b";
 
-// Strict JSON: the API only returns output that fits this schema.
+// Extra steering for this model, on top of JUDGE_RULES: without it the reasons come back
+// as "no link" and shared themes get scored as if they were real ties.
+const GUIDANCE = `Each pair comes with a_is and b_is, the kind of thing each tile is. Use them to pick the right meaning of a name (Phoenix the mythical creature, not the city; Night the memoir, not the time of day).
+For each pair, recall what each tile actually is, then ask: is there a specific, nameable fact that ties these two together?
+- Only real ties count as defining or strong: a person and the thing they made, drove, wrote, won or belonged to; a product and its maker or home.
+- Do not invent ties. If a person never actually used, made or belonged to the other tile, sharing a field, country or theme is loose at most.
+- Two tiles that are merely the same kind of thing, or both famous, are not connected.
+The reason must be one sentence of 8 to 20 words. Name the specific tie when there is one. When there is none, say what each tile is and that nothing links them. Never answer with just "no link".`;
+
 const RESULT_SCHEMA = {
   type: "object",
   properties: {
@@ -21,55 +32,83 @@ const RESULT_SCHEMA = {
           reason: { type: "string" },
         },
         required: ["a", "b", "band", "score", "reason"],
-        additionalProperties: false,
       },
     },
   },
   required: ["results"],
-  additionalProperties: false,
 };
 
-export function createJudge(env) {
-  let client = null;
+// Workers AI models answer in a few shapes: {response: object | string}, an OpenAI-style
+// {choices: [{message: {content}}]}, or a Responses-style {output: [{content: [{text}]}]}.
+function textOf(out) {
+  if (!out) return "";
+  if (typeof out === "string") return out;
+  if (typeof out.response === "string") return out.response;
+  if (typeof out.output_text === "string") return out.output_text;
+  const choice = out.choices && out.choices[0];
+  if (choice && choice.message && typeof choice.message.content === "string") return choice.message.content;
+  if (Array.isArray(out.output)) {
+    return out.output.filter(item => item && item.type === "message" && Array.isArray(item.content))
+      .flatMap(item => item.content).filter(part => part && typeof part.text === "string").map(part => part.text).join("");
+  }
+  return "";
+}
+function readModelOutput(out) {
+  let parsed = out && typeof out.response === "object" ? out.response : null;
+  if (!parsed) {
+    const text = textOf(out);
+    const start = text.search(/[{[]/), end = Math.max(text.lastIndexOf("}"), text.lastIndexOf("]"));
+    if (start >= 0 && end > start) { try { parsed = JSON.parse(text.slice(start, end + 1)); } catch (e) { parsed = null; } }
+  }
+  const results = Array.isArray(parsed) ? parsed : parsed && parsed.results;
+  return Array.isArray(results) && results.length ? results : null;
+}
+function describe(out) {
+  try { return (out && typeof out === "object" ? "keys=" + Object.keys(out).join(",") + " " : "") + JSON.stringify(out).slice(0, 400); }
+  catch (e) { return "unprintable output"; }
+}
 
+export function createJudge(env) {
   /** pairs: [{a, b}] of bank spellings. Resolves with [{a, b, band, score, reason}]. */
   return async function judge(pairs) {
-    if (!env.ANTHROPIC_API_KEY) { console.error("ANTHROPIC_API_KEY secret is not set"); throw new JudgeError("proxy_misconfigured", 500); }
-    client = client || new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
-    const lines = pairs.map(p => JSON.stringify({ a: p.a, b: p.b })).join("\n");
-    let response;
-    try {
-      // No temperature: current Claude models reject sampling settings. Low effort and the
-      // schema keep the judge quick and well-formed; the cache makes each first score final.
-      // `fallbacks` lets the API hand a declined request to another model inside the same call.
-      response = await client.beta.messages.create({
-        model: env.JUDGE_MODEL || MODEL,
-        max_tokens: 16000,
-        betas: ["server-side-fallback-2026-07-01"],
-        fallbacks: "default",
-        system: JUDGE_RULES,
-        output_config: {
-          effort: env.JUDGE_EFFORT || "low",
-          format: { type: "json_schema", schema: RESULT_SCHEMA },
-        },
-        messages: [{
-          role: "user",
-          content: "Score each of these pairs. Return one result per pair, in the order given, with a and b copied exactly and a one-line reason under 140 characters.\n\nPairs:\n" + lines,
-        }],
-      });
-    } catch (error) {
-      if (error instanceof Anthropic.RateLimitError) throw new JudgeError("rate_limited", 429);
-      if (error instanceof Anthropic.AuthenticationError) { console.error("Claude rejected the API key"); throw new JudgeError("proxy_misconfigured", 500); }
-      if (error instanceof Anthropic.BadRequestError) { console.error("Claude rejected the request:", error.message); throw new JudgeError("judge_bad_request", 502); }
-      if (error instanceof Anthropic.APIError) { console.error("Claude API error", error.status, error.message); throw new JudgeError("judge_unavailable", 502); }
-      console.error("Could not reach Claude:", error);
-      throw new JudgeError("judge_unreachable", 502);
+    if (!env.AI) { console.error("The AI binding is missing from wrangler.toml"); throw new JudgeError("proxy_misconfigured", 500); }
+    // Each tile goes with the kind of thing it is, so "Phoenix" is read as the creature, not the city.
+    const kind = name => TILE_KINDS.get(normTile(name)) || "unknown";
+    const lines = pairs.map(p => JSON.stringify({ a: p.a, a_is: kind(p.a), b: p.b, b_is: kind(p.b) })).join("\n");
+    const request = {
+      messages: [
+        { role: "system", content: JUDGE_RULES },
+        { role: "user", content: "Score each of these " + pairs.length + " pairs.\n\n" + GUIDANCE + "\n\nReturn JSON with a \"results\" array holding one object per pair, in the order given, with a and b copied exactly, the band, an integer score inside that band, and the reason.\n\nPairs:\n" + lines },
+      ],
+      response_format: { type: "json_schema", json_schema: RESULT_SCHEMA },
+      temperature: 0,
+      // Room for the model to reason as well as answer.
+      max_tokens: Number(env.JUDGE_MAX_TOKENS || 0) || 1500 + 300 * pairs.length,
+    };
+    // Reasoning models think before answering; a lower effort is much quicker.
+    if (env.JUDGE_REASONING) request.reasoning = { effort: env.JUDGE_REASONING };
+    let lastError = "judge_bad_json", detail = "";
+    // The model can miss the schema now and then; one more try usually fixes it.
+    for (let attempt = 0; attempt < 2; attempt++) {
+      let out;
+      try { out = await env.AI.run(env.JUDGE_MODEL || MODEL, request); }
+      catch (error) {
+        const message = String((error && error.message) || error);
+        console.error("Workers AI error:", message);
+        detail = message.slice(0, 400);
+        if (/neuron|allocation|quota|rate limit|too many requests|429/i.test(message)) throw new JudgeError("rate_limited", 429);
+        if (/json mode/i.test(message)) { lastError = "judge_bad_json"; continue; }
+        const failure = new JudgeError("judge_unavailable", 502);
+        failure.detail = detail;
+        throw failure;
+      }
+      const results = readModelOutput(out);
+      if (results) return results;
+      detail = describe(out);
     }
-    if (response.stop_reason === "refusal") throw new JudgeError("judge_refused", 422);
-    if (response.stop_reason === "max_tokens") throw new JudgeError("judge_truncated", 502);
-    const text = response.content.filter(block => block.type === "text").map(block => block.text).join("");
-    let parsed;
-    try { parsed = JSON.parse(text); } catch (e) { throw new JudgeError("judge_bad_json", 502); }
-    return parsed && Array.isArray(parsed.results) ? parsed.results : [];
+    console.error("Judge output was not usable:", detail);
+    const failure = new JudgeError(lastError, 502);
+    failure.detail = detail;
+    throw failure;
   };
 }

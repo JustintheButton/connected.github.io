@@ -226,9 +226,9 @@ pre {
 
 /* SETTINGS-START */
 // The judge prompt. JUDGE_RULES is what the judge is told, both in the Claude artifact and
-// in the scoring proxy the GitHub site calls. Current Claude models do not accept a
-// temperature setting, so the rules ask for deterministic judging and the global cache
-// makes each pair's first score final.
+// in the scoring proxy the GitHub site calls (a Cloudflare-hosted open model at temperature 0).
+// Current Claude models do not accept a temperature setting, so the rules also ask for
+// deterministic judging, and the global cache makes each pair's first score final.
 const JUDGE_RULES = `You are the connection judge for a tile game. Score how strongly each pair of tiles is CONNECTED, from 0 to 100.
 
 The score is analogous to cosine similarity, but it measures CONNECTION, not similarity. Two things can be very different and strongly connected (Leonardo da Vinci – Florence). Two things can be similar and weakly connected (two random rock bands).
@@ -997,7 +997,7 @@ let readyResolve; const readyP = new Promise(r => { readyResolve = r; });
 async function lockAndScore() {
   if (busy || phase !== "arrange") return;
   stopTimer(); endDrag();
-  locked = true; phase = "scoring"; setStatus("Connecting to Claude\u2026"); saveGame(); render();
+  locked = true; phase = "scoring"; setStatus(REMOTE ? "Scoring your loop\u2026" : "Connecting to Claude\u2026"); saveGame(); render();
   await readyP;
   const ok = await scoreAll();
   phase = ok ? "result" : "arrange";
@@ -1034,7 +1034,7 @@ function renderIntro(stage) {
     el("ol", { class: "rules" },
       rule("Answer.", questions.length + " questions, one at a time, " + SECONDS_PER_QUESTION + " seconds each. Each answer becomes a tile. Answers are checked against an answer bank: near-miss spellings are corrected, and anything else is turned away."),
       rule("Arrange.", "You get " + ARRANGE_SECONDS + " seconds to drag your tiles into a loop. Every tile touches two neighbors, and the last links back to the first."),
-      rule("Score.", "Claude scores each link in your loop from 0 to 100 and gives its reason. Your score is the sum.")),
+      rule("Score.", (REMOTE ? "An AI judge" : "Claude") + " scores each link in your loop from 0 to 100 and gives its reason. Your score is the sum.")),
     el("div", { class: "sample", "aria-label": "Example links, using the judge's calibration bands" },
       el("span", { class: "meta", text: "Example" }),
       el("span", { class: "tile" }, el("span", { text: "Florence" })),
