@@ -1,0 +1,14 @@
+[
+  ["France", "Paris"], ["Paris", "Eiffel Tower"], ["Eiffel Tower", "Croissant"], ["France", "Croissant"], ["France", "Cycling"],
+  ["Italy", "Rome"], ["Rome", "Colosseum"], ["Italy", "Pizza"], ["Italy", "Ferrari"], ["Ferrari", "Formula 1"],
+  ["Japan", "Tokyo"], ["Japan", "Sushi"], ["Japan", "Sumo"], ["Japan", "Toyota"], ["Tokyo", "Ramen"],
+  ["United Kingdom", "London"], ["London", "Big Ben"], ["England", "Fish and Chips"], ["England", "Cricket"], ["Wimbledon", "Tennis"],
+  ["United States", "New York"], ["New York", "Statue of Liberty"], ["United States", "Hamburger"], ["United States", "Baseball"], ["Detroit", "Ford"],
+  ["Germany", "Berlin"], ["Germany", "BMW"], ["Germany", "Volkswagen"], ["Germany", "Beer"], ["Germany", "Football"],
+  ["Spain", "Barcelona"], ["Spain", "Paella"], ["Barcelona", "Football"], ["Madrid", "Football"], ["Mexico", "Taco"],
+  ["India", "Taj Mahal"], ["India", "Curry"], ["India", "Cricket"], ["China", "Great Wall of China"], ["China", "Beijing"],
+  ["Egypt", "Pyramids of Giza"], ["Egypt", "Cairo"], ["Brazil", "Rio de Janeiro"], ["Rio de Janeiro", "Christ the Redeemer"], ["Brazil", "Football"],
+  ["Australia", "Sydney Opera House"], ["Sydney", "Sydney Opera House"], ["Australia", "Surfing"], ["Las Vegas", "Boxing"], ["Old Trafford", "Football"],
+  ["Venice", "Gelato"], ["Paris", "Louvre"], ["Champagne", "France"], ["South Korea", "Taekwondo"], ["South Korea", "Hyundai"],
+  ["Tesla", "San Francisco"], ["Italy", "Lamborghini"], ["Chevrolet", "Detroit"], ["Scotland", "Edinburgh Castle"], ["Wembley Stadium", "London"]
+]

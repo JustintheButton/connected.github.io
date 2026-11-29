@@ -34,6 +34,38 @@ Settings live in `worker/wrangler.toml`:
 - `DAILY_NEW_PAIRS`: most new pairs judged per day.
 - `JUDGE_DEBUG`: set to `"1"` to see why a judge call failed.
 
+## Wikipedia link filter
+
+Most pairs in a game have nothing to do with each other, and judging them still costs model calls. So before calling the model, the proxy checks a table built offline from Wikipedia. Each answer is mapped to its article, and a pair is sent to the model only if one article links to the other, or the two link to enough of the same less common articles. Every other pair gets a score of 3 with the reason "No real connection" straight away, without using the cache or the daily allowance.
+
+"Enough" is a threshold on how much of their links two articles share, weighted toward rarer links and adjusted for article size. Pairs of two easy-mode answers use 0.004, because big everyday articles (countries, cities) share many links by chance; all other pairs use 0.002. On the calibration pairs in `wiki/calibration/` (scores are one person's judgment):
+
+| Mode | Pairs that still reach the model | Real connections (scored 40+) wrongly ruled out |
+| --- | --- | --- |
+| Easy | 12% | 2 of 65 (Denver / Ice Hockey, Germany / Football) |
+| Hard | 9% | 3 of 50 (Peter Jackson / Troll, Voyager 1 / Jimmy Carter, Dragon / Crew Dragon Demo-2) |
+
+Loose connections (scored 15 to 39) fare worse: 13 of the 22 reach the model, and the rest score 3.
+
+The table is `worker/src/linkdata.js`: one bit per pair of answers, about 440 KB. Answers added to the bank after the table was built are always sent to the model. To turn the filter off, set `LINK_FILTER = "0"` in `worker/wrangler.toml` and redeploy.
+
+To rebuild the table after changing the answer bank (run from the repository root):
+
+```bash
+node wiki/1-resolve.mjs
+node wiki/2-links.mjs
+node wiki/3-calibrate.mjs
+node wiki/4-table.mjs 0.004 0.002
+node worker/test.mjs
+```
+
+1. Maps answers to articles, skipping answers already mapped. Fix wrong matches in `wiki/overrides.json`; the ones worth checking are listed in `wiki/data/resolve-review.txt`.
+2. Downloads each article's links into `wiki/data/`, which is not committed. It takes about 15 minutes for the whole bank. Wikipedia allows 200 requests a minute to clients whose User-Agent gives contact details (the scripts send this repository's URL), and only 10 a minute otherwise.
+3. Shows, for a range of thresholds, how many pairs still reach the model and which known connections would be wrongly ruled out. The reference scores it compares against were written before the link data was looked at.
+4. Writes the table for the chosen easy and hard thresholds.
+
+Then redeploy the proxy.
+
 ## Deploying the proxy
 
 ```bash

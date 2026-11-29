@@ -25,6 +25,9 @@ CACHE_VERSION = "3"
 JUDGE_PAIRS_PER_CALL = "1"
 # Set to "1" to include the raw reason for a judge failure in the proxy's error responses.
 JUDGE_DEBUG = "0"
+# Set to "0" to send every pair to the model instead of scoring pairs the Wikipedia link
+# table rules out as unrelated (see README, "Wikipedia link filter").
+LINK_FILTER = "1"
 
 # The judge runs on Cloudflare Workers AI: no API key, free daily allowance.
 [ai]

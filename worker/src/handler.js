@@ -1,6 +1,10 @@
 // The scoring proxy's request handling. No Claude code here: the judge is passed in,
 // so this file can be tested without an API key (see ../test.mjs).
 import { JUDGE_VERSION, BATCH_SIZE, TILES, bandOf, normTile, pairKey, readVerdicts } from "./generated.js";
+import { LINK_DATA } from "./linkdata.js";
+import { makeLinkFilter, FILTERED_SCORE, FILTERED_REASON } from "./linkfilter.js";
+
+const LINKS = makeLinkFilter(LINK_DATA);
 
 const MAX_PAIRS = 60;        // one game needs 15
 const MAX_BODY_CHARS = 20000;
@@ -49,12 +53,17 @@ const cacheKey = (env, key) => "v" + JUDGE_VERSION + "." + (env.CACHE_VERSION ||
  *
  * `judge(pairs)` takes [{a, b}] of bank spellings and resolves with the model's array of
  * {a, b, band, score, reason}, or throws a JudgeError.
+ *
+ * `links` is the Wikipedia link filter (linkfilter.js): pairs it rules out are answered at once
+ * as unrelated, with `filtered: true`, and never reach the cache, the daily ceiling or the judge.
+ * Pass null to judge every pair; LINK_FILTER = "0" in the environment does the same.
  */
-export async function handle(request, env, judge) {
+export async function handle(request, env, judge, links = LINKS) {
   const cors = corsFor(request, env);
   const url = new URL(request.url);
+  const filter = env.LINK_FILTER === "0" ? null : links;
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors.headers });
-  if (request.method === "GET" && url.pathname === "/") return reply({ ok: true, judgeVersion: JUDGE_VERSION, tiles: TILES.size }, 200, cors.headers);
+  if (request.method === "GET" && url.pathname === "/") return reply({ ok: true, judgeVersion: JUDGE_VERSION, tiles: TILES.size, linkFilter: filter ? filter.info : null }, 200, cors.headers);
   if (request.method !== "POST" || url.pathname !== "/score") return reply({ error: "not_found" }, 404, cors.headers);
   if (!cors.ok) return reply({ error: "forbidden_origin" }, 403, cors.headers);
 
@@ -78,9 +87,14 @@ export async function handle(request, env, judge) {
     if (!pairs.has(key)) pairs.set(key, { a: TILES.get(x), b: TILES.get(y), key });
   }
 
-  // Shared cache first.
-  const scored = new Map(); // key -> {s, r, cached}
-  await Promise.all([...pairs.values()].map(async p => {
+  // Pairs the link filter rules out need no cache lookup and no judge.
+  const scored = new Map(); // key -> {s, r, cached, filtered}
+  if (filter) for (const p of pairs.values()) {
+    if (!filter.plausible(normTile(p.a), normTile(p.b))) scored.set(p.key, { s: FILTERED_SCORE, r: FILTERED_REASON, cached: false, filtered: true });
+  }
+
+  // Then the shared cache.
+  await Promise.all([...pairs.values()].filter(p => !scored.has(p.key)).map(async p => {
     const hit = await env.SCORES.get(cacheKey(env, p.key), "json");
     if (hit && Number.isInteger(hit.s) && hit.s >= 0 && hit.s <= 100) scored.set(p.key, { s: hit.s, r: String(hit.r || ""), cached: true });
   }));
@@ -116,7 +130,7 @@ export async function handle(request, env, judge) {
   const results = [], missing = [];
   for (const p of pairs.values()) {
     const v = scored.get(p.key);
-    if (v) results.push({ a: p.a, b: p.b, band: bandOf(v.s).id, score: v.s, reason: v.r, cached: v.cached });
+    if (v) results.push({ a: p.a, b: p.b, band: bandOf(v.s).id, score: v.s, reason: v.r, cached: v.cached, ...(v.filtered ? { filtered: true } : {}) });
     else missing.push({ a: p.a, b: p.b });
   }
   // JUDGE_DEBUG = "1" adds the raw reason for a judge failure to the response, for diagnosing a new model.
