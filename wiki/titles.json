@@ -2515,7 +2515,7 @@
  },
  "a whole new world": {
   "name": "A Whole New World",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "A Whole New World",
   "description": "",
   "how": "hand",
@@ -4929,7 +4929,7 @@
  },
  "africa": {
   "name": "Africa",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Africa (song)",
   "description": "",
   "how": "hand",
@@ -5615,7 +5615,7 @@
  },
  "ain t no sunshine": {
   "name": "Ain't No Sunshine",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Ain't No Sunshine",
   "description": "",
   "how": "hand",
@@ -7369,7 +7369,7 @@
  },
  "albrecht durer": {
   "name": "Albrecht Dürer",
-  "kind": "a mathematician",
+  "kind": "a Renaissance artist",
   "title": "Albrecht Dürer",
   "description": "",
   "how": "wikidata",
@@ -9065,7 +9065,7 @@
  },
  "all i want for christmas is you": {
   "name": "All I Want for Christmas Is You",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "All I Want for Christmas Is You",
   "description": "",
   "how": "hand",
@@ -10220,7 +10220,7 @@
  },
  "amazing grace": {
   "name": "Amazing Grace",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Amazing Grace",
   "description": "",
   "how": "hand",
@@ -10713,7 +10713,7 @@
  },
  "american pie song": {
   "name": "American Pie (song)",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "American Pie (song)",
   "description": "",
   "how": "hand",
@@ -13464,7 +13464,7 @@
  },
  "another one bites the dust": {
   "name": "Another One Bites the Dust",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Another One Bites the Dust",
   "description": "",
   "how": "hand",
@@ -13561,6 +13561,14 @@
   "name": "Antarctic Treaty System",
   "kind": "a treaty",
   "title": "Antarctic Treaty System",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "antarctica": {
+  "name": "Antarctica",
+  "kind": "a desert",
+  "title": "Antarctica",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -19475,7 +19483,7 @@
  },
  "auld lang syne": {
   "name": "Auld Lang Syne",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Auld Lang Syne",
   "description": "",
   "how": "hand",
@@ -20930,7 +20938,7 @@
  },
  "baby one more time": {
   "name": "...Baby One More Time",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "...Baby One More Time",
   "description": "",
   "how": "hand",
@@ -20946,7 +20954,7 @@
  },
  "baby shark": {
   "name": "Baby Shark",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Baby Shark",
   "description": "",
   "how": "hand",
@@ -21073,7 +21081,7 @@
  },
  "back in black": {
   "name": "Back in Black",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Back in Black (song)",
   "description": "",
   "how": "hand",
@@ -21161,7 +21169,7 @@
  },
  "bad guy": {
   "name": "Bad Guy",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Bad Guy (Billie Eilish song)",
   "description": "",
   "how": "hand",
@@ -21185,7 +21193,7 @@
  },
  "bad romance": {
   "name": "Bad Romance",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Bad Romance",
   "description": "",
   "how": "hand",
@@ -23363,7 +23371,7 @@
  },
  "barbie girl": {
   "name": "Barbie Girl",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Barbie Girl",
   "description": "",
   "how": "hand",
@@ -26063,6 +26071,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "battle of the bulge": {
+  "name": "Battle of the Bulge",
+  "kind": "a famous battle",
+  "title": "Battle of the Bulge",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "battle of the bzura": {
   "name": "Battle of the Bzura",
   "kind": "a famous battle",
@@ -27046,7 +27062,7 @@
  },
  "beat it": {
   "name": "Beat It",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Beat It",
   "description": "",
   "how": "hand",
@@ -28581,6 +28597,14 @@
   "name": "Benny the Bull",
   "kind": "a famous mascot",
   "title": "Benny the Bull",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "benoit blanc": {
+  "name": "Benoit Blanc",
+  "kind": "a fictional detective",
+  "title": "Benoit Blanc",
   "description": "",
   "how": "hand",
   "generated": true
@@ -30245,7 +30269,7 @@
  },
  "billie jean": {
   "name": "Billie Jean",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Billie Jean",
   "description": "",
   "how": "hand",
@@ -31077,6 +31101,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "black lives matter": {
+  "name": "Black Lives Matter",
+  "kind": "a political movement",
+  "title": "Black Lives Matter",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "black locust": {
   "name": "Black locust",
   "kind": "a tree",
@@ -31145,6 +31177,14 @@
   "name": "Black Pearl",
   "kind": "a fictional place",
   "title": "Black Pearl (Pirates of the Caribbean)",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "black pepper": {
+  "name": "Black pepper",
+  "kind": "a spice",
+  "title": "Black pepper",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -31637,7 +31677,7 @@
  },
  "blinding lights": {
   "name": "Blinding Lights",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Blinding Lights",
   "description": "",
   "how": "hand",
@@ -32892,7 +32932,7 @@
  },
  "bohemian rhapsody": {
   "name": "Bohemian Rhapsody",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Bohemian Rhapsody",
   "description": "",
   "how": "hand",
@@ -33527,7 +33567,7 @@
  },
  "boombastic": {
   "name": "Boombastic",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Boombastic (song)",
   "description": "",
   "how": "hand",
@@ -33907,7 +33947,7 @@
  },
  "born in the u s a": {
   "name": "Born in the U.S.A.",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Born in the U.S.A. (song)",
   "description": "",
   "how": "hand",
@@ -33922,7 +33962,7 @@
  },
  "born to run song": {
   "name": "Born to Run (song)",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Born to Run (song)",
   "description": "",
   "how": "hand",
@@ -35725,7 +35765,7 @@
  },
  "bridge over troubled water": {
   "name": "Bridge over Troubled Water",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Bridge over Troubled Water (song)",
   "description": "",
   "how": "hand",
@@ -37729,6 +37769,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "burning man": {
+  "name": "Burning Man",
+  "kind": "a music festival",
+  "title": "Burning Man",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "burnley": {
   "name": "Burnley",
   "kind": "a football club",
@@ -38076,7 +38124,7 @@
  },
  "bye bye bye": {
   "name": "Bye Bye Bye",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Bye Bye Bye",
   "description": "",
   "how": "hand",
@@ -38734,6 +38782,14 @@
   "name": "Cajón",
   "kind": "a musical instrument",
   "title": "Cajón",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "cake": {
+  "name": "Cake",
+  "kind": "a dessert",
+  "title": "Cake",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -39495,7 +39551,7 @@
  },
  "can t help falling in love": {
   "name": "Can't Help Falling in Love",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Can't Help Falling in Love",
   "description": "",
   "how": "hand",
@@ -39870,6 +39926,14 @@
   "name": "Candy Dulfer",
   "kind": "a jazz musician",
   "title": "Candy Dulfer",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "candy land": {
+  "name": "Candy Land",
+  "kind": "a board game",
+  "title": "Candy Land",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -40640,6 +40704,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "caravaggio": {
+  "name": "Caravaggio",
+  "kind": "a Renaissance artist",
+  "title": "Caravaggio",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "caravaggisti": {
   "name": "Caravaggisti",
   "kind": "an art movement",
@@ -40856,7 +40928,7 @@
  },
  "careless whisper": {
   "name": "Careless Whisper",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Careless Whisper",
   "description": "",
   "how": "hand",
@@ -45301,6 +45373,14 @@
  },
  "charlotte s web": {
   "name": "Charlotte's Web",
+  "kind": "a children's book",
+  "title": "Charlotte's Web",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "charlotte s web 1973 film": {
+  "name": "Charlotte's Web (1973 film)",
   "kind": "an animated film",
   "title": "Charlotte's Web (1973 film)",
   "description": "",
@@ -45734,6 +45814,14 @@
   "how": "hand",
   "generated": true
  },
+ "cheers": {
+  "name": "Cheers",
+  "kind": "a sitcom",
+  "title": "Cheers",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "cheese curd": {
   "name": "Cheese curd",
   "kind": "a cheese",
@@ -45795,6 +45883,14 @@
   "title": "Chell (Portal)",
   "description": "",
   "how": "hand",
+  "generated": true
+ },
+ "chelsea": {
+  "name": "Chelsea",
+  "kind": "a football club",
+  "title": "Chelsea F.C.",
+  "description": "",
+  "how": "wikidata",
   "generated": true
  },
  "chelsea bridge": {
@@ -46447,6 +46543,14 @@
   "name": "Chick-fil-A",
   "kind": "a fast-food chain",
   "title": "Chick-fil-A",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "chicken": {
+  "name": "Chicken",
+  "kind": "a bird that cannot fly",
+  "title": "Chicken",
   "description": "",
   "how": "hand",
   "generated": true
@@ -48680,7 +48784,7 @@
  },
  "circle of life": {
   "name": "Circle of Life",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Circle of Life",
   "description": "",
   "how": "hand",
@@ -49861,7 +49965,7 @@
  },
  "clocks": {
   "name": "Clocks",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Clocks (song)",
   "description": "",
   "how": "hand",
@@ -51282,7 +51386,7 @@
  },
  "come together": {
   "name": "Come Together",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Come Together",
   "description": "",
   "how": "hand",
@@ -54170,7 +54274,7 @@
  },
  "creep": {
   "name": "Creep",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Creep (Radiohead song)",
   "description": "",
   "how": "hand",
@@ -55152,6 +55256,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "cuban revolution": {
+  "name": "Cuban Revolution",
+  "kind": "a revolution",
+  "title": "Cuban Revolution",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "cuban sandwich": {
   "name": "Cuban Sandwich",
   "kind": "a famous food or drink",
@@ -55325,6 +55437,14 @@
   "title": "Cumbric",
   "description": "",
   "how": "hand",
+  "generated": true
+ },
+ "cumin": {
+  "name": "Cumin",
+  "kind": "a spice",
+  "title": "Cumin",
+  "description": "",
+  "how": "wikidata",
   "generated": true
  },
  "cummerbund": {
@@ -56749,7 +56869,7 @@
  },
  "dancing queen": {
   "name": "Dancing Queen",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Dancing Queen",
   "description": "",
   "how": "hand",
@@ -58596,7 +58716,7 @@
  },
  "deck the halls": {
   "name": "Deck the Halls",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Deck the Halls",
   "description": "",
   "how": "hand",
@@ -59690,7 +59810,7 @@
  },
  "despacito": {
   "name": "Despacito",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Despacito",
   "description": "",
   "how": "hand",
@@ -61928,7 +62048,7 @@
  },
  "do you want to build a snowman": {
   "name": "Do You Want to Build a Snowman?",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Do You Want to Build a Snowman?",
   "description": "",
   "how": "hand",
@@ -62012,6 +62132,14 @@
   "title": "Doctor Who",
   "description": "",
   "how": "hand",
+  "generated": true
+ },
+ "docx": {
+  "name": "DOCX",
+  "kind": "a file format",
+  "title": "Office Open XML",
+  "description": "",
+  "how": "wikidata",
   "generated": true
  },
  "dodge": {
@@ -62590,7 +62718,7 @@
  },
  "don t stop believin": {
   "name": "Don't Stop Believin'",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Don't Stop Believin'",
   "description": "",
   "how": "hand",
@@ -62598,7 +62726,7 @@
  },
  "don t stop me now": {
   "name": "Don't Stop Me Now",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Don't Stop Me Now",
   "description": "",
   "how": "hand",
@@ -63579,6 +63707,14 @@
   "name": "Dracorex",
   "kind": "a dinosaur",
   "title": "Pachycephalosaurus",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "dracula": {
+  "name": "Dracula",
+  "kind": "a novel published before 1900",
+  "title": "Dracula",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -68630,6 +68766,14 @@
   "how": "hand",
   "generated": true
  },
+ "emeril lagasse": {
+  "name": "Emeril Lagasse",
+  "kind": "a famous chef",
+  "title": "Emeril Lagasse",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "emerson fittipaldi": {
   "name": "Emerson Fittipaldi",
   "kind": "a Formula 1 driver",
@@ -69154,6 +69298,14 @@
   "title": "Empire State Building",
   "description": "Office skyscraper in Manhattan, New York",
   "how": "name"
+ },
+ "empiricism": {
+  "name": "Empiricism",
+  "kind": "a school of philosophy",
+  "title": "Empiricism",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
  },
  "empoli": {
   "name": "Empoli",
@@ -69753,7 +69905,7 @@
  },
  "enter sandman": {
   "name": "Enter Sandman",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Enter Sandman",
   "description": "",
   "how": "hand",
@@ -72674,7 +72826,7 @@
  },
  "every breath you take": {
   "name": "Every Breath You Take",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Every Breath You Take",
   "description": "",
   "how": "hand",
@@ -72690,7 +72842,7 @@
  },
  "everybody backstreet s back": {
   "name": "Everybody (Backstreet's Back)",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Everybody (Backstreet's Back)",
   "description": "",
   "how": "hand",
@@ -74430,6 +74582,14 @@
   "name": "FC Augsburg",
   "kind": "a football club",
   "title": "FC Augsburg",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "fc barcelona": {
+  "name": "FC Barcelona",
+  "kind": "a football club",
+  "title": "FC Barcelona",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -76518,7 +76678,7 @@
  },
  "firework": {
   "name": "Firework",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Firework (song)",
   "description": "",
   "how": "hand",
@@ -76861,7 +77021,7 @@
  },
  "fix you": {
   "name": "Fix You",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Fix You",
   "description": "",
   "how": "hand",
@@ -77625,7 +77785,7 @@
  },
  "fly me to the moon": {
   "name": "Fly Me to the Moon",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Fly Me to the Moon",
   "description": "",
   "how": "hand",
@@ -77669,6 +77829,14 @@
   "title": "Flying Dutchman",
   "description": "",
   "how": "hand",
+  "generated": true
+ },
+ "flying scotsman": {
+  "name": "Flying Scotsman",
+  "kind": "a famous railway or train",
+  "title": "Flying Scotsman (railway service)",
+  "description": "",
+  "how": "wikidata",
   "generated": true
  },
  "fm towns marty": {
@@ -78213,6 +78381,14 @@
   "name": "Fort Jesus",
   "kind": "a national park",
   "title": "Fort Jesus",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "fort knox": {
+  "name": "Fort Knox",
+  "kind": "a castle or fortress",
+  "title": "Fort Knox",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -79960,7 +80136,7 @@
  },
  "free bird": {
   "name": "Free Bird",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Free Bird",
   "description": "",
   "how": "hand",
@@ -82663,7 +82839,7 @@
  },
  "gangnam style": {
   "name": "Gangnam Style",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Gangnam Style",
   "description": "",
   "how": "hand",
@@ -83877,6 +84053,14 @@
   "name": "Geneva Convention of 1864",
   "kind": "a treaty",
   "title": "First Geneva Convention",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "geneva conventions": {
+  "name": "Geneva Conventions",
+  "kind": "a treaty",
+  "title": "Geneva Conventions",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -86750,7 +86934,7 @@
  },
  "girls just want to have fun": {
   "name": "Girls Just Want to Have Fun",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Girls Just Want to Have Fun",
   "description": "",
   "how": "hand",
@@ -87718,7 +87902,7 @@
  },
  "god save the king": {
   "name": "God Save the King",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "God Save the King",
   "description": "",
   "how": "hand",
@@ -88366,6 +88550,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "goodnight moon": {
+  "name": "Goodnight Moon",
+  "kind": "a children's book",
+  "title": "Goodnight Moon",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "goodreads": {
   "name": "Goodreads",
   "kind": "a social network",
@@ -88682,6 +88874,14 @@
   "title": "Gorgonzola",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "gorilla": {
+  "name": "Gorilla",
+  "kind": "an endangered species",
+  "title": "Gorilla",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "gorillaz": {
@@ -90383,6 +90583,14 @@
   "title": "Greengage",
   "description": "",
   "how": "hand",
+  "generated": true
+ },
+ "greenland": {
+  "name": "Greenland",
+  "kind": "an island",
+  "title": "Greenland",
+  "description": "",
+  "how": "wikidata",
   "generated": true
  },
  "greenland dog": {
@@ -92198,6 +92406,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "guy fieri": {
+  "name": "Guy Fieri",
+  "kind": "a famous chef",
+  "title": "Guy Fieri",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "guy gavriel kay": {
   "name": "Guy Gavriel Kay",
   "kind": "a fantasy author",
@@ -92906,7 +93122,7 @@
  },
  "hakuna matata": {
   "name": "Hakuna Matata",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Hakuna Matata (song)",
   "description": "",
   "how": "hand",
@@ -93050,7 +93266,7 @@
  },
  "hallelujah": {
   "name": "Hallelujah",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Hallelujah (Leonard Cohen song)",
   "description": "",
   "how": "hand",
@@ -94142,7 +94358,7 @@
  },
  "happy": {
   "name": "Happy",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Happy (Pharrell Williams song)",
   "description": "",
   "how": "hand",
@@ -94150,7 +94366,7 @@
  },
  "happy birthday to you": {
   "name": "Happy Birthday to You",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Happy Birthday to You",
   "description": "",
   "how": "hand",
@@ -94741,6 +94957,14 @@
  },
  "harry potter": {
   "name": "Harry Potter",
+  "kind": "a children's book",
+  "title": "Harry Potter",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "harry potter film series": {
+  "name": "Harry Potter (film series)",
   "kind": "a film franchise",
   "title": "Harry Potter (film series)",
   "description": "",
@@ -96247,7 +96471,7 @@
  },
  "hello adele song": {
   "name": "Hello (Adele song)",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Hello (Adele song)",
   "description": "",
   "how": "hand",
@@ -96733,7 +96957,7 @@
  },
  "henry ford": {
   "name": "Henry Ford",
-  "kind": "a famous entrepreneur",
+  "kind": "an inventor",
   "title": "Henry Ford",
   "description": "",
   "how": "wikidata",
@@ -97162,7 +97386,7 @@
  },
  "here comes the sun": {
   "name": "Here Comes the Sun",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Here Comes the Sun",
   "description": "",
   "how": "hand",
@@ -97730,7 +97954,7 @@
  },
  "hey jude": {
   "name": "Hey Jude",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Hey Jude",
   "description": "",
   "how": "hand",
@@ -97738,7 +97962,7 @@
  },
  "hey ya": {
   "name": "Hey Ya!",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Hey Ya!",
   "description": "",
   "how": "hand",
@@ -98041,7 +98265,7 @@
  },
  "highway to hell": {
   "name": "Highway to Hell",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Highway to Hell (song)",
   "description": "",
   "how": "hand",
@@ -98468,7 +98692,7 @@
  },
  "hips don t lie": {
   "name": "Hips Don't Lie",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Hips Don't Lie",
   "description": "",
   "how": "hand",
@@ -100276,7 +100500,7 @@
  },
  "hotel california": {
   "name": "Hotel California",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Hotel California",
   "description": "",
   "how": "hand",
@@ -100532,7 +100756,7 @@
  },
  "hound dog": {
   "name": "Hound Dog",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Hound Dog (song)",
   "description": "",
   "how": "hand",
@@ -102241,7 +102465,7 @@
  },
  "i can t get no satisfaction": {
   "name": "(I Can't Get No) Satisfaction",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "(I Can't Get No) Satisfaction",
   "description": "",
   "how": "hand",
@@ -102335,7 +102559,7 @@
  },
  "i wanna dance with somebody": {
   "name": "I Wanna Dance with Somebody",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "I Wanna Dance with Somebody (Who Loves Me)",
   "description": "",
   "how": "hand",
@@ -102343,7 +102567,7 @@
  },
  "i want it that way": {
   "name": "I Want It That Way",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "I Want It That Way",
   "description": "",
   "how": "hand",
@@ -102351,7 +102575,7 @@
  },
  "i will always love you": {
   "name": "I Will Always Love You",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "I Will Always Love You",
   "description": "",
   "how": "hand",
@@ -102367,7 +102591,7 @@
  },
  "i will survive": {
   "name": "I Will Survive",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "I Will Survive",
   "description": "",
   "how": "hand",
@@ -103531,7 +103755,7 @@
  },
  "imagine": {
   "name": "Imagine",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Imagine (song)",
   "description": "",
   "how": "hand",
@@ -104317,6 +104541,14 @@
   "name": "Industrial Light & Magic",
   "kind": "a film studio",
   "title": "Industrial Light & Magic",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "industrial revolution": {
+  "name": "Industrial Revolution",
+  "kind": "a revolution",
+  "title": "Industrial Revolution",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -106259,7 +106491,7 @@
  },
  "isaac newton": {
   "name": "Isaac Newton",
-  "kind": "a mathematician",
+  "kind": "a physicist",
   "title": "Isaac Newton",
   "description": "",
   "how": "wikidata",
@@ -106990,7 +107222,7 @@
  },
  "it s raining men": {
   "name": "It's Raining Men",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "It's Raining Men",
   "description": "",
   "how": "hand",
@@ -108484,6 +108716,14 @@
   "description": "Car marque owned by Jaguar Land Rover and former British car company",
   "how": "qualified"
  },
+ "jaguar big cat": {
+  "name": "Jaguar (big cat)",
+  "kind": "a big cat",
+  "title": "Jaguar",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "jaguar xj220": {
   "name": "Jaguar XJ220",
   "kind": "a supercar",
@@ -108509,7 +108749,7 @@
  },
  "jailhouse rock": {
   "name": "Jailhouse Rock",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Jailhouse Rock (song)",
   "description": "",
   "how": "hand",
@@ -108722,6 +108962,14 @@
   "name": "James Beard",
   "kind": "a famous chef",
   "title": "James Beard",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "james bond": {
+  "name": "James Bond",
+  "kind": "a film franchise",
+  "title": "James Bond",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -110731,7 +110979,7 @@
  },
  "jellyfish": {
   "name": "Jellyfish",
-  "kind": "a venomous animal",
+  "kind": "a deep-sea creature",
   "title": "Jellyfish",
   "description": "",
   "how": "hand",
@@ -111579,7 +111827,7 @@
  },
  "jingle bell rock": {
   "name": "Jingle Bell Rock",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Jingle Bell Rock",
   "description": "",
   "how": "hand",
@@ -111587,7 +111835,7 @@
  },
  "jingle bells": {
   "name": "Jingle Bells",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Jingle Bells",
   "description": "",
   "how": "hand",
@@ -113243,7 +113491,7 @@
  },
  "johnny b goode": {
   "name": "Johnny B. Goode",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Johnny B. Goode",
   "description": "",
   "how": "hand",
@@ -114232,7 +114480,7 @@
  },
  "joy to the world": {
   "name": "Joy to the World",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Joy to the World",
   "description": "",
   "how": "hand",
@@ -114864,6 +115112,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "julia child": {
+  "name": "Julia Child",
+  "kind": "a famous chef",
+  "title": "Julia Child",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "julia kristeva": {
   "name": "Julia Kristeva",
   "kind": "a philosopher",
@@ -114978,10 +115234,10 @@
  },
  "julius caesar": {
   "name": "Julius Caesar",
-  "kind": "a historical figure who was assassinated",
+  "kind": "a Roman emperor",
   "title": "Julius Caesar",
   "description": "",
-  "how": "hand",
+  "how": "wikidata",
   "generated": true
  },
  "julius evola": {
@@ -122789,7 +123045,7 @@
  },
  "la bamba": {
   "name": "La Bamba",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "La Bamba (song)",
   "description": "",
   "how": "hand",
@@ -122955,7 +123211,7 @@
  },
  "la marseillaise": {
   "name": "La Marseillaise",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "La Marseillaise",
   "description": "",
   "how": "hand",
@@ -125379,7 +125635,7 @@
  },
  "layla": {
   "name": "Layla",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Layla",
   "description": "",
   "how": "hand",
@@ -125586,7 +125842,7 @@
  },
  "lean on me": {
   "name": "Lean on Me",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Lean on Me (song)",
   "description": "",
   "how": "hand",
@@ -127009,7 +127265,7 @@
  },
  "let it be": {
   "name": "Let It Be",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Let It Be (song)",
   "description": "",
   "how": "hand",
@@ -127017,7 +127273,7 @@
  },
  "let it go": {
   "name": "Let It Go",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Let It Go",
   "description": "",
   "how": "hand",
@@ -127220,6 +127476,14 @@
   "title": "Lew Hoad",
   "description": "",
   "how": "hand",
+  "generated": true
+ },
+ "lewis and clark": {
+  "name": "Lewis and Clark",
+  "kind": "an explorer",
+  "title": "Lewis and Clark Expedition",
+  "description": "",
+  "how": "wikidata",
   "generated": true
  },
  "lewis carroll": {
@@ -127999,7 +128263,7 @@
  },
  "like a prayer": {
   "name": "Like a Prayer",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Like a Prayer (song)",
   "description": "",
   "how": "hand",
@@ -128007,7 +128271,7 @@
  },
  "like a rolling stone": {
   "name": "Like a Rolling Stone",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Like a Rolling Stone",
   "description": "",
   "how": "hand",
@@ -128015,7 +128279,7 @@
  },
  "like a virgin": {
   "name": "Like a Virgin",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Like a Virgin (song)",
   "description": "",
   "how": "hand",
@@ -128745,6 +129009,14 @@
   "how": "hand",
   "generated": true
  },
+ "lion": {
+  "name": "Lion",
+  "kind": "a big cat",
+  "title": "Lion",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "lion air": {
   "name": "Lion Air",
   "kind": "an airline",
@@ -128847,6 +129119,14 @@
   "title": "Lionel Hampton",
   "description": "",
   "how": "wikidata",
+  "generated": true
+ },
+ "lionel messi": {
+  "name": "Lionel Messi",
+  "kind": "an athlete known by one name",
+  "title": "Lionel Messi",
+  "description": "",
+  "how": "hand",
   "generated": true
  },
  "lionel robbins": {
@@ -129500,7 +129780,7 @@
  },
  "livin la vida loca": {
   "name": "Livin' la Vida Loca",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Livin' la Vida Loca",
   "description": "",
   "how": "hand",
@@ -129508,7 +129788,7 @@
  },
  "livin on a prayer": {
   "name": "Livin' on a Prayer",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Livin' on a Prayer",
   "description": "",
   "how": "hand",
@@ -130156,7 +130436,7 @@
  },
  "london bridge is falling down": {
   "name": "London Bridge Is Falling Down",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "London Bridge Is Falling Down",
   "description": "",
   "how": "hand",
@@ -130776,7 +131056,7 @@
  },
  "lose yourself": {
   "name": "Lose Yourself",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Lose Yourself",
   "description": "",
   "how": "hand",
@@ -133072,7 +133352,7 @@
  },
  "macarena": {
   "name": "Macarena",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Macarena",
   "description": "",
   "how": "hand",
@@ -135129,7 +135409,7 @@
  },
  "mamma mia abba song": {
   "name": "Mamma Mia (ABBA song)",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Mamma Mia (ABBA song)",
   "description": "",
   "how": "hand",
@@ -135555,8 +135835,8 @@
  },
  "manhattan": {
   "name": "Manhattan",
-  "kind": "a cocktail",
-  "title": "Manhattan (cocktail)",
+  "kind": "an island",
+  "title": "Manhattan",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -135575,6 +135855,14 @@
   "title": "Clam chowder",
   "description": "",
   "how": "hand",
+  "generated": true
+ },
+ "manhattan cocktail": {
+  "name": "Manhattan (cocktail)",
+  "kind": "a cocktail",
+  "title": "Manhattan (cocktail)",
+  "description": "",
+  "how": "wikidata",
   "generated": true
  },
  "manhattan life insurance building": {
@@ -138826,7 +139114,7 @@
  },
  "material girl": {
   "name": "Material Girl",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Material Girl",
   "description": "",
   "how": "hand",
@@ -138932,6 +139220,14 @@
   "name": "Matica hrvatska",
   "kind": "a record label",
   "title": "Matica hrvatska",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "matilda": {
+  "name": "Matilda",
+  "kind": "a children's book",
+  "title": "Matilda (novel)",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -143185,6 +143481,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "microsoft": {
+  "name": "Microsoft",
+  "kind": "a tech company that started in a garage or a dorm",
+  "title": "Microsoft",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "microsoft basic": {
   "name": "Microsoft BASIC",
   "kind": "a programming language",
@@ -144402,10 +144706,10 @@
  },
  "minecraft": {
   "name": "Minecraft",
-  "kind": "an esport",
+  "kind": "a video game franchise",
   "title": "Minecraft",
   "description": "",
-  "how": "hand",
+  "how": "wikidata",
   "generated": true
  },
  "minecraft franchise": {
@@ -145318,10 +145622,10 @@
  },
  "moai": {
   "name": "Moai",
-  "kind": "a wonder of the ancient or modern world",
+  "kind": "a famous statue",
   "title": "Moai",
   "description": "",
-  "how": "hand",
+  "how": "wikidata",
   "generated": true
  },
  "moana": {
@@ -145386,6 +145690,14 @@
   "title": "Moby",
   "description": "",
   "how": "hand",
+  "generated": true
+ },
+ "moby dick": {
+  "name": "Moby-Dick",
+  "kind": "a novel published before 1900",
+  "title": "Moby-Dick",
+  "description": "",
+  "how": "wikidata",
   "generated": true
  },
  "mobygames": {
@@ -147078,7 +147390,7 @@
  },
  "moon river": {
   "name": "Moon River",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Moon River",
   "description": "",
   "how": "hand",
@@ -148699,7 +149011,7 @@
  },
  "mr brightside": {
   "name": "Mr. Brightside",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Mr. Brightside",
   "description": "",
   "how": "hand",
@@ -148954,7 +149266,7 @@
  },
  "mrs robinson": {
   "name": "Mrs. Robinson",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Mrs. Robinson",
   "description": "",
   "how": "hand",
@@ -150198,7 +150510,7 @@
  },
  "my heart will go on": {
   "name": "My Heart Will Go On",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "My Heart Will Go On",
   "description": "",
   "how": "hand",
@@ -150252,7 +150564,7 @@
  },
  "my way": {
   "name": "My Way",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "My Way",
   "description": "",
   "how": "hand",
@@ -153853,7 +154165,7 @@
  },
  "never gonna give you up": {
   "name": "Never Gonna Give You Up",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Never Gonna Give You Up",
   "description": "",
   "how": "hand",
@@ -154299,7 +154611,7 @@
  },
  "new york new york": {
   "name": "New York, New York",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Theme from New York, New York",
   "description": "",
   "how": "hand",
@@ -156233,7 +156545,7 @@
  },
  "no woman no cry": {
   "name": "No Woman, No Cry",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "No Woman, No Cry",
   "description": "",
   "how": "hand",
@@ -158116,6 +158428,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "occupy wall street": {
+  "name": "Occupy Wall Street",
+  "kind": "a political movement",
+  "title": "Occupy Wall Street",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "ocean heights": {
   "name": "Ocean Heights",
   "kind": "a skyscraper",
@@ -158262,7 +158582,7 @@
  },
  "ode to joy": {
   "name": "Ode to Joy",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Ode to Joy",
   "description": "",
   "how": "hand",
@@ -158448,14 +158768,6 @@
   "name": "Office of the United Nations High Commissioner for Refugees",
   "kind": "a Nobel Prize winner",
   "title": "United Nations High Commissioner for Refugees",
-  "description": "",
-  "how": "wikidata",
-  "generated": true
- },
- "office open xml": {
-  "name": "Office Open XML",
-  "kind": "a file format",
-  "title": "Office Open XML",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -159089,7 +159401,7 @@
  },
  "old macdonald had a farm": {
   "name": "Old MacDonald Had a Farm",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Old MacDonald Had a Farm",
   "description": "",
   "how": "hand",
@@ -159185,7 +159497,7 @@
  },
  "old town road": {
   "name": "Old Town Road",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Old Town Road",
   "description": "",
   "how": "hand",
@@ -160223,7 +160535,7 @@
  },
  "oops i did it again": {
   "name": "Oops!... I Did It Again",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Oops!... I Did It Again (song)",
   "description": "",
   "how": "hand",
@@ -160571,6 +160883,14 @@
   "description": "NASA Mars rover deployed in 2004",
   "how": "override",
   "override": "Opportunity (rover)"
+ },
+ "oprah winfrey": {
+  "name": "Oprah Winfrey",
+  "kind": "a famous entrepreneur",
+  "title": "Oprah Winfrey",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
  },
  "optical illusion": {
   "name": "Optical Illusion",
@@ -162129,7 +162449,7 @@
  },
  "over the rainbow": {
   "name": "Over the Rainbow",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Over the Rainbow",
   "description": "",
   "how": "hand",
@@ -175640,6 +175960,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "princeton": {
+  "name": "Princeton",
+  "kind": "a university town",
+  "title": "Princeton, New Jersey",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "principality of sealand": {
   "name": "Principality of Sealand",
   "kind": "an island",
@@ -175899,6 +176227,14 @@
   "name": "Professor Layton",
   "kind": "a video game character",
   "title": "Professor Layton",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
+ "professor moriarty": {
+  "name": "Professor Moriarty",
+  "kind": "a literary villain",
+  "title": "Professor Moriarty",
   "description": "",
   "how": "hand",
   "generated": true
@@ -176520,6 +176856,14 @@
   "how": "hand",
   "generated": true
  },
+ "pterodactyl": {
+  "name": "Pterodactyl",
+  "kind": "a dinosaur",
+  "title": "Pterodactylus",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "ptolemaic kingdom": {
   "name": "Ptolemaic Kingdom",
   "kind": "an ancient civilization",
@@ -177039,7 +177383,7 @@
  },
  "purple rain": {
   "name": "Purple Rain",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Purple Rain (song)",
   "description": "",
   "how": "hand",
@@ -181404,7 +181748,7 @@
  },
  "redemption song": {
   "name": "Redemption Song",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Redemption Song",
   "description": "",
   "how": "hand",
@@ -182126,6 +182470,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "rene magritte": {
+  "name": "René Magritte",
+  "kind": "a 20th-century painter",
+  "title": "René Magritte",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "rene redzepi": {
   "name": "René Redzepi",
   "kind": "a famous chef",
@@ -182375,7 +182727,7 @@
  },
  "respect": {
   "name": "Respect",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Respect (song)",
   "description": "",
   "how": "hand",
@@ -185157,7 +185509,7 @@
  },
  "rock around the clock": {
   "name": "Rock Around the Clock",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Rock Around the Clock",
   "description": "",
   "how": "hand",
@@ -185838,7 +186190,7 @@
  },
  "rolling in the deep": {
   "name": "Rolling in the Deep",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Rolling in the Deep",
   "description": "",
   "how": "hand",
@@ -186483,6 +186835,14 @@
   "how": "hand",
   "generated": true
  },
+ "rose bowl": {
+  "name": "Rose Bowl",
+  "kind": "a stadium",
+  "title": "Rose Bowl (stadium)",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "rose breasted grosbeak": {
   "name": "Rose-breasted grosbeak",
   "kind": "an animal that migrates",
@@ -186955,7 +187315,7 @@
  },
  "row row row your boat": {
   "name": "Row, Row, Row Your Boat",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Row, Row, Row Your Boat",
   "description": "",
   "how": "hand",
@@ -187799,7 +188159,7 @@
  },
  "rudolph the red nosed reindeer": {
   "name": "Rudolph the Red-Nosed Reindeer",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Rudolph, the Red-Nosed Reindeer (song)",
   "description": "",
   "how": "hand",
@@ -191801,7 +192161,7 @@
  },
  "santa claus is comin to town": {
   "name": "Santa Claus Is Comin' to Town",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Santa Claus Is Comin' to Town",
   "description": "",
   "how": "hand",
@@ -195515,7 +195875,7 @@
  },
  "september": {
   "name": "September",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "September (song)",
   "description": "",
   "how": "hand",
@@ -196155,7 +196515,7 @@
  },
  "seven nation army": {
   "name": "Seven Nation Army",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Seven Nation Army",
   "description": "",
   "how": "hand",
@@ -196632,7 +196992,7 @@
  },
  "shake it off": {
   "name": "Shake It Off",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Shake It Off",
   "description": "",
   "how": "hand",
@@ -196911,7 +197271,7 @@
  },
  "shape of you": {
   "name": "Shape of You",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Shape of You",
   "description": "",
   "how": "hand",
@@ -199147,7 +199507,7 @@
  },
  "silent night": {
   "name": "Silent Night",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Silent Night",
   "description": "",
   "how": "hand",
@@ -199780,7 +200140,7 @@
  },
  "single ladies": {
   "name": "Single Ladies",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Single Ladies (Put a Ring on It)",
   "description": "",
   "how": "hand",
@@ -201393,7 +201753,7 @@
  },
  "smells like teen spirit": {
   "name": "Smells Like Teen Spirit",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Smells Like Teen Spirit",
   "description": "",
   "how": "hand",
@@ -201481,7 +201841,7 @@
  },
  "smoke on the water": {
   "name": "Smoke on the Water",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Smoke on the Water",
   "description": "",
   "how": "hand",
@@ -202797,7 +203157,7 @@
  },
  "someone like you": {
   "name": "Someone Like You",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Someone like You (Adele song)",
   "description": "",
   "how": "hand",
@@ -206131,7 +206491,7 @@
  },
  "stairway to heaven": {
   "name": "Stairway to Heaven",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Stairway to Heaven",
   "description": "",
   "how": "hand",
@@ -206235,7 +206595,7 @@
  },
  "stand by me": {
   "name": "Stand by Me",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Stand by Me (Ben E. King song)",
   "description": "",
   "how": "hand",
@@ -206887,7 +207247,7 @@
  },
  "stayin alive": {
   "name": "Stayin' Alive",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Stayin' Alive",
   "description": "",
   "how": "hand",
@@ -209370,7 +209730,7 @@
  },
  "summer of 69": {
   "name": "Summer of '69",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Summer of '69",
   "description": "",
   "how": "hand",
@@ -209913,7 +210273,7 @@
  },
  "superstition": {
   "name": "Superstition",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Superstition (song)",
   "description": "",
   "how": "hand",
@@ -210800,7 +211160,7 @@
  },
  "sweet caroline": {
   "name": "Sweet Caroline",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Sweet Caroline",
   "description": "",
   "how": "hand",
@@ -210808,7 +211168,7 @@
  },
  "sweet child o mine": {
   "name": "Sweet Child o' Mine",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Sweet Child o' Mine",
   "description": "",
   "how": "hand",
@@ -210816,7 +211176,7 @@
  },
  "sweet child o mine guns n roses": {
   "name": "Sweet Child O' Mine (Guns N' Roses)",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Sweet Child o' Mine",
   "description": "",
   "how": "hand",
@@ -210824,7 +211184,7 @@
  },
  "sweet dreams": {
   "name": "Sweet Dreams",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Sweet Dreams (Are Made of This)",
   "description": "",
   "how": "hand",
@@ -210832,7 +211192,7 @@
  },
  "sweet home alabama": {
   "name": "Sweet Home Alabama",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Sweet Home Alabama",
   "description": "",
   "how": "hand",
@@ -212313,7 +212673,7 @@
  },
  "take me home country roads": {
   "name": "Take Me Home, Country Roads",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Take Me Home, Country Roads",
   "description": "",
   "how": "hand",
@@ -212321,7 +212681,7 @@
  },
  "take me out to the ball game": {
   "name": "Take Me Out to the Ball Game",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Take Me Out to the Ball Game",
   "description": "",
   "how": "hand",
@@ -212329,7 +212689,7 @@
  },
  "take on me": {
   "name": "Take On Me",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Take On Me",
   "description": "",
   "how": "hand",
@@ -213851,7 +214211,7 @@
  },
  "tears in heaven": {
   "name": "Tears in Heaven",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Tears in Heaven",
   "description": "",
   "how": "hand",
@@ -217268,7 +217628,7 @@
  },
  "the itsy bitsy spider": {
   "name": "The Itsy Bitsy Spider",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Itsy Bitsy Spider",
   "description": "",
   "how": "hand",
@@ -217672,7 +218032,7 @@
  },
  "the lion sleeps tonight": {
   "name": "The Lion Sleeps Tonight",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "The Lion Sleeps Tonight",
   "description": "",
   "how": "hand",
@@ -219046,7 +219406,7 @@
  },
  "the sound of silence": {
   "name": "The Sound of Silence",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "The Sound of Silence",
   "description": "",
   "how": "hand",
@@ -219094,7 +219454,7 @@
  },
  "the star spangled banner": {
   "name": "The Star-Spangled Banner",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "The Star-Spangled Banner",
   "description": "",
   "how": "hand",
@@ -219344,6 +219704,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "the thinker": {
+  "name": "The Thinker",
+  "kind": "a famous statue",
+  "title": "The Thinker",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "the third of may 1808": {
   "name": "The Third of May 1808",
   "kind": "a famous painting",
@@ -219516,6 +219884,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "the very hungry caterpillar": {
+  "name": "The Very Hungry Caterpillar",
+  "kind": "a children's book",
+  "title": "The Very Hungry Caterpillar",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "the vicar of wakefield": {
   "name": "The Vicar of Wakefield",
   "kind": "a novel published before 1900",
@@ -219612,7 +219988,7 @@
  },
  "the wheels on the bus": {
   "name": "The Wheels on the Bus",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "The Wheels on the Bus",
   "description": "",
   "how": "hand",
@@ -221037,7 +221413,7 @@
  },
  "three little birds": {
   "name": "Three Little Birds",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Three Little Birds",
   "description": "",
   "how": "hand",
@@ -221077,7 +221453,7 @@
  },
  "thriller": {
   "name": "Thriller",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Thriller (song)",
   "description": "",
   "how": "hand",
@@ -221614,7 +221990,7 @@
  },
  "tiger": {
   "name": "Tiger",
-  "kind": "an endangered species",
+  "kind": "a big cat",
   "title": "Tiger",
   "description": "",
   "how": "hand",
@@ -224006,7 +224382,7 @@
  },
  "total eclipse of the heart": {
   "name": "Total Eclipse of the Heart",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Total Eclipse of the Heart",
   "description": "",
   "how": "hand",
@@ -224267,6 +224643,14 @@
   "description": "Bridge over the Thames in London, England",
   "how": "name"
  },
+ "tower of babel": {
+  "name": "Tower of Babel",
+  "kind": "a famous tower",
+  "title": "Tower of Babel",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "tower of david": {
   "name": "Tower of David",
   "kind": "a castle or fortress",
@@ -224324,7 +224708,7 @@
  },
  "toxic": {
   "name": "Toxic",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Toxic (song)",
   "description": "",
   "how": "hand",
@@ -225279,6 +225663,14 @@
   "name": "Treaty of Georgievsk",
   "kind": "a treaty",
   "title": "Treaty of Georgievsk",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "treaty of ghent": {
+  "name": "Treaty of Ghent",
+  "kind": "a treaty",
+  "title": "Treaty of Ghent",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -227547,6 +227939,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "turmeric": {
+  "name": "Turmeric",
+  "kind": "a spice",
+  "title": "Turmeric",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "turn 10 studios": {
   "name": "Turn 10 Studios",
   "kind": "a game studio",
@@ -227850,7 +228250,7 @@
  },
  "twinkle twinkle little star": {
   "name": "Twinkle, Twinkle, Little Star",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Twinkle, Twinkle, Little Star",
   "description": "",
   "how": "hand",
@@ -227858,7 +228258,7 @@
  },
  "twist and shout": {
   "name": "Twist and Shout",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Twist and Shout",
   "description": "",
   "how": "hand",
@@ -229017,7 +229417,7 @@
  },
  "umbrella song": {
   "name": "Umbrella (song)",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Umbrella (song)",
   "description": "",
   "how": "hand",
@@ -229739,7 +230139,7 @@
  },
  "uptown funk": {
   "name": "Uptown Funk",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Uptown Funk",
   "description": "",
   "how": "hand",
@@ -230355,6 +230755,14 @@
   "name": "Uthman",
   "kind": "a monarch",
   "title": "Uthman",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "utilitarianism": {
+  "name": "Utilitarianism",
+  "kind": "a school of philosophy",
+  "title": "Utilitarianism",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -234254,7 +234662,7 @@
  },
  "viva la vida": {
   "name": "Viva la Vida",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Viva la Vida",
   "description": "",
   "how": "hand",
@@ -234677,7 +235085,7 @@
  },
  "vogue": {
   "name": "Vogue",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Vogue (song)",
   "description": "",
   "how": "hand",
@@ -235547,7 +235955,7 @@
  },
  "waka waka": {
   "name": "Waka Waka",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Waka Waka (This Time for Africa)",
   "description": "",
   "how": "hand",
@@ -236140,7 +236548,7 @@
  },
  "wannabe": {
   "name": "Wannabe",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Wannabe",
   "description": "",
   "how": "hand",
@@ -236156,6 +236564,14 @@
  },
  "war and peace": {
   "name": "War and Peace",
+  "kind": "a novel published before 1900",
+  "title": "War and Peace",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "war and peace film series": {
+  "name": "War and Peace (film series)",
   "kind": "a film franchise",
   "title": "War and Peace (film series)",
   "description": "",
@@ -236950,7 +237366,7 @@
  },
  "we are the champions": {
   "name": "We Are the Champions",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "We Are the Champions",
   "description": "",
   "how": "hand",
@@ -236958,7 +237374,7 @@
  },
  "we don t talk about bruno": {
   "name": "We Don't Talk About Bruno",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "We Don't Talk About Bruno",
   "description": "",
   "how": "hand",
@@ -236974,7 +237390,7 @@
  },
  "we will rock you": {
   "name": "We Will Rock You",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "We Will Rock You",
   "description": "",
   "how": "hand",
@@ -237794,6 +238210,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "westeros": {
+  "name": "Westeros",
+  "kind": "a fictional place",
+  "title": "World of A Song of Ice and Fire",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "westfalenstadion": {
   "name": "Westfalenstadion",
   "kind": "a stadium",
@@ -237921,6 +238345,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "whale": {
+  "name": "Whale",
+  "kind": "an animal that migrates",
+  "title": "Whale",
+  "description": "",
+  "how": "hand",
+  "generated": true
+ },
  "whale shark": {
   "name": "Whale shark",
   "kind": "an endangered species",
@@ -237955,7 +238387,7 @@
  },
  "what a wonderful world": {
   "name": "What a Wonderful World",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "What a Wonderful World",
   "description": "",
   "how": "hand",
@@ -238050,6 +238482,14 @@
   "name": "Where's Waldo?",
   "kind": "a children's book",
   "title": "Where's Wally?",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
+ "where the wild things are": {
+  "name": "Where the Wild Things Are",
+  "kind": "a children's book",
+  "title": "Where the Wild Things Are",
   "description": "",
   "how": "wikidata",
   "generated": true
@@ -238166,7 +238606,7 @@
  },
  "white christmas": {
   "name": "White Christmas",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "White Christmas (song)",
   "description": "",
   "how": "hand",
@@ -240861,6 +241301,14 @@
   "how": "wikidata",
   "generated": true
  },
+ "women s suffrage": {
+  "name": "Women's suffrage",
+  "kind": "a political movement",
+  "title": "Women's suffrage",
+  "description": "",
+  "how": "wikidata",
+  "generated": true
+ },
  "women s sumo": {
   "name": "Women's sumo",
   "kind": "a martial art",
@@ -240927,7 +241375,7 @@
  },
  "wonderwall": {
   "name": "Wonderwall",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Wonderwall",
   "description": "",
   "how": "hand",
@@ -242924,7 +243372,7 @@
  },
  "yellow": {
   "name": "Yellow",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Yellow (Coldplay song)",
   "description": "",
   "how": "hand",
@@ -242996,7 +243444,7 @@
  },
  "yellow submarine": {
   "name": "Yellow Submarine",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Yellow Submarine (song)",
   "description": "",
   "how": "hand",
@@ -243170,7 +243618,7 @@
  },
  "yesterday": {
   "name": "Yesterday",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Yesterday (song)",
   "description": "",
   "how": "hand",
@@ -243313,7 +243761,7 @@
  },
  "ymca": {
   "name": "YMCA",
-  "kind": "a song almost everyone knows",
+  "kind": "a famous song",
   "title": "Y.M.C.A. (song)",
   "description": "",
   "how": "hand",

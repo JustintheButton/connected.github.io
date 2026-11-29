@@ -34,6 +34,28 @@ for (const f of readdirSync(join(here, "hand")).filter(f => /^batch-\d+\.json$/.
 for (const [q, b] of Object.entries(JSON.parse(readFileSync(join(here, "wikidata/answers.json"), "utf8")))) lists[q] = { ...b, source: "wikidata" };
 for (const q of Object.keys(lists)) if (curated[q]) delete lists[q];
 
+// Answers added by hand to any generated list (bank/additions.json, found missing by
+// bank/check-common.mjs): ["Name|other|spellings", "Wikipedia title if not the name"]. One already
+// listed under any of those spellings gains the others; one listed under the same article takes
+// this name (a cleaner one than Wikidata's) and keeps its old one as a spelling.
+const additions = JSON.parse(readFileSync(join(here, "additions.json"), "utf8"));
+for (const [q, adds] of Object.entries(additions)) {
+  if (curated[q]) continue; // lists kept by hand in src/game.html are edited there
+  if (!lists[q]) throw new Error("additions.json: no list for " + q);
+  for (const [spelling, title] of adds) {
+    const [name, ...aliases] = spelling.split("|");
+    const wiki = title || name;
+    const forms = [name, ...aliases].map(normTile);
+    let have = lists[q].answers.find(a => [a.name, ...a.aliases].some(s => forms.includes(normTile(s))));
+    if (!have) {
+      have = lists[q].answers.find(a => a.wiki && normTile(a.wiki) === normTile(wiki));
+      if (have) { have.aliases.unshift(have.name); have.name = name; }
+    }
+    if (have) have.aliases.push(...[name, ...aliases].filter(s => normTile(s) !== normTile(have.name)));
+    else lists[q].answers.push({ name, aliases, wiki, n: 0 });
+  }
+}
+
 const order = Object.values(game.QUESTION_BANK).flat();
 const questions = Object.keys(lists).sort((a, b) => order.indexOf(a) - order.indexOf(b));
 const missingQ = questions.filter(q => !order.includes(q));

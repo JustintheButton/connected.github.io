@@ -1,1 +1,2109 @@
-{"Name an opera or musical":["Cats","Hamilton","Phantom","Les Mis","Chicago","Lion King","Carmen","Magic Flute","Rigoletto","Ring Cycle","Mamma Mia","Wicked"],"Name a famous battle":["Yorktown","Gettysburg","Waterloo","Stalingrad","D-Day","Pearl Harbor","Midway","Hastings","Thermopylae","Bull Run","Antietam","Normandy","Bunker Hill","Lexington and Concord","Little Bighorn","Alamo","Battle of the Bulge","Bulge"]}
+{
+ "Name a country": [
+  "USA",
+  "Canada",
+  "Mexico",
+  "France",
+  "Japan",
+  "China",
+  "Germany",
+  "Brazil"
+ ],
+ "Name a famous city": [
+  "New York",
+  "Paris",
+  "London",
+  "Tokyo",
+  "Rome",
+  "Los Angeles",
+  "Chicago",
+  "Dubai"
+ ],
+ "Name a famous landmark": [
+  "Eiffel Tower",
+  "Statue of Liberty",
+  "Great Wall of China",
+  "Big Ben",
+  "Taj Mahal",
+  "Colosseum",
+  "Golden Gate Bridge",
+  "Mount Rushmore"
+ ],
+ "Name a famous food or drink": [
+  "Pizza",
+  "Coca-Cola",
+  "Hamburger",
+  "Sushi",
+  "Hot dog",
+  "Tacos",
+  "Champagne",
+  "Coffee"
+ ],
+ "Name a sport": [
+  "Soccer",
+  "Basketball",
+  "Football",
+  "Baseball",
+  "Tennis",
+  "Hockey",
+  "Golf",
+  "Cricket"
+ ],
+ "Name a car maker": [
+  "Toyota",
+  "Ford",
+  "Honda",
+  "BMW",
+  "Tesla",
+  "Chevrolet",
+  "Ferrari",
+  "Mercedes"
+ ],
+ "Name a Formula 1 driver": [
+  "Lewis Hamilton",
+  "Max Verstappen",
+  "Schumacher",
+  "Senna",
+  "Alonso",
+  "Leclerc",
+  "Lando Norris",
+  "Vettel"
+ ],
+ "Name a classic toy": [
+  "LEGO",
+  "Barbie",
+  "Yo-yo",
+  "Slinky",
+  "Rubik's Cube",
+  "Teddy bear",
+  "Etch A Sketch",
+  "Hot Wheels"
+ ],
+ "Name a wine region": [
+  "Napa Valley",
+  "Bordeaux",
+  "Burgundy",
+  "Champagne",
+  "Tuscany",
+  "Sonoma",
+  "Rioja",
+  "Chianti"
+ ],
+ "Name a famous diary or memoir": [
+  "Diary of Anne Frank",
+  "Becoming",
+  "Night",
+  "I Know Why the Caged Bird Sings",
+  "Educated",
+  "Spare",
+  "Diary of a Wimpy Kid",
+  "Pepys"
+ ],
+ "Name a mythical creature": [
+  "Dragon",
+  "Unicorn",
+  "Phoenix",
+  "Mermaid",
+  "Griffin",
+  "Centaur",
+  "Pegasus",
+  "Kraken"
+ ],
+ "Name a supercar": [
+  "Lamborghini",
+  "Ferrari",
+  "Bugatti",
+  "McLaren",
+  "Koenigsegg",
+  "Pagani",
+  "Bugatti Veyron",
+  "Ford GT"
+ ],
+ "Name a chemical element": [
+  "Oxygen",
+  "Hydrogen",
+  "Gold",
+  "Carbon",
+  "Helium",
+  "Iron",
+  "Nitrogen",
+  "Uranium"
+ ],
+ "Name a classical composer": [
+  "Mozart",
+  "Beethoven",
+  "Bach",
+  "Chopin",
+  "Tchaikovsky",
+  "Vivaldi",
+  "Handel",
+  "Debussy"
+ ],
+ "Name a famous painting": [
+  "Mona Lisa",
+  "Starry Night",
+  "The Last Supper",
+  "The Scream",
+  "Girl with a Pearl Earring",
+  "Birth of Venus",
+  "American Gothic",
+  "Guernica"
+ ],
+ "Name a space mission": [
+  "Apollo 11",
+  "Apollo 13",
+  "Artemis",
+  "Voyager",
+  "Sputnik",
+  "Challenger",
+  "Curiosity",
+  "Gemini"
+ ],
+ "Name a film director": [
+  "Spielberg",
+  "Scorsese",
+  "Tarantino",
+  "Christopher Nolan",
+  "Hitchcock",
+  "Kubrick",
+  "James Cameron",
+  "Wes Anderson"
+ ],
+ "Name a U.S. president": [
+  "Lincoln",
+  "Washington",
+  "Obama",
+  "Trump",
+  "Biden",
+  "JFK",
+  "Reagan",
+  "Roosevelt"
+ ],
+ "Name a Renaissance artist": [
+  "Da Vinci",
+  "Michelangelo",
+  "Raphael",
+  "Donatello",
+  "Botticelli",
+  "Titian",
+  "Durer",
+  "Caravaggio"
+ ],
+ "Name a sculptor": [
+  "Michelangelo",
+  "Rodin",
+  "Donatello",
+  "Bernini",
+  "Henry Moore",
+  "Giacometti",
+  "Brancusi",
+  "Jeff Koons"
+ ],
+ "Name an art museum": [
+  "Louvre",
+  "MoMA",
+  "The Met",
+  "Uffizi",
+  "Guggenheim",
+  "Tate Modern",
+  "Prado",
+  "Rijksmuseum"
+ ],
+ "Name an art movement": [
+  "Impressionism",
+  "Cubism",
+  "Surrealism",
+  "Renaissance",
+  "Pop Art",
+  "Baroque",
+  "Dada",
+  "Art Deco"
+ ],
+ "Name a street artist or muralist": [
+  "Banksy",
+  "Shepard Fairey",
+  "Keith Haring",
+  "Basquiat",
+  "Diego Rivera",
+  "JR",
+  "Invader",
+  "Kaws"
+ ],
+ "Name a famous photographer": [
+  "Ansel Adams",
+  "Annie Leibovitz",
+  "Dorothea Lange",
+  "Richard Avedon",
+  "Robert Capa",
+  "Cartier-Bresson",
+  "Diane Arbus",
+  "Steve McCurry"
+ ],
+ "Name an architect": [
+  "Frank Lloyd Wright",
+  "Frank Gehry",
+  "Zaha Hadid",
+  "I.M. Pei",
+  "Le Corbusier",
+  "Gaudi",
+  "Mies van der Rohe",
+  "Norman Foster"
+ ],
+ "Name a famous statue": [
+  "Statue of Liberty",
+  "David",
+  "Christ the Redeemer",
+  "The Thinker",
+  "Venus de Milo",
+  "Sphinx",
+  "Moai",
+  "Little Mermaid"
+ ],
+ "Name a 20th-century painter": [
+  "Picasso",
+  "Dali",
+  "Warhol",
+  "Pollock",
+  "Frida Kahlo",
+  "Matisse",
+  "Rothko",
+  "Magritte"
+ ],
+ "Name a fashion designer": [
+  "Coco Chanel",
+  "Versace",
+  "Ralph Lauren",
+  "Calvin Klein",
+  "Dior",
+  "Vera Wang",
+  "Karl Lagerfeld",
+  "Armani"
+ ],
+ "Name an Italian city": [
+  "Rome",
+  "Venice",
+  "Florence",
+  "Milan",
+  "Naples",
+  "Pisa",
+  "Turin",
+  "Verona"
+ ],
+ "Name a capital city": [
+  "London",
+  "Paris",
+  "Washington DC",
+  "Tokyo",
+  "Rome",
+  "Berlin",
+  "Ottawa",
+  "Canberra"
+ ],
+ "Name an island": [
+  "Hawaii",
+  "Greenland",
+  "Iceland",
+  "Madagascar",
+  "Jamaica",
+  "Bali",
+  "Cuba",
+  "Manhattan"
+ ],
+ "Name a river": [
+  "Nile",
+  "Amazon",
+  "Mississippi",
+  "Thames",
+  "Yangtze",
+  "Danube",
+  "Seine",
+  "Colorado"
+ ],
+ "Name a mountain or mountain range": [
+  "Everest",
+  "Rockies",
+  "Alps",
+  "Himalayas",
+  "Kilimanjaro",
+  "K2",
+  "Andes",
+  "Mount Fuji"
+ ],
+ "Name a desert": [
+  "Sahara",
+  "Gobi",
+  "Mojave",
+  "Atacama",
+  "Kalahari",
+  "Sonoran",
+  "Arabian",
+  "Antarctica"
+ ],
+ "Name a university town": [
+  "Oxford",
+  "Cambridge",
+  "Princeton",
+  "Ann Arbor",
+  "Berkeley",
+  "Boulder",
+  "Chapel Hill",
+  "Ithaca"
+ ],
+ "Name a famous street or square": [
+  "Times Square",
+  "Wall Street",
+  "Broadway",
+  "Champs-Elysees",
+  "Red Square",
+  "Abbey Road",
+  "Tiananmen Square",
+  "Fifth Avenue"
+ ],
+ "Name a country on the Mediterranean": [
+  "Italy",
+  "Greece",
+  "Spain",
+  "France",
+  "Turkey",
+  "Egypt",
+  "Croatia",
+  "Israel"
+ ],
+ "Name a national park": [
+  "Yellowstone",
+  "Yosemite",
+  "Grand Canyon",
+  "Zion",
+  "Glacier",
+  "Everglades",
+  "Great Smoky Mountains",
+  "Banff"
+ ],
+ "Name a city that has hosted the Olympics": [
+  "Los Angeles",
+  "London",
+  "Paris",
+  "Beijing",
+  "Tokyo",
+  "Atlanta",
+  "Athens",
+  "Rio"
+ ],
+ "Name a landlocked country": [
+  "Switzerland",
+  "Austria",
+  "Bolivia",
+  "Paraguay",
+  "Mongolia",
+  "Nepal",
+  "Hungary",
+  "Afghanistan"
+ ],
+ "Name an astronaut or cosmonaut": [
+  "Neil Armstrong",
+  "Buzz Aldrin",
+  "Yuri Gagarin",
+  "Sally Ride",
+  "John Glenn",
+  "Valentina Tereshkova",
+  "Chris Hadfield",
+  "Alan Shepard"
+ ],
+ "Name a planet or moon": [
+  "Mars",
+  "Jupiter",
+  "Saturn",
+  "Earth",
+  "Venus",
+  "Pluto",
+  "Titan",
+  "Europa"
+ ],
+ "Name a constellation": [
+  "Orion",
+  "Big Dipper",
+  "Ursa Major",
+  "Cassiopeia",
+  "Little Dipper",
+  "Ursa Minor",
+  "Scorpius",
+  "Leo"
+ ],
+ "Name a telescope or observatory": [
+  "Hubble",
+  "James Webb",
+  "Griffith Observatory",
+  "Arecibo",
+  "Keck",
+  "Palomar",
+  "Greenwich",
+  "Mauna Kea"
+ ],
+ "Name a rocket": [
+  "Saturn V",
+  "Falcon 9",
+  "Starship",
+  "Falcon Heavy",
+  "Space Shuttle",
+  "Soyuz",
+  "SLS",
+  "V-2"
+ ],
+ "Name an aviation pioneer": [
+  "Wright Brothers",
+  "Amelia Earhart",
+  "Lindbergh",
+  "Chuck Yeager",
+  "Howard Hughes",
+  "Bessie Coleman",
+  "Sikorsky",
+  "Bleriot"
+ ],
+ "Name a famous aircraft": [
+  "Concorde",
+  "Air Force One",
+  "Spirit of St. Louis",
+  "Enola Gay",
+  "Wright Flyer",
+  "Boeing 747",
+  "SR-71 Blackbird",
+  "Spitfire"
+ ],
+ "Name a space agency or space company": [
+  "NASA",
+  "SpaceX",
+  "Blue Origin",
+  "ESA",
+  "Roscosmos",
+  "Virgin Galactic",
+  "JAXA",
+  "ISRO"
+ ],
+ "Name a comet, asteroid or star": [
+  "Halley's Comet",
+  "Sun",
+  "North Star",
+  "Polaris",
+  "Sirius",
+  "Betelgeuse",
+  "Hale-Bopp",
+  "Ceres"
+ ],
+ "Name a fantasy author": [
+  "Tolkien",
+  "J.K. Rowling",
+  "George R.R. Martin",
+  "C.S. Lewis",
+  "Brandon Sanderson",
+  "Terry Pratchett",
+  "Robert Jordan",
+  "Ursula K. Le Guin"
+ ],
+ "Name a novel published before 1900": [
+  "Pride and Prejudice",
+  "Moby Dick",
+  "Frankenstein",
+  "Dracula",
+  "Great Expectations",
+  "War and Peace",
+  "Huckleberry Finn",
+  "Crime and Punishment"
+ ],
+ "Name a poet": [
+  "Shakespeare",
+  "Robert Frost",
+  "Emily Dickinson",
+  "Poe",
+  "Maya Angelou",
+  "Walt Whitman",
+  "Langston Hughes",
+  "Keats"
+ ],
+ "Name a fictional detective": [
+  "Sherlock Holmes",
+  "Poirot",
+  "Miss Marple",
+  "Columbo",
+  "Nancy Drew",
+  "Inspector Gadget",
+  "Sam Spade",
+  "Benoit Blanc"
+ ],
+ "Name a playwright": [
+  "Shakespeare",
+  "Arthur Miller",
+  "Tennessee Williams",
+  "Oscar Wilde",
+  "Samuel Beckett",
+  "Ibsen",
+  "Chekhov",
+  "Eugene O'Neill"
+ ],
+ "Name a children's book": [
+  "Goodnight Moon",
+  "The Very Hungry Caterpillar",
+  "Where the Wild Things Are",
+  "The Cat in the Hat",
+  "Green Eggs and Ham",
+  "Charlotte's Web",
+  "Harry Potter",
+  "Matilda"
+ ],
+ "Name a dystopian novel": [
+  "1984",
+  "Brave New World",
+  "The Handmaid's Tale",
+  "Fahrenheit 451",
+  "The Hunger Games",
+  "The Giver",
+  "Animal Farm",
+  "Divergent"
+ ],
+ "Name a science-fiction author": [
+  "Asimov",
+  "Philip K. Dick",
+  "Arthur C. Clarke",
+  "Ray Bradbury",
+  "Frank Herbert",
+  "H.G. Wells",
+  "Jules Verne",
+  "Heinlein"
+ ],
+ "Name a literary villain": [
+  "Voldemort",
+  "Sauron",
+  "Dracula",
+  "Iago",
+  "Moriarty",
+  "Captain Hook",
+  "Big Brother",
+  "Umbridge"
+ ],
+ "Name a fictional place": [
+  "Hogwarts",
+  "Narnia",
+  "Middle-earth",
+  "Gotham",
+  "Neverland",
+  "Oz",
+  "Wakanda",
+  "Westeros"
+ ],
+ "Name a philosopher": [
+  "Plato",
+  "Socrates",
+  "Aristotle",
+  "Nietzsche",
+  "Kant",
+  "Descartes",
+  "Confucius",
+  "John Locke"
+ ],
+ "Name a musical instrument": [
+  "Piano",
+  "Guitar",
+  "Violin",
+  "Drums",
+  "Flute",
+  "Trumpet",
+  "Saxophone",
+  "Cello"
+ ],
+ "Name a rock band": [
+  "The Beatles",
+  "Led Zeppelin",
+  "Queen",
+  "The Rolling Stones",
+  "Pink Floyd",
+  "AC/DC",
+  "Nirvana",
+  "Guns N' Roses"
+ ],
+ "Name a jazz musician": [
+  "Louis Armstrong",
+  "Miles Davis",
+  "John Coltrane",
+  "Duke Ellington",
+  "Ella Fitzgerald",
+  "Charlie Parker",
+  "Thelonious Monk",
+  "Billie Holiday"
+ ],
+ "Name an opera or musical": [
+  "Hamilton",
+  "Cats",
+  "Phantom of the Opera",
+  "Les Mis",
+  "Carmen",
+  "Wicked",
+  "The Lion King",
+  "La Boheme",
+  "Phantom",
+  "Chicago",
+  "Lion King",
+  "Magic Flute",
+  "Rigoletto",
+  "Ring Cycle",
+  "Mamma Mia"
+ ],
+ "Name a music festival": [
+  "Coachella",
+  "Woodstock",
+  "Lollapalooza",
+  "Glastonbury",
+  "Bonnaroo",
+  "Tomorrowland",
+  "Burning Man",
+  "Austin City Limits"
+ ],
+ "Name a record label": [
+  "Motown",
+  "Def Jam",
+  "Columbia",
+  "Atlantic",
+  "Capitol",
+  "Interscope",
+  "Sony",
+  "Universal"
+ ],
+ "Name a rapper": [
+  "Eminem",
+  "Drake",
+  "Kendrick Lamar",
+  "Jay-Z",
+  "Tupac",
+  "Kanye",
+  "Snoop Dogg",
+  "Biggie"
+ ],
+ "Name a famous concert venue": [
+  "Madison Square Garden",
+  "Red Rocks",
+  "Hollywood Bowl",
+  "Carnegie Hall",
+  "Royal Albert Hall",
+  "Sydney Opera House",
+  "Wembley",
+  "Radio City Music Hall"
+ ],
+ "Name a famous song": [
+  "Happy Birthday",
+  "Bohemian Rhapsody",
+  "Jingle Bells",
+  "Twinkle Twinkle Little Star",
+  "Hey Jude",
+  "Sweet Caroline",
+  "Don't Stop Believin'",
+  "Star-Spangled Banner"
+ ],
+ "Name a music genre born in the 20th century": [
+  "Rock and roll",
+  "Jazz",
+  "Hip hop",
+  "Punk",
+  "Disco",
+  "Grunge",
+  "Reggae",
+  "Techno"
+ ],
+ "Name a pop star with a one-word stage name": [
+  "Madonna",
+  "Beyonce",
+  "Rihanna",
+  "Adele",
+  "Prince",
+  "Cher",
+  "Shakira",
+  "Sting"
+ ],
+ "Name a movie that won Best Picture": [
+  "The Godfather",
+  "Titanic",
+  "Casablanca",
+  "Forrest Gump",
+  "Oppenheimer",
+  "Parasite",
+  "Gladiator",
+  "Schindler's List"
+ ],
+ "Name an animated film": [
+  "Toy Story",
+  "The Lion King",
+  "Frozen",
+  "Shrek",
+  "Finding Nemo",
+  "Up",
+  "Spirited Away",
+  "Snow White"
+ ],
+ "Name a TV drama": [
+  "Breaking Bad",
+  "The Sopranos",
+  "Game of Thrones",
+  "Grey's Anatomy",
+  "The Wire",
+  "Mad Men",
+  "Succession",
+  "Yellowstone"
+ ],
+ "Name a sitcom": [
+  "Friends",
+  "Seinfeld",
+  "The Office",
+  "Cheers",
+  "Parks and Recreation",
+  "How I Met Your Mother",
+  "The Big Bang Theory",
+  "I Love Lucy"
+ ],
+ "Name a movie villain": [
+  "Darth Vader",
+  "Joker",
+  "Hannibal Lecter",
+  "Thanos",
+  "Voldemort",
+  "Scar",
+  "Hans Gruber",
+  "Freddy Krueger"
+ ],
+ "Name a film studio": [
+  "Disney",
+  "Warner Bros",
+  "Universal",
+  "Paramount",
+  "Pixar",
+  "DreamWorks",
+  "MGM",
+  "A24"
+ ],
+ "Name an actor who has played a superhero": [
+  "Robert Downey Jr.",
+  "Chris Evans",
+  "Christian Bale",
+  "Chris Hemsworth",
+  "Hugh Jackman",
+  "Tom Holland",
+  "Ryan Reynolds",
+  "Christopher Reeve"
+ ],
+ "Name a nature documentary or its presenter": [
+  "Planet Earth",
+  "David Attenborough",
+  "Blue Planet",
+  "March of the Penguins",
+  "Our Planet",
+  "Steve Irwin",
+  "My Octopus Teacher",
+  "Jacques Cousteau"
+ ],
+ "Name a fictional spaceship": [
+  "Millennium Falcon",
+  "Enterprise",
+  "Death Star",
+  "Serenity",
+  "TARDIS",
+  "Nostromo",
+  "Galactica",
+  "X-wing"
+ ],
+ "Name a film franchise": [
+  "Star Wars",
+  "Harry Potter",
+  "Marvel",
+  "James Bond",
+  "Fast and Furious",
+  "Lord of the Rings",
+  "Jurassic Park",
+  "Mission Impossible"
+ ],
+ "Name a famous movie car or prop": [
+  "DeLorean",
+  "Batmobile",
+  "Lightsaber",
+  "Ruby slippers",
+  "Herbie",
+  "Ecto-1",
+  "Aston Martin DB5",
+  "Wilson"
+ ],
+ "Name a physicist": [
+  "Einstein",
+  "Newton",
+  "Hawking",
+  "Feynman",
+  "Marie Curie",
+  "Bohr",
+  "Oppenheimer",
+  "Galileo"
+ ],
+ "Name a scientific theory or law": [
+  "Relativity",
+  "Evolution",
+  "Gravity",
+  "Big Bang",
+  "Newton's laws",
+  "Thermodynamics",
+  "Plate tectonics",
+  "Ohm's law"
+ ],
+ "Name a Nobel Prize winner": [
+  "Einstein",
+  "Marie Curie",
+  "Obama",
+  "MLK",
+  "Mother Teresa",
+  "Malala",
+  "Nelson Mandela",
+  "Bob Dylan"
+ ],
+ "Name a unit of measurement": [
+  "Meter",
+  "Inch",
+  "Foot",
+  "Mile",
+  "Pound",
+  "Kilogram",
+  "Gallon",
+  "Watt"
+ ],
+ "Name a famous experiment": [
+  "Stanford prison experiment",
+  "Milgram experiment",
+  "Pavlov's dogs",
+  "Double-slit",
+  "Schrodinger's cat",
+  "Franklin's kite",
+  "Michelson-Morley",
+  "Miller-Urey"
+ ],
+ "Name a mathematician": [
+  "Pythagoras",
+  "Euler",
+  "Gauss",
+  "Newton",
+  "Euclid",
+  "Turing",
+  "Fibonacci",
+  "Ramanujan"
+ ],
+ "Name a disease that has a vaccine": [
+  "Polio",
+  "Measles",
+  "Smallpox",
+  "COVID",
+  "Flu",
+  "Chickenpox",
+  "Tetanus",
+  "Mumps"
+ ],
+ "Name a part of the human body": [
+  "Heart",
+  "Brain",
+  "Hand",
+  "Arm",
+  "Leg",
+  "Eye",
+  "Nose",
+  "Liver"
+ ],
+ "Name a famous equation or constant": [
+  "E=mc2",
+  "Pi",
+  "Pythagorean theorem",
+  "F=ma",
+  "Speed of light",
+  "Euler's identity",
+  "Golden ratio",
+  "Avogadro's number"
+ ],
+ "Name a laboratory or research institute": [
+  "CERN",
+  "Los Alamos",
+  "Bell Labs",
+  "JPL",
+  "NIH",
+  "Max Planck Institute",
+  "Fermilab",
+  "MIT"
+ ],
+ "Name a medical breakthrough": [
+  "Penicillin",
+  "Vaccine",
+  "Insulin",
+  "Anesthesia",
+  "X-ray",
+  "Antibiotics",
+  "Heart transplant",
+  "CRISPR"
+ ],
+ "Name a programming language": [
+  "Python",
+  "Java",
+  "JavaScript",
+  "C++",
+  "C",
+  "C#",
+  "Rust",
+  "HTML"
+ ],
+ "Name a tech company that started in a garage or a dorm": [
+  "Apple",
+  "Facebook",
+  "Google",
+  "Amazon",
+  "HP",
+  "Dell",
+  "Microsoft",
+  "Snapchat"
+ ],
+ "Name an invention from the 19th century": [
+  "Telephone",
+  "Light bulb",
+  "Telegraph",
+  "Phonograph",
+  "Car",
+  "Camera",
+  "Dynamite",
+  "Typewriter"
+ ],
+ "Name an inventor": [
+  "Edison",
+  "Tesla",
+  "Ben Franklin",
+  "Alexander Graham Bell",
+  "Wright Brothers",
+  "Henry Ford",
+  "Da Vinci",
+  "Gutenberg"
+ ],
+ "Name a video game console": [
+  "PlayStation",
+  "Xbox",
+  "Nintendo Switch",
+  "Wii",
+  "Nintendo 64",
+  "Game Boy",
+  "Atari",
+  "Sega Genesis"
+ ],
+ "Name a website launched before 2005": [
+  "Google",
+  "Amazon",
+  "eBay",
+  "Yahoo",
+  "Wikipedia",
+  "MySpace",
+  "Facebook",
+  "Craigslist"
+ ],
+ "Name an operating system": [
+  "Windows",
+  "macOS",
+  "Linux",
+  "iOS",
+  "Android",
+  "Unix",
+  "Ubuntu",
+  "MS-DOS"
+ ],
+ "Name a famous computer": [
+  "ENIAC",
+  "Apple II",
+  "Macintosh",
+  "Commodore 64",
+  "Deep Blue",
+  "HAL 9000",
+  "IBM PC",
+  "Watson"
+ ],
+ "Name a social network": [
+  "Facebook",
+  "Instagram",
+  "Twitter",
+  "TikTok",
+  "Snapchat",
+  "LinkedIn",
+  "Reddit",
+  "MySpace"
+ ],
+ "Name a gadget that is now obsolete": [
+  "Pager",
+  "VCR",
+  "Walkman",
+  "Fax machine",
+  "Floppy disk",
+  "iPod",
+  "Palm Pilot",
+  "Typewriter"
+ ],
+ "Name a tech founder": [
+  "Steve Jobs",
+  "Bill Gates",
+  "Elon Musk",
+  "Zuckerberg",
+  "Jeff Bezos",
+  "Larry Page",
+  "Steve Wozniak",
+  "Jensen Huang"
+ ],
+ "Name a file format": [
+  "PDF",
+  "JPEG",
+  "MP3",
+  "PNG",
+  "GIF",
+  "MP4",
+  "DOCX",
+  "CSV"
+ ],
+ "Name a Roman emperor": [
+  "Julius Caesar",
+  "Augustus",
+  "Nero",
+  "Caligula",
+  "Marcus Aurelius",
+  "Constantine",
+  "Hadrian",
+  "Commodus"
+ ],
+ "Name a revolution": [
+  "American Revolution",
+  "French Revolution",
+  "Industrial Revolution",
+  "Russian Revolution",
+  "Cuban Revolution",
+  "Haitian Revolution",
+  "Glorious Revolution",
+  "Cultural Revolution"
+ ],
+ "Name an ancient civilization": [
+  "Egyptians",
+  "Romans",
+  "Greeks",
+  "Mayans",
+  "Aztecs",
+  "Incas",
+  "Mesopotamia",
+  "Sumerians"
+ ],
+ "Name a treaty": [
+  "Versailles",
+  "Treaty of Paris",
+  "Westphalia",
+  "Ghent",
+  "Tordesillas",
+  "NATO",
+  "Geneva Convention",
+  "Brest-Litovsk"
+ ],
+ "Name a monarch": [
+  "Queen Elizabeth",
+  "Henry VIII",
+  "Queen Victoria",
+  "Louis XIV",
+  "King Charles",
+  "George III",
+  "Cleopatra",
+  "Napoleon"
+ ],
+ "Name a famous battle": [
+  "Gettysburg",
+  "Waterloo",
+  "Yorktown",
+  "D-Day",
+  "Stalingrad",
+  "Hastings",
+  "Thermopylae",
+  "Alamo",
+  "Pearl Harbor",
+  "Midway",
+  "Bull Run",
+  "Antietam",
+  "Normandy",
+  "Bunker Hill",
+  "Lexington and Concord",
+  "Little Bighorn",
+  "Battle of the Bulge",
+  "Bulge"
+ ],
+ "Name an explorer": [
+  "Columbus",
+  "Magellan",
+  "Lewis and Clark",
+  "Marco Polo",
+  "Vasco da Gama",
+  "Captain Cook",
+  "Leif Erikson",
+  "Shackleton"
+ ],
+ "Name a wonder of the ancient or modern world": [
+  "Great Pyramid",
+  "Great Wall of China",
+  "Colosseum",
+  "Machu Picchu",
+  "Taj Mahal",
+  "Petra",
+  "Hanging Gardens of Babylon",
+  "Colossus of Rhodes"
+ ],
+ "Name an empire": [
+  "Roman Empire",
+  "British Empire",
+  "Ottoman Empire",
+  "Mongol Empire",
+  "Persian",
+  "Byzantine",
+  "Holy Roman Empire",
+  "Galactic Empire"
+ ],
+ "Name a famous ship": [
+  "Titanic",
+  "Mayflower",
+  "Santa Maria",
+  "Lusitania",
+  "USS Constitution",
+  "Bismarck",
+  "Queen Mary",
+  "Black Pearl"
+ ],
+ "Name a historical figure who was assassinated": [
+  "Lincoln",
+  "JFK",
+  "MLK",
+  "Gandhi",
+  "Julius Caesar",
+  "Franz Ferdinand",
+  "Malcolm X",
+  "John Lennon"
+ ],
+ "Name a castle or fortress": [
+  "Neuschwanstein",
+  "Windsor Castle",
+  "Edinburgh Castle",
+  "Tower of London",
+  "Alhambra",
+  "Bran Castle",
+  "Himeji Castle",
+  "Fort Knox"
+ ],
+ "Name an Olympic sport": [
+  "Swimming",
+  "Gymnastics",
+  "Track and field",
+  "Basketball",
+  "Figure skating",
+  "Diving",
+  "Fencing",
+  "Curling"
+ ],
+ "Name a football club": [
+  "Manchester United",
+  "Real Madrid",
+  "Barcelona",
+  "Liverpool",
+  "Arsenal",
+  "Chelsea",
+  "Bayern Munich",
+  "Juventus"
+ ],
+ "Name a tennis Grand Slam champion": [
+  "Serena Williams",
+  "Federer",
+  "Nadal",
+  "Djokovic",
+  "Agassi",
+  "Sampras",
+  "Steffi Graf",
+  "Alcaraz"
+ ],
+ "Name a stadium": [
+  "Yankee Stadium",
+  "Wembley",
+  "Fenway Park",
+  "Wrigley Field",
+  "Camp Nou",
+  "Maracana",
+  "Rose Bowl",
+  "Old Trafford"
+ ],
+ "Name an NBA team": [
+  "Lakers",
+  "Celtics",
+  "Bulls",
+  "Warriors",
+  "Knicks",
+  "Heat",
+  "Spurs",
+  "Mavericks"
+ ],
+ "Name a famous sports rivalry": [
+  "Yankees vs Red Sox",
+  "Lakers vs Celtics",
+  "Michigan vs Ohio State",
+  "El Clasico",
+  "Federer vs Nadal",
+  "Ali vs Frazier",
+  "Duke vs North Carolina",
+  "Army vs Navy"
+ ],
+ "Name a chess grandmaster": [
+  "Magnus Carlsen",
+  "Kasparov",
+  "Bobby Fischer",
+  "Hikaru Nakamura",
+  "Karpov",
+  "Judit Polgar",
+  "Anand",
+  "Gukesh"
+ ],
+ "Name a martial art": [
+  "Karate",
+  "Judo",
+  "Taekwondo",
+  "Kung Fu",
+  "Jiu-Jitsu",
+  "Muay Thai",
+  "Krav Maga",
+  "Aikido"
+ ],
+ "Name a famous race": [
+  "Indy 500",
+  "Tour de France",
+  "Kentucky Derby",
+  "Boston Marathon",
+  "Daytona 500",
+  "Monaco Grand Prix",
+  "Le Mans",
+  "Iditarod"
+ ],
+ "Name a country that has won the World Cup": [
+  "Brazil",
+  "Germany",
+  "Argentina",
+  "Italy",
+  "France",
+  "Spain",
+  "England",
+  "USA"
+ ],
+ "Name an athlete known by one name": [
+  "Pele",
+  "Ronaldo",
+  "Neymar",
+  "Ronaldinho",
+  "Kobe",
+  "Shaq",
+  "LeBron",
+  "Messi"
+ ],
+ "Name a cheese": [
+  "Cheddar",
+  "Brie",
+  "Mozzarella",
+  "Swiss",
+  "Parmesan",
+  "Gouda",
+  "Feta",
+  "Gruyere"
+ ],
+ "Name a pasta shape": [
+  "Spaghetti",
+  "Penne",
+  "Fusilli",
+  "Farfalle",
+  "Rigatoni",
+  "Macaroni",
+  "Linguine",
+  "Bowtie"
+ ],
+ "Name a spice": [
+  "Cinnamon",
+  "Paprika",
+  "Cumin",
+  "Pepper",
+  "Nutmeg",
+  "Turmeric",
+  "Saffron",
+  "Ginger"
+ ],
+ "Name a cocktail": [
+  "Margarita",
+  "Martini",
+  "Mojito",
+  "Old Fashioned",
+  "Cosmopolitan",
+  "Manhattan",
+  "Pina Colada",
+  "Negroni"
+ ],
+ "Name a dish named after a place": [
+  "Buffalo wings",
+  "Philly cheesesteak",
+  "Hamburger",
+  "Peking duck",
+  "Bolognese",
+  "Chicken Kiev",
+  "Baked Alaska",
+  "French fries"
+ ],
+ "Name a street food": [
+  "Hot dog",
+  "Taco",
+  "Pretzel",
+  "Kebab",
+  "Falafel",
+  "Churros",
+  "Gyro",
+  "Crepe"
+ ],
+ "Name a famous chef": [
+  "Gordon Ramsay",
+  "Julia Child",
+  "Anthony Bourdain",
+  "Bobby Flay",
+  "Emeril Lagasse",
+  "Wolfgang Puck",
+  "Jamie Oliver",
+  "Guy Fieri"
+ ],
+ "Name a fruit that grows on a tree": [
+  "Apple",
+  "Orange",
+  "Peach",
+  "Pear",
+  "Cherry",
+  "Lemon",
+  "Mango",
+  "Banana"
+ ],
+ "Name a kind of bread": [
+  "Sourdough",
+  "Baguette",
+  "Rye",
+  "Pita",
+  "Ciabatta",
+  "Naan",
+  "Brioche",
+  "Whole wheat"
+ ],
+ "Name a fast-food chain": [
+  "McDonald's",
+  "Burger King",
+  "Wendy's",
+  "Taco Bell",
+  "KFC",
+  "Subway",
+  "Chick-fil-A",
+  "In-N-Out"
+ ],
+ "Name a dessert": [
+  "Ice cream",
+  "Cake",
+  "Cheesecake",
+  "Brownie",
+  "Apple pie",
+  "Tiramisu",
+  "Creme brulee",
+  "Cookie"
+ ],
+ "Name a big cat": [
+  "Lion",
+  "Tiger",
+  "Leopard",
+  "Cheetah",
+  "Jaguar",
+  "Panther",
+  "Cougar",
+  "Snow leopard"
+ ],
+ "Name a bird that cannot fly": [
+  "Penguin",
+  "Ostrich",
+  "Emu",
+  "Kiwi",
+  "Dodo",
+  "Cassowary",
+  "Rhea",
+  "Chicken"
+ ],
+ "Name a tree": [
+  "Oak",
+  "Pine",
+  "Maple",
+  "Birch",
+  "Redwood",
+  "Palm",
+  "Willow",
+  "Sequoia"
+ ],
+ "Name a deep-sea creature": [
+  "Anglerfish",
+  "Giant squid",
+  "Blobfish",
+  "Vampire squid",
+  "Gulper eel",
+  "Goblin shark",
+  "Giant isopod",
+  "Jellyfish"
+ ],
+ "Name a dinosaur": [
+  "T-Rex",
+  "Triceratops",
+  "Velociraptor",
+  "Stegosaurus",
+  "Brontosaurus",
+  "Brachiosaurus",
+  "Pterodactyl",
+  "Ankylosaurus"
+ ],
+ "Name a venomous animal": [
+  "Rattlesnake",
+  "Cobra",
+  "Black mamba",
+  "Scorpion",
+  "Black widow",
+  "Box jellyfish",
+  "Platypus",
+  "Blue-ringed octopus"
+ ],
+ "Name a dog breed": [
+  "Labrador",
+  "Golden Retriever",
+  "German Shepherd",
+  "Poodle",
+  "Bulldog",
+  "Beagle",
+  "Chihuahua",
+  "Corgi"
+ ],
+ "Name a flower": [
+  "Rose",
+  "Tulip",
+  "Daisy",
+  "Sunflower",
+  "Lily",
+  "Orchid",
+  "Daffodil",
+  "Peony"
+ ],
+ "Name an endangered species": [
+  "Panda",
+  "Tiger",
+  "Rhino",
+  "Gorilla",
+  "Orangutan",
+  "Polar bear",
+  "Elephant",
+  "Vaquita"
+ ],
+ "Name a kind of storm": [
+  "Hurricane",
+  "Tornado",
+  "Thunderstorm",
+  "Blizzard",
+  "Typhoon",
+  "Cyclone",
+  "Sandstorm",
+  "Hailstorm"
+ ],
+ "Name a gemstone or mineral": [
+  "Diamond",
+  "Ruby",
+  "Emerald",
+  "Sapphire",
+  "Amethyst",
+  "Quartz",
+  "Topaz",
+  "Opal"
+ ],
+ "Name an animal that migrates": [
+  "Monarch butterfly",
+  "Geese",
+  "Salmon",
+  "Wildebeest",
+  "Caribou",
+  "Whale",
+  "Arctic tern",
+  "Sea turtle"
+ ],
+ "Name a luxury brand": [
+  "Gucci",
+  "Louis Vuitton",
+  "Chanel",
+  "Prada",
+  "Rolex",
+  "Hermes",
+  "Versace",
+  "Dior"
+ ],
+ "Name an airline": [
+  "Delta",
+  "United",
+  "American Airlines",
+  "Southwest",
+  "British Airways",
+  "Emirates",
+  "Lufthansa",
+  "JetBlue"
+ ],
+ "Name a company more than 100 years old": [
+  "Coca-Cola",
+  "Ford",
+  "IBM",
+  "General Electric",
+  "Nintendo",
+  "Disney",
+  "Procter & Gamble",
+  "Levi's"
+ ],
+ "Name a sneaker brand": [
+  "Nike",
+  "Adidas",
+  "Puma",
+  "Reebok",
+  "New Balance",
+  "Converse",
+  "Vans",
+  "Jordan"
+ ],
+ "Name a bank or stock exchange": [
+  "Chase",
+  "Bank of America",
+  "Wells Fargo",
+  "Goldman Sachs",
+  "JPMorgan",
+  "NYSE",
+  "Nasdaq",
+  "Citibank"
+ ],
+ "Name a toy company": [
+  "Mattel",
+  "Hasbro",
+  "LEGO",
+  "Fisher-Price",
+  "Playmobil",
+  "Bandai",
+  "Melissa & Doug",
+  "Funko"
+ ],
+ "Name a famous mascot": [
+  "Ronald McDonald",
+  "Tony the Tiger",
+  "Pillsbury Doughboy",
+  "Geico Gecko",
+  "Michelin Man",
+  "Kool-Aid Man",
+  "Energizer Bunny",
+  "Phillie Phanatic"
+ ],
+ "Name a watchmaker": [
+  "Rolex",
+  "Omega",
+  "Patek Philippe",
+  "TAG Heuer",
+  "Seiko",
+  "Casio",
+  "Timex",
+  "Swatch"
+ ],
+ "Name a famous entrepreneur": [
+  "Elon Musk",
+  "Steve Jobs",
+  "Bill Gates",
+  "Jeff Bezos",
+  "Zuckerberg",
+  "Richard Branson",
+  "Oprah",
+  "Warren Buffett"
+ ],
+ "Name a currency": [
+  "Dollar",
+  "Euro",
+  "Yen",
+  "Pound",
+  "Peso",
+  "Rupee",
+  "Yuan",
+  "Bitcoin"
+ ],
+ "Name a Greek god or goddess": [
+  "Zeus",
+  "Athena",
+  "Poseidon",
+  "Hades",
+  "Aphrodite",
+  "Apollo",
+  "Hera",
+  "Hermes"
+ ],
+ "Name a Norse god": [
+  "Odin",
+  "Thor",
+  "Loki",
+  "Freya",
+  "Frigg",
+  "Baldur",
+  "Tyr",
+  "Heimdall"
+ ],
+ "Name a legendary hero": [
+  "Hercules",
+  "Achilles",
+  "King Arthur",
+  "Robin Hood",
+  "Beowulf",
+  "Odysseus",
+  "Perseus",
+  "Gilgamesh"
+ ],
+ "Name a sacred site": [
+  "Mecca",
+  "Jerusalem",
+  "Vatican",
+  "Western Wall",
+  "Stonehenge",
+  "Uluru",
+  "Varanasi",
+  "Angkor Wat"
+ ],
+ "Name a religious festival or holiday": [
+  "Christmas",
+  "Easter",
+  "Hanukkah",
+  "Ramadan",
+  "Diwali",
+  "Passover",
+  "Eid",
+  "Yom Kippur"
+ ],
+ "Name an Egyptian god or pharaoh": [
+  "Ra",
+  "King Tut",
+  "Cleopatra",
+  "Ramses",
+  "Anubis",
+  "Osiris",
+  "Horus",
+  "Isis"
+ ],
+ "Name a legendary sword or artifact": [
+  "Excalibur",
+  "Holy Grail",
+  "Ark of the Covenant",
+  "Mjolnir",
+  "One Ring",
+  "Golden Fleece",
+  "Pandora's Box",
+  "Master Sword"
+ ],
+ "Name a figure from Arthurian legend": [
+  "King Arthur",
+  "Merlin",
+  "Lancelot",
+  "Guinevere",
+  "Morgan le Fay",
+  "Galahad",
+  "Gawain",
+  "Mordred"
+ ],
+ "Name a zodiac sign": [
+  "Leo",
+  "Scorpio",
+  "Aries",
+  "Gemini",
+  "Virgo",
+  "Taurus",
+  "Cancer",
+  "Pisces"
+ ],
+ "Name a board game": [
+  "Monopoly",
+  "Chess",
+  "Scrabble",
+  "Clue",
+  "Risk",
+  "Checkers",
+  "Catan",
+  "Candy Land"
+ ],
+ "Name a video game character": [
+  "Mario",
+  "Sonic",
+  "Pikachu",
+  "Link",
+  "Zelda",
+  "Pac-Man",
+  "Master Chief",
+  "Lara Croft"
+ ],
+ "Name a card game": [
+  "Poker",
+  "Blackjack",
+  "Uno",
+  "Solitaire",
+  "Go Fish",
+  "Bridge",
+  "Rummy",
+  "War"
+ ],
+ "Name a video game franchise": [
+  "Mario",
+  "Pokemon",
+  "Call of Duty",
+  "Zelda",
+  "Halo",
+  "GTA",
+  "Final Fantasy",
+  "Minecraft"
+ ],
+ "Name a chess opening": [
+  "Sicilian",
+  "Queen's Gambit",
+  "Ruy Lopez",
+  "French Defense",
+  "Italian Game",
+  "King's Gambit",
+  "Caro-Kann",
+  "London System"
+ ],
+ "Name a game studio": [
+  "Nintendo",
+  "Rockstar",
+  "Valve",
+  "Blizzard",
+  "Bethesda",
+  "EA",
+  "Ubisoft",
+  "Naughty Dog"
+ ],
+ "Name an esport": [
+  "League of Legends",
+  "Counter-Strike",
+  "Dota 2",
+  "Fortnite",
+  "Valorant",
+  "Overwatch",
+  "Rocket League",
+  "StarCraft"
+ ],
+ "Name a kind of puzzle": [
+  "Jigsaw",
+  "Crossword",
+  "Sudoku",
+  "Rubik's Cube",
+  "Word search",
+  "Riddle",
+  "Maze",
+  "Wordle"
+ ],
+ "Name a monster from a role-playing game": [
+  "Dragon",
+  "Goblin",
+  "Orc",
+  "Troll",
+  "Skeleton",
+  "Beholder",
+  "Slime",
+  "Mimic"
+ ],
+ "Name a language with more than 50 million speakers": [
+  "English",
+  "Spanish",
+  "Chinese",
+  "Hindi",
+  "French",
+  "Arabic",
+  "Portuguese",
+  "German"
+ ],
+ "Name a word English borrowed from another language": [
+  "Kindergarten",
+  "Croissant",
+  "Karaoke",
+  "Tsunami",
+  "Ballet",
+  "Deja vu",
+  "Schadenfreude",
+  "Pajamas"
+ ],
+ "Name an alphabet or writing system": [
+  "Latin",
+  "Greek",
+  "Cyrillic",
+  "Hieroglyphics",
+  "Braille",
+  "Arabic",
+  "Kanji",
+  "Cuneiform"
+ ],
+ "Name a school of philosophy": [
+  "Stoicism",
+  "Existentialism",
+  "Nihilism",
+  "Utilitarianism",
+  "Epicureanism",
+  "Confucianism",
+  "Empiricism",
+  "Taoism"
+ ],
+ "Name an economist": [
+  "Adam Smith",
+  "Keynes",
+  "Milton Friedman",
+  "Karl Marx",
+  "Hayek",
+  "Paul Krugman",
+  "Ricardo",
+  "Malthus"
+ ],
+ "Name a paradox or logical fallacy": [
+  "Straw man",
+  "Ad hominem",
+  "Slippery slope",
+  "Red herring",
+  "Grandfather paradox",
+  "Zeno's paradox",
+  "Ship of Theseus",
+  "Fermi paradox"
+ ],
+ "Name a famous speech": [
+  "I Have a Dream",
+  "Gettysburg Address",
+  "Tear Down This Wall",
+  "We Shall Fight on the Beaches",
+  "Ich bin ein Berliner",
+  "Ask not what your country can do for you",
+  "Day of Infamy",
+  "Sermon on the Mount"
+ ],
+ "Name a political movement": [
+  "Civil Rights Movement",
+  "Suffrage",
+  "Black Lives Matter",
+  "Feminism",
+  "MAGA",
+  "Tea Party",
+  "Occupy Wall Street",
+  "Abolitionism"
+ ],
+ "Name a punctuation mark or symbol": [
+  "Period",
+  "Comma",
+  "Question mark",
+  "Exclamation point",
+  "Semicolon",
+  "Apostrophe",
+  "Ampersand",
+  "Hashtag"
+ ],
+ "Name a dead or ancient language": [
+  "Latin",
+  "Ancient Greek",
+  "Sanskrit",
+  "Aramaic",
+  "Old English",
+  "Sumerian",
+  "Ancient Egyptian",
+  "Old Norse"
+ ],
+ "Name something found in a toolbox": [
+  "Hammer",
+  "Screwdriver",
+  "Wrench",
+  "Pliers",
+  "Tape measure",
+  "Nails",
+  "Level",
+  "Allen wrench"
+ ],
+ "Name a kitchen appliance": [
+  "Toaster",
+  "Microwave",
+  "Blender",
+  "Fridge",
+  "Oven",
+  "Dishwasher",
+  "Air fryer",
+  "Coffee maker"
+ ],
+ "Name a mode of transport": [
+  "Car",
+  "Bus",
+  "Train",
+  "Plane",
+  "Bike",
+  "Boat",
+  "Subway",
+  "Motorcycle"
+ ],
+ "Name a piece of furniture": [
+  "Chair",
+  "Table",
+  "Couch",
+  "Bed",
+  "Desk",
+  "Dresser",
+  "Bookshelf",
+  "Ottoman"
+ ],
+ "Name a profession that wears a uniform": [
+  "Police officer",
+  "Firefighter",
+  "Nurse",
+  "Doctor",
+  "Soldier",
+  "Pilot",
+  "Chef",
+  "Flight attendant"
+ ],
+ "Name a holiday tradition": [
+  "Christmas tree",
+  "Trick-or-treating",
+  "Easter egg hunt",
+  "Fireworks",
+  "Gift giving",
+  "Caroling",
+  "Secret Santa",
+  "Mistletoe"
+ ],
+ "Name a fabric": [
+  "Cotton",
+  "Silk",
+  "Wool",
+  "Polyester",
+  "Denim",
+  "Linen",
+  "Velvet",
+  "Cashmere"
+ ],
+ "Name a hobby": [
+  "Reading",
+  "Knitting",
+  "Gardening",
+  "Fishing",
+  "Painting",
+  "Photography",
+  "Hiking",
+  "Stamp collecting"
+ ],
+ "Name something you would pack for a beach trip": [
+  "Sunscreen",
+  "Towel",
+  "Sunglasses",
+  "Swimsuit",
+  "Umbrella",
+  "Flip-flops",
+  "Hat",
+  "Cooler"
+ ],
+ "Name a color with an unusual name": [
+  "Chartreuse",
+  "Cerulean",
+  "Puce",
+  "Mauve",
+  "Fuchsia",
+  "Periwinkle",
+  "Vermilion",
+  "Burnt Sienna"
+ ],
+ "Name a bridge": [
+  "Golden Gate",
+  "Brooklyn Bridge",
+  "London Bridge",
+  "Tower Bridge",
+  "Ponte Vecchio",
+  "Sydney Harbour Bridge",
+  "Rialto",
+  "Bridge of Sighs"
+ ],
+ "Name a skyscraper": [
+  "Empire State Building",
+  "Burj Khalifa",
+  "Willis Tower",
+  "Chrysler Building",
+  "One World Trade Center",
+  "Petronas Towers",
+  "Taipei 101",
+  "Sears Tower"
+ ],
+ "Name a cathedral, mosque or temple": [
+  "Notre Dame",
+  "St. Peter's Basilica",
+  "Sagrada Familia",
+  "Hagia Sophia",
+  "Westminster Abbey",
+  "Blue Mosque",
+  "Angkor Wat",
+  "St. Basil's Cathedral"
+ ],
+ "Name a famous tower": [
+  "Eiffel Tower",
+  "Leaning Tower of Pisa",
+  "CN Tower",
+  "Big Ben",
+  "Space Needle",
+  "Tower of London",
+  "Tokyo Tower",
+  "Tower of Babel"
+ ],
+ "Name a canal, tunnel or dam": [
+  "Panama Canal",
+  "Suez Canal",
+  "Hoover Dam",
+  "Chunnel",
+  "Erie Canal",
+  "Three Gorges Dam",
+  "Lincoln Tunnel",
+  "Aswan Dam"
+ ],
+ "Name a famous railway or train": [
+  "Orient Express",
+  "Trans-Siberian Railway",
+  "Bullet train",
+  "Hogwarts Express",
+  "Polar Express",
+  "Eurostar",
+  "Flying Scotsman",
+  "Transcontinental Railroad"
+ ],
+ "Name a palace": [
+  "Buckingham Palace",
+  "Versailles",
+  "Kensington Palace",
+  "Forbidden City",
+  "Winter Palace",
+  "Topkapi",
+  "Schonbrunn",
+  "Alhambra"
+ ],
+ "Name a famous monument": [
+  "Washington Monument",
+  "Lincoln Memorial",
+  "Statue of Liberty",
+  "Mount Rushmore",
+  "Stonehenge",
+  "Arc de Triomphe",
+  "Eiffel Tower",
+  "Gateway Arch"
+ ],
+ "Name a famous hotel": [
+  "The Plaza",
+  "The Ritz",
+  "Waldorf Astoria",
+  "Burj Al Arab",
+  "The Savoy",
+  "Bellagio",
+  "Marina Bay Sands",
+  "Caesars Palace"
+ ],
+ "Name a subway or metro system": [
+  "NYC Subway",
+  "London Underground",
+  "The Tube",
+  "Paris Metro",
+  "Tokyo Metro",
+  "Moscow Metro",
+  "BART",
+  "DC Metro"
+ ]
+}
