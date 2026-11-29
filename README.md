@@ -48,6 +48,8 @@ A question is only dealt when it has an answer list. The lists come from three p
 
 Most pairs in a game have nothing to do with each other, and judging them still costs model calls. So before calling the model, the proxy compares the two answers' Wikipedia articles. A pair is sent to the model only if one article links to the other, or the two link to enough of the same less common articles. Every other pair is scored straight away, without using the cache or the daily allowance: from 0 (their articles share no links) up to 14 for near misses, in proportion to how much they share, with a reason naming the rarest articles both link to ("Barely connected: both Wikipedia articles mention Oktoberfest.").
 
+Links every article of a kind carries are ignored when comparing (`wiki/boilerplate.mjs`): citation identifiers and sources such as ISBN or The New York Times, publishers, and fields every infobox of a kind repeats (a species' taxonomy databases, a city's climate table). Two birds both linking "Bird" are alike, not connected.
+
 "Enough" is a threshold on how much of their links two articles share, weighted toward rarer links and adjusted for article size. Pairs of two easy-mode answers use 0.004, because big everyday articles (countries, cities) share many links by chance; all other pairs use 0.002. On the calibration pairs in `wiki/calibration/` (scores are one person's judgment):
 
 | Mode | Pairs that still reach the model | Real connections (scored 40+) wrongly ruled out |

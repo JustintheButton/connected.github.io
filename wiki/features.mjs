@@ -10,6 +10,7 @@
 import { join } from "node:path";
 import { here, readJson, loadLinks } from "./lib.mjs";
 import { compare } from "../worker/src/linkfilter.js";
+import { isBoilerplate } from "./boilerplate.mjs";
 
 export function loadFeatures() {
   const titles = readJson(join(here, "titles.json"), {});
@@ -26,7 +27,7 @@ export function loadFeatures() {
   articles.forEach((t, i) => {
     const ids = new Set();
     for (const l of links.get(t)) {
-      if (l === t) continue;
+      if (l === t || isBoilerplate(l)) continue; // citations and infobox fields (boilerplate.mjs)
       let id = idOf.get(l);
       if (id === undefined) { id = df.length; idOf.set(l, id); df.push(0); }
       if (!ids.has(id)) { ids.add(id); df[id]++; }
