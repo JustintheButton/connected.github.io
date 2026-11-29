@@ -31,11 +31,12 @@ const MODEL_TIER = "default";     // "quick" is faster and less well calibrated
 const QUESTIONS_PER_GAME = 6;     // phase 1: asked one at a time, each from a different category
 const SECONDS_PER_QUESTION = 20;
 const ARRANGE_SECONDS = 30;       // phase 2: time to drag the tiles into a loop
-const QUESTION_SEED = 2;          // hard mode: every game asks the same questions. Change it to reshuffle them.
+const QUESTION_SEED = null;       // hard mode: null deals new questions every game; a number (1 to 999999) asks the same set every game
 // Easy mode: six everyday questions whose answers connect readily (a country, a city in it, a
 // landmark there, its food, its sport, its cars), asked in this order every game.
-// Hard mode is the regular game: QUESTIONS_PER_GAME questions drawn from the rest of the bank
-// using QUESTION_SEED, each from a different category.
+// Hard mode is the regular game: QUESTIONS_PER_GAME questions drawn from the rest of the bank,
+// each from a different category, by a new random seed every game. A link ending in ?seed=N
+// plays the set for seed N; "Copy result" includes that link so friends can play the same set.
 const EASY_QUESTIONS = ["Name a country", "Name a famous city", "Name a famous landmark", "Name a famous food or drink", "Name a sport", "Name a car maker"];
 
 /* BANK-START */

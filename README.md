@@ -2,7 +2,7 @@
 
 A three-phase browser game.
 
-There are two modes. **Easy** asks six everyday questions whose answers connect readily. **Hard** is the regular game: six questions drawn from the rest of the bank by a seed. A link ending in `?mode=hard` puts hard first.
+There are two modes. **Easy** asks the same six everyday questions every game, and their answers connect readily. **Hard** is the regular game: six questions from the rest of the bank, each from a different category, with a new set every game. A link ending in `?mode=hard` puts hard first. A link ending in `?seed=N` deals the hard set for seed N, and a hard game's "Copy result" text includes that link, so friends can play the same questions.
 
 1. **Answer.** Six questions, one at a time, 20 seconds each. Answers must be in the question's answer bank: close misspellings are corrected, anything else is refused.
 2. **Arrange.** Drag the six answer tiles into a loop, 30 seconds.
@@ -14,7 +14,7 @@ Play: https://justinthebutton.github.io/connected.github.io/
 
 | Path | What it is |
 | --- | --- |
-| `src/game.html` | The game. The only file to edit: questions (`EASY_QUESTIONS` is easy mode; `QUESTION_SEED` picks the hard set), answer bank, judge rules, timers, seed. Also published as a Claude artifact, where Claude is the judge. |
+| `src/game.html` | The game. The only file to edit: questions (`EASY_QUESTIONS` is easy mode; set `QUESTION_SEED` to a number to fix the hard set instead of dealing a new one each game), answer bank, judge rules, timers, seed. Also published as a Claude artifact, where Claude is the judge. |
 | `index.html` | The GitHub Pages site, **built** from `src/game.html`. Do not edit by hand. |
 | `worker/` | The scoring proxy, a Cloudflare Worker. It asks an AI model to judge pairs and caches every score for everyone. |
 | `build.mjs` | Builds `index.html` and `worker/src/generated.js` from `src/game.html`. |

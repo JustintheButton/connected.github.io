@@ -247,11 +247,12 @@ const MODEL_TIER = "default";     // "quick" is faster and less well calibrated
 const QUESTIONS_PER_GAME = 6;     // phase 1: asked one at a time, each from a different category
 const SECONDS_PER_QUESTION = 20;
 const ARRANGE_SECONDS = 30;       // phase 2: time to drag the tiles into a loop
-const QUESTION_SEED = 2;          // hard mode: every game asks the same questions. Change it to reshuffle them.
+const QUESTION_SEED = null;       // hard mode: null deals new questions every game; a number (1 to 999999) asks the same set every game
 // Easy mode: six everyday questions whose answers connect readily (a country, a city in it, a
 // landmark there, its food, its sport, its cars), asked in this order every game.
-// Hard mode is the regular game: QUESTIONS_PER_GAME questions drawn from the rest of the bank
-// using QUESTION_SEED, each from a different category.
+// Hard mode is the regular game: QUESTIONS_PER_GAME questions drawn from the rest of the bank,
+// each from a different category, by a new random seed every game. A link ending in ?seed=N
+// plays the set for seed N; "Copy result" includes that link so friends can play the same set.
 const EASY_QUESTIONS = ["Name a country", "Name a famous city", "Name a famous landmark", "Name a famous food or drink", "Name a sport", "Name a car maker"];
 /* SETTINGS-END */
 
@@ -777,14 +778,37 @@ const HARD_POOL = {};
 for (const [cat, qs] of Object.entries(PLAYABLE)) { const rest = qs.filter(q => !EASY_QUESTIONS.includes(q)); if (rest.length) HARD_POOL[cat] = rest; }
 const SETS = {
   easy: EASY_QUESTIONS.filter(q => ANSWER_BANK[q]).map(q => ({ cat: catOf(q), q })),
-  hard: pickQuestions(HARD_POOL, QUESTIONS_PER_GAME, QUESTION_SEED),
+  hard: [],
 };
+// Hard mode deals its questions from a seed: QUESTION_SEED if set, else the one in a ?seed=N link
+// (for the first hard game), else a new random one each game.
+const MAX_SEED = 999999;
+const okSeed = s => Number.isInteger(s) && s >= 1 && s <= MAX_SEED;
+let linkSeed = null;
+try { const s = Number(new URLSearchParams(location.search).get("seed")); if (okSeed(s)) linkSeed = s; } catch (e) {}
+let hardSeed = 0;
+function dealHard(seed) { hardSeed = seed; SETS.hard = pickQuestions(HARD_POOL, QUESTIONS_PER_GAME, seed); }
+function randomSeed() {
+  try { return 1 + (crypto.getRandomValues(new Uint32Array(1))[0] % MAX_SEED); }
+  catch (e) { return 1 + Math.floor(Math.random() * MAX_SEED); }
+}
+const setOf = qs => qs.map(x => x.q).sort().join("|");
+function nextHardSeed() {
+  if (okSeed(QUESTION_SEED)) return QUESTION_SEED;
+  if (linkSeed) { const s = linkSeed; linkSeed = null; return s; }
+  // Never the same six questions twice in a row.
+  const last = setOf(SETS.hard);
+  let s = randomSeed();
+  for (let i = 0; i < 20 && setOf(pickQuestions(HARD_POOL, QUESTIONS_PER_GAME, s)) === last; i++) s = randomSeed();
+  return s;
+}
+dealHard(okSeed(QUESTION_SEED) ? QUESTION_SEED : linkSeed || randomSeed());
 let mode = "easy", questions = SETS.easy;
 function setMode(m) { mode = SETS[m] && SETS[m].length ? m : (SETS.easy.length ? "easy" : "hard"); questions = SETS[mode]; }
 setMode("easy");
-// A link ending in ?mode=hard opens with hard mode put first.
+// A link ending in ?mode=hard or ?seed=N opens with hard mode put first.
 let preferred = "easy";
-try { if (new URLSearchParams(location.search).get("mode") === "hard") preferred = "hard"; } catch (e) {}
+try { if (new URLSearchParams(location.search).get("mode") === "hard" || linkSeed) preferred = "hard"; } catch (e) {}
 // A saved game is only restored if it was played with this same set of questions.
 const gameSet = () => mode + ":" + questions.map(x => x.q).join("|");
 const indexes = new Map();
@@ -841,7 +865,7 @@ async function pool(items, n, fn) {
 
 /* ================= Per-browser storage (a convenience; the shared cache is the record) ================= */
 function saveGame() {
-  try { localStorage.setItem("tcj.game", JSON.stringify({ seed: gameSet(), mode, phase: phase === "scoring" ? "arrange" : phase, tiles: tiles.map(t => ({ label: t.label, cat: t.cat, q: t.q })) })); } catch (e) {}
+  try { localStorage.setItem("tcj.game", JSON.stringify({ seed: gameSet(), mode, hardSeed: mode === "hard" ? hardSeed : undefined, phase: phase === "scoring" ? "arrange" : phase, tiles: tiles.map(t => ({ label: t.label, cat: t.cat, q: t.q })) })); } catch (e) {}
 }
 function saveLocal() {
   try {
@@ -861,6 +885,7 @@ function loadLocal() {
   // A reload after the questions keeps the tiles, with the loop locked as it was.
   try {
     const g = JSON.parse(localStorage.getItem("tcj.game") || "null");
+    if (g && g.mode === "hard" && okSeed(g.hardSeed)) dealHard(g.hardSeed);
     if (g && SETS[g.mode]) setMode(g.mode);
     if (g && g.seed === gameSet() && Array.isArray(g.tiles) && (g.phase === "arrange" || g.phase === "result")) {
       const seen = new Set();
@@ -1063,6 +1088,7 @@ async function startGame() {
   try { if (perms) await perms.request(["sample"]); } catch (e) {}
   starting = false;
   stopTimer();
+  if (mode === "hard") { dealHard(nextHardSeed()); setMode("hard"); }
   tiles = []; qi = 0; locked = false; lastNote = ""; phase = "play"; setStatus("");
   bgTried.clear(); bgOff = false; lastJudgeError = null;
   try { localStorage.removeItem("tcj.game"); } catch (e) {}
@@ -1254,7 +1280,7 @@ function renderIntro(stage) {
     el("div", { class: "row" },
       startButton(preferred === "hard" ? "Play hard" : "Play easy", "start", preferred),
       startButton(preferred === "hard" ? "Play easy" : "Play hard", "start-other", preferred === "hard" ? "easy" : "hard", true),
-      el("p", { class: "status", text: "Easy asks everyday questions whose answers connect readily. Hard draws from the whole bank. Each mode asks the same questions every game for now, so you and your friends get the same set." })));
+      el("p", { class: "status", text: "Easy asks the same six everyday questions every game, and their answers connect readily. Hard deals six new questions from the whole bank every game; share your result to give friends the same set." })));
 }
 
 function renderPlay(stage) {
@@ -1305,7 +1331,9 @@ function renderResult(stage) {
         el("span", { class: "reason", text: l.e.r || "No reason given." }))));
   }
 
-  const shareText = "Tile Connection Judge: " + total + "/" + max + "\n" + links.map(l => l.a.label + " \u2192 " + l.e.s + " \u2192 ").join("") + links[links.length - 1].b.label;
+  // On the website, a hard game's result carries a link that deals the same questions.
+  const sameSet = REMOTE && mode === "hard" && /^https?:$/.test(location.protocol) ? "\nSame questions: " + location.origin + location.pathname + "?seed=" + hardSeed : "";
+  const shareText = "Tile Connection Judge: " + total + "/" + max + "\n" + links.map(l => l.a.label + " \u2192 " + l.e.s + " \u2192 ").join("") + links[links.length - 1].b.label + sameSet;
   const out = el("textarea", { class: "copyout", readonly: true, hidden: true, "aria-label": "Your result as text" });
   const copyBtn = el("button", { class: "btn", type: "button", "data-f": "copy", text: "Copy result" });
   copyBtn.addEventListener("click", async () => {
