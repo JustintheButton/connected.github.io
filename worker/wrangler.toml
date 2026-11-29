@@ -7,7 +7,7 @@ compatibility_flags = ["nodejs_compat"]
 # and paste the id it prints here.
 [[kv_namespaces]]
 binding = "SCORES"
-id = "PASTE_KV_NAMESPACE_ID_HERE"
+id = "dabfc1fe88c740debce38a5a4bdc6796"
 
 [vars]
 # Sites allowed to call the proxy from a browser, comma separated.

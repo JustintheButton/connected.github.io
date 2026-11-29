@@ -30,10 +30,12 @@ const RESULT_SCHEMA = {
 };
 
 export function createJudge(env) {
-  const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
+  let client = null;
 
   /** pairs: [{a, b}] of bank spellings. Resolves with [{a, b, band, score, reason}]. */
   return async function judge(pairs) {
+    if (!env.ANTHROPIC_API_KEY) { console.error("ANTHROPIC_API_KEY secret is not set"); throw new JudgeError("proxy_misconfigured", 500); }
+    client = client || new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
     const lines = pairs.map(p => JSON.stringify({ a: p.a, b: p.b })).join("\n");
     let response;
     try {
