@@ -12,7 +12,7 @@ Play: https://justinthebutton.github.io/connected.github.io/
 
 | Path | What it is |
 | --- | --- |
-| `src/game.html` | The game. The only file to edit: questions, answer bank, judge rules, timers, seed. Also published as a Claude artifact, where Claude is the judge. |
+| `src/game.html` | The game. The only file to edit: questions (`DEMO_QUESTIONS` is the fixed demo set), answer bank, judge rules, timers, seed. Also published as a Claude artifact, where Claude is the judge. |
 | `index.html` | The GitHub Pages site, **built** from `src/game.html`. Do not edit by hand. |
 | `worker/` | The scoring proxy, a Cloudflare Worker. It asks an AI model to judge pairs and caches every score for everyone. |
 | `build.mjs` | Builds `index.html` and `worker/src/generated.js` from `src/game.html`. |
@@ -28,6 +28,7 @@ Settings live in `worker/wrangler.toml`:
 
 - `JUDGE_MODEL`: the model. `@cf/meta/llama-3.3-70b-instruct-fp8-fast` is about three times quicker but made up facts in testing.
 - `CACHE_VERSION`: raise it when the model or the judge's instructions change, so cached scores are redone.
+- `JUDGE_PAIRS_PER_CALL`: pairs per model call. Calls run side by side, so `1` is quickest (about 9 seconds for 5 new pairs, against 18 in one call) but uses more of the allowance, because every call repeats the rules.
 - `DAILY_NEW_PAIRS`: most new pairs judged per day.
 - `JUDGE_DEBUG`: set to `"1"` to see why a judge call failed.
 

@@ -20,6 +20,9 @@ DAILY_NEW_PAIRS = "900"
 JUDGE_MODEL = "@cf/openai/gpt-oss-120b"
 # Raise this when the model or the judge's instructions change, so cached scores are redone.
 CACHE_VERSION = "3"
+# Pairs sent to the model per call. Calls run at the same time, so smaller is quicker,
+# but each call repeats the rules and so uses more of the free allowance.
+JUDGE_PAIRS_PER_CALL = "1"
 # Set to "1" to include the raw reason for a judge failure in the proxy's error responses.
 JUDGE_DEBUG = "0"
 

@@ -257,6 +257,10 @@ const QUESTIONS_PER_GAME = 6;     // phase 1: asked one at a time, each from a d
 const SECONDS_PER_QUESTION = 20;
 const ARRANGE_SECONDS = 30;       // phase 2: time to drag the tiles into a loop
 const QUESTION_SEED = 1;          // fixed for now: every game asks the same questions. Change it for a new set.
+// The demo set: six easy, everyday questions whose answers connect readily (a country, a city in
+// it, a landmark there, its food, its sport, its cars). Asked in this order every game.
+// Set to null to draw QUESTIONS_PER_GAME questions from the whole bank using QUESTION_SEED.
+const DEMO_QUESTIONS = ["Name a country", "Name a famous city", "Name a famous landmark", "Name a famous food or drink", "Name a sport", "Name a car maker"];
 /* SETTINGS-END */
 
 // Where scores come from. Empty: this page is a Claude artifact and asks Claude directly.
@@ -267,7 +271,7 @@ const JUDGE_ENDPOINT = "https://tile-connection-judge.tile-connection-judge-prox
 // The question bank. Open-ended on purpose: any answer makes a tile. Add or edit freely.
 const QUESTION_BANK = {
   "Art": ["Name a Renaissance artist", "Name a famous painting", "Name a sculptor", "Name an art museum", "Name an art movement", "Name a street artist or muralist", "Name a famous photographer", "Name an architect", "Name a famous statue", "Name a 20th-century painter", "Name a fashion designer"],
-  "Places": ["Name an Italian city", "Name a capital city", "Name an island", "Name a river", "Name a mountain or mountain range", "Name a desert", "Name a university town", "Name a famous street or square", "Name a country on the Mediterranean", "Name a national park", "Name a city that has hosted the Olympics", "Name a landlocked country"],
+  "Places": ["Name a country", "Name a famous city", "Name an Italian city", "Name a capital city", "Name an island", "Name a river", "Name a mountain or mountain range", "Name a desert", "Name a university town", "Name a famous street or square", "Name a country on the Mediterranean", "Name a national park", "Name a city that has hosted the Olympics", "Name a landlocked country"],
   "Space and flight": ["Name an astronaut or cosmonaut", "Name a space mission", "Name a planet or moon", "Name a constellation", "Name a telescope or observatory", "Name a rocket", "Name an aviation pioneer", "Name a famous aircraft", "Name a space agency or space company", "Name a comet, asteroid or star"],
   "Books": ["Name a fantasy author", "Name a novel published before 1900", "Name a poet", "Name a fictional detective", "Name a playwright", "Name a children's book", "Name a dystopian novel", "Name a science-fiction author", "Name a literary villain", "Name a fictional place", "Name a philosopher", "Name a famous diary or memoir"],
   "Music": ["Name a classical composer", "Name a musical instrument", "Name a rock band", "Name a jazz musician", "Name an opera or musical", "Name a music festival", "Name a record label", "Name a rapper", "Name a famous concert venue", "Name a song almost everyone knows", "Name a music genre born in the 20th century", "Name a pop star with a one-word stage name"],
@@ -275,15 +279,15 @@ const QUESTION_BANK = {
   "Science": ["Name a physicist", "Name a chemical element", "Name a scientific theory or law", "Name a Nobel Prize winner", "Name a unit of measurement", "Name a famous experiment", "Name a mathematician", "Name a disease that has a vaccine", "Name a part of the human body", "Name a famous equation or constant", "Name a laboratory or research institute", "Name a medical breakthrough"],
   "Technology": ["Name a programming language", "Name a tech company that started in a garage or a dorm", "Name an invention from the 19th century", "Name an inventor", "Name a video game console", "Name a website launched before 2005", "Name an operating system", "Name a famous computer", "Name a social network", "Name a gadget that is now obsolete", "Name a tech founder", "Name a file format"],
   "History": ["Name a Roman emperor", "Name a revolution", "Name an ancient civilization", "Name a treaty", "Name a monarch", "Name a famous battle", "Name an explorer", "Name a wonder of the ancient or modern world", "Name a U.S. president", "Name an empire", "Name a famous ship", "Name a historical figure who was assassinated", "Name a castle or fortress"],
-  "Sports": ["Name an Olympic sport", "Name a Formula 1 driver", "Name a football club", "Name a tennis Grand Slam champion", "Name a stadium", "Name an NBA team", "Name a famous sports rivalry", "Name a chess grandmaster", "Name a martial art", "Name a famous race", "Name a country that has won the World Cup", "Name an athlete known by one name"],
-  "Food and drink": ["Name a cheese", "Name a pasta shape", "Name a spice", "Name a cocktail", "Name a dish named after a place", "Name a wine region", "Name a street food", "Name a famous chef", "Name a fruit that grows on a tree", "Name a kind of bread", "Name a fast-food chain", "Name a dessert"],
+  "Sports": ["Name a sport", "Name an Olympic sport", "Name a Formula 1 driver", "Name a football club", "Name a tennis Grand Slam champion", "Name a stadium", "Name an NBA team", "Name a famous sports rivalry", "Name a chess grandmaster", "Name a martial art", "Name a famous race", "Name a country that has won the World Cup", "Name an athlete known by one name"],
+  "Food and drink": ["Name a famous food or drink", "Name a cheese", "Name a pasta shape", "Name a spice", "Name a cocktail", "Name a dish named after a place", "Name a wine region", "Name a street food", "Name a famous chef", "Name a fruit that grows on a tree", "Name a kind of bread", "Name a fast-food chain", "Name a dessert"],
   "Nature": ["Name a big cat", "Name a bird that cannot fly", "Name a tree", "Name a deep-sea creature", "Name a dinosaur", "Name a venomous animal", "Name a dog breed", "Name a flower", "Name an endangered species", "Name a kind of storm", "Name a gemstone or mineral", "Name an animal that migrates"],
   "Business": ["Name a car maker", "Name a luxury brand", "Name an airline", "Name a company more than 100 years old", "Name a sneaker brand", "Name a bank or stock exchange", "Name a toy company", "Name a famous mascot", "Name a watchmaker", "Name a famous entrepreneur", "Name a currency", "Name a supercar"],
   "Myth and belief": ["Name a Greek god or goddess", "Name a mythical creature", "Name a Norse god", "Name a legendary hero", "Name a sacred site", "Name a religious festival or holiday", "Name an Egyptian god or pharaoh", "Name a legendary sword or artifact", "Name a figure from Arthurian legend", "Name a zodiac sign"],
   "Games": ["Name a board game", "Name a video game character", "Name a card game", "Name a video game franchise", "Name a chess opening", "Name a game studio", "Name a classic toy", "Name an esport", "Name a kind of puzzle", "Name a monster from a role-playing game"],
   "Language and ideas": ["Name a language with more than 50 million speakers", "Name a word English borrowed from another language", "Name an alphabet or writing system", "Name a school of philosophy", "Name an economist", "Name a paradox or logical fallacy", "Name a famous speech", "Name a political movement", "Name a punctuation mark or symbol", "Name a dead or ancient language"],
   "Everyday life": ["Name something found in a toolbox", "Name a kitchen appliance", "Name a mode of transport", "Name a piece of furniture", "Name a profession that wears a uniform", "Name a holiday tradition", "Name a fabric", "Name a hobby", "Name something you would pack for a beach trip", "Name a color with an unusual name"],
-  "Structures": ["Name a bridge", "Name a skyscraper", "Name a cathedral, mosque or temple", "Name a famous tower", "Name a canal, tunnel or dam", "Name a famous railway or train", "Name a palace", "Name a famous monument", "Name a famous hotel", "Name a subway or metro system"],
+  "Structures": ["Name a famous landmark", "Name a bridge", "Name a skyscraper", "Name a cathedral, mosque or temple", "Name a famous tower", "Name a canal, tunnel or dam", "Name a famous railway or train", "Name a palace", "Name a famous monument", "Name a famous hotel", "Name a subway or metro system"],
 };
 
 // Accepted answers for each question, most recognizable first. "A|B|C" means A is the tile
@@ -291,6 +295,108 @@ const QUESTION_BANK = {
 // tile name and anything else is turned away. Only questions listed here are dealt.
 // surnames: true also accepts a person's last name on its own.
 const ANSWER_BANK = {
+  "Name a country": { answers: [
+    "France", "Italy|Italia", "Spain|España", "Germany|Deutschland", "United Kingdom|UK|Britain|Great Britain", "England", "Scotland", "Wales", "Ireland|Republic of Ireland",
+    "United States|USA|US|America|United States of America", "Canada", "Mexico", "Brazil|Brasil", "Argentina", "Japan", "China", "India", "Australia", "Russia", "South Korea|Korea",
+    "Netherlands|Holland|The Netherlands", "Belgium", "Switzerland", "Austria", "Portugal", "Greece", "Turkey|Türkiye", "Egypt", "South Africa", "Sweden", "Norway", "Denmark", "Finland",
+    "Iceland", "Poland", "Czech Republic|Czechia", "Hungary", "Thailand", "Vietnam", "Indonesia", "Malaysia", "Singapore", "Philippines|The Philippines", "New Zealand", "Saudi Arabia",
+    "United Arab Emirates|UAE", "Israel", "Morocco", "Kenya", "Nigeria", "Peru", "Chile", "Colombia", "Cuba", "Jamaica",
+    "Afghanistan", "Albania", "Algeria", "Andorra", "Angola", "Antigua and Barbuda", "Armenia", "Azerbaijan", "Bahamas|The Bahamas", "Bahrain", "Bangladesh", "Barbados", "Belarus",
+    "Belize", "Benin", "Bhutan", "Bolivia", "Bosnia and Herzegovina|Bosnia", "Botswana", "Brunei", "Bulgaria", "Burkina Faso", "Burundi", "Cambodia", "Cameroon", "Cape Verde|Cabo Verde",
+    "Central African Republic", "Chad", "Comoros", "Costa Rica", "Croatia", "Cyprus", "Democratic Republic of the Congo|DR Congo|DRC|Congo Kinshasa", "Djibouti", "Dominica",
+    "Dominican Republic", "Ecuador", "El Salvador", "Equatorial Guinea", "Eritrea", "Estonia", "Eswatini|Swaziland", "Ethiopia", "Fiji", "Gabon", "Gambia|The Gambia", "Georgia", "Ghana",
+    "Grenada", "Guatemala", "Guinea", "Guinea-Bissau", "Guyana", "Haiti", "Honduras", "Iran", "Iraq", "Ivory Coast|Côte d'Ivoire", "Jordan", "Kazakhstan", "Kiribati", "Kosovo", "Kuwait",
+    "Kyrgyzstan", "Laos", "Latvia", "Lebanon", "Lesotho", "Liberia", "Libya", "Liechtenstein", "Lithuania", "Luxembourg", "Madagascar", "Malawi", "Maldives", "Mali", "Malta",
+    "Marshall Islands", "Mauritania", "Mauritius", "Micronesia", "Moldova", "Monaco", "Mongolia", "Montenegro", "Mozambique", "Myanmar|Burma", "Namibia", "Nauru", "Nepal", "Nicaragua",
+    "Niger", "North Korea", "North Macedonia|Macedonia", "Oman", "Pakistan", "Palau", "Palestine", "Panama", "Papua New Guinea", "Paraguay", "Qatar",
+    "Republic of the Congo|Congo|Congo Brazzaville", "Romania", "Rwanda", "Saint Kitts and Nevis|St Kitts and Nevis", "Saint Lucia|St Lucia",
+    "Saint Vincent and the Grenadines|St Vincent", "Samoa", "San Marino", "São Tomé and Príncipe", "Senegal", "Serbia", "Seychelles", "Sierra Leone", "Slovakia", "Slovenia",
+    "Solomon Islands", "Somalia", "South Sudan", "Sri Lanka", "Sudan", "Suriname", "Syria", "Taiwan", "Tajikistan", "Tanzania", "Timor-Leste|East Timor", "Togo", "Tonga",
+    "Trinidad and Tobago", "Tunisia", "Turkmenistan", "Tuvalu", "Uganda", "Ukraine", "Uruguay", "Uzbekistan", "Vanuatu", "Vatican City|The Vatican", "Venezuela", "Yemen", "Zambia", "Zimbabwe",
+  ] },
+  "Name a famous city": { answers: [
+    "Paris", "London", "New York|New York City|NYC", "Tokyo", "Rome", "Los Angeles|LA", "Barcelona", "Berlin", "Sydney", "Dubai", "Venice", "Amsterdam", "Madrid", "Beijing|Peking",
+    "Moscow", "Rio de Janeiro|Rio", "Istanbul", "Cairo", "Hong Kong", "San Francisco", "Chicago", "Las Vegas|Vegas", "Miami", "Washington, D.C.|Washington DC|Washington|DC", "Boston",
+    "Seattle", "Houston", "Dallas", "Atlanta", "Philadelphia", "New Orleans", "Detroit", "Nashville", "Denver", "Honolulu", "Orlando", "San Diego", "Austin", "Memphis", "Indianapolis",
+    "Toronto", "Montreal", "Vancouver", "Ottawa", "Quebec City|Quebec", "Mexico City", "Cancún", "Havana", "São Paulo", "Brasília", "Buenos Aires", "Lima", "Bogotá", "Santiago",
+    "Caracas", "Quito", "Montevideo", "Cusco|Cuzco", "Medellín", "Manchester", "Liverpool", "Edinburgh", "Glasgow", "Oxford", "Cambridge", "Dublin", "Marseille", "Lyon", "Nice",
+    "Cannes", "Bordeaux", "Le Mans", "Munich", "Hamburg", "Frankfurt", "Cologne", "Stuttgart", "Milan", "Florence", "Naples", "Turin", "Bologna", "Pisa", "Verona", "Seville",
+    "Valencia", "Pamplona", "Lisbon", "Porto", "Rotterdam", "Brussels", "Antwerp", "Bruges", "Zurich", "Geneva", "Vienna", "Salzburg", "Prague", "Budapest", "Warsaw", "Kraków",
+    "Athens", "Ankara", "Saint Petersburg|St Petersburg", "Kyiv|Kiev", "Stockholm", "Oslo", "Copenhagen", "Helsinki", "Reykjavik", "Bucharest", "Belgrade", "Zagreb", "Dubrovnik",
+    "Sofia", "Monte Carlo", "Alexandria", "Marrakech|Marrakesh", "Casablanca", "Tunis", "Lagos", "Nairobi", "Addis Ababa", "Accra", "Dakar", "Johannesburg", "Cape Town", "Kinshasa",
+    "Timbuktu", "Abu Dhabi", "Doha", "Riyadh", "Mecca", "Jerusalem", "Tel Aviv", "Beirut", "Baghdad", "Tehran", "Damascus", "Amman", "Kabul", "Karachi", "Lahore", "Islamabad",
+    "Mumbai|Bombay", "Delhi|New Delhi", "Bangalore|Bengaluru", "Kolkata|Calcutta", "Chennai|Madras", "Agra", "Dhaka", "Kathmandu", "Colombo", "Lhasa", "Bangkok", "Hanoi",
+    "Ho Chi Minh City|Saigon", "Kuala Lumpur", "Jakarta", "Manila", "Phnom Penh", "Shanghai", "Macau", "Shenzhen", "Guangzhou|Canton", "Chengdu", "Xi'an|Xian", "Taipei", "Seoul",
+    "Busan", "Pyongyang", "Kyoto", "Osaka", "Hiroshima", "Nagasaki", "Yokohama", "Melbourne", "Brisbane", "Perth", "Canberra", "Auckland", "Wellington",
+  ] },
+  "Name a famous landmark": { answers: [
+    "Eiffel Tower", "Statue of Liberty", "Great Wall of China|Great Wall|The Great Wall", "Taj Mahal", "Colosseum|Coliseum|The Colosseum", "Big Ben|Elizabeth Tower",
+    "Pyramids of Giza|Great Pyramid of Giza|The Pyramids|Great Pyramid|Pyramids", "Machu Picchu", "Sydney Opera House", "Christ the Redeemer|Cristo Redentor", "Stonehenge",
+    "Leaning Tower of Pisa|Tower of Pisa", "Golden Gate Bridge", "Empire State Building", "Burj Khalifa", "Mount Everest|Everest", "Grand Canyon", "Niagara Falls",
+    "Louvre|The Louvre|Louvre Museum", "Notre-Dame|Notre Dame Cathedral|Notre-Dame de Paris", "Arc de Triomphe", "Palace of Versailles|Versailles", "Mont Saint-Michel|Mont St Michel",
+    "Champs-Élysées", "Moulin Rouge", "Sacré-Cœur|Sacre Coeur", "Tower Bridge", "Tower of London", "Buckingham Palace", "London Eye", "Westminster Abbey", "Trafalgar Square",
+    "Windsor Castle", "Wembley Stadium|Wembley", "Wimbledon|All England Club", "Old Trafford", "Edinburgh Castle", "Loch Ness", "Hadrian's Wall", "Giant's Causeway", "Cliffs of Moher",
+    "Trevi Fountain", "Pantheon|The Pantheon", "Roman Forum", "Spanish Steps", "St. Peter's Basilica|Saint Peter's Basilica|St Peters", "Sistine Chapel", "Pompeii",
+    "Mount Vesuvius|Vesuvius", "Mount Etna|Etna", "Rialto Bridge", "Grand Canal", "Bridge of Sighs", "St Mark's Square|Piazza San Marco", "Florence Cathedral|Duomo|Il Duomo", "La Scala",
+    "Lake Como", "Amalfi Coast", "Monza Circuit|Monza", "Sagrada Família|La Sagrada Familia", "Alhambra|The Alhambra", "Park Güell", "Camp Nou", "Rock of Gibraltar|Gibraltar",
+    "Belém Tower", "Brandenburg Gate", "Berlin Wall", "Reichstag", "Checkpoint Charlie", "Neuschwanstein Castle|Neuschwanstein", "Cologne Cathedral", "Nürburgring", "Matterhorn",
+    "Schönbrunn Palace", "Prague Castle", "Charles Bridge", "Auschwitz", "Atomium", "Manneken Pis", "Anne Frank House", "Rijksmuseum", "Little Mermaid|The Little Mermaid",
+    "Tivoli Gardens", "Blue Lagoon", "Acropolis|The Acropolis", "Parthenon|The Parthenon", "Hagia Sophia", "Blue Mosque", "Cappadocia", "Kremlin|The Kremlin", "Red Square",
+    "St. Basil's Cathedral|Saint Basil's Cathedral", "Times Square", "Central Park", "Brooklyn Bridge", "Rockefeller Center", "One World Trade Center|Freedom Tower", "Wall Street",
+    "Broadway", "Madison Square Garden", "Hollywood Sign", "Hollywood Walk of Fame", "Disneyland", "Walt Disney World|Disney World", "White House|The White House", "Lincoln Memorial",
+    "Washington Monument", "Mount Rushmore", "Yellowstone|Yellowstone National Park", "Space Needle", "Gateway Arch", "Alcatraz", "Hoover Dam", "Las Vegas Strip|The Strip",
+    "Pearl Harbor", "CN Tower", "Chichén Itzá", "Teotihuacán", "Panama Canal", "Sugarloaf Mountain", "Copacabana|Copacabana Beach", "Maracanã|Maracana Stadium", "Iguazu Falls",
+    "Angel Falls", "Amazon Rainforest|The Amazon", "Galápagos Islands|Galapagos", "Easter Island|Moai|Rapa Nui", "Great Sphinx|Sphinx|The Sphinx", "Valley of the Kings", "Abu Simbel",
+    "Suez Canal", "Mount Sinai", "Victoria Falls", "Table Mountain", "Robben Island", "Kruger National Park", "Mount Kilimanjaro|Kilimanjaro", "Serengeti",
+    "Sahara Desert|Sahara|The Sahara", "Petra", "Dead Sea", "Western Wall|Wailing Wall", "Dome of the Rock", "Kaaba|The Kaaba", "Burj Al Arab", "Palm Jumeirah",
+    "Sheikh Zayed Mosque", "Red Fort", "Golden Temple", "Gateway of India", "Forbidden City", "Terracotta Army|Terracotta Warriors", "Tiananmen Square", "Potala Palace",
+    "Oriental Pearl Tower", "Victoria Harbour", "Mount Fuji|Fuji|Fujiyama", "Tokyo Tower", "Tokyo Skytree", "Shibuya Crossing", "Fushimi Inari Shrine|Fushimi Inari", "Himeji Castle",
+    "Angkor Wat", "Borobudur", "Petronas Towers|Petronas Twin Towers", "Marina Bay Sands", "Merlion", "Ha Long Bay|Halong Bay", "Grand Palace", "Sydney Harbour Bridge",
+    "Uluru|Ayers Rock", "Great Barrier Reef", "Bondi Beach",
+  ] },
+  "Name a famous food or drink": { answers: [
+    "Pizza", "Sushi", "Hamburger|Burger|Cheeseburger", "Pasta", "Taco|Tacos", "Croissant", "Curry", "Fish and Chips", "Paella", "Ramen", "Hot Dog", "Baguette", "Champagne", "Beer",
+    "Spaghetti|Spaghetti Bolognese", "Lasagna|Lasagne", "Risotto", "Carbonara|Spaghetti Carbonara", "Tiramisu", "Gelato", "Ravioli", "Gnocchi", "Bruschetta", "Focaccia", "Minestrone",
+    "Parmesan|Parmigiano Reggiano|Parmigiano", "Mozzarella", "Prosciutto", "Panettone", "Cannoli", "Espresso", "Cappuccino", "Crêpe|Crepes", "Macaron|Macarons", "Ratatouille",
+    "Quiche|Quiche Lorraine", "Escargot|Snails", "Coq au Vin", "Bouillabaisse", "Crème Brûlée", "Soufflé", "Foie Gras", "French Onion Soup|Onion Soup", "Camembert", "Brie", "Fondue",
+    "Raclette", "Chocolate", "Tapas", "Gazpacho", "Churros", "Jamón Ibérico|Jamon", "Spanish Omelette|Tortilla Española", "Sangria", "Pastel de Nata|Portuguese Custard Tart",
+    "Full English Breakfast|English Breakfast|Full English", "Shepherd's Pie", "Roast Beef|Sunday Roast", "Yorkshire Pudding", "Scones|Scone", "Haggis", "Cornish Pasty",
+    "Tea|Afternoon Tea", "Irish Stew", "Guinness", "Whisky|Scotch|Scotch Whisky|Whiskey", "Bratwurst", "Sauerkraut", "Pretzel|Brezel", "Schnitzel|Wiener Schnitzel", "Currywurst",
+    "Black Forest Cake|Black Forest Gateau", "Apple Strudel|Strudel|Apfelstrudel", "Sachertorte", "Belgian Waffles|Waffles|Waffle", "French Fries|Fries|Chips|Frites",
+    "Moules-Frites|Mussels", "Stroopwafel", "Gouda", "Swedish Meatballs|Meatballs", "Smørrebrød", "Pierogi", "Goulash", "Borscht", "Caviar", "Beef Stroganoff|Stroganoff", "Vodka",
+    "Moussaka", "Souvlaki", "Gyros|Gyro", "Feta", "Greek Salad", "Tzatziki", "Baklava", "Kebab|Doner Kebab|Shish Kebab", "Turkish Delight|Lokum", "Hummus", "Falafel", "Shawarma",
+    "Tabbouleh", "Pita|Pita Bread", "Couscous", "Tagine|Tajine", "Jollof Rice|Jollof", "Injera", "Biltong", "Bobotie", "Chicken Tikka Masala|Tikka Masala", "Butter Chicken", "Biryani",
+    "Naan", "Samosa", "Tandoori Chicken", "Dal|Daal|Dhal", "Dosa|Masala Dosa", "Chai|Masala Chai", "Sashimi", "Tempura", "Udon", "Miso Soup", "Teriyaki",
+    "Wagyu|Wagyu Beef|Kobe Beef", "Mochi", "Sake", "Matcha", "Okonomiyaki", "Takoyaki", "Onigiri", "Kimchi", "Bibimbap", "Korean BBQ|Bulgogi|Korean Barbecue", "Tteokbokki", "Dim Sum",
+    "Peking Duck|Beijing Duck", "Dumplings|Jiaozi", "Fried Rice", "Chow Mein", "Kung Pao Chicken", "Hot Pot|Hotpot", "Spring Rolls|Spring Roll", "Mapo Tofu", "Wonton|Wonton Soup",
+    "Bubble Tea|Boba", "Pho", "Banh Mi", "Pad Thai", "Tom Yum|Tom Yum Soup", "Green Curry|Thai Green Curry", "Mango Sticky Rice", "Satay", "Nasi Goreng", "Rendang", "Laksa",
+    "Hainanese Chicken Rice|Chicken Rice", "Adobo|Chicken Adobo", "Barbecue|BBQ|Barbecue Ribs", "Fried Chicken", "Apple Pie", "Mac and Cheese|Macaroni and Cheese",
+    "Buffalo Wings|Chicken Wings", "Bagel", "Cheesecake|New York Cheesecake", "Clam Chowder", "Philly Cheesesteak|Cheesesteak", "Deep Dish Pizza|Chicago Deep Dish", "Gumbo",
+    "Jambalaya", "Pancakes", "Donut|Doughnut", "Brownie", "Chocolate Chip Cookie|Cookies", "Peanut Butter and Jelly|PB&J", "Roast Turkey|Thanksgiving Turkey", "Lobster Roll|Lobster",
+    "Coca-Cola|Coke", "Bourbon", "Poutine", "Maple Syrup", "Burrito", "Guacamole", "Nachos", "Quesadilla", "Enchiladas|Enchilada", "Tamales|Tamale", "Mole", "Tequila", "Margarita",
+    "Ceviche", "Empanadas|Empanada", "Asado", "Chimichurri", "Dulce de Leche", "Feijoada", "Churrasco", "Caipirinha", "Arepas|Arepa", "Jerk Chicken", "Cuban Sandwich|Cubano", "Rum",
+    "Pavlova", "Vegemite", "Meat Pie", "Lamington",
+  ] },
+  "Name a sport": { answers: [
+    "Football|Soccer|Association Football", "Basketball", "Tennis", "Baseball", "Cricket", "Golf", "American Football|Gridiron|NFL", "Rugby|Rugby Union|Rugby League",
+    "Ice Hockey|Hockey", "Formula 1|F1|Formula One", "Boxing", "Swimming", "Cycling|Road Cycling", "Athletics|Track and Field|Running", "Volleyball", "Table Tennis|Ping Pong",
+    "Badminton", "Gymnastics", "Skiing|Alpine Skiing", "Surfing", "Sumo|Sumo Wrestling", "Judo", "Karate", "Taekwondo", "Kung Fu|Wushu", "Muay Thai|Thai Boxing",
+    "Mixed Martial Arts|MMA|UFC", "Wrestling", "Fencing", "Archery", "Field Hockey", "Beach Volleyball", "Squash", "Diving", "Water Polo", "Sailing", "Rowing", "Canoeing|Kayaking",
+    "Marathon|Marathon Running", "Weightlifting", "Mountain Biking", "BMX", "Skateboarding", "Snowboarding", "Ski Jumping", "Cross-Country Skiing", "Biathlon",
+    "Figure Skating|Ice Skating", "Speed Skating", "Curling", "Bobsleigh|Bobsled", "Luge", "Skeleton", "MotoGP|Motorcycle Racing", "NASCAR|Stock Car Racing", "Rallying|Rally", "IndyCar",
+    "Motocross", "Drag Racing", "Karting|Go-Karting", "Horse Racing", "Polo", "Show Jumping|Equestrian", "Rodeo", "Bullfighting", "Handball", "Netball", "Lacrosse", "Softball",
+    "Hurling", "Gaelic Football", "Australian Rules Football|Aussie Rules|AFL", "Kabaddi", "Sepak Takraw", "Pelota|Basque Pelota|Jai Alai", "Pétanque|Boules",
+    "Bowling|Ten-Pin Bowling", "Darts", "Snooker", "Pool|Billiards", "Chess", "Triathlon", "Pentathlon|Modern Pentathlon", "Decathlon", "Pole Vault", "Javelin",
+    "Climbing|Rock Climbing|Sport Climbing", "Capoeira", "Kendo", "Jiu-Jitsu|Brazilian Jiu-Jitsu|BJJ", "Kickboxing", "Pickleball", "Padel", "Ultimate Frisbee|Ultimate", "Dodgeball",
+    "Esports", "Tug of War", "Highland Games|Caber Toss", "Dragon Boat Racing", "Camel Racing", "Falconry", "Fishing|Angling",
+  ] },
+  "Name a car maker": { answers: [
+    "Toyota", "Ford", "BMW", "Mercedes-Benz|Mercedes|Benz", "Ferrari", "Tesla", "Honda", "Volkswagen|VW", "Porsche", "Audi", "Lamborghini", "Chevrolet|Chevy", "Nissan", "Hyundai",
+    "Kia", "Mazda", "Subaru", "Mitsubishi", "Suzuki", "Lexus", "Infiniti", "Acura", "Daihatsu", "Isuzu", "Dodge", "Jeep", "Chrysler", "Cadillac", "Buick", "GMC", "Lincoln", "Rivian",
+    "Lucid", "Ram", "Pontiac", "Hummer", "DeLorean", "General Motors|GM", "Opel", "Smart", "Maybach", "Maserati", "Alfa Romeo", "Fiat", "Lancia", "Pagani", "Bugatti", "Renault",
+    "Peugeot", "Citroën", "Alpine", "Rolls-Royce|Rolls Royce", "Bentley", "Aston Martin", "Jaguar", "Land Rover|Range Rover", "Mini|Mini Cooper", "McLaren", "Lotus", "Vauxhall", "MG",
+    "Volvo", "Saab", "Koenigsegg", "Polestar", "Škoda", "Dacia", "SEAT", "Genesis", "BYD", "Geely", "Nio", "Tata|Tata Motors", "Mahindra", "Lada", "Holden",
+  ] },
   "Name a Formula 1 driver": { surnames: true, answers: [
     "Lewis Hamilton", "Max Verstappen", "Michael Schumacher", "Ayrton Senna", "Sebastian Vettel|Seb Vettel", "Fernando Alonso", "Charles Leclerc", "Lando Norris",
     "Kimi Räikkönen|Kimi", "Niki Lauda", "Alain Prost", "Nico Rosberg", "Jenson Button", "Daniel Ricciardo|Danny Ric", "Carlos Sainz|Carlos Sainz Jr.", "George Russell",
@@ -579,7 +685,11 @@ function matchAnswer(index, input) {
 // Only questions that have an answer bank can be asked.
 const PLAYABLE = {};
 for (const [cat, qs] of Object.entries(QUESTION_BANK)) { const ok = qs.filter(q => ANSWER_BANK[q]); if (ok.length) PLAYABLE[cat] = ok; }
-const questions = pickQuestions(PLAYABLE, QUESTIONS_PER_GAME, QUESTION_SEED);
+const catOf = q => (Object.entries(PLAYABLE).find(([, qs]) => qs.includes(q)) || [""])[0];
+const demo = (DEMO_QUESTIONS || []).filter(q => ANSWER_BANK[q]).map(q => ({ cat: catOf(q), q }));
+const questions = demo.length ? demo : pickQuestions(PLAYABLE, QUESTIONS_PER_GAME, QUESTION_SEED);
+// A saved game is only restored if it was played with this same set of questions.
+const GAME_SET = questions.map(x => x.q).join("|");
 const indexes = new Map();
 function indexFor(q) { if (!indexes.has(q)) indexes.set(q, buildIndex(ANSWER_BANK[q])); return indexes.get(q); }
 let lastNote = "";              // what happened to the previous question
@@ -634,7 +744,7 @@ async function pool(items, n, fn) {
 
 /* ================= Per-browser storage (a convenience; the shared cache is the record) ================= */
 function saveGame() {
-  try { localStorage.setItem("tcj.game", JSON.stringify({ seed: QUESTION_SEED, phase: phase === "scoring" ? "arrange" : phase, tiles: tiles.map(t => ({ label: t.label, cat: t.cat, q: t.q })) })); } catch (e) {}
+  try { localStorage.setItem("tcj.game", JSON.stringify({ seed: GAME_SET, phase: phase === "scoring" ? "arrange" : phase, tiles: tiles.map(t => ({ label: t.label, cat: t.cat, q: t.q })) })); } catch (e) {}
 }
 function saveLocal() {
   try {
@@ -654,7 +764,7 @@ function loadLocal() {
   // A reload after the questions keeps the tiles, with the loop locked as it was.
   try {
     const g = JSON.parse(localStorage.getItem("tcj.game") || "null");
-    if (g && g.seed === QUESTION_SEED && Array.isArray(g.tiles) && (g.phase === "arrange" || g.phase === "result")) {
+    if (g && g.seed === GAME_SET && Array.isArray(g.tiles) && (g.phase === "arrange" || g.phase === "result")) {
       const seen = new Set();
       for (const t of g.tiles.slice(0, QUESTIONS_PER_GAME)) {
         if (!t || typeof t.label !== "string") continue;
@@ -788,7 +898,8 @@ function precompute() {
   const todo = pairsNow().filter(p => !entries.has(p.key) && !inflight.has(p.key) && !bgTried.has(p.key));
   if (!todo.length) return;
   if (!canJudge() || bgOff) { loadBuckets(todo.map(p => slot(p.key).bucket)); return; }
-  if (activeJobs >= 2) return;
+  // The scoring proxy judges requests side by side, so every answer's pairs can start at once.
+  if (activeJobs >= (REMOTE ? 6 : 2)) return;
   for (const p of todo) bgTried.add(p.key);
   judgePairs(todo).then(() => {
     if (lastJudgeError) { bgOff = true; return; }

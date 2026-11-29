@@ -69,8 +69,24 @@ function describe(out) {
 }
 
 export function createJudge(env) {
-  /** pairs: [{a, b}] of bank spellings. Resolves with [{a, b, band, score, reason}]. */
+  /**
+   * pairs: [{a, b}] of bank spellings. Resolves with [{a, b, band, score, reason}].
+   * The model takes a few seconds per pair, so the pairs are split into small groups that are
+   * judged at the same time. Smaller groups are quicker but spend more of the daily allowance,
+   * because every call carries the full rules.
+   */
   return async function judge(pairs) {
+    const size = Math.max(1, Number(env.JUDGE_PAIRS_PER_CALL || 0) || 1);
+    const groups = [];
+    for (let i = 0; i < pairs.length; i += size) groups.push(pairs.slice(i, i + size));
+    const settled = await Promise.allSettled(groups.map(judgeGroup));
+    const results = settled.flatMap(r => (r.status === "fulfilled" ? r.value : []));
+    // Whatever was judged is kept; the call only fails when nothing came back.
+    if (!results.length) throw settled.find(r => r.status === "rejected").reason;
+    return results;
+  };
+
+  async function judgeGroup(pairs) {
     if (!env.AI) { console.error("The AI binding is missing from wrangler.toml"); throw new JudgeError("proxy_misconfigured", 500); }
     // Each tile goes with the kind of thing it is, so "Phoenix" is read as the creature, not the city.
     const kind = name => TILE_KINDS.get(normTile(name)) || "unknown";
@@ -110,5 +126,5 @@ export function createJudge(env) {
     const failure = new JudgeError(lastError, 502);
     failure.detail = detail;
     throw failure;
-  };
+  }
 }
