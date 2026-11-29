@@ -1,0 +1,15 @@
+{
+  "name": "tile-connection-judge-proxy",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.169.0"
+  }
+}

@@ -1,0 +1,23 @@
+name = "tile-connection-judge"
+main = "src/index.js"
+compatibility_date = "2026-06-01"
+compatibility_flags = ["nodejs_compat"]
+
+# The shared score cache. Create it with `npx wrangler kv namespace create SCORES`
+# and paste the id it prints here.
+[[kv_namespaces]]
+binding = "SCORES"
+id = "PASTE_KV_NAMESPACE_ID_HERE"
+
+[vars]
+# Sites allowed to call the proxy from a browser, comma separated.
+ALLOWED_ORIGINS = "https://justinthebutton.github.io"
+# Most new pairs judged per day, as a ceiling on the API bill. A game is 15 pairs.
+# Cloudflare's free plan allows about 1,000 cache writes a day, so stay under that unless you upgrade.
+DAILY_NEW_PAIRS = "900"
+# The Claude model that judges.
+JUDGE_MODEL = "claude-opus-5-5"
+# How hard the judge thinks: low, medium or high.
+JUDGE_EFFORT = "low"
+
+# The API key is a secret, not a var: `npx wrangler secret put ANTHROPIC_API_KEY`
