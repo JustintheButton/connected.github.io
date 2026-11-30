@@ -10,7 +10,10 @@ const EXACT = new Set([
   "Wayback Machine", "Internet Archive", "Wikidata", "Wikispecies", "Wikisource", "Wikimedia Commons", "Wiktionary",
   "Wikiquote", "Wikivoyage", "Wikibooks", "Wikinews", "Public domain", "Library of Congress", "ProQuest", "Hugh Chisholm",
   "Encyclopædia Britannica Eleventh Edition", "Encyclopædia Britannica", "Oxford English Dictionary", "Merriam-Webster",
-  "Literal translation", "Tweet (social media)",
+  "Literal translation", "Tweet (social media)", "Google Books", "Google Scholar", "JSTOR", "Project Gutenberg",
+  "LibriVox", "HathiTrust", "Open Library", "WorldCat", "Semantic Scholar", "PubMed", "PubMed Central", "Archive.today",
+  "IMDb", "Discogs", "MusicBrainz", "Find a Grave", "Goodreads", "Internet Speculative Fiction Database",
+  "Internet Broadway Database", "Internet Off-Broadway Database", "Internet Movie Database",
   // Publishers
   "Oxford University Press", "Cambridge University Press", "Routledge", "HarperCollins", "Penguin Books", "Random House",
   "Simon & Schuster", "Springer Science+Business Media", "Elsevier", "Wiley-Blackwell", "John Wiley & Sons",

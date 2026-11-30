@@ -50,14 +50,14 @@ Most pairs in a game have nothing to do with each other, and judging them still 
 
 Links every article of a kind carries are ignored when comparing (`wiki/boilerplate.mjs`): citation identifiers and sources such as ISBN or The New York Times, publishers, and fields every infobox of a kind repeats (a species' taxonomy databases, a city's climate table). Two birds both linking "Bird" are alike, not connected.
 
-"Enough" is a threshold on how much of their links two articles share, weighted toward rarer links and adjusted for article size. Pairs of two easy-mode answers use 0.004, because big everyday articles (countries, cities) share many links by chance; all other pairs use 0.002. On the calibration pairs in `wiki/calibration/` (scores are one person's judgment):
+"Enough" is a threshold on how much of their links two articles share, weighted toward rarer links and adjusted for article size. Pairs of two easy-mode answers use 0.003, because big everyday articles (countries, cities) share many links by chance; all other pairs use 0.002. Measured on 20,000 random pairs of answers to different questions per mode, and on the calibration pairs in `wiki/calibration/` (their scores are one person's judgment):
 
 | Mode | Pairs that still reach the model | Real connections (scored 40+) wrongly ruled out |
 | --- | --- | --- |
-| Easy | 12% | 2 of 65 (Denver / Ice Hockey, Germany / Football) |
-| Hard | 9% | 3 of 50 (Peter Jackson / Troll, Voyager 1 / Jimmy Carter, Dragon / Crew Dragon Demo-2) |
+| Easy | 19% | 1 of 65 (Denver / Ice Hockey) |
+| Hard | 8% | 4 of 50 (Voyager 1 / Jimmy Carter, Peter Jackson / Elf, Peter Jackson / Troll, Dragon / Crew Dragon Demo-2) |
 
-Loose connections (scored 15 to 39) fare worse: 13 of the 22 reach the model, and the rest score 3.
+Loose connections (scored 15 to 39) fare worse: 14 of the 22 reach the model, and the rest score about 5. Lowering the hard threshold to 0.001 would only rescue Peter Jackson / Elf, at 14% of pairs reaching the model; the other three pairs' articles share almost nothing.
 
 The data lives in `worker/linkdata/`, which the proxy serves to itself as static files (the `ASSETS` binding): for each article, a compact "fingerprint" of the links it shares with other answer articles, plus which article each answer maps to. It is built from downloads and is not committed, so build it before deploying (below). Answers with no article, or added after the data was built, are always sent to the model. To turn the filter off, set `LINK_FILTER = "0"` in `worker/wrangler.toml` and redeploy.
 
@@ -67,7 +67,9 @@ To rebuild the link data after changing the answer bank (run from the repository
 node wiki/1-resolve.mjs
 node wiki/2-links.mjs
 node --max-old-space-size=8192 wiki/3-calibrate.mjs
-node --max-old-space-size=8192 wiki/4-assets.mjs 0.004 0.002
+node --max-old-space-size=8192 wiki/4-assets.mjs 0.003 0.002
+node --max-old-space-size=8192 bank/question-links.mjs
+node build.mjs
 node worker/test.mjs
 ```
 
@@ -75,8 +77,9 @@ node worker/test.mjs
 2. Downloads each article's links into `wiki/data/links.ndjson`, which is not committed. It saves as it goes, so it can be stopped and rerun. Wikipedia allows 200 requests a minute to clients whose User-Agent gives contact details (the scripts send this repository's URL), and only 10 a minute otherwise, so the whole bank takes a few hours.
 3. Shows, for a range of thresholds, how many pairs still reach the model, which known connections would be wrongly ruled out, and the scores ruled-out pairs would get. The reference scores it compares against were written before the link data was looked at.
 4. Writes `worker/linkdata/` for the chosen easy and hard thresholds.
+5. Measures how well each pair of questions' answers link, which hard mode uses to deal games, and writes it into `src/game.html`.
 
-Then redeploy the proxy.
+Then build, commit, and redeploy the proxy.
 
 ## Deploying the proxy
 
