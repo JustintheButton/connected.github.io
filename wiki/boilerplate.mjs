@@ -1,7 +1,7 @@
 // Links that say nothing about what an article is about, so two articles sharing them are not
 // connected: citation identifiers and sources, publishers, wiki and archive links, and the fields
 // every infobox of a kind repeats (a species' taxonomy databases, a city's climate table, a
-// company's finances). Two birds both linking "Bird" are alike, which the game does not reward.
+// company's finances). Two birds both linking "Bird" are only the same kind of thing, a loose relation that should not on its own send a pair to the judge.
 // Left out of the shared-link fingerprints (features.mjs); a direct link between two answers'
 // articles still counts whatever its title.
 

@@ -11,11 +11,11 @@ const MODEL = "@cf/openai/gpt-oss-120b";
 // Extra steering for this model, on top of JUDGE_RULES: without it the reasons come back
 // as "no link" and shared themes get scored as if they were real ties.
 const GUIDANCE = `Each pair comes with a_is and b_is, the kind of thing each tile is. Use them to pick the right meaning of a name (Phoenix the mythical creature, not the city; Night the memoir, not the time of day).
-For each pair, recall what each tile actually is, then ask: is there a specific, nameable fact that ties these two together?
+For each pair, recall what each tile actually is, then find the strongest specific relation between them.
 - Only real ties count as defining or strong: a person and the thing they made, drove, wrote, won or belonged to; a product and its maker or home.
 - Do not invent ties. If a person never actually used, made or belonged to the other tile, sharing a field, country or theme is loose at most.
-- Two tiles that are merely the same kind of thing, or both famous, are not connected.
-The reason must be one sentence of 8 to 20 words. Name the specific tie when there is one. When there is none, say what each tile is and that nothing links them. Never answer with just "no link".`;
+- The same narrow kind of thing (two big cats, two Beatles albums) is indirect. The same broad kind (two animals, two cities), a shared trait such as a color, or a word shared by the names is loose. Both being famous is no relation.
+The reason must be one sentence of 8 to 20 words. Name the specific relation when there is one. When there is none, say what each tile is and that nothing relates them. Never answer with just "no link".`;
 
 const RESULT_SCHEMA = {
   type: "object",

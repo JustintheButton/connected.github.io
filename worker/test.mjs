@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { handle as handleWith, JudgeError } from "./src/handler.js";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { makeLinkFilter, encodeFingerprint, encodeShard, decodeFingerprint, compare, partialScore, shardOfKey, NO_LINK_REASON } from "./src/linkfilter.js";
-import { TILES } from "./src/generated.js";
+import { TILES, JUDGE_VERSION } from "./src/generated.js";
 
 // Most checks judge every pair; the link filter has its own checks at the end.
 const handle = (request, env, judge, links = null) => handleWith(request, env, judge, links);
@@ -36,7 +36,7 @@ assert.equal(res.status, 200);
 assert.equal(res.headers.get("Access-Control-Allow-Origin"), ORIGIN);
 assert.deepEqual(body.results, [{ a: "Ayrton Senna", b: "Ferrari F40", band: "70-89", score: 89, reason: "Stand-in reason.", cached: false }]);
 assert.deepEqual(calls, [[{ a: "Ayrton Senna", b: "Ferrari F40" }]]);
-assert.ok(env.store.has("v1.1:ayrton senna|ferrari f40"));
+assert.ok(env.store.has("v" + JUDGE_VERSION + ".1:ayrton senna|ferrari f40"));
 
 // Asking again, in the other order, is served from the cache without calling the judge.
 res = await handle(post([{ a: "Ayrton Senna", b: "Ferrari F40" }, { a: "Ferrari F40", b: "Ayrton Senna" }]), env, judge);
@@ -112,7 +112,7 @@ const dl = await fixture.check("lego", "dragon");
 assert.equal(dl.related, false);
 assert.equal(dl.score, partialScore(0.001 / 0.002, 1));
 assert.equal(dl.score, 7);
-assert.equal(dl.reason, "Barely connected: both Wikipedia articles mention Toy.");
+assert.equal(dl.reason, "Barely related: both Wikipedia articles mention Toy.");
 const fl = await fixture.check("ferrari f40", "lego");
 assert.deepEqual([fl.related, fl.score, fl.reason], [false, 0, NO_LINK_REASON]);
 assert.equal(await fixture.check("dragon", "tuscany"), null); // no data: always judged
@@ -129,11 +129,11 @@ body = await res.json();
 assert.equal(res.status, 200);
 assert.deepEqual(calls, [[{ a: "Ayrton Senna", b: "Ferrari F40" }]]);
 const got = new Map(body.results.map(r => [r.a + "|" + r.b, r]));
-assert.deepEqual(got.get("Dragon|Lego"), { a: "Dragon", b: "Lego", band: "0-14", score: 7, reason: "Barely connected: both Wikipedia articles mention Toy.", cached: false, filtered: true });
+assert.deepEqual(got.get("Dragon|Lego"), { a: "Dragon", b: "Lego", band: "0-14", score: 7, reason: "Barely related: both Wikipedia articles mention Toy.", cached: false, filtered: true });
 assert.equal(got.get("Ferrari F40|Lego").filtered, true);
 assert.equal(got.get("Ferrari F40|Lego").score, 0);
 assert.equal(got.get("Ayrton Senna|Ferrari F40").filtered, undefined);
-assert.deepEqual([...env.store.keys()].filter(k => !k.startsWith("spend:")), ["v1.1:ayrton senna|ferrari f40"]);
+assert.deepEqual([...env.store.keys()].filter(k => !k.startsWith("spend:")), ["v" + JUDGE_VERSION + ".1:ayrton senna|ferrari f40"]);
 
 // LINK_FILTER = "0" in the environment judges everything.
 calls = [];

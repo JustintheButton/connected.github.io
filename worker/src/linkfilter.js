@@ -13,7 +13,7 @@
 //   dict/<n>.json      titles of shared-link ids n*dictSize .. n*dictSize+dictSize-1
 // This file is also imported by the build script, so both sides share the encoding.
 
-export const NO_LINK_REASON = "No real connection: their Wikipedia articles don't link to each other or share any links.";
+export const NO_LINK_REASON = "Not related: their Wikipedia articles don't link to each other or share any links.";
 
 // Score for a pair below the threshold. `ratio` is overlap / threshold, from 0 up to (not
 // including) 1. A pair sharing nothing scores 0; the closest misses score 14, just under the
@@ -27,7 +27,7 @@ export function partialScore(ratio, shared) {
 export function partialReason(score, titles) {
   if (!titles.length) return NO_LINK_REASON;
   const via = titles.length > 1 ? titles[0] + " and " + titles[1] : titles[0];
-  return (score >= 8 ? "Only a distant link, through " : "Barely connected: both Wikipedia articles mention ") + via + ".";
+  return (score >= 8 ? "Only a distant link, through " : "Barely related: both Wikipedia articles mention ") + via + ".";
 }
 
 // Which ans/<n>.json holds a key (FNV-1a over UTF-16 code units).

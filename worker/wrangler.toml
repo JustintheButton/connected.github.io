@@ -19,7 +19,7 @@ DAILY_NEW_PAIRS = "900"
 # is about three times quicker but made up facts in testing.
 JUDGE_MODEL = "@cf/openai/gpt-oss-120b"
 # Raise this when the model or the judge's instructions change, so cached scores are redone.
-CACHE_VERSION = "3"
+CACHE_VERSION = "4"
 # Pairs sent to the model per call. Calls run at the same time, so smaller is quicker,
 # but each call repeats the rules and so uses more of the free allowance.
 JUDGE_PAIRS_PER_CALL = "1"

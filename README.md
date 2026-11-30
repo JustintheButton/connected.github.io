@@ -1,4 +1,4 @@
-# Tile Connection Judge
+# Relatable
 
 A three-phase browser game.
 
@@ -6,7 +6,7 @@ There are two modes. **Easy** asks the same six everyday questions every game, a
 
 1. **Answer.** Six questions, one at a time, 20 seconds each. Answers must be in the question's answer bank: close misspellings are corrected, anything else is refused.
 2. **Arrange.** Drag the six answer tiles into a loop, 30 seconds.
-3. **Score.** Every pair of neighbors in the loop is scored 0 to 100 for how strongly the two are *connected*, with a one-line reason. The game score is the sum of the six links.
+3. **Score.** Every pair of neighbors in the loop is scored 0 to 100 for how strongly the two are *related*, in any way: a shared history, place or theme, the same kind of thing, a shared trait, or a word their names share. Each link gets a one-line reason. Names that share a word ("Goodnight Moon" and "Moonlight", "Golden Gate Bridge" and "Cambridge") always score at least a loose link (`WORDPLAY_SCORE` in `src/game.html`). The game score is the sum of the six links' points.
 
 Play: https://justinthebutton.github.io/connected.github.io/
 
@@ -48,7 +48,7 @@ A question is only dealt when it has an answer list. The lists come from three p
 
 Most pairs in a game have nothing to do with each other, and judging them still costs model calls. So before calling the model, the proxy compares the two answers' Wikipedia articles. A pair is sent to the model only if one article links to the other, or the two link to enough of the same less common articles. Every other pair is scored straight away, without using the cache or the daily allowance: from 0 (their articles share no links) up to 14 for near misses, in proportion to how much they share, with a reason naming the rarest articles both link to ("Barely connected: both Wikipedia articles mention Oktoberfest.").
 
-Links every article of a kind carries are ignored when comparing (`wiki/boilerplate.mjs`): citation identifiers and sources such as ISBN or The New York Times, publishers, and fields every infobox of a kind repeats (a species' taxonomy databases, a city's climate table). Two birds both linking "Bird" are alike, not connected.
+Links every article of a kind carries are ignored when comparing (`wiki/boilerplate.mjs`): citation identifiers and sources such as ISBN or The New York Times, publishers, and fields every infobox of a kind repeats (a species' taxonomy databases, a city's climate table). Two birds both linking "Bird" are only the same kind of thing, a loose relation, so that link alone should not send a pair to the judge.
 
 "Enough" is a threshold on how much of their links two articles share, weighted toward rarer links and adjusted for article size. Pairs of two easy-mode answers use 0.003, because big everyday articles (countries, cities) share many links by chance; all other pairs use 0.002. Measured on 20,000 random pairs of answers to different questions per mode, and on the calibration pairs in `wiki/calibration/` (their scores are one person's judgment):
 

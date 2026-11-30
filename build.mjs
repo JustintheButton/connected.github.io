@@ -61,7 +61,7 @@ const page = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Answer six timed questions, arrange your answers into a loop, and get every link scored for how connected the two answers are.">
+<meta name="description" content="Answer six timed questions, arrange your answers into a loop, and get every link scored for how related the two answers are.">
 <style>body{margin:0}img{max-width:100%}</style>
 ${src.slice(0, split).trim()}
 </head>
