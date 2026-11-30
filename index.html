@@ -215,6 +215,7 @@ details > summary::-webkit-details-marker { display: none; }
 details > summary::before { content: "+"; width: 1ch; color: var(--muted); font-weight: 500; }
 details[open] > summary::before { content: "\2212"; }
 .result-more { border-top: 1px solid var(--line); padding-top: 14px; }
+.result-more .ring { margin-block: 20px 8px; }
 details p { margin-top: 10px; color: var(--muted); overflow-wrap: anywhere; }
 pre {
   margin: 12px 0 0; padding: 14px; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere;
@@ -1744,13 +1745,15 @@ function stepTile(norm, dir) {
   [tiles[i], tiles[j]] = [tiles[j], tiles[i]];
   layoutRing(); saveGame();
 }
-function buildRing(movable, links) {
-  const n = tiles.length;
-  const ring = el("div", { class: "ring", id: "ring" });
+// The loop drawn as a ring. `order` is the tiles around it; only the player's own loop (the global
+// tiles) gets the "ring" id that dragging and layoutRing look for.
+function buildRing(movable, links, order = tiles) {
+  const n = order.length;
+  const ring = el("div", { class: "ring", id: order === tiles ? "ring" : null });
   const svg = document.createElementNS(SVGNS, "svg");
   svg.setAttribute("viewBox", "0 0 100 100"); svg.setAttribute("preserveAspectRatio", "none"); svg.setAttribute("aria-hidden", "true");
   const poly = document.createElementNS(SVGNS, "polygon");
-  poly.setAttribute("points", tiles.map((_, i) => { const p = slotPos(i, n); return p.x.toFixed(2) + "," + p.y.toFixed(2); }).join(" "));
+  poly.setAttribute("points", order.map((_, i) => { const p = slotPos(i, n); return p.x.toFixed(2) + "," + p.y.toFixed(2); }).join(" "));
   svg.append(poly);
   if (links) for (const l of links) {
     const p = slotPos(l.i, n), q = slotPos(l.j, n), line = document.createElementNS(SVGNS, "line");
@@ -1759,7 +1762,7 @@ function buildRing(movable, links) {
     svg.append(line);
   }
   ring.append(svg);
-  tiles.forEach((t, i) => {
+  order.forEach((t, i) => {
     const p = slotPos(i, n);
     const node = el("div", { class: "rtile" + (movable ? " movable" : ""), "data-norm": t.norm, "data-f": "t:" + t.norm, title: t.label + " \u2014 " + t.q, tabindex: movable ? "0" : null, role: movable ? "button" : null, text: t.label });
     node.style.left = p.x + "%"; node.style.top = p.y + "%";
@@ -1875,12 +1878,9 @@ function renderArrange(stage) {
       el("p", { class: "status" + (statusWarn ? " warn" : ""), role: "status", text: statusMsg })));
 }
 
-function renderResult(stage) {
-  const n = tiles.length;
-  const links = loopLinks(n).map(([i, j]) => ({ i, j, a: tiles[i], b: tiles[j], e: entryOf(tiles[i], tiles[j]) }));
-  const total = links.reduce((sum, l) => sum + points(l.e.s), 0), max = links.length * 100;
-  const best = bestLoop(n, (i, j) => points(entryOf(tiles[i], tiles[j]).s));
-
+// The links of a loop through `order`, in order around it.
+const linksOf = order => loopLinks(order.length).map(([i, j]) => ({ i, j, a: order[i], b: order[j], e: entryOf(order[i], order[j]) }));
+function linkList(links) {
   const list = el("ol", { class: "links" });
   for (const l of links) {
     const band = bandOf(l.e.s);
@@ -1891,6 +1891,17 @@ function renderResult(stage) {
         el("span", { class: "band", text: band.name }),
         el("span", { class: "reason", text: l.e.r || "No reason given." }))));
   }
+  return list;
+}
+
+function renderResult(stage) {
+  const n = tiles.length;
+  const links = linksOf(tiles);
+  const total = links.reduce((sum, l) => sum + points(l.e.s), 0), max = links.length * 100;
+  const best = bestLoop(n, (i, j) => points(entryOf(tiles[i], tiles[j]).s));
+  const list = linkList(links);
+  // The best loop starts from the same tile as the player's, at the top of its ring, so the two can be compared.
+  const bestOrder = best.order.map(i => tiles[i]), bestLinks = linksOf(bestOrder);
 
   // On the website, a hard game's result carries a link that deals the same questions.
   const sameSet = REMOTE && mode === "hard" && /^https?:$/.test(location.protocol) ? "\nSame questions: " + location.origin + location.pathname + "?seed=" + hardSeed : "";
@@ -1925,7 +1936,11 @@ function renderResult(stage) {
     list,
     el("div", { class: "row" }, copyBtn, startButton("Play again", "again"), startButton(mode === "hard" ? "Try easy" : "Try hard", "switch", mode === "hard" ? "easy" : "hard", true)),
     out,
-    el("details", { class: "result-more" }, el("summary", { text: "Best possible loop (" + best.total + ")" }), el("p", { text: best.order.map(i => tiles[i].label).join(" \u2192 ") + (n > 2 ? " \u2192 back to " + tiles[best.order[0]].label : "") })),
+    total < best.total ? el("details", { class: "result-more", open: true },
+      el("summary", { text: "Best possible loop: " + best.total }),
+      el("p", { text: "The same tiles in the order that scores most, starting from the same tile as yours." }),
+      buildRing(false, bestLinks, bestOrder),
+      linkList(bestLinks)) : null,
     el("details", { class: "result-more" }, el("summary", { text: "All " + plural(n * (n - 1) / 2, "pair") }), el("div", { class: "matrix-scroll" }, table)));
 }
 
