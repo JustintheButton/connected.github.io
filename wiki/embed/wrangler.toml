@@ -1,0 +1,8 @@
+# Only for wiki/6-embed.mjs: gives a local Node script the account's Workers AI binding (through
+# Wrangler's login) to embed answer texts. Never deployed.
+name = "relatable-embed-local"
+compatibility_date = "2025-01-01"
+
+[ai]
+binding = "AI"
+remote = true

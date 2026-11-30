@@ -11,6 +11,12 @@
 //   ans/<n>.json       answer key -> [article number, 1 if it only answers easy-mode questions]
 //   fp/<n>.bin         link fingerprints of articles n*perShard .. n*perShard+perShard-1
 //   dict/<n>.json      titles of shared-link ids n*dictSize .. n*dictSize+dictSize-1
+//   vec/<n>.bin        answer embeddings n*vecPerShard .. (dims signed bytes each), when built
+//                      with a meaning threshold
+// A pair the links rule out still goes to the judge when the two answers are close in meaning:
+// the cosine of their embeddings, minus the average of each one's usual cosine to random answers
+// (its base, kept in ans/), at or above meta.meaningThreshold. That catches relations Wikipedia
+// links miss: the same kind of thing (Lion, Poodle), shared themes, common associations.
 // This file is also imported by the build script, so both sides share the encoding.
 
 export const NO_LINK_REASON = "Not related: their Wikipedia articles don't link to each other or share any links.";
@@ -98,6 +104,13 @@ export function compare(fa, fb, ia, ib) {
   return { direct: false, cos: fa.mass && fb.mass ? dot / (fa.mass * fb.mass) : 0, top: hits.slice(0, 2).map(h => h[1]) };
 }
 
+// Cosine of two embeddings stored as signed bytes.
+export function cosineBytes(a, b) {
+  let dot = 0, na = 0, nb = 0;
+  for (let i = 0; i < a.length; i++) { dot += a[i] * b[i]; na += a[i] * a[i]; nb += b[i] * b[i]; }
+  return na && nb ? dot / Math.sqrt(na * nb) : 0;
+}
+
 // `read(path)` returns a file from the link data as a Uint8Array, or null when it is missing.
 // Returns null when there is no link data at all.
 export async function makeLinkFilter(read, cacheSize = 400) {
@@ -121,11 +134,23 @@ export async function makeLinkFilter(read, cacheSize = 400) {
     return b ? decodeFingerprint(b, i % meta.perShard) : null;
   };
   const title = async id => ((await json("dict/" + Math.floor(id / meta.dictSize) + ".json")) || [])[id % meta.dictSize];
+  const vector = async row => {
+    const b = await get("vec/" + Math.floor(row / meta.vecPerShard) + ".bin");
+    const at = (row % meta.vecPerShard) * meta.dims;
+    return b && b.length >= at + meta.dims ? new Int8Array(b.buffer, b.byteOffset + at, meta.dims) : null;
+  };
+  // Adjusted meaning similarity of two answer entries, or null without embeddings for both.
+  const meaning = async (a, b) => {
+    if (!meta.meaningThreshold || a[2] === undefined || b[2] === undefined) return null;
+    const [va, vb] = await Promise.all([vector(a[2]), vector(b[2])]);
+    return va && vb ? cosineBytes(va, vb) - (a[3] + b[3]) / 20000 : null;
+  };
 
   return {
     info: meta.info || {},
     // null: no link data for one of them, so the judge decides. Otherwise { related, cos, threshold }
-    // and, when not related, the score and reason to give the pair.
+    // (and `meaning` when only closeness in meaning let it through) and, when not related, the
+    // score and reason to give the pair.
     async check(keyA, keyB) {
       const [a, b] = await Promise.all([answer(keyA), answer(keyB)]);
       if (!a || !b) return null;
@@ -135,6 +160,8 @@ export async function makeLinkFilter(read, cacheSize = 400) {
       const threshold = a[1] && b[1] ? meta.easyThreshold : meta.hardThreshold;
       const c = compare(fa, fb, a[0], b[0]);
       if (c.direct || c.cos >= threshold) return { related: true, cos: c.cos, threshold };
+      const m = await meaning(a, b);
+      if (m !== null && m >= meta.meaningThreshold) return { related: true, cos: c.cos, threshold, meaning: m };
       const score = partialScore(c.cos / threshold, c.top.length);
       const titles = (await Promise.all(c.top.map(title))).filter(Boolean);
       return { related: false, cos: c.cos, threshold, score, reason: partialReason(score, titles) };

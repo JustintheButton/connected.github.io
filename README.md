@@ -44,9 +44,9 @@ A question is only dealt when it has an answer list. The lists come from three p
 
 `node bank/merge.mjs` writes the last two into the GENERATED block of `src/game.html`. When one name means different things in different lists (Mercury the planet, Mercury the element), the main meaning keeps the name and the others are renamed after their Wikipedia article ("Mercury (element)"), with the plain name still accepted in their own question. Then rebuild the link data (below).
 
-## Wikipedia link filter
+## Link and meaning filter
 
-Most pairs in a game have nothing to do with each other, and judging them still costs model calls. So before calling the model, the proxy compares the two answers' Wikipedia articles. A pair is sent to the model only if one article links to the other, or the two link to enough of the same less common articles. Every other pair is scored straight away, without using the cache or the daily allowance: from 0 (their articles share no links) up to 14 for near misses, in proportion to how much they share, with a reason naming the rarest articles both link to ("Barely connected: both Wikipedia articles mention Oktoberfest.").
+Most pairs in a game have nothing to do with each other, and judging them still costs model calls. So before calling the model, the proxy checks two things. A pair is sent to the model if one answer's Wikipedia article links to the other's, or the two link to enough of the same less common articles, or the two answers are close in meaning (below). Every other pair is scored straight away, without using the cache or the daily allowance: from 0 (their articles share no links) up to 14 for near misses, in proportion to how much they share, with a reason naming the rarest articles both link to ("Barely related: both Wikipedia articles mention Oktoberfest.").
 
 Links every article of a kind carries are ignored when comparing (`wiki/boilerplate.mjs`): citation identifiers and sources such as ISBN or The New York Times, publishers, and fields every infobox of a kind repeats (a species' taxonomy databases, a city's climate table). Two birds both linking "Bird" are only the same kind of thing, a loose relation, so that link alone should not send a pair to the judge.
 
@@ -59,7 +59,16 @@ Links every article of a kind carries are ignored when comparing (`wiki/boilerpl
 
 Loose connections (scored 15 to 39) fare worse: 14 of the 22 reach the model, and the rest score about 5. Lowering the hard threshold to 0.001 would only rescue Peter Jackson / Elf, at 14% of pairs reaching the model; the other three pairs' articles share almost nothing.
 
-The data lives in `worker/linkdata/`, which the proxy serves to itself as static files (the `ASSETS` binding): for each article, a compact "fingerprint" of the links it shares with other answer articles, plus which article each answer maps to. It is built from downloads and is not committed, so build it before deploying (below). Answers with no article, or added after the data was built, are always sent to the model. To turn the filter off, set `LINK_FILTER = "0"` in `worker/wrangler.toml` and redeploy.
+Wikipedia links miss relations that are about meaning rather than facts: the same kind of thing (Lion and Poodle), shared themes, and names that echo each other (Goodnight Moon and Moonlight). So every answer is also turned into an embedding, a list of numbers that places texts with similar meanings close together, by the free `@cf/qwen/qwen3-embedding-0.6b` model on Cloudflare Workers AI. The text embedded is the answer, its kind and its Wikipedia short description ("Lion, a big cat: Large cat native to Africa and India"). A pair the links rule out still reaches the model when its embeddings are close enough: their cosine, minus the average of each answer's usual cosine to random answers (some answers sit close to everything), at or above 0.09. On 516 pairs scored by hand for relatedness before any similarity was computed (`wiki/calibration/related-*.json`), and on 10,000 random pairs per mode:
+
+| Check | Random pairs that reach the model (easy, hard) | Related pairs (scored 15+) wrongly ruled out |
+| --- | --- | --- |
+| Links only | 27%, 9% | 20 of 142 |
+| Links or meaning 0.09 | 35%, 16% | 10 of 142 |
+
+Meaning catches Goodnight Moon / Moonlight, Lion / Poodle, Cats / Lion and Lego / Dragon, while Hamilton / Pizza stays ruled out. It does not catch factual ties with nothing in common in meaning (Peter Jackson / Troll, Burgundy / Thomas Jefferson). The pairs it lets through that turn out unrelated are mostly two places, which the model then scores low.
+
+The data lives in `worker/linkdata/`, which the proxy serves to itself as static files (the `ASSETS` binding): for each article, a compact "fingerprint" of the links it shares with other answer articles, which article each answer maps to, and each answer's embedding as 1,024 signed bytes. It is built from downloads and is not committed, so build it before deploying (below). Answers with no article, or added after the data was built, are always sent to the model. To turn the filter off, set `LINK_FILTER = "0"` in `worker/wrangler.toml` and redeploy.
 
 To rebuild the link data after changing the answer bank (run from the repository root):
 
@@ -67,7 +76,10 @@ To rebuild the link data after changing the answer bank (run from the repository
 node wiki/1-resolve.mjs
 node wiki/2-links.mjs
 node --max-old-space-size=8192 wiki/3-calibrate.mjs
-node --max-old-space-size=8192 wiki/4-assets.mjs 0.003 0.002
+node wiki/5-describe.mjs
+node wiki/6-embed.mjs
+node --max-old-space-size=8192 wiki/7-calibrate-meaning.mjs
+node --max-old-space-size=8192 wiki/4-assets.mjs 0.003 0.002 0.09
 node --max-old-space-size=8192 bank/question-links.mjs
 node build.mjs
 node worker/test.mjs
@@ -76,8 +88,11 @@ node worker/test.mjs
 1. Maps hand-kept answers to articles, skipping answers already mapped (generated answers bring their own). Fix wrong matches in `wiki/overrides.json`; the ones worth checking are listed in `wiki/data/resolve-review.txt`.
 2. Downloads each article's links into `wiki/data/links.ndjson`, which is not committed. It saves as it goes, so it can be stopped and rerun. Wikipedia allows 200 requests a minute to clients whose User-Agent gives contact details (the scripts send this repository's URL), and only 10 a minute otherwise, so the whole bank takes a few hours.
 3. Shows, for a range of thresholds, how many pairs still reach the model, which known connections would be wrongly ruled out, and the scores ruled-out pairs would get. The reference scores it compares against were written before the link data was looked at.
-4. Writes `worker/linkdata/` for the chosen easy and hard thresholds.
-5. Measures how well each pair of questions' answers link, which hard mode uses to deal games, and writes it into `src/game.html`.
+4. Downloads each article's Wikipedia short description into `wiki/data/descriptions.json` (50 articles a request, a few minutes).
+5. Embeds every answer through Wrangler's login (`wiki/embed/wrangler.toml`, no API key) into `wiki/data/embeddings.bin`, about 700 of the 10,000 free daily neurons for the whole bank; reruns embed only new answers. `--compare` tries several ways of writing an answer as text against the hand scores.
+6. Shows, for a range of meaning thresholds, how many pairs reach the model and which related pairs are still ruled out.
+7. Writes `worker/linkdata/` for the chosen easy, hard and meaning thresholds.
+8. Measures how well each pair of questions' answers relate (the share of their common answers' pairs that would reach the model), which hard mode uses to deal games, and writes it into `src/game.html`.
 
 Then build, commit, and redeploy the proxy.
 

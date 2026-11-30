@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import { handle as handleWith, JudgeError } from "./src/handler.js";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { makeLinkFilter, encodeFingerprint, encodeShard, decodeFingerprint, compare, partialScore, shardOfKey, NO_LINK_REASON } from "./src/linkfilter.js";
+import { makeLinkFilter, encodeFingerprint, encodeShard, decodeFingerprint, compare, partialScore, shardOfKey, cosineBytes, NO_LINK_REASON } from "./src/linkfilter.js";
 import { TILES, JUDGE_VERSION } from "./src/generated.js";
 
 // Most checks judge every pair; the link filter has its own checks at the end.
@@ -120,6 +120,23 @@ assert.equal(compare(fps[1], fps[3], 1, 3).cos, 0.001);
 assert.equal(partialScore(0.999, 1), 14);
 assert.equal(partialScore(0.0001, 1), 1);
 assert.equal(await makeLinkFilter(async () => null), null);
+
+// With embeddings, a pair the links rule out still reaches the judge when the two are close in
+// meaning (cosine minus the average of the two bases, here 0.1 each). Rows follow the answers above.
+const vecs = [[127, 0, 0, 0], [0, 127, 20, 0], [127, 10, 0, 0], [0, 120, 30, 0]];
+const vecFiles = new Map(files);
+vecFiles.set("meta.json", JSON.stringify({ ...meta, meaningThreshold: 0.3, dims: 4, vecPerShard: 2 }));
+const vecAns = Array.from({ length: 4 }, () => ({}));
+["ayrton senna", "dragon", "ferrari f40", "lego"].forEach((k, i) => { vecAns[shardOfKey(k, 4)][k] = [i, 0, i, 1000]; });
+vecAns.forEach((m, n) => vecFiles.set("ans/" + n + ".json", JSON.stringify(m)));
+vecFiles.set("vec/0.bin", new Uint8Array(Int8Array.from(vecs.slice(0, 2).flat()).buffer));
+vecFiles.set("vec/1.bin", new Uint8Array(Int8Array.from(vecs.slice(2).flat()).buffer));
+const withMeaning = await makeLinkFilter(async path => { const v = vecFiles.get(path); return v == null ? null : typeof v === "string" ? new TextEncoder().encode(v) : v; });
+const close = await withMeaning.check("lego", "dragon");
+assert.equal(close.related, true);
+assert.ok(Math.abs(close.meaning - (cosineBytes(Int8Array.from(vecs[3]), Int8Array.from(vecs[1])) - 0.1)) < 1e-9);
+const far = await withMeaning.check("ferrari f40", "lego");
+assert.deepEqual([far.related, far.score, far.reason], [false, 0, NO_LINK_REASON]);
 
 // Pairs that are not related come back at once with their low score, skipping the judge, the cache and the daily ceiling.
 env = makeEnv({ DAILY_NEW_PAIRS: "1" });
