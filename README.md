@@ -2,7 +2,7 @@
 
 A three-phase browser game.
 
-There are two modes. **Easy** asks the same six everyday questions every game, and their answers connect readily. **Hard** is the regular game: six questions from the rest of the bank, two from each of three categories (two answers from one topic give the loop something to link), with a new set every game. Every question shows three common answers, faded, for players who are stuck. A link ending in `?mode=hard` puts hard first. A link ending in `?seed=N` deals the hard set for seed N, and a hard game's "Copy result" text includes that link, so friends can play the same questions.
+There are two modes. **Easy** asks the same six everyday questions every game, and their answers connect readily. **Hard** is the regular game: six questions from the rest of the bank, each from a different category, with a new set every game. Random categories rarely link, so hard deals 20 random sets and keeps the one whose answers can make the best-linked loop (how well two questions link is measured on the Wikipedia link data by `bank/question-links.mjs`). With five seconds left, a question shows three common answers, faded, for players who are stuck. A link ending in `?mode=hard` puts hard first. A link ending in `?seed=N` deals the hard set for seed N, and a hard game's "Copy result" text includes that link, so friends can play the same questions.
 
 1. **Answer.** Six questions, one at a time, 20 seconds each. Answers must be in the question's answer bank: close misspellings are corrected, anything else is refused.
 2. **Arrange.** Drag the six answer tiles into a loop, 30 seconds.
