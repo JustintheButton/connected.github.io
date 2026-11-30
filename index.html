@@ -8,89 +8,111 @@
 <style>body{margin:0}img{max-width:100%}</style>
 <meta name="claude:viewport-fit-sides" content="cover">
 <title>Relatable</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2022%2022%22%3E%3Ccircle%20cx%3D%2211%22%20cy%3D%2211%22%20r%3D%227.5%22%20fill%3D%22none%22%20stroke%3D%22%23B9BDC7%22%20stroke-width%3D%221.6%22%2F%3E%3Cpath%20d%3D%22M11%203.5A7.5%207.5%200%200%201%2017.5%2014.75%22%20fill%3D%22none%22%20stroke%3D%22%232B3FE8%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Cg%20fill%3D%22%2317181E%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.4%22%3E%3Ccircle%20cx%3D%2211%22%20cy%3D%223.5%22%20r%3D%222.9%22%2F%3E%3Ccircle%20cx%3D%2217.5%22%20cy%3D%2214.75%22%20r%3D%222.9%22%2F%3E%3Ccircle%20cx%3D%224.5%22%20cy%3D%2214.75%22%20r%3D%222.9%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111216" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
 <style>
-/* One quiet column on white paper. The tiles are the game pieces: solid ink chips, the only
-   heavy objects on the page. Links between them use one blue scale, pale for weak and deep for
-   strong, which is also the page's accent. One typeface throughout. */
+/* Strung together. Your answers are beads on a loop of thread, and the thread is the one bold
+   thing on the page: each stretch of it between two neighbors takes its weight and color from how
+   related they are, taut deep blue for a defining link, a fine dotted line where nothing connects.
+   Everything else stays quiet: white paper, ink tiles, one typeface. */
 :root {
   --paper: #FFFFFF;
-  --ink: #15171C;
-  --muted: #676D78;
-  --line: #E3E5EA;
-  --wash: #F4F5F7;
-  --signal: #2E44F0;
+  --ink: #14151A;
+  --muted: #686D7A;
+  --faint: #B9BDC7;
+  --line: #E4E6EC;
+  --well: #F2F3F7;
+  --signal: #2B3FE8;
   --signal-ink: #FFFFFF;
-  --tile: #15171C;
+  --signal-wash: rgb(43 63 232 / 0.07);
+  --tile: #17181E;
   --tile-ink: #FFFFFF;
-  --tile-edge: #000000;
+  --tile-lip: rgb(0 0 0 / 0.6);
+  --tile-sheen: rgb(255 255 255 / 0.11);
+  --tile-drop: rgb(23 24 30 / 0.30);
   --warn: #B4400C;
   --hurry: #E8590C;
-  --b0-bg: #EEF0F3; --b0-fg: #676D78;
-  --b1-bg: #DDE3FF; --b1-fg: #26307A;
-  --b2-bg: #A8B5FF; --b2-fg: #121A5C;
-  --b3-bg: #6377FF; --b3-fg: #FFFFFF;
-  --b4-bg: #2E44F0; --b4-fg: #FFFFFF;
+  --b0-bg: #EEF0F4; --b0-fg: #686D7A; --b0-line: #C3C7D1;
+  --b1-bg: #DDE2FF; --b1-fg: #28317C; --b1-line: #B4BEFF;
+  --b2-bg: #AAB6FF; --b2-fg: #121A5C; --b2-line: #8596FF;
+  --b3-bg: #6074FF; --b3-fg: #FFFFFF; --b3-line: #5267FF;
+  --b4-bg: #2B3FE8; --b4-fg: #FFFFFF; --b4-line: #2B3FE8;
   --font: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --out: cubic-bezier(.2, .8, .2, 1);
+  --spring: cubic-bezier(.3, 1.45, .5, 1);
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --paper: #121317; --ink: #F1F2F4; --muted: #9298A3; --line: #2A2D35; --wash: #1A1C22;
-    --signal: #8796FF; --signal-ink: #0B0F33;
-    --tile: #F1F2F4; --tile-ink: #121317; --tile-edge: #B9BDC6;
+    --paper: #111216; --ink: #F0F1F4; --muted: #959BA7; --faint: #4D525E; --line: #282B33; --well: #1A1C22;
+    --signal: #8A98FF; --signal-ink: #0B0F33; --signal-wash: rgb(138 152 255 / 0.09);
+    --tile: #ECEDF1; --tile-ink: #121317; --tile-lip: rgb(0 0 0 / 0.28); --tile-sheen: rgb(255 255 255 / 0.5); --tile-drop: rgb(0 0 0 / 0.55);
     --warn: #FDBA74; --hurry: #FF8A4C;
-    --b0-bg: #22252D; --b0-fg: #9298A3;
-    --b1-bg: #252E5A; --b1-fg: #C9D1FF;
-    --b2-bg: #34459E; --b2-fg: #EEF0FF;
-    --b3-bg: #5B6FF0; --b3-fg: #FFFFFF;
-    --b4-bg: #8796FF; --b4-fg: #0B0F33;
+    --b0-bg: #22252D; --b0-fg: #959BA7; --b0-line: #3E424D;
+    --b1-bg: #252E5A; --b1-fg: #C9D1FF; --b1-line: #34418F;
+    --b2-bg: #34459E; --b2-fg: #EEF0FF; --b2-line: #4C5ED8;
+    --b3-bg: #5B6FF0; --b3-fg: #FFFFFF; --b3-line: #7084FF;
+    --b4-bg: #8A98FF; --b4-fg: #0B0F33; --b4-line: #A9B4FF;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --paper: #121317; --ink: #F1F2F4; --muted: #9298A3; --line: #2A2D35; --wash: #1A1C22;
-  --signal: #8796FF; --signal-ink: #0B0F33;
-  --tile: #F1F2F4; --tile-ink: #121317; --tile-edge: #B9BDC6;
+  --paper: #111216; --ink: #F0F1F4; --muted: #959BA7; --faint: #4D525E; --line: #282B33; --well: #1A1C22;
+  --signal: #8A98FF; --signal-ink: #0B0F33; --signal-wash: rgb(138 152 255 / 0.09);
+  --tile: #ECEDF1; --tile-ink: #121317; --tile-lip: rgb(0 0 0 / 0.28); --tile-sheen: rgb(255 255 255 / 0.5); --tile-drop: rgb(0 0 0 / 0.55);
   --warn: #FDBA74; --hurry: #FF8A4C;
-  --b0-bg: #22252D; --b0-fg: #9298A3;
-  --b1-bg: #252E5A; --b1-fg: #C9D1FF;
-  --b2-bg: #34459E; --b2-fg: #EEF0FF;
-  --b3-bg: #5B6FF0; --b3-fg: #FFFFFF;
-  --b4-bg: #8796FF; --b4-fg: #0B0F33;
+  --b0-bg: #22252D; --b0-fg: #959BA7; --b0-line: #3E424D;
+  --b1-bg: #252E5A; --b1-fg: #C9D1FF; --b1-line: #34418F;
+  --b2-bg: #34459E; --b2-fg: #EEF0FF; --b2-line: #4C5ED8;
+  --b3-bg: #5B6FF0; --b3-fg: #FFFFFF; --b3-line: #7084FF;
+  --b4-bg: #8A98FF; --b4-fg: #0B0F33; --b4-line: #A9B4FF;
   color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16px/1.5 var(--font); }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16px/1.5 var(--font); -webkit-font-smoothing: antialiased; }
 /* Figures that change in place line up; only on numbers, since this font's tabular setting widens commas and periods too. */
-.tnum, .badge, .rbadge, .total .num, .link .score, .bands .range, .matrix td, #topMeta { font-variant-numeric: tabular-nums; }
+.tnum, .rbadge, .num, .link .score, .bands .range, .matrix td, #topMeta, .qcount { font-variant-numeric: tabular-nums; }
 .wrap {
-  max-width: 640px; margin: 0 auto; padding-block: 20px 72px;
+  max-width: 640px; margin: 0 auto; padding-block: 18px 80px;
   padding-left: max(20px, env(safe-area-inset-left, 0px));
   padding-right: max(20px, env(safe-area-inset-right, 0px));
-  display: flex; flex-direction: column; gap: 40px;
+  display: flex; flex-direction: column; gap: 36px;
 }
 h1, h2 { margin: 0; text-wrap: balance; }
-h1 { font-size: clamp(30px, 7vw, 44px); line-height: 1.04; font-weight: 800; letter-spacing: -0.025em; }
-h2 { font-size: 22px; line-height: 1.15; font-weight: 700; letter-spacing: -0.01em; }
+h1, .title { font-size: clamp(30px, 6.6vw, 46px); line-height: 1.04; font-weight: 800; letter-spacing: -0.03em; }
+h2 { font-size: 22px; line-height: 1.15; font-weight: 700; letter-spacing: -0.012em; }
 p { margin: 0; }
-.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
-.mark { font-weight: 800; font-size: 15px; letter-spacing: -0.01em; }
-.lede { max-width: 56ch; color: var(--muted); font-size: 17px; line-height: 1.5; }
-#stage, section { display: flex; flex-direction: column; gap: 22px; min-width: 0; }
-.sec-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; }
-.meta { color: var(--muted); font-size: 14px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 :focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; }
 
+/* Masthead: the name, with a small loop for a mark */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.mark { display: inline-flex; align-items: center; gap: 9px; font-weight: 800; font-size: 16px; letter-spacing: -0.015em; }
+.mark svg { width: 22px; height: 22px; flex: none; }
+.mark .m-thread { fill: none; stroke: var(--faint); stroke-width: 1.6; }
+.mark .m-link { fill: none; stroke: var(--signal); stroke-width: 2.6; stroke-linecap: round; }
+.mark .m-bead { fill: var(--ink); stroke: var(--paper); stroke-width: 1.6; }
+.meta { color: var(--muted); font-size: 14px; font-weight: 500; }
+.lede { max-width: 54ch; color: var(--muted); font-size: 18px; line-height: 1.45; }
+#stage, section { display: flex; flex-direction: column; gap: 22px; min-width: 0; }
+.head { display: flex; flex-direction: column; gap: 10px; }
+.sub { color: var(--muted); font-size: 16px; min-height: 3em; max-width: 58ch; }
+.sub.warn { color: var(--warn); }
+.sub.best { color: var(--signal); font-weight: 600; }
+
+/* Buttons */
 .btn {
-  padding: 11px 16px; font: 700 15px/1 var(--font); color: var(--ink); cursor: pointer;
+  -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+  padding: 11px 17px; font: 700 15px/1 var(--font); color: var(--ink); cursor: pointer;
   background: transparent; border: 1.5px solid var(--line); border-radius: 999px;
 }
 .btn:hover:not(:disabled) { border-color: var(--ink); }
 .btn:disabled { opacity: 0.5; cursor: not-allowed; }
-.btn.primary { background: var(--ink); border-color: var(--ink); color: var(--paper); padding: 14px 24px; font-size: 16px; }
+.btn.primary { background: var(--ink); border-color: var(--ink); color: var(--paper); padding: 15px 26px; font-size: 16px; }
 .btn.primary:hover:not(:disabled) { background: var(--signal); border-color: var(--signal); color: var(--signal-ink); }
 .btn.quiet { border-color: transparent; color: var(--muted); padding-inline: 10px; }
 .btn.quiet:hover:not(:disabled) { color: var(--ink); border-color: transparent; }
@@ -100,90 +122,97 @@ p { margin: 0; }
 .status.warn { color: var(--warn); }
 .status:empty { display: none; }
 
-/* Tiles: the game pieces */
+/* Tiles: the game pieces. A lip along the bottom edge, a sheen along the top, a soft shadow below. */
 .tile, .rtile {
-  background: var(--tile); color: var(--tile-ink); font-weight: 700; letter-spacing: -0.005em;
-  border-radius: 9px; box-shadow: inset 0 -3px 0 var(--tile-edge);
+  background: linear-gradient(to bottom, var(--tile-sheen), transparent 45%) var(--tile);
+  color: var(--tile-ink); font-weight: 700; letter-spacing: -0.008em; border-radius: 10px;
+  box-shadow: inset 0 -3px 0 var(--tile-lip), 0 1px 1px var(--tile-drop), 0 6px 14px -8px var(--tile-drop);
 }
-.tile { display: inline-flex; align-items: center; max-width: 100%; padding: 7px 12px 9px; font-size: 15px; }
+.tile { display: inline-flex; align-items: center; max-width: 100%; height: 40px; padding: 0 13px 2px; font-size: 15px; }
 .tile span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.rack { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 18px; border-top: 1px solid var(--line); }
 
-/* Start: an example chain, then how a game goes */
-.chain { display: flex; flex-wrap: wrap; align-items: center; row-gap: 12px; }
-.chain .tile { font-size: clamp(15px, 3.6vw, 18px); padding: 9px 14px 11px; }
-.chain .seg { display: inline-flex; align-items: center; }
-.chain .join { display: inline-flex; align-items: center; background: none; }
-.chain .join::before, .chain .join::after { content: ""; width: 14px; height: 3px; background: var(--b3-bg); }
-.chain .join.b4::before, .chain .join.b4::after { background: var(--b4-bg); }
-.chain .badge { min-width: 38px; height: 28px; padding: 0 8px; border-radius: 999px; display: grid; place-items: center; font-weight: 700; font-size: 14px; }
-.steps { margin: 0; padding: 0; list-style: none; counter-reset: step; display: grid; gap: 14px; }
-.steps li { counter-increment: step; display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 12px; align-items: baseline; }
-.steps li::before { content: counter(step); font-weight: 800; font-size: 15px; color: var(--muted); }
+/* Start */
+.intro { display: flex; flex-direction: column; gap: 16px; }
+.steps { margin: 0; padding: 0; list-style: none; counter-reset: step; display: grid; gap: 12px; padding-top: 22px; border-top: 1px solid var(--line); }
+.steps li { counter-increment: step; display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; align-items: baseline; }
+.steps li::before { content: counter(step); font-weight: 800; font-size: 15px; color: var(--signal); }
 .steps b { font-weight: 700; }
 .steps span { color: var(--muted); }
-.modes { display: flex; flex-direction: column; gap: 12px; padding-top: 8px; }
+.modes { display: flex; flex-direction: column; gap: 14px; }
 .note { color: var(--muted); font-size: 14px; max-width: 56ch; }
 
 /* Question and timer */
-.qhead { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.qhead { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
 .cat { font-size: 15px; font-weight: 700; color: var(--signal); }
-.dots { display: flex; gap: 6px; }
-.dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--line); }
-.dots i.done { background: var(--ink); }
-.dots i.now { background: var(--signal); box-shadow: 0 0 0 3px color-mix(in srgb, var(--signal) 25%, transparent); }
-.question { font-size: clamp(32px, 7.6vw, 52px); line-height: 1.02; font-weight: 800; letter-spacing: -0.03em; min-height: 2.04em; }
+.qcount { font-size: 14px; font-weight: 500; color: var(--muted); }
+.question { font-size: clamp(34px, 7.6vw, 54px); line-height: 1.02; font-weight: 800; letter-spacing: -0.035em; }
 /* While answering, the question and its examples share the two-line space, so the timer below never jumps. */
-.qtext { font-size: clamp(32px, 7.6vw, 52px); min-height: calc(2.04em + 30px); display: flex; flex-direction: column; gap: 8px; }
-.qtext .question { min-height: 0; }
-.examples { margin: 0; font-size: 15px; line-height: 1.4; font-style: italic; color: var(--muted); visibility: hidden; opacity: 0; transition: opacity 0.4s ease, visibility 0s 0.4s; }
-.examples.shown { visibility: visible; opacity: 0.8; transition: opacity 0.4s ease; }
-@media (prefers-reduced-motion: reduce) { .examples, .examples.shown { transition: none; } }
+.qtext { font-size: clamp(34px, 7.6vw, 54px); min-height: calc(2.04em + 30px); display: flex; flex-direction: column; gap: 10px; }
+.examples { margin: 0; font-size: 16px; line-height: 1.4; color: var(--muted); visibility: hidden; opacity: 0; transform: translateY(4px); transition: opacity 0.4s ease, transform 0.4s var(--out), visibility 0s 0.4s; }
+.examples.shown { visibility: visible; opacity: 1; transform: none; transition: opacity 0.4s ease, transform 0.4s var(--out); }
+.examples b { color: var(--ink); font-weight: 600; }
 .timer { display: flex; align-items: center; gap: 14px; }
-.track { flex: 1 1 auto; height: 4px; border-radius: 2px; background: var(--line); overflow: hidden; }
-.bar { height: 100%; width: 100%; background: var(--ink); }
+.track { flex: 1 1 auto; height: 6px; border-radius: 3px; background: var(--well); overflow: hidden; }
+.bar { height: 100%; width: 100%; border-radius: 3px; background: var(--ink); }
 .bar.low { background: var(--hurry); }
-.tnum { min-width: 2ch; text-align: right; font-weight: 800; font-size: 20px; }
+.tnum { min-width: 2ch; text-align: right; font-weight: 800; font-size: 22px; letter-spacing: -0.02em; }
+.tnum.low { color: var(--hurry); }
 .answer { display: flex; flex-wrap: wrap; gap: 10px; }
 .answer input {
-  flex: 1 1 240px; min-width: 0; padding: 14px 18px; font: 500 19px var(--font); color: var(--ink);
-  background: var(--wash); border: 1.5px solid transparent; border-radius: 12px;
+  flex: 1 1 240px; min-width: 0; padding: 15px 18px; font: 500 19px var(--font); color: var(--ink);
+  background: var(--well); border: 1.5px solid transparent; border-radius: 14px;
 }
 .answer input:focus { outline: none; border-color: var(--ink); background: var(--paper); }
-.answer input::placeholder { color: var(--muted); }
+.answer input::placeholder { color: var(--muted); opacity: 0.8; }
+/* The six answers so far, one slot per question */
+.slots { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+.slot { width: 64px; height: 40px; border-radius: 10px; border: 1.5px dashed var(--line); display: grid; place-items: center; color: var(--faint); font-weight: 700; }
+.slot.now { border-color: var(--signal); border-style: solid; background: var(--signal-wash); }
+.slot.missed::after { content: ""; width: 14px; height: 2px; border-radius: 1px; background: var(--faint); }
 
-/* The loop */
+/* The loop. The thread is drawn in pixels (see drawThread), so its dashes and stretches animate evenly. */
 .ring { position: relative; width: 100%; max-width: 600px; height: clamp(360px, 62vw, 420px); margin-inline: auto; }
+.ring.demo { height: clamp(300px, 52vw, 340px); }
 .ring svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.ring polygon { fill: none; stroke: var(--line); stroke-width: 2; vector-effect: non-scaling-stroke; }
-.ring line { vector-effect: non-scaling-stroke; stroke-linecap: round; }
-.ring line.b0 { stroke: var(--line); stroke-dasharray: 2 5; stroke-width: 2; }
-.ring line.b1 { stroke: var(--b1-bg); stroke-width: 3; }
-.ring line.b2 { stroke: var(--b2-bg); stroke-width: 4; }
-.ring line.b3 { stroke: var(--b3-bg); stroke-width: 5; }
-.ring line.b4 { stroke: var(--b4-bg); stroke-width: 6; }
+.ring .thread { fill: none; stroke: var(--line); stroke-width: 2; }
+.ring .arc { fill: none; stroke-linecap: round; }
+.ring .arc.b0 { stroke: var(--b0-line); stroke-width: 3; stroke-dasharray: 0.1 7; }
+.ring .arc.b1 { stroke: var(--b1-line); stroke-width: 3; }
+.ring .arc.b2 { stroke: var(--b2-line); stroke-width: 4.5; }
+.ring .arc.b3 { stroke: var(--b3-line); stroke-width: 6; }
+.ring .arc.b4 { stroke: var(--b4-line); stroke-width: 7.5; }
 .rtile {
-  position: absolute; transform: translate(-50%, -50%); z-index: 2; width: max-content; max-width: 30%; padding: 9px 11px 11px; text-align: center;
-  font-size: 14px; line-height: 1.2; overflow-wrap: anywhere;
-  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden;
+  position: absolute; transform: translate(-50%, -50%); z-index: 2; width: max-content; max-width: 30%; padding: 10px 12px 12px; text-align: center;
+  font-size: 14.5px; line-height: 1.18; overflow-wrap: anywhere;
 }
-.rtile.movable { cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
-.rtile.drag { z-index: 4; cursor: grabbing; transform: translate(-50%, -50%) scale(1.06); box-shadow: inset 0 -3px 0 var(--tile-edge), 0 12px 28px rgb(0 0 0 / 0.22); }
-.rbadge { position: absolute; transform: translate(-50%, -50%); z-index: 3; min-width: 38px; height: 26px; padding: 0 7px; border-radius: 999px; display: grid; place-items: center; font-weight: 700; font-size: 13px; box-shadow: 0 0 0 3px var(--paper); }
-.hint { color: var(--muted); font-size: 15px; }
+.rtile > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.rtile.movable { cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+@media (hover: hover) { .rtile.movable:hover { box-shadow: inset 0 -3px 0 var(--tile-lip), 0 0 0 2px var(--paper), 0 0 0 4px var(--signal), 0 6px 14px -8px var(--tile-drop); } }
+.rtile.drag { z-index: 4; cursor: grabbing; transform: translate(-50%, -50%) scale(1.08) rotate(-2deg); box-shadow: inset 0 -3px 0 var(--tile-lip), 0 18px 34px -10px var(--tile-drop), 0 4px 10px var(--tile-drop); }
+.rbadge { position: absolute; transform: translate(-50%, -50%); z-index: 3; min-width: 40px; height: 27px; padding: 0 8px; border-radius: 999px; display: grid; place-items: center; font-weight: 800; font-size: 13.5px; box-shadow: 0 0 0 3px var(--paper); }
+.rcenter { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; pointer-events: none; }
+.num { font-weight: 800; font-size: clamp(54px, 13vw, 92px); line-height: 0.86; letter-spacing: -0.055em; }
+.demo .num { font-size: clamp(40px, 9vw, 60px); }
+.num.low { color: var(--hurry); }
+.of { color: var(--muted); font-size: 14px; font-weight: 500; }
+.total, .clock { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.judging { color: var(--muted); font-size: 15px; font-weight: 600; }
 
 /* Result */
-.total { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; }
-.total .num { font-weight: 800; font-size: clamp(72px, 20vw, 120px); line-height: 0.9; letter-spacing: -0.05em; }
-.total .of { color: var(--muted); font-size: 18px; font-weight: 500; }
 .links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
-.link { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 14px; align-items: start; padding: 14px 0; border-top: 1px solid var(--line); }
-.link .score { height: 28px; border-radius: 999px; display: grid; place-items: center; font-weight: 700; font-size: 14px; }
+.link { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 14px; align-items: start; padding: 15px 0; border-top: 1px solid var(--line); }
+.link .score { height: 28px; border-radius: 999px; display: grid; place-items: center; font-weight: 800; font-size: 14px; }
 .link .names { font-weight: 700; overflow-wrap: anywhere; }
 .link .band { color: var(--muted); font-weight: 500; font-size: 14px; padding-left: 8px; white-space: nowrap; }
-.link .reason { display: block; color: var(--muted); font-size: 15px; overflow-wrap: anywhere; margin-top: 2px; }
-.arrow { color: var(--muted); font-weight: 400; padding-inline: 5px; }
-textarea.copyout { width: 100%; min-height: 110px; padding: 12px; font: 500 13px/1.5 var(--font); color: var(--ink); background: var(--wash); border: 0; border-radius: 12px; }
+.link .reason { display: block; color: var(--muted); font-size: 15px; overflow-wrap: anywhere; margin-top: 3px; }
+/* A short stretch of thread between the two names, drawn like the link on the loop */
+.strand { display: inline-block; width: 20px; height: 3px; margin: 0 7px; border-radius: 2px; vertical-align: middle; background: var(--b0-line); }
+.strand.b0 { height: 3px; background: radial-gradient(circle, var(--b0-line) 1.4px, transparent 1.6px) 0 50% / 6px 3px repeat-x; }
+.strand.b1 { background: var(--b1-line); }
+.strand.b2 { background: var(--b2-line); height: 4px; }
+.strand.b3 { background: var(--b3-line); height: 5px; }
+.strand.b4 { background: var(--b4-line); height: 6px; }
+textarea.copyout { width: 100%; min-height: 110px; padding: 12px; font: 500 13px/1.5 var(--font); color: var(--ink); background: var(--well); border: 0; border-radius: 12px; }
 
 /* Matrix */
 .matrix-scroll { overflow-x: auto; margin-top: 12px; }
@@ -193,10 +222,10 @@ table.matrix { border-collapse: separate; border-spacing: 3px; }
 .matrix th.col span { display: inline-block; writing-mode: vertical-rl; transform: rotate(180deg); max-height: 9em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .matrix th.rowh { position: sticky; left: 0; z-index: 1; background: var(--paper); padding-right: 8px; text-align: right; }
 .matrix th.rowh span { display: block; max-width: 10em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.cell, .diag { width: 38px; height: 38px; border-radius: 8px; }
+.cell, .diag { width: 38px; height: 38px; border-radius: 9px; }
 .cell { display: grid; place-items: center; font-weight: 700; font-size: 13px; }
 .cell.none { border: 1px dashed var(--line); color: var(--muted); }
-.diag { background: var(--wash); }
+.diag { background: var(--well); }
 .b0 { background: var(--b0-bg); color: var(--b0-fg); }
 .b1 { background: var(--b1-bg); color: var(--b1-fg); }
 .b2 { background: var(--b2-bg); color: var(--b2-fg); }
@@ -204,45 +233,82 @@ table.matrix { border-collapse: separate; border-spacing: 3px; }
 .b4 { background: var(--b4-bg); color: var(--b4-fg); }
 
 /* How scoring works (collapsed under the game) */
-.howto { border-top: 1px solid var(--line); padding-top: 16px; display: flex; flex-direction: column; gap: 16px; }
-.bands { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
-.bands li { display: grid; grid-template-columns: 70px minmax(0, 1fr); gap: 2px 14px; align-items: center; }
-.bands .range { grid-row: span 2; height: 30px; border-radius: 999px; display: grid; place-items: center; font-weight: 700; font-size: 13px; }
+.howto { border-top: 1px solid var(--line); padding-top: 18px; }
+/* A details element lays out its contents in a slot of its own, so space them with margins, not gap. */
+details.howto > * + * { margin-top: 18px; }
+.howto details > pre { margin-top: 12px; }
+.bands { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.bands li { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 2px 14px; align-items: center; }
+.bands .range { grid-row: span 2; height: 30px; border-radius: 999px; display: grid; place-items: center; font-weight: 800; font-size: 13px; }
 .bands .what b { font-weight: 700; }
+.bands .what .strand { margin-left: 0; margin-right: 9px; }
 .bands .eg { color: var(--muted); font-size: 14px; grid-column: 2; }
 details > summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; align-items: center; gap: 8px; }
 details > summary::-webkit-details-marker { display: none; }
 details > summary::before { content: "+"; width: 1ch; color: var(--muted); font-weight: 500; }
 details[open] > summary::before { content: "\2212"; }
-.result-more { border-top: 1px solid var(--line); padding-top: 14px; }
-.result-more .ring { margin-block: 20px 8px; }
+.result-more { border-top: 1px solid var(--line); padding-top: 16px; }
+.result-more .ring { margin-block: 22px 8px; }
 details p { margin-top: 10px; color: var(--muted); overflow-wrap: anywhere; }
 pre {
   margin: 12px 0 0; padding: 14px; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere;
-  background: var(--wash); border-radius: 12px; font: 400 12.5px/1.55 ui-monospace, "SF Mono", Menlo, monospace; color: var(--ink);
+  background: var(--well); border-radius: 12px; font: 400 12.5px/1.55 ui-monospace, "SF Mono", Menlo, monospace; color: var(--ink);
 }
 .foot { color: var(--muted); font-size: 14px; max-width: 64ch; }
 @media (max-width: 520px) {
-  .wrap { gap: 32px; }
+  .wrap { gap: 30px; }
+  .lede { font-size: 17px; }
   .matrix th.rowh span { max-width: 6.5em; }
   .cell, .diag { width: 34px; height: 34px; }
   .ring { height: 430px; }
-  .rtile { font-size: 13px; padding: 8px 8px 10px; max-width: 36%; }
+  .ring.demo { height: 330px; }
+  .rtile { font-size: 13px; padding: 8px 9px 10px; max-width: 34%; }
+  .slots { gap: 7px; }
+  .slot { width: 44px; }
 }
+
+/* Motion: every movement answers something the player did, except the one reveal of a scored loop. */
 @media (prefers-reduced-motion: no-preference) {
-  .btn { transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease; }
-  .bar { transition: width 0.1s linear; }
-  .rtile { transition: left 0.18s cubic-bezier(.2,.8,.2,1), top 0.18s cubic-bezier(.2,.8,.2,1), transform 0.12s ease; }
-  .rtile.drag { transition: transform 0.12s ease; }
-  .rack .tile:last-child { animation: land 0.32s cubic-bezier(.2,.8,.2,1); }
-  @keyframes land { from { transform: translateY(-10px) scale(0.94); opacity: 0; } }
+  .btn { transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s var(--out); }
+  .btn:active:not(:disabled) { transform: scale(0.97); }
+  .bar { transition: width 0.1s linear, background-color 0.3s ease; }
+  /* Each new question slides in, so the change from one to the next registers. */
+  .qtext .question, .qhead { animation: rise 0.38s var(--out) both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+  .rtile { transition: left 0.22s var(--out), top 0.22s var(--out), transform 0.16s var(--out), box-shadow 0.16s ease; }
+  .rtile.drag { transition: transform 0.16s var(--out), box-shadow 0.16s ease; }
+  /* A locked-in answer drops into its slot. */
+  .tile.land { animation: land 0.42s var(--spring); }
+  @keyframes land { from { transform: translateY(-14px) scale(0.9); opacity: 0; } }
+  .slot.now { animation: breathe 1.6s ease-in-out infinite; }
+  @keyframes breathe { 50% { border-color: color-mix(in srgb, var(--signal) 35%, transparent); } }
+  /* A refused answer shakes its head. */
+  .answer.nope input { animation: nope 0.36s ease; }
+  @keyframes nope { 20% { transform: translateX(-7px); } 45% { transform: translateX(6px); } 70% { transform: translateX(-3px); } }
+  /* Arranging begins with the tiles spreading out from the middle into a loop. */
+  .ring.form .rtile { animation: form 0.55s var(--out) both; animation-delay: calc(var(--k) * 45ms); }
+  @keyframes form { from { left: 50%; top: 50%; opacity: 0; transform: translate(-50%, -50%) scale(0.6); } }
+  .ring.form .thread { animation: fadein 0.5s ease 0.2s both; }
+  /* While the judge works, the thread runs around the loop. */
+  .ring.waiting .thread { stroke: var(--signal); opacity: 0.55; stroke-dasharray: 2 10; stroke-linecap: round; animation: run 0.8s linear infinite; }
+  @keyframes run { to { stroke-dashoffset: -12; } }
+  .ring.waiting .judging { animation: fadein 0.6s ease 0.3s both; }
+  /* The reveal: each link is strung in turn around the loop, its score pops up, the total counts. */
+  .ring.reveal .arc { stroke-dasharray: 100 100; animation: draw 0.42s var(--out) both; animation-delay: var(--d); }
+  .ring.reveal .arc.b0 { stroke-dasharray: 0.1 7; animation: fadein 0.42s ease both; animation-delay: var(--d); }
+  @keyframes draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+  .ring.reveal .rbadge { animation: pop 0.4s var(--spring) both; animation-delay: calc(var(--d) + 280ms); }
+  @keyframes pop { from { opacity: 0; transform: translate(-50%, -50%) scale(0.4); } }
+  .ring.reveal .rcenter { animation: fadein 0.3s ease both; }
+  @keyframes fadein { from { opacity: 0; } }
 }
+@media (prefers-reduced-motion: reduce) { .examples, .examples.shown { transition: none; transform: none; } }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="top">
-    <span class="mark">Relatable</span>
+    <span class="mark"><svg viewBox="0 0 22 22" aria-hidden="true"><circle class="m-thread" cx="11" cy="11" r="7.5"/><path class="m-link" d="M11 3.5A7.5 7.5 0 0 1 17.5 14.75"/><circle class="m-bead" cx="11" cy="3.5" r="2.7"/><circle class="m-bead" cx="17.5" cy="14.75" r="2.7"/><circle class="m-bead" cx="4.5" cy="14.75" r="2.7"/></svg>Relatable</span>
     <span class="meta" id="topMeta"></span>
   </header>
 
@@ -1433,7 +1499,6 @@ function hintsFor(q) {
   const h = typeof ANSWER_HINTS !== "undefined" && ANSWER_HINTS[q];
   return h && h.length ? h : ANSWER_BANK[q].answers.slice(0, 3).map(line => line.split("|")[0].replace(/ \([^)]*\)$/, ""));
 }
-const listWords = xs => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ") + " or " + xs[xs.length - 1];
 let lastNote = "";              // what happened to the previous question
 let perms = null, starting = false;
 const inflight = new Map();     // pair key -> the promise of the batch judging it
@@ -1450,6 +1515,12 @@ let db = null, sample = null, canWrite = null;
 let sharedWriteOff = false;
 let statusMsg = "", statusWarn = false;
 let deadline = 0, timerTotal = 0, timerDone = null, ticker = null, dragEl = null, dragStart = null;
+// One-time motion: each plays once, on the render right after the moment it marks.
+let introPlayed = false;        // the example loop on the start screen strings itself once per visit
+let formPending = false;        // the tiles spread out into a loop when arranging begins
+let revealPending = false;      // a freshly scored loop lights up link by link
+let justLocked = null;          // the tile that just dropped into its slot
+const reducedMotion = () => { try { return matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) { return false; } };
 
 const $ = id => document.getElementById(id);
 function el(tag, attrs, ...kids) {
@@ -1712,7 +1783,7 @@ function tick() {
   const left = deadline - Date.now();
   const bar = $("tbar"), num = $("tnum");
   if (bar) { bar.style.width = Math.max(0, left / timerTotal * 100) + "%"; bar.className = "bar" + (left <= 5000 ? " low" : ""); }
-  if (num) num.textContent = String(Math.max(0, Math.ceil(left / 1000)));
+  if (num) { num.textContent = String(Math.max(0, Math.ceil(left / 1000))); num.classList.toggle("low", left <= 5000); }
   const ex = $("examples"); // a question's example answers appear for its last few seconds
   if (ex) ex.classList.toggle("shown", left <= HINT_SECONDS * 1000);
   if (left <= 0) { const fn = timerDone; stopTimer(); if (fn) fn(); }
@@ -1728,7 +1799,7 @@ async function startGame() {
   starting = false;
   stopTimer();
   if (mode === "hard") { dealHard(nextHardSeed()); setMode("hard"); }
-  tiles = []; qi = 0; locked = false; lastNote = ""; phase = "play"; setStatus("");
+  tiles = []; qi = 0; locked = false; lastNote = ""; justLocked = null; phase = "play"; setStatus("");
   bgTried.clear(); bgOff = false; lastJudgeError = null;
   try { localStorage.removeItem("tcj.game"); } catch (e) {}
   askQuestion();
@@ -1751,6 +1822,8 @@ function lockIn(value, timedOut) {
     if (timedOut) return nextQuestion(gone);
     if (msg) msg.textContent = retry;
     const input = $("answer"); if (input) input.select();   // typing again replaces the refused answer
+    const form = input && input.form;
+    if (form) { form.classList.remove("nope"); void form.offsetWidth; form.classList.add("nope"); }
   };
   if (!normTile(typed)) return refuse("Type an answer, or press Skip.", "Time ran out, so that question left no tile.");
   const hit = matchAnswer(indexFor(q.q), typed);
@@ -1758,6 +1831,7 @@ function lockIn(value, timedOut) {
   const norm = normTile(hit.name);
   if (tiles.some(t => t.norm === norm)) return refuse("You already used " + hit.name + ". Try another.", "You had already used " + hit.name + ", so that question left no tile.");
   tiles.push({ label: hit.name, norm, cat: q.cat, q: q.q });
+  justLocked = norm;
   precompute();
   nextQuestion(hit.fixed ? "Locked in " + hit.name + ", corrected from “" + typed + "”." : "Locked in " + hit.name + ".");
 }
@@ -1772,6 +1846,7 @@ function nextQuestion(note) {
   phase = "arrange";
   // Two or three tiles only make one possible loop, so there is nothing to arrange.
   if (tiles.length <= 3) { lockAndScore(); return; }
+  formPending = true;
   saveGame(); render();
   startTimer(ARRANGE_SECONDS, lockAndScore);
 }
@@ -1800,6 +1875,7 @@ function startDrag(ev, node) {
   if (ev.pointerType === "mouse" && ev.button !== 0) return;
   ev.preventDefault();
   dragEl = node; node.classList.add("drag");
+  const ring = $("ring"); if (ring) ring.classList.remove("form");   // a tile picked up mid-spread stops spreading
   dragStart = tiles.slice();
   window.addEventListener("pointermove", onDragMove);
   window.addEventListener("pointerup", endDrag);
@@ -1842,26 +1918,76 @@ function stepTile(norm, dir) {
 }
 // The loop drawn as a ring. `order` is the tiles around it; only the player's own loop (the global
 // tiles) gets the "ring" id that dragging and layoutRing look for.
-function buildRing(movable, links, order = tiles) {
+// The thread runs around an ellipse through the tiles' slots. It is drawn in the ring's own pixels,
+// redrawn whenever the ring changes size, so its strokes keep their weight and its stretches can be
+// drawn on evenly. A link is the stretch of thread clockwise from one tile to the next.
+const STRING_STAGGER = 240;     // ms between links being strung in the reveal
+const STRING_DRAW = 420;        // ms each link takes to string (matches the draw animation)
+// Rings and their tiles are both watched: a tile that changes size (its font arriving) moves the score badges beside it.
+const ringObserver = typeof ResizeObserver === "function" ? new ResizeObserver(es => {
+  const rings = new Set(es.map(e => e.target.closest(".ring")));
+  for (const r of rings) if (r && r._draw) r._draw();
+}) : null;
+function slotAngle(i, n) { return -Math.PI / 2 + i * 2 * Math.PI / n; }
+function linkMid(i, n) { const a = slotAngle(i, n) + Math.PI / n; return { x: 50 + RX * Math.cos(a), y: 50 + RY * Math.sin(a) }; }
+// The loop drawn as a ring. `order` is the tiles around it; only the player's own loop (the global
+// tiles) gets the "ring" id that dragging and layoutRing look for. opts: cls (extra classes),
+// center (a node shown in the middle of the loop), delay (ms before a reveal starts).
+function buildRing(movable, links, order = tiles, opts = {}) {
   const n = order.length;
-  const ring = el("div", { class: "ring", id: order === tiles ? "ring" : null });
+  const ring = el("div", { class: "ring" + (opts.cls ? " " + opts.cls : ""), id: order === tiles ? "ring" : null });
   const svg = document.createElementNS(SVGNS, "svg");
-  svg.setAttribute("viewBox", "0 0 100 100"); svg.setAttribute("preserveAspectRatio", "none"); svg.setAttribute("aria-hidden", "true");
-  const poly = document.createElementNS(SVGNS, "polygon");
-  poly.setAttribute("points", order.map((_, i) => { const p = slotPos(i, n); return p.x.toFixed(2) + "," + p.y.toFixed(2); }).join(" "));
-  svg.append(poly);
-  if (links) for (const l of links) {
-    const p = slotPos(l.i, n), q = slotPos(l.j, n), line = document.createElementNS(SVGNS, "line");
-    line.setAttribute("x1", p.x); line.setAttribute("y1", p.y); line.setAttribute("x2", q.x); line.setAttribute("y2", q.y);
-    line.setAttribute("class", bandOf(l.e.s).cls);
-    svg.append(line);
-  }
+  svg.setAttribute("aria-hidden", "true");
+  const thread = document.createElementNS(SVGNS, "ellipse");
+  thread.setAttribute("class", "thread");
+  svg.append(thread);
+  const arcs = (links || []).map((l, k) => {
+    const cls = bandOf(l.e.s).cls, path = document.createElementNS(SVGNS, "path");
+    path.setAttribute("class", "arc " + cls);
+    if (cls !== "b0") path.setAttribute("pathLength", "100");   // dotted links keep their dots evenly spaced
+    path.style.setProperty("--d", (opts.delay || 0) + k * STRING_STAGGER + "ms");
+    svg.append(path);
+    return { path, i: l.i };
+  });
   ring.append(svg);
+  ring._draw = () => {
+    const W = ring.clientWidth, H = ring.clientHeight;
+    if (!W || !H) return;
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+    const cx = W / 2, cy = H / 2, rx = W * RX / 100, ry = H * RY / 100;
+    thread.setAttribute("cx", cx); thread.setAttribute("cy", cy); thread.setAttribute("rx", rx); thread.setAttribute("ry", ry);
+    const at = a => (cx + rx * Math.cos(a)).toFixed(1) + " " + (cy + ry * Math.sin(a)).toFixed(1);
+    for (const { path, i } of arcs) {
+      const a = slotAngle(i, n);
+      path.setAttribute("d", "M" + at(a) + "A" + rx.toFixed(1) + " " + ry.toFixed(1) + " 0 0 1 " + at(a + 2 * Math.PI / n));
+    }
+    // A score sits on its stretch of thread, in the middle of the part no tile covers: wide names on a
+    // narrow screen cover much of a stretch, so the plain midpoint can land under a tile.
+    if (!badges.length) return;
+    const boxes = tileNodes.map((node, i) => { const p = slotPos(i, n); return { x: p.x / 100 * W, y: p.y / 100 * H, hw: node.offsetWidth / 2, hh: node.offsetHeight / 2 }; });
+    const clear = (x, y, b, mx, my) => Math.abs(x - b.x) >= b.hw + mx || Math.abs(y - b.y) >= b.hh + my;
+    for (const { node, i, j } of badges) {
+      const a0 = slotAngle(i, n), span = 2 * Math.PI / n, bw = node.offsetWidth / 2 + 3, bh = node.offsetHeight / 2 + 3;
+      let mid = a0 + span / 2;
+      for (const [mx, my] of [[bw, bh], [4, 4]]) {
+        let lo = null, hi = null;
+        for (let k = 0; k <= 60; k++) {
+          const a = a0 + span * k / 60, x = cx + rx * Math.cos(a), y = cy + ry * Math.sin(a);
+          if (clear(x, y, boxes[i], mx, my) && clear(x, y, boxes[j], mx, my)) { if (lo === null) lo = a; hi = a; }
+        }
+        if (lo !== null) { mid = (lo + hi) / 2; break; }
+      }
+      node.style.left = (cx + rx * Math.cos(mid)) / W * 100 + "%"; node.style.top = (cy + ry * Math.sin(mid)) / H * 100 + "%";
+    }
+  };
+  const tileNodes = [], badges = [];
   order.forEach((t, i) => {
     const p = slotPos(i, n);
-    const node = el("div", { class: "rtile" + (movable ? " movable" : ""), "data-norm": t.norm, "data-f": "t:" + t.norm, title: t.label + " \u2014 " + t.q, tabindex: movable ? "0" : null, role: movable ? "button" : null, text: t.label });
+    const node = el("div", { class: "rtile" + (movable ? " movable" : ""), "data-norm": t.norm, "data-f": "t:" + t.norm, title: t.q ? t.label + " \u2014 " + t.q : null, tabindex: movable ? "0" : null, role: movable ? "button" : null }, el("span", { text: t.label }));
     node.style.left = p.x + "%"; node.style.top = p.y + "%";
+    node.style.setProperty("--k", i);
     if (movable) {
+      node.setAttribute("aria-label", t.label + ", position " + (i + 1) + " of " + n + ". Arrow keys move it around the loop.");
       node.addEventListener("pointerdown", ev => startDrag(ev, node));
       node.addEventListener("keydown", ev => {
         const dir = ev.key === "ArrowRight" || ev.key === "ArrowDown" ? 1 : ev.key === "ArrowLeft" || ev.key === "ArrowUp" ? -1 : 0;
@@ -1869,15 +1995,37 @@ function buildRing(movable, links, order = tiles) {
       });
     }
     ring.append(node);
+    tileNodes.push(node);
   });
-  if (links) for (const l of links) {
-    const p = slotPos(l.i, n), q = slotPos(l.j, n);
+  if (links) links.forEach((l, k) => {
+    const m = linkMid(l.i, n);
     const badge = el("div", { class: "rbadge " + bandOf(l.e.s).cls, title: l.e.r, text: String(points(l.e.s)) });
-    badge.style.left = (p.x + q.x) / 2 + "%"; badge.style.top = (p.y + q.y) / 2 + "%";
+    badge.style.left = m.x + "%"; badge.style.top = m.y + "%";
+    badge.style.setProperty("--d", (opts.delay || 0) + k * STRING_STAGGER + "ms");
     ring.append(badge);
-  }
-  if (movable) layoutRing();
+    badges.push({ node: badge, i: l.i, j: l.j });
+  });
+  if (opts.center) ring.append(el("div", { class: "rcenter" }, opts.center));
+  if (ringObserver) { ringObserver.observe(ring); if (badges.length) for (const t of tileNodes) ringObserver.observe(t); }
+  requestAnimationFrame(() => ring._draw());
   return ring;
+}
+// Count a loop's total up as its links are strung, each link's points arriving as it lands.
+function countUp(node, links, total, delay = 0) {
+  if (reducedMotion() || !links.length) { node.textContent = String(total); return; }
+  const lands = links.map((l, k) => ({ at: delay + k * STRING_STAGGER + STRING_DRAW, p: points(l.e.s) }));
+  const end = lands[lands.length - 1].at, t0 = performance.now();
+  node.textContent = "0";
+  const step = now => {
+    if (!node.isConnected) return;
+    const t = now - t0;
+    if (t >= end) { node.textContent = String(total); return; }
+    let v = 0;
+    for (const x of lands) v += x.p * Math.min(1, Math.max(0, (t - x.at + 300) / 300));
+    node.textContent = String(Math.round(v));
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
 }
 
 let readyResolve; const readyP = new Promise(r => { readyResolve = r; });
@@ -1888,16 +2036,19 @@ async function lockAndScore() {
   await readyP;
   const ok = await scoreAll();
   phase = ok ? "result" : "arrange";
+  revealPending = ok;
   saveGame(); render();
 }
 
 /* ================= Rendering ================= */
-function refresh() { if (phase === "intro" || phase === "result") render(); }
+// The start screen depends on nothing that loads later, so it is not redrawn (which would restart its example loop).
+function refresh() { if (phase === "result") render(); }
 
 function render() {
   const stage = $("stage");
   const active = document.activeElement;
   const focusTag = active && active.dataset ? active.dataset.f : null;
+  if (ringObserver) ringObserver.disconnect();
   stage.textContent = "";
   $("ref").hidden = phase === "play" || (phase === "arrange" && !locked);
   $("topMeta").textContent = phase === "intro" ? "" : mode === "hard" ? "Hard" : "Easy";
@@ -1914,40 +2065,64 @@ function timerRow(seconds) {
     el("span", { class: "tnum", id: "tnum", "aria-label": "Seconds left", text: String(seconds) }));
 }
 
+// The start screen's example: an easy-mode loop, scored as the judge might, that strings itself once.
+const DEMO = (() => {
+  const names = ["Italy", "Rome", "Colosseum", "Pizza", "Ferrari", "Football"];
+  const order = names.map(label => ({ label, norm: normTile(label) }));
+  const scored = [
+    [96, "Rome is the capital of Italy."], [97, "The Colosseum stands in Rome."], [22, "Loose: both are icons of Italy."],
+    [18, "Loose: both are famous Italian exports."], [8, "Nothing specific in common."], [78, "Italy has won the World Cup four times."],
+  ];
+  const links = loopLinks(order.length).map(([i, j], k) => ({ i, j, a: order[i], b: order[j], e: { s: scored[k][0], r: scored[k][1] } }));
+  return { order, links, total: links.reduce((sum, l) => sum + points(l.e.s), 0) };
+})();
+const DEMO_DELAY = 450;         // ms before the example loop starts stringing, so the page settles first
+
 function renderIntro(stage) {
-  const b = id => BANDS.find(x => x.id === id);
-  const join = (band, n) => el("span", { class: "join " + band.cls, "aria-label": "scores " + n }, el("span", { class: "badge " + band.cls, text: String(n) }));
   const step = (lead, rest) => el("li", null, el("div", null, el("b", { text: lead + " " }), el("span", { text: rest })));
   const hardCount = Object.values(HARD_POOL).reduce((n, qs) => n + qs.length, 0);
+  const reveal = !introPlayed && !reducedMotion();
+  introPlayed = true;
+  const max = DEMO.links.length * 100;
+  const num = el("span", { class: "num", text: String(DEMO.total) });
+  const ring = buildRing(false, DEMO.links, DEMO.order, {
+    cls: "demo" + (reveal ? " reveal" : ""), delay: reveal ? DEMO_DELAY : 0,
+    center: el("div", { class: "total", "aria-hidden": "true" }, num, el("span", { class: "of", text: "out of " + max })),
+  });
+  ring.setAttribute("role", "img");
+  ring.setAttribute("aria-label", "Example loop: " + DEMO.links.map(l => l.a.label + " to " + l.b.label + " scores " + points(l.e.s)).join(", ") + ". " + DEMO.total + " out of " + max + ".");
   put(stage,
-    el("h1", { text: "Answer fast, then link your answers in a loop." }),
-    el("p", { class: "lede", text: "Every pair of neighbors scores up to 100 for how related the two are: through history, place, kind, a shared trait, or even a shared word." }),
-    el("div", { class: "chain", "aria-label": "Example: Florence, Leonardo da Vinci and the Mona Lisa, with the scores between them" },
-      // A score stays with the answer after it, so a narrow screen wraps between links, not inside one.
-      el("span", { class: "tile" }, el("span", { text: "Florence" })),
-      el("span", { class: "seg" }, join(b("70-89"), 85), el("span", { class: "tile" }, el("span", { text: "Leonardo da Vinci" }))),
-      el("span", { class: "seg" }, join(b("90-100"), 97), el("span", { class: "tile" }, el("span", { text: "Mona Lisa" })))),
-    el("ol", { class: "steps" },
-      step("Answer.", QUESTIONS_PER_GAME + " questions, " + SECONDS_PER_QUESTION + " seconds each. Typos are fixed; made-up answers are turned away."),
-      step("Arrange.", ARRANGE_SECONDS + " seconds to drag your answers into a loop."),
-      step("Score.", "Each link scores 0 to 100, with the reason. Your score is the total.")),
+    el("div", { class: "intro" },
+      el("h1", { text: "Answer fast, then link your answers in a loop." }),
+      el("p", { class: "lede", text: "Every pair of neighbors scores up to 100 for how related the two are: through history, place, kind, a shared trait, or even a shared word." })),
+    ring,
     el("div", { class: "modes" },
       el("div", { class: "row" },
         startButton(preferred === "hard" ? "Play hard" : "Play easy", "start", preferred),
         startButton(preferred === "hard" ? "Play easy" : "Play hard", "start-other", preferred === "hard" ? "easy" : "hard", true)),
-      el("p", { class: "note", text: "Easy asks the same six everyday questions. Hard deals six new ones from " + hardCount.toLocaleString() + " questions every game; share your result and friends get the same six." })));
+      el("p", { class: "note", text: "Easy asks the same six everyday questions. Hard deals six new ones from " + hardCount.toLocaleString() + " questions every game; share your result and friends get the same six." })),
+    el("ol", { class: "steps" },
+      step("Answer.", QUESTIONS_PER_GAME + " questions, " + SECONDS_PER_QUESTION + " seconds each. Typos are fixed; made-up answers are turned away."),
+      step("Arrange.", ARRANGE_SECONDS + " seconds to drag your answers into a loop."),
+      step("Score.", "Each link scores 0 to 100, with the reason. Your score is the total.")));
+  if (reveal) countUp(num, DEMO.links, DEMO.total, DEMO_DELAY);
 }
 
 function renderPlay(stage) {
   const q = questions[qi];
   const input = el("input", { id: "answer", type: "text", maxlength: "60", placeholder: "Your answer", autocomplete: "off", autocapitalize: "words", enterkeyhint: "done", "aria-label": q.q });
-  const dots = el("span", { class: "dots", role: "img", "aria-label": "Question " + (qi + 1) + " of " + questions.length },
-    ...questions.map((_, i) => el("i", { class: i < qi ? "done" : i === qi ? "now" : null })));
+  // One slot per question: the tile it left, the one being asked, one it left empty, or one to come.
+  const slots = el("div", { class: "slots", "aria-label": "Your tiles so far" }, ...questions.map((x, i) => {
+    const t = tiles.find(t => t.q === x.q);
+    if (t) return el("span", { class: "tile" + (t.norm === justLocked ? " land" : "") }, el("span", { text: t.label }));
+    return el("span", { class: "slot" + (i === qi ? " now" : i < qi ? " missed" : ""), "aria-hidden": "true" });
+  }));
+  justLocked = null;
   put(stage,
-    el("div", { class: "qhead" }, el("span", { class: "cat", text: q.cat }), dots),
+    el("div", { class: "qhead" }, el("span", { class: "cat", text: q.cat }), el("span", { class: "qcount", text: "Question " + (qi + 1) + " of " + questions.length })),
     el("div", { class: "qtext" },
       el("h2", { class: "question", text: q.q }),
-      el("p", { class: "examples", id: "examples", "aria-live": "polite", text: "Try " + listWords(hintsFor(q.q)) })),
+      el("p", { class: "examples", id: "examples", "aria-live": "polite" }, "Try ", ...hintsFor(q.q).flatMap((x, i, xs) => [i ? (i === xs.length - 1 ? " or " : ", ") : null, el("b", { text: x })]))),
     timerRow(SECONDS_PER_QUESTION),
     el("form", { class: "answer", autocomplete: "off", onsubmit: ev => { ev.preventDefault(); lockIn(input.value, false); } },
       input,
@@ -1955,22 +2130,30 @@ function renderPlay(stage) {
       el("button", { class: "btn quiet", type: "button", onclick: () => nextQuestion("Skipped, so that question left no tile."), text: "Skip" })),
     el("p", { class: "status warn", id: "playMsg", role: "status" }),
     lastNote ? el("p", { class: "status", text: lastNote }) : null,
-    tiles.length ? el("div", { class: "rack", "aria-label": "Your tiles so far" }, ...tiles.map(t => el("span", { class: "tile" }, el("span", { text: t.label })))) : null);
+    slots);
   input.focus();
 }
 
+// Arranging, judging, and a loop that could not be scored all share one layout with the result,
+// so the loop stays put while it is locked, judged and lit up.
 function renderArrange(stage) {
   const judging = phase === "scoring";
   const movable = !locked && !judging;
+  const center = movable
+    ? el("div", { class: "clock" }, el("span", { class: "num", id: "tnum", "aria-label": "Seconds left", text: String(ARRANGE_SECONDS) }), el("span", { class: "of", text: "seconds" }))
+    : judging ? el("span", { class: "judging", text: "Judging" }) : null;
+  const cls = [movable && formPending ? "form" : "", judging ? "waiting" : ""].filter(Boolean).join(" ");
+  formPending = false;
   put(stage,
-    el("h2", { class: "question", text: movable ? "Put related answers side by side." : "Your loop" }),
-    movable ? timerRow(ARRANGE_SECONDS) : null,
-    movable ? el("p", { class: "hint", text: "Drag a tile onto another to swap them, or use the arrow keys. Each tile scores with the two beside it." }) : null,
-    buildRing(movable, null),
+    el("div", { class: "head" },
+      el("h2", { class: "title", text: movable ? "Arrange your loop" : "Your loop" }),
+      movable
+        ? el("p", { class: "sub", text: "Put related answers side by side: each tile scores with the two beside it. Drag a tile onto another to swap them, or use the arrow keys." })
+        : el("p", { class: "sub" + (statusWarn ? " warn" : ""), role: "status", text: statusMsg || (judging ? "" : "Locked in. Score it to see how each pair of neighbors is related.") })),
+    buildRing(movable, null, tiles, { cls, center }),
     el("div", { class: "row" },
-      el("button", { class: "btn primary", type: "button", "data-f": "lock", disabled: judging, onclick: lockAndScore, text: judging ? "Judging\u2026" : movable ? "Lock in loop" : "Score my loop" }),
-      judging && busy ? el("button", { class: "btn", type: "button", onclick: () => { if (ctl) ctl.abort(); }, text: "Stop" }) : null,
-      el("p", { class: "status" + (statusWarn ? " warn" : ""), role: "status", text: statusMsg })));
+      judging ? null : el("button", { class: "btn primary", type: "button", "data-f": "lock", onclick: lockAndScore, text: movable ? "Lock in loop" : "Score my loop" }),
+      judging && busy ? el("button", { class: "btn", type: "button", onclick: () => { if (ctl) ctl.abort(); }, text: "Stop" }) : null));
 }
 
 // The links of a loop through `order`, in order around it.
@@ -1982,7 +2165,7 @@ function linkList(links) {
     list.append(el("li", { class: "link" },
       el("span", { class: "score " + band.cls, text: String(points(l.e.s)) }),
       el("span", null,
-        el("span", { class: "names" }, l.a.label, el("span", { class: "arrow", text: "\u2194" }), l.b.label),
+        el("span", { class: "names" }, l.a.label, el("span", { class: "strand " + band.cls, "aria-hidden": "true" }), el("span", { class: "sr-only", text: " and " }), l.b.label),
         el("span", { class: "band", text: band.name }),
         el("span", { class: "reason", text: l.e.r || "No reason given." }))));
   }
@@ -1997,10 +2180,12 @@ function renderResult(stage) {
   const list = linkList(links);
   // The best loop starts from the same tile as the player's, at the top of its ring, so the two can be compared.
   const bestOrder = best.order.map(i => tiles[i]), bestLinks = linksOf(bestOrder);
+  const reveal = revealPending && !reducedMotion();
+  revealPending = false;
 
   // On the website, a hard game's result carries a link that deals the same questions.
   const sameSet = REMOTE && mode === "hard" && /^https?:$/.test(location.protocol) ? "\nSame questions: " + location.origin + location.pathname + "?seed=" + hardSeed : "";
-  const shareText = "Relatable: " + total + "/" + max + "\n" + links.map(l => l.a.label + " \u2192 " + points(l.e.s) + " \u2192 ").join("") + links[links.length - 1].b.label + sameSet;
+  const shareText = "Relatable: " + total + "/" + max + "\n" + links.map(l => l.a.label + " → " + points(l.e.s) + " → ").join("") + links[links.length - 1].b.label + sameSet;
   const out = el("textarea", { class: "copyout", readonly: true, hidden: true, "aria-label": "Your result as text" });
   const copyBtn = el("button", { class: "btn", type: "button", "data-f": "copy", text: "Copy result" });
   copyBtn.addEventListener("click", async () => {
@@ -2018,31 +2203,35 @@ function renderResult(stage) {
     tiles.forEach((ct, j) => {
       if (i === j) { tr.append(el("td", null, el("div", { class: "diag" }))); return; }
       const e = entryOf(rt, ct);
-      tr.append(el("td", null, el("div", { class: "cell " + (e ? bandOf(e.s).cls : "none"), title: e ? e.r : "", text: e ? String(points(e.s)) : "\u00B7" })));
+      tr.append(el("td", null, el("div", { class: "cell " + (e ? bandOf(e.s).cls : "none"), title: e ? e.r : "", text: e ? String(points(e.s)) : "·" })));
     });
     body.append(tr);
   });
   table.append(body);
 
+  const num = el("span", { class: "num", text: String(total) });
   put(stage,
-    el("div", { class: "total", "aria-label": "Your score: " + total + " out of " + max }, el("span", { class: "num", text: String(total) }), el("span", { class: "of", text: "out of " + max })),
-    el("p", { class: "lede", text: total >= best.total ? "That is the best loop these tiles allow." : "The best loop for these tiles scores " + best.total + ". You were " + (best.total - total) + " short." }),
-    buildRing(false, links),
-    list,
-    el("div", { class: "row" }, copyBtn, startButton("Play again", "again"), startButton(mode === "hard" ? "Try easy" : "Try hard", "switch", mode === "hard" ? "easy" : "hard", true)),
+    el("div", { class: "head" },
+      el("h2", { class: "title" }, "Your loop", el("span", { class: "sr-only", text: " scored " + total + " out of " + max })),
+      el("p", { class: "sub" + (total >= best.total ? " best" : ""), text: total >= best.total ? "That is the best loop these tiles allow." : "The best loop for these tiles scores " + best.total + ". You were " + (best.total - total) + " short." })),
+    buildRing(false, links, tiles, { cls: reveal ? "reveal" : "", center: el("div", { class: "total", "aria-hidden": "true" }, num, el("span", { class: "of", text: "out of " + max })) }),
+    el("div", { class: "row" }, startButton("Play again", "again"), copyBtn, startButton(mode === "hard" ? "Try easy" : "Try hard", "switch", mode === "hard" ? "easy" : "hard", true)),
     out,
+    list,
     total < best.total ? el("details", { class: "result-more", open: true },
       el("summary", { text: "Best possible loop: " + best.total }),
       el("p", { text: "The same tiles in the order that scores most, starting from the same tile as yours." }),
-      buildRing(false, bestLinks, bestOrder),
+      buildRing(false, bestLinks, bestOrder, { center: el("div", { class: "total", "aria-hidden": "true" }, el("span", { class: "num", text: String(best.total) }), el("span", { class: "of", text: "out of " + max })) }),
       linkList(bestLinks)) : null,
     el("details", { class: "result-more" }, el("summary", { text: "All " + plural(n * (n - 1) / 2, "pair") }), el("div", { class: "matrix-scroll" }, table)));
+  if (reveal) countUp(num, links, total);
 }
 
 function renderShort(stage) {
   put(stage,
-    el("h2", { text: "Not enough tiles" }),
-    el("p", { class: "lede", text: "A loop needs at least two tiles, and you locked in " + tiles.length + ". Answer before the timer runs out to keep a tile." }),
+    el("div", { class: "head" },
+      el("h2", { class: "title", text: "Not enough tiles" }),
+      el("p", { class: "lede", text: "A loop needs at least two tiles, and you locked in " + tiles.length + ". Answer before the timer runs out to keep a tile." })),
     el("div", { class: "row" }, startButton("Play again", "again")));
 }
 
@@ -2051,7 +2240,7 @@ $("promptView").textContent = JUDGE_RULES + "\n\n" + JUDGE_REPLY;
 for (const b of BANDS) {
   $("bands").append(el("li", null,
     el("span", { class: "range " + b.cls, text: points(b.lo) + "\u2013" + points(b.hi) }),
-    el("span", { class: "what" }, el("b", { text: b.name }), ": " + b.what),
+    el("span", { class: "what" }, el("span", { class: "strand " + b.cls, "aria-hidden": "true" }), el("b", { text: b.name }), ": " + b.what),
     el("span", { class: "eg", text: b.eg })));
 }
 loadLocal();
