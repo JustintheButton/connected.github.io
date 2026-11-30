@@ -15,6 +15,7 @@ For each pair, recall what each tile actually is, then find the strongest specif
 - Only real ties count as defining or strong: a person and the thing they made, drove, wrote, won or belonged to; a product and its maker or home.
 - Do not invent ties. If a person never actually used, made or belonged to the other tile, sharing a field, country or theme is loose at most.
 - The same narrow kind of thing (two big cats, two Beatles albums) is indirect. The same broad kind (two animals, two cities), a shared trait such as a color, or a word shared by the names is loose. Both being famous is no relation.
+- Some pairs come with facts from Wikidata that tie the two together ("Pizza: country of origin Italy", "Both by Hayao Miyazaki"). Use a fact when it is true and fits these tiles; score it by the bands like any other relation. A fact about a whole country or era is a loose theme at most.
 The reason must be one sentence of 8 to 20 words. Name the specific relation when there is one. When there is none, say what each tile is and that nothing relates them. Never answer with just "no link".`;
 
 const RESULT_SCHEMA = {
@@ -90,7 +91,7 @@ export function createJudge(env) {
     if (!env.AI) { console.error("The AI binding is missing from wrangler.toml"); throw new JudgeError("proxy_misconfigured", 500); }
     // Each tile goes with the kind of thing it is, so "Phoenix" is read as the creature, not the city.
     const kind = name => TILE_KINDS.get(normTile(name)) || "unknown";
-    const lines = pairs.map(p => JSON.stringify({ a: p.a, a_is: kind(p.a), b: p.b, b_is: kind(p.b) })).join("\n");
+    const lines = pairs.map(p => JSON.stringify({ a: p.a, a_is: kind(p.a), b: p.b, b_is: kind(p.b), ...(p.facts ? { facts: p.facts } : {}) })).join("\n");
     const request = {
       messages: [
         { role: "system", content: JUDGE_RULES },

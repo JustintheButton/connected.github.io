@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import { handle as handleWith, JudgeError } from "./src/handler.js";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { makeLinkFilter, encodeFingerprint, encodeShard, decodeFingerprint, compare, partialScore, shardOfKey, cosineBytes, NO_LINK_REASON } from "./src/linkfilter.js";
+import { makeLinkFilter, encodeFingerprint, encodeShard, decodeFingerprint, compare, partialScore, shardOfKey, cosineBytes, eraLabel, NO_LINK_REASON } from "./src/linkfilter.js";
 import { TILES, JUDGE_VERSION } from "./src/generated.js";
 
 // Most checks judge every pair; the link filter has its own checks at the end.
@@ -137,6 +137,31 @@ assert.equal(close.related, true);
 assert.ok(Math.abs(close.meaning - (cosineBytes(Int8Array.from(vecs[3]), Int8Array.from(vecs[1])) - 0.1)) < 1e-9);
 const far = await withMeaning.check("ferrari f40", "lego");
 assert.deepEqual([far.related, far.score, far.reason], [false, 0, NO_LINK_REASON]);
+
+// With Wikidata facts, a pair the links rule out still reaches the judge when one is a fact of the
+// other or they share a fact at least factWeight rare, and the facts go along as hints. Entries:
+// [article, easy-only, no embedding, 0, Q number, (property, value, weight × 10) triples].
+const factFiles = new Map(files);
+factFiles.set("meta.json", JSON.stringify({ ...meta, factWeight: 6, wdShards: 2, props: [["P17", "place", "country"], ["P176", "maker", "manufacturer"], ["P462", "color", "color"], ["year", "era", "from"]] }));
+const factEntries = {
+  "ayrton senna": [0, 0, -1, 0, 1, []],
+  "dragon": [1, 0, -1, 0, 2, [2, 1234, 70, 3, -1960, 25]],   // color red (rare), the 1960s (common)
+  "ferrari f40": [2, 0, -1, 0, 3, [1, 4, 90]],                // manufacturer: Lego (Q4)
+  "lego": [3, 0, -1, 0, 4, [2, 1234, 70, 3, -1960, 25]],
+};
+const factAns = Array.from({ length: 4 }, () => ({}));
+Object.entries(factEntries).forEach(([k, e]) => { factAns[shardOfKey(k, 4)][k] = e; });
+factAns.forEach((m, n) => factFiles.set("ans/" + n + ".json", JSON.stringify(m)));
+factFiles.set("wd/0.json", JSON.stringify({ 1234: "red" }));
+const withFacts = await makeLinkFilter(async path => { const v = factFiles.get(path); return v == null ? null : typeof v === "string" ? new TextEncoder().encode(v) : v; });
+const sharedFact = await withFacts.check("dragon", "lego", "Dragon", "Lego");
+assert.deepEqual([sharedFact.related, sharedFact.byFacts, sharedFact.facts], [true, true, ["Both colored red"]]);
+assert.deepEqual((await withFacts.check("ferrari f40", "lego", "Ferrari F40", "Lego")).facts, ["Ferrari F40: manufacturer Lego"]);
+assert.equal((await withFacts.check("ferrari f40", "ayrton senna")).facts, undefined); // linked, no facts
+assert.deepEqual([eraLabel(1960), eraLabel(21), eraLabel(13), eraLabel(2)], ["the 1960s", "the 21st century", "the 13th century", "the 2nd century"]);
+calls = [];
+await handle(post([{ a: "Dragon", b: "Lego" }]), makeEnv({}), judge, withFacts);
+assert.deepEqual(calls, [[{ a: "Dragon", b: "Lego", facts: ["Both colored red"] }]]);
 
 // Pairs that are not related come back at once with their low score, skipping the judge, the cache and the daily ceiling.
 env = makeEnv({ DAILY_NEW_PAIRS: "1" });

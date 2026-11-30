@@ -104,6 +104,15 @@ export function compare(fa, fb, ia, ib) {
   return { direct: false, cos: fa.mass && fb.mass ? dot / (fa.mass * fb.mass) : 0, top: hits.slice(0, 2).map(h => h[1]) };
 }
 
+// How a shared Wikidata fact is put in a hint, by property group (wiki/facts.mjs).
+const SHARED_SAY = { place: "tied to", maker: "by", topic: "in", color: "colored", name: "named after", series: "part of", member: "members of", award: "won", work: "known for", era: "from" };
+// Eras are stored as negative numbers: 1960 for the 1960s, 15 for the 15th century.
+export function eraLabel(n) {
+  if (n >= 1000) return "the " + n + "s";
+  const end = n % 100 > 10 && n % 100 < 14 ? "th" : ({ 1: "st", 2: "nd", 3: "rd" })[n % 10] || "th";
+  return "the " + n + end + " century";
+}
+
 // Cosine of two embeddings stored as signed bytes.
 export function cosineBytes(a, b) {
   let dot = 0, na = 0, nb = 0;
@@ -141,27 +150,50 @@ export async function makeLinkFilter(read, cacheSize = 400) {
   };
   // Adjusted meaning similarity of two answer entries, or null without embeddings for both.
   const meaning = async (a, b) => {
-    if (!meta.meaningThreshold || a[2] === undefined || b[2] === undefined) return null;
+    if (!meta.meaningThreshold || !(a[2] >= 0) || !(b[2] >= 0)) return null;
     const [va, vb] = await Promise.all([vector(a[2]), vector(b[2])]);
     return va && vb ? cosineBytes(va, vb) - (a[3] + b[3]) / 20000 : null;
+  };
+  // Wikidata facts that tie two answer entries together, as hints for the judge: one is a fact of
+  // the other ("Pizza: country of origin Italy"), or they share a fact at least meta.factWeight
+  // rare ("Both by Hayao Miyazaki"). null when there are none.
+  const valueLabel = async v => (v < 0 ? eraLabel(-v) : ((await json("wd/" + (v % meta.wdShards) + ".json")) || {})[v]);
+  const factHints = async (a, b, nameA, nameB) => {
+    if (!meta.factWeight || !a[5] || !b[5]) return null;
+    const hints = [];
+    for (const [x, y, nx, ny] of [[a, b, nameA, nameB], [b, a, nameB, nameA]]) {
+      const f = x[5];
+      for (let i = 0; i < f.length; i += 3) if (y[4] && f[i + 1] === y[4]) { hints.push(nx + ": " + meta.props[f[i]][2] + " " + ny); break; }
+    }
+    const inB = new Set();
+    for (let i = 0; i < b[5].length; i += 3) inB.add(meta.props[b[5][i]][1] + ":" + b[5][i + 1]);
+    let best = null;
+    for (let i = 0; i < a[5].length; i += 3) {
+      const group = meta.props[a[5][i]][1], w = a[5][i + 2] / 10;
+      if (w >= meta.factWeight && inB.has(group + ":" + a[5][i + 1]) && (!best || w > best.w)) best = { group, v: a[5][i + 1], w };
+    }
+    if (best) { const label = await valueLabel(best.v); if (label) hints.push("Both " + (SHARED_SAY[best.group] || "share") + " " + label); }
+    return hints.length ? hints : null;
   };
 
   return {
     info: meta.info || {},
-    // null: no link data for one of them, so the judge decides. Otherwise { related, cos, threshold }
-    // (and `meaning` when only closeness in meaning let it through) and, when not related, the
-    // score and reason to give the pair.
-    async check(keyA, keyB) {
+    // null: no link data for one of them, so the judge decides. Otherwise { related, cos, threshold },
+    // with `meaning` when closeness in meaning let it through, `facts` (hints for the judge) when
+    // Wikidata ties them, and, when not related, the score and reason to give the pair.
+    async check(keyA, keyB, nameA = keyA, nameB = keyB) {
       const [a, b] = await Promise.all([answer(keyA), answer(keyB)]);
       if (!a || !b) return null;
-      if (a[0] === b[0]) return { related: true, cos: 1, threshold: 0 };
+      const facts = await factHints(a, b, nameA, nameB), hints = facts ? { facts } : {};
+      if (a[0] === b[0]) return { related: true, cos: 1, threshold: 0, ...hints };
       const [fa, fb] = await Promise.all([fingerprint(a[0]), fingerprint(b[0])]);
       if (!fa || !fb) return null;
       const threshold = a[1] && b[1] ? meta.easyThreshold : meta.hardThreshold;
       const c = compare(fa, fb, a[0], b[0]);
-      if (c.direct || c.cos >= threshold) return { related: true, cos: c.cos, threshold };
+      if (c.direct || c.cos >= threshold) return { related: true, cos: c.cos, threshold, ...hints };
       const m = await meaning(a, b);
-      if (m !== null && m >= meta.meaningThreshold) return { related: true, cos: c.cos, threshold, meaning: m };
+      if (m !== null && m >= meta.meaningThreshold) return { related: true, cos: c.cos, threshold, meaning: m, ...hints };
+      if (facts) return { related: true, cos: c.cos, threshold, byFacts: true, facts };
       const score = partialScore(c.cos / threshold, c.top.length);
       const titles = (await Promise.all(c.top.map(title))).filter(Boolean);
       return { related: false, cos: c.cos, threshold, score, reason: partialReason(score, titles) };

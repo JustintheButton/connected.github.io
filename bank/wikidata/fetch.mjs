@@ -29,7 +29,7 @@ WHERE {
 } GROUP BY ?item ?n ?article ?label ?desc ORDER BY DESC(?n)`;
 }
 
-async function run(query) {
+export async function run(query) {
   for (let attempt = 1; ; attempt++) {
     const t0 = Date.now();
     let res, text;

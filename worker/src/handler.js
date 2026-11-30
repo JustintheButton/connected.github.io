@@ -103,8 +103,9 @@ export async function handle(request, env, judge, links) {
   // Pairs whose Wikipedia articles are not related need no cache lookup and no judge.
   const scored = new Map(); // key -> {s, r, cached, filtered}
   if (filter) await Promise.all([...pairs.values()].map(async p => {
-    const c = await filter.check(normTile(p.a), normTile(p.b)).catch(() => null);
+    const c = await filter.check(normTile(p.a), normTile(p.b), p.a, p.b).catch(() => null);
     if (c && !c.related) scored.set(p.key, { s: c.score, r: c.reason, cached: false, filtered: true });
+    else if (c && c.facts) p.facts = c.facts; // Wikidata facts tying the two, shown to the judge as hints
   }));
 
   // Then the shared cache.
@@ -125,7 +126,7 @@ export async function handle(request, env, judge, links) {
     for (let i = 0; i < need.length && !failure; i += BATCH_SIZE) {
       const chunk = need.slice(i, i + BATCH_SIZE);
       let raw;
-      try { raw = await judge(chunk.map(p => ({ a: p.a, b: p.b }))); }
+      try { raw = await judge(chunk.map(p => ({ a: p.a, b: p.b, ...(p.facts ? { facts: p.facts } : {}) }))); }
       catch (e) { failure = e instanceof JudgeError ? e : new JudgeError("judge_failed", 502); break; }
       // readVerdicts wants the page's pair shape: {a: {label}, b: {label}, key}.
       const got = readVerdicts(raw, chunk.map(p => ({ a: { label: p.a }, b: { label: p.b }, key: p.key })));

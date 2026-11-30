@@ -6,7 +6,7 @@ There are two modes. **Easy** asks the same six everyday questions every game, a
 
 1. **Answer.** Six questions, one at a time, 20 seconds each. Answers must be in the question's answer bank: close misspellings are corrected, anything else is refused.
 2. **Arrange.** Drag the six answer tiles into a loop, 30 seconds.
-3. **Score.** Every pair of neighbors in the loop is scored 0 to 100 for how strongly the two are *related*, in any way: a shared history, place or theme, the same kind of thing, a shared trait, or a word their names share. Each link gets a one-line reason. Names that share a word ("Goodnight Moon" and "Moonlight", "Golden Gate Bridge" and "Cambridge") always score at least a loose link (`WORDPLAY_SCORE` in `src/game.html`). The game score is the sum of the six links' points.
+3. **Score.** Every pair of neighbors in the loop is scored 0 to 100 for how strongly the two are *related*, in any way: a shared history, place or theme, the same kind of thing, a shared trait, or a word their names share. Each link gets a one-line reason. Names that share a word ("Goodnight Moon" and "Moonlight", "Golden Gate Bridge" and "Cambridge"), sound alike ("Greece" and "Grease") or rhyme ("Boston" and "Austin") always score at least a loose link (`WORDPLAY_SCORE` in `src/game.html`; see [Wordplay and sound-alikes](#wordplay-and-sound-alikes)). The game score is the sum of the six links' points.
 
 Play: https://justinthebutton.github.io/connected.github.io/
 
@@ -44,9 +44,19 @@ A question is only dealt when it has an answer list. The lists come from three p
 
 `node bank/merge.mjs` writes the last two into the GENERATED block of `src/game.html`. When one name means different things in different lists (Mercury the planet, Mercury the element), the main meaning keeps the name and the others are renamed after their Wikipedia article ("Mercury (element)"), with the plain name still accepted in their own question. Then rebuild the link data (below).
 
+## Wordplay and sound-alikes
+
+The page itself, not the model, gives a pair at least a loose link (20) when the names echo each other, and says why in the link's reason:
+
+- **A shared word**, or a word of one that starts or ends a longer word of the other: "Goodnight Moon" and "Moonlight", "Finland" and "Land Rover" (`wordplay` in `src/game.html`).
+- **Words that sound alike** but are spelled differently: Greece and Grease, Seoul and Soul music, Lion and Lyon, Knight Rider and The Starry Night.
+- **Last words that rhyme**, from the last stressed vowel to the end of the word: Boston and Austin, Toast and Ivory Coast, Bahamas and Pajamas.
+
+Sounds come from the [CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict) (Copyright (C) 1993-2015 Carnegie Mellon University, BSD licence; the notice is kept with the data in `src/game.html`). `wiki/8-sounds.mjs` looks up every word of every answer name and writes the groups that sound alike or rhyme into the SOUNDS block of `src/game.html` (835 sound-alike groups and 1,326 rhyme groups, 58 KB). The "cot" and "caught" vowels count as one, as in most American accents. On random pairs of answers to different questions, about 1 in 2,500 rhyme (Fondue and Wood glue, Raggedy Ann and Black and Tan) and almost none sound alike, so this rarely changes a game but rewards a player who finds one. The cached judge score is unchanged; the floor is applied when the page shows it.
+
 ## Link and meaning filter
 
-Most pairs in a game have nothing to do with each other, and judging them still costs model calls. So before calling the model, the proxy checks two things. A pair is sent to the model if one answer's Wikipedia article links to the other's, or the two link to enough of the same less common articles, or the two answers are close in meaning (below). Every other pair is scored straight away, without using the cache or the daily allowance: from 0 (their articles share no links) up to 14 for near misses, in proportion to how much they share, with a reason naming the rarest articles both link to ("Barely related: both Wikipedia articles mention Oktoberfest.").
+Most pairs in a game have nothing to do with each other, and judging them still costs model calls. So before calling the model, the proxy checks them. A pair is sent to the model if one answer's Wikipedia article links to the other's, or the two link to enough of the same less common articles, or the two answers are close in meaning, or Wikidata ties them with a rare fact (all below). Every other pair is scored straight away, without using the cache or the daily allowance: from 0 (their articles share no links) up to 14 for near misses, in proportion to how much they share, with a reason naming the rarest articles both link to ("Barely related: both Wikipedia articles mention Oktoberfest.").
 
 Links every article of a kind carries are ignored when comparing (`wiki/boilerplate.mjs`): citation identifiers and sources such as ISBN or The New York Times, publishers, and fields every infobox of a kind repeats (a species' taxonomy databases, a city's climate table). Two birds both linking "Bird" are only the same kind of thing, a loose relation, so that link alone should not send a pair to the judge.
 
@@ -68,7 +78,11 @@ Wikipedia links miss relations that are about meaning rather than facts: the sam
 
 Meaning catches Goodnight Moon / Moonlight, Lion / Poodle, Cats / Lion and Lego / Dragon, while Hamilton / Pizza stays ruled out. It does not catch factual ties with nothing in common in meaning (Peter Jackson / Troll, Burgundy / Thomas Jefferson). The pairs it lets through that turn out unrelated are mostly two places, which the model then scores low.
 
-The data lives in `worker/linkdata/`, which the proxy serves to itself as static files (the `ASSETS` binding): for each article, a compact "fingerprint" of the links it shares with other answer articles, which article each answer maps to, and each answer's embedding as 1,024 signed bytes. It is built from downloads and is not committed, so build it before deploying (below). Answers with no article, or added after the data was built, are always sent to the model. To turn the filter off, set `LINK_FILTER = "0"` in `worker/wrangler.toml` and redeploy.
+Facts from [Wikidata](https://www.wikidata.org/) add a third check and, more usefully, hints for the model. For every answer article, `wiki/9-facts.mjs` fetches its Wikidata item and the values of about 50 properties, grouped by kind: places (country, country of origin, location, birthplace), makers (creator, author, director, performer, manufacturer, developer, founder), topics (genre, movement, field, sport), color, named after, series and franchise, memberships (league, team, party, employer), awards, notable work, and the decade or century it began. A pair gets a hint when one is a fact of the other ("Pizza: country of origin Italy", "Ferrari F40: manufacturer Ferrari", "Mona Lisa: creator Leonardo da Vinci") or when both share a value rare among the answers ("Both in supernatural film" for Spirited Away and My Neighbor Totoro). Rarity is the log of how many answers there are over how many have that value; a shared value must reach 5, so "Both tied to Italy" or "Both from the 1990s" do not count. The model sees the hints with the pair and is told to use them only when they are true and fit.
+
+As a check, facts change little. Links and meaning already let through almost every pair a fact ties together. On 10,000 random pairs per mode, of the pairs links and meaning rule out (about 6,600 easy and 8,600 hard), none has a direct fact and 4 in each mode share a value rare enough (place Netherlands, place Washington, D.C.); no hand-scored pair changes (`wiki/10-calibrate-facts.mjs`). The ten related pairs still ruled out (Peter Jackson / Troll, Burgundy / Thomas Jefferson and others) have no fact in common either.
+
+The data lives in `worker/linkdata/`, which the proxy serves to itself as static files (the `ASSETS` binding): for each article, a compact "fingerprint" of the links it shares with other answer articles, which article each answer maps to, each answer's embedding as 1,024 signed bytes, and its Wikidata facts. It is built from downloads and is not committed, so build it before deploying (below). Answers with no article, or added after the data was built, are always sent to the model. To turn the filter off, set `LINK_FILTER = "0"` in `worker/wrangler.toml` and redeploy.
 
 To rebuild the link data after changing the answer bank (run from the repository root):
 
@@ -79,7 +93,10 @@ node --max-old-space-size=8192 wiki/3-calibrate.mjs
 node wiki/5-describe.mjs
 node wiki/6-embed.mjs
 node --max-old-space-size=8192 wiki/7-calibrate-meaning.mjs
-node --max-old-space-size=8192 wiki/4-assets.mjs 0.003 0.002 0.09
+node wiki/9-facts.mjs
+node --max-old-space-size=8192 wiki/10-calibrate-facts.mjs
+node --max-old-space-size=8192 wiki/4-assets.mjs 0.003 0.002 0.09 5
+node wiki/8-sounds.mjs
 node --max-old-space-size=8192 bank/question-links.mjs
 node build.mjs
 node worker/test.mjs
@@ -91,8 +108,11 @@ node worker/test.mjs
 4. Downloads each article's Wikipedia short description into `wiki/data/descriptions.json` (50 articles a request, a few minutes).
 5. Embeds every answer through Wrangler's login (`wiki/embed/wrangler.toml`, no API key) into `wiki/data/embeddings.bin`, about 700 of the 10,000 free daily neurons for the whole bank; reruns embed only new answers. `--compare` tries several ways of writing an answer as text against the hand scores.
 6. Shows, for a range of meaning thresholds, how many pairs reach the model and which related pairs are still ruled out.
-7. Writes `worker/linkdata/` for the chosen easy, hard and meaning thresholds.
-8. Measures how well each pair of questions' answers relate (the share of their common answers' pairs that would reach the model), which hard mode uses to deal games, and writes it into `src/game.html`.
+7. Downloads each article's Wikidata item number and facts into `wiki/data/facts.json` (through the Wikipedia API and the Wikidata query service, 150 items a query, a few minutes).
+8. Shows, for a range of fact rarities, how many more pairs facts would send to the model and which.
+9. Writes `worker/linkdata/` for the chosen easy, hard and meaning thresholds and fact rarity.
+10. Writes the sound-alike and rhyme groups into `src/game.html`. It needs `cmudict.dict` and `LICENSE` from https://github.com/cmusphinx/cmudict in `wiki/data/cmudict/`.
+11. Measures how well each pair of questions' answers relate (the share of their common answers' pairs that would reach the model), which hard mode uses to deal games, and writes it into `src/game.html`.
 
 Then build, commit, and redeploy the proxy.
 
