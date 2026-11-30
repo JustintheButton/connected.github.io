@@ -19,6 +19,7 @@ Play: https://justinthebutton.github.io/connected.github.io/
 | `worker/` | The scoring proxy, a Cloudflare Worker. It asks an AI model to judge pairs and caches every score for everyone. |
 | `build.mjs` | Builds `index.html` and `worker/src/generated.js` from `src/game.html`. |
 | `dev.mjs` | Runs the site and the proxy on this computer with made-up scores. |
+| `og/` | The picture a shared link shows (`relatable.png`), drawn from `card.html`. After changing the card, run `node og/render.mjs` (needs Google Chrome), then `node build.mjs`. |
 
 The site sends pairs to the proxy at `https://tile-connection-judge.tile-connection-judge-proxy.workers.dev`. The proxy only accepts tiles that are in the answer bank and only from the sites in `ALLOWED_ORIGINS`. A pair's first score is cached and final.
 

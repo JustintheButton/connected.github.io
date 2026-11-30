@@ -5,9 +5,11 @@
 //   worker/src/generated.js  the judge rules, answer bank and helpers the proxy shares with the page
 //
 // Usage:  node build.mjs [--endpoint https://your-proxy.workers.dev]
-// The endpoint is remembered in site.config.json, so later builds can leave it out.
+// The endpoint is remembered in site.config.json, so later builds can leave it out. That file's "site"
+// is the game's public URL, which the link-preview tags need.
 // After changing the answer bank or the judge rules, rebuild and redeploy the proxy too.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -55,14 +57,26 @@ writeFileSync(join(root, "worker/src/generated.js"), generated);
 const slot = 'const JUDGE_ENDPOINT = "";';
 const split = src.indexOf('<div class="wrap">');
 if (split < 0 || !src.includes(slot)) throw new Error("src/game.html no longer has the expected structure");
+const description = "Answer six timed questions, arrange your answers into a loop, and get every link scored for how related the two answers are.";
+const attr = s => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+// What a shared link shows: og/relatable.png, rendered from og/card.html by `node og/render.mjs`.
+// Its address needs the site's own URL ("site" in site.config.json); ?v= changes with the image, so apps fetch a new one.
+const card = join(root, "og/relatable.png");
+const preview = config.site && existsSync(card) ? [
+  ["og:type", "website"], ["og:site_name", "Relatable"], ["og:title", "Relatable"], ["og:description", description],
+  ["og:url", config.site],
+  ["og:image", new URL("og/relatable.png", config.site).href + "?v=" + createHash("sha256").update(readFileSync(card)).digest("hex").slice(0, 10)],
+  ["og:image:width", "2400"], ["og:image:height", "1260"],
+  ["og:image:alt", "An example loop of six answers, Italy, Rome, Colosseum, Pizza, Ferrari and Football, scoring 401 out of 600."],
+].map(([p, v]) => `<meta property="${p}" content="${attr(v)}">`).join("\n") + '\n<meta name="twitter:card" content="summary_large_image">\n' : "";
 const page = `<!doctype html>
 <!-- Built by build.mjs from src/game.html. Edit that file, not this one. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Answer six timed questions, arrange your answers into a loop, and get every link scored for how related the two answers are.">
-<style>body{margin:0}img{max-width:100%}</style>
+<meta name="description" content="${attr(description)}">
+${preview}<style>body{margin:0}img{max-width:100%}</style>
 ${src.slice(0, split).trim()}
 </head>
 <body>

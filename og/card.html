@@ -1,0 +1,120 @@
+<!doctype html>
+<!-- The link-preview image (og/relatable.png): the start screen's example loop, on a 1200×630 card.
+     Render it with:  node og/render.mjs
+     Colors, ring shape and scores follow src/game.html; change both together. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Relatable preview card</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&display=block">
+<style>
+:root {
+  --paper: #FFFFFF; --ink: #14151A; --muted: #686D7A; --faint: #B9BDC7; --line: #E4E6EC; --signal: #2B3FE8;
+  --tile: #17181E; --tile-ink: #FFFFFF; --tile-lip: rgb(0 0 0 / 0.6); --tile-sheen: rgb(255 255 255 / 0.11); --tile-drop: rgb(23 24 30 / 0.30);
+  --b0-bg: #EEF0F4; --b0-fg: #686D7A; --b0-line: #C3C7D1;
+  --b1-bg: #DDE2FF; --b1-fg: #28317C; --b1-line: #B4BEFF;
+  --b2-bg: #AAB6FF; --b2-fg: #121A5C; --b2-line: #8596FF;
+  --b3-bg: #6074FF; --b3-fg: #FFFFFF; --b3-line: #5267FF;
+  --b4-bg: #2B3FE8; --b4-fg: #FFFFFF; --b4-line: #2B3FE8;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { width: 1200px; height: 630px; overflow: hidden; background: var(--paper); color: var(--ink); font-family: "Schibsted Grotesk", system-ui, sans-serif; }
+.card { position: relative; width: 1200px; height: 630px; }
+
+.words { position: absolute; left: 76px; top: 70px; bottom: 70px; width: 540px; display: flex; flex-direction: column; }
+.mark { display: inline-flex; align-items: center; gap: 14px; font-weight: 800; font-size: 34px; letter-spacing: -0.02em; }
+.mark svg { width: 40px; height: 40px; }
+.mark .m-thread { fill: none; stroke: var(--faint); stroke-width: 1.6; }
+.mark .m-link { fill: none; stroke: var(--signal); stroke-width: 2.6; stroke-linecap: round; }
+.mark .m-bead { fill: var(--ink); stroke: var(--paper); stroke-width: 1.6; }
+h1 { margin: auto 0 0; font-size: 64px; line-height: 1.02; font-weight: 800; letter-spacing: -0.035em; text-wrap: balance; }
+p { margin: 22px 0 0; max-width: 30ch; color: var(--muted); font-size: 25px; line-height: 1.35; font-weight: 500; }
+
+.ring { position: absolute; left: 612px; top: 30px; width: 560px; height: 570px; }
+.ring svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.thread { fill: none; stroke: var(--line); stroke-width: 2.5; }
+.arc { fill: none; stroke-linecap: round; }
+.arc.b0 { stroke: var(--b0-line); stroke-width: 4; stroke-dasharray: 0.1 9.5; }
+.arc.b1 { stroke: var(--b1-line); stroke-width: 4; }
+.arc.b2 { stroke: var(--b2-line); stroke-width: 6; }
+.arc.b3 { stroke: var(--b3-line); stroke-width: 8; }
+.arc.b4 { stroke: var(--b4-line); stroke-width: 10; }
+.rtile {
+  position: absolute; transform: translate(-50%, -50%); z-index: 2; padding: 13px 17px 16px; white-space: nowrap;
+  font-size: 22px; line-height: 1.1; font-weight: 700; letter-spacing: -0.008em; border-radius: 13px; color: var(--tile-ink);
+  background: linear-gradient(to bottom, var(--tile-sheen), transparent 45%) var(--tile);
+  box-shadow: inset 0 -4px 0 var(--tile-lip), 0 1px 1px var(--tile-drop), 0 8px 18px -10px var(--tile-drop);
+}
+.rbadge { position: absolute; transform: translate(-50%, -50%); z-index: 3; min-width: 54px; height: 36px; padding: 0 11px; border-radius: 999px; display: grid; place-items: center; font-weight: 800; font-size: 18px; font-variant-numeric: tabular-nums; box-shadow: 0 0 0 4px var(--paper); }
+.b0 { background: var(--b0-bg); color: var(--b0-fg); } .b1 { background: var(--b1-bg); color: var(--b1-fg); }
+.b2 { background: var(--b2-bg); color: var(--b2-fg); } .b3 { background: var(--b3-bg); color: var(--b3-fg); }
+.b4 { background: var(--b4-bg); color: var(--b4-fg); }
+.total { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.num { font-weight: 800; font-size: 104px; line-height: 0.86; letter-spacing: -0.055em; font-variant-numeric: tabular-nums; }
+.of { color: var(--muted); font-size: 21px; font-weight: 500; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="words">
+    <span class="mark"><svg viewBox="0 0 22 22" aria-hidden="true"><circle class="m-thread" cx="11" cy="11" r="7.5"/><path class="m-link" d="M11 3.5A7.5 7.5 0 0 1 17.5 14.75"/><circle class="m-bead" cx="11" cy="3.5" r="2.7"/><circle class="m-bead" cx="17.5" cy="14.75" r="2.7"/><circle class="m-bead" cx="4.5" cy="14.75" r="2.7"/></svg>Relatable</span>
+    <h1>Answer fast, then link your answers in a loop.</h1>
+    <p>Every pair of neighbors scores for how related the two are.</p>
+  </div>
+  <div class="ring" id="ring">
+    <svg id="svg"><ellipse class="thread" id="thread"/></svg>
+    <div class="total"><span class="num" id="num"></span><span class="of" id="of"></span></div>
+  </div>
+</div>
+<script>
+// The start screen's example loop, with the points each link shows there (10 × √ judge score).
+const LOOP = [
+  ["Italy", 98, "b4"], ["Rome", 98, "b4"], ["Colosseum", 47, "b1"],
+  ["Pizza", 42, "b1"], ["Ferrari", 28, "b0"], ["Football", 88, "b3"],
+];
+const RX = 34, RY = 37, n = LOOP.length;          // the game's ring, in percent of its box
+const ring = document.getElementById("ring"), svg = document.getElementById("svg");
+const W = ring.clientWidth, H = ring.clientHeight, cx = W / 2, cy = H / 2, rx = W * RX / 100, ry = H * RY / 100;
+const angle = i => -Math.PI / 2 + i * 2 * Math.PI / n;
+const pt = a => [cx + rx * Math.cos(a), cy + ry * Math.sin(a)];
+svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+const thread = document.getElementById("thread");
+thread.setAttribute("cx", cx); thread.setAttribute("cy", cy); thread.setAttribute("rx", rx); thread.setAttribute("ry", ry);
+
+document.getElementById("num").textContent = LOOP.reduce((s, l) => s + l[1], 0);
+document.getElementById("of").textContent = "out of " + n * 100;
+
+function draw() {
+  const boxes = LOOP.map(([label], i) => {
+    const [x, y] = pt(angle(i)), node = document.createElement("div");
+    node.className = "rtile"; node.textContent = label; node.style.left = x + "px"; node.style.top = y + "px";
+    ring.append(node);
+    return { x, y, hw: node.offsetWidth / 2, hh: node.offsetHeight / 2 };
+  });
+  const clear = (x, y, b, m) => Math.abs(x - b.x) >= b.hw + m.x || Math.abs(y - b.y) >= b.hh + m.y;
+  LOOP.forEach(([, pts, cls], i) => {
+    const j = (i + 1) % n, a0 = angle(i), span = 2 * Math.PI / n;
+    const arc = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    arc.setAttribute("class", "arc " + cls);
+    arc.setAttribute("d", "M" + pt(a0).join(" ") + "A" + rx + " " + ry + " 0 0 1 " + pt(a0 + span).join(" "));
+    svg.append(arc);
+    // The badge sits in the middle of the stretch of thread that neither tile covers, as in the game.
+    const badge = document.createElement("div");
+    badge.className = "rbadge " + cls; badge.textContent = pts;
+    ring.append(badge);
+    const m = { x: badge.offsetWidth / 2 + 4, y: badge.offsetHeight / 2 + 4 };
+    let lo = null, hi = null;
+    for (let k = 0; k <= 90; k++) {
+      const a = a0 + span * k / 90, [x, y] = pt(a);
+      if (clear(x, y, boxes[i], m) && clear(x, y, boxes[j], m)) { if (lo === null) lo = a; hi = a; }
+    }
+    const [x, y] = pt(lo === null ? a0 + span / 2 : (lo + hi) / 2);
+    badge.style.left = x + "px"; badge.style.top = y + "px";
+  });
+  document.body.dataset.ready = "1";
+}
+document.fonts.ready.then(draw);
+</script>
+</body>
+</html>

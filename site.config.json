@@ -1,3 +1,4 @@
 {
-  "endpoint": "https://tile-connection-judge.tile-connection-judge-proxy.workers.dev"
+  "endpoint": "https://tile-connection-judge.tile-connection-judge-proxy.workers.dev",
+  "site": "https://justinthebutton.github.io/connected.github.io/"
 }
